@@ -129,14 +129,14 @@ export default async function (req: Request): Promise<Response> {
     }
 
     if (acao === 'reordenar') {
-      const ids: string[] = Array.isArray(body.ids) ? body.ids : [];
+      // { ordens: { <id>: <nova ordem> } } — só as regras que mudaram de lugar
+      const ordens: Record<string, number> = body.ordens && typeof body.ordens === 'object' ? body.ordens : {};
       const regras = await todasRegras(db);
       const porId = Object.fromEntries(regras.map((r) => [r.id, r]));
-      const base = Number(body.base) || 0;
-      for (let i = 0; i < ids.length; i++) {
-        const r = porId[ids[i]];
-        const ordem = base + (i + 1) * 10;
-        if (!r || r.tipo === 'trava' || Number(r.ordem) === ordem) continue;
+      for (const [id, valor] of Object.entries(ordens)) {
+        const r = porId[id];
+        const ordem = Number(valor);
+        if (!r || r.tipo === 'trava' || !Number.isFinite(ordem) || Number(r.ordem) === ordem) continue;
         await historico(db, r, 'reordenada', quem);
         await db.LeoRegra.update(r.id, { ordem, versao: (Number(r.versao) || 1) + 1 });
       }
