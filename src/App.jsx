@@ -27,6 +27,7 @@ const AdminTools = lazyPage('AdminTools');
 const CatalogoWhatsApp = lazyPage('CatalogoWhatsApp');
 const AdminServicos = lazyPage('AdminServicos');
 const CustosSistema = lazyPage('CustosSistema');
+const TreinarLeo = lazyPage('TreinarLeo');
 const Servicos = lazyPage('Servicos');
 const ConfigurarIA = lazyPage('ConfigurarIA');
 const FinanceiroFiscal = lazyPage('FinanceiroFiscal');
@@ -157,6 +158,7 @@ const AuthenticatedApp = () => {
       <Route path="/CRMWhatsApp" element={<LayoutWrapper currentPageName="CRMWhatsApp"><CRMWhatsApp /></LayoutWrapper>} />
       <Route path="/AdminServicos" element={<LayoutWrapper currentPageName="AdminServicos"><AdminServicos /></LayoutWrapper>} />
       <Route path="/CustosSistema" element={<LayoutWrapper currentPageName="CustosSistema"><CustosSistema /></LayoutWrapper>} />
+      <Route path="/TreinarLeo" element={<LayoutWrapper currentPageName="TreinarLeo"><TreinarLeo /></LayoutWrapper>} />
       <Route path="/Servicos" element={<LayoutWrapper currentPageName="Servicos"><Servicos /></LayoutWrapper>} />
       <Route path="/ConfigurarIA" element={<LayoutWrapper currentPageName="ConfigurarIA"><ConfigurarIA /></LayoutWrapper>} />
       <Route path="/FinanceiroFiscal" element={<LayoutWrapper currentPageName="FinanceiroFiscal"><FinanceiroFiscal /></LayoutWrapper>} />
