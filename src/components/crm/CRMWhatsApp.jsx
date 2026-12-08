@@ -23,6 +23,7 @@ import FunilBoard from "@/components/crm/funil/FunilBoard";
 import ConfigEtapas from "@/components/crm/config/ConfigEtapas";
 import { quandoUTC } from "@/components/crm/funil/etapasFunil";
 import { carregarEtapas, chaveDeEtapa, ordenarEtapas, visualDaEtapa } from "@/lib/crmEtapas";
+import CorrigirLeo from "@/components/crm/CorrigirLeo";
 import {
   ArrowUpRight, Check, CheckCheck, CircleAlert, Copy,
   FileText, LayoutGrid, Loader2, MessageCircle, MessageSquare, Plus, RefreshCw,
@@ -109,6 +110,8 @@ export default function CRMWhatsApp() {
   // Item 022d: conversa -> { numero, criado, retorno } do orçamento mais recente do cliente
   const [orcInfo, setOrcInfo] = useState({});
   const [agora, setAgora] = useState(Date.now());
+  // Treinar o Léo V1: resposta do bot sendo corrigida (só admin)
+  const [corrigindo, setCorrigindo] = useState(null);
 
   // Item 024: camada de gamificação (placar, semáforo, ranking, assumir conversa).
   // Só painel: lê orçamentos/mensagens e grava estado. Não envia nada.
@@ -671,8 +674,11 @@ export default function CRMWhatsApp() {
                         {message.tipo === "template" && <p className="mb-1 text-[10px] font-semibold uppercase tracking-wide text-emerald-700">Template WhatsApp</p>}
                         {/* Item 024C: quem falou por nós — bot ou dono */}
                         {message.direcao === "enviada" && (
-                          <p className={"mb-1 text-[10px] font-semibold uppercase tracking-wide " + (message.origem === "respondedor_ia" ? "text-violet-600" : "text-slate-500")}>
+                          <p className={"mb-1 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-wide " + (message.origem === "respondedor_ia" ? "text-violet-600" : "text-slate-500")}>
                             {message.origem === "respondedor_ia" ? "bot" : "dono"}
+                            {message.origem === "respondedor_ia" && me?.role === "admin" && (
+                              <button onClick={() => setCorrigindo(message)} className="rounded border border-violet-300 px-1.5 py-0.5 normal-case tracking-normal text-violet-700 hover:bg-violet-50">Corrigir</button>
+                            )}
                           </p>
                         )}
                         <p className="whitespace-pre-wrap text-sm text-slate-800">{message.conteudo}</p>
@@ -740,6 +746,7 @@ export default function CRMWhatsApp() {
 
       <Dialog open={templateOpen} onOpenChange={setTemplateOpen}><DialogContent className="sm:max-w-lg"><DialogHeader><DialogTitle>Nova mensagem rápida</DialogTitle><DialogDescription>Crie um texto reutilizável para conversas já abertas. Templates oficiais devem ser aprovados pela Meta.</DialogDescription></DialogHeader><div className="space-y-4 py-2"><div className="space-y-2"><Label>Título</Label><Input value={newTemplate.titulo} onChange={(event) => setNewTemplate({ ...newTemplate, titulo: event.target.value })} placeholder="Ex.: Primeiro contato comercial" /></div><div className="space-y-2"><Label>Mensagem</Label><Textarea value={newTemplate.conteudo} onChange={(event) => setNewTemplate({ ...newTemplate, conteudo: event.target.value })} placeholder="Olá! Somos da PlaceFit e gostaríamos de apresentar..." className="min-h-[130px]" /></div><div className="flex justify-end gap-2"><Button variant="outline" onClick={() => setTemplateOpen(false)}>Cancelar</Button><Button className="bg-emerald-600 hover:bg-emerald-700" onClick={createTemplate}>Salvar template</Button></div></div></DialogContent></Dialog>
 
+      {corrigindo && <CorrigirLeo mensagem={corrigindo} mensagens={messages} conversaId={selected?.id || corrigindo.conversa_id} onClose={() => setCorrigindo(null)} />}
       <Dialog open={templatePickerOpen} onOpenChange={setTemplatePickerOpen}><DialogContent className="sm:max-w-xl"><DialogHeader><DialogTitle>Selecionar template</DialogTitle><DialogDescription>Escolha um modelo aprovado pela Meta ou uma mensagem rápida.</DialogDescription></DialogHeader><div className="max-h-[420px] space-y-2 overflow-y-auto py-2">{templates.length === 0 ? <div className="py-10 text-center"><FileText className="mx-auto h-8 w-8 text-slate-300" /><p className="mt-2 text-sm text-slate-500">Nenhum template disponível.</p><Button variant="link" onClick={() => { setTemplatePickerOpen(false); setTab("templates"); }}>Gerenciar templates</Button></div> : templates.map((template) => <button key={template.id} onClick={() => applyTemplate(template)} className="w-full rounded-xl border border-slate-200 p-3 text-left hover:border-emerald-300 hover:bg-emerald-50"><div className="flex items-center justify-between gap-2"><p className="text-sm font-semibold text-slate-900">{template.titulo || template.nome}</p><Badge className={template.origem === "meta" ? "bg-emerald-100 text-emerald-700" : "bg-blue-100 text-blue-700"}>{template.origem === "meta" ? "Meta" : "Rápido"}</Badge></div><p className="mt-1 line-clamp-2 text-xs text-slate-500">{template.conteudo}</p></button>)}</div></DialogContent></Dialog>
     </div>
   );
