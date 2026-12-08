@@ -350,12 +350,14 @@ function AbaSimular({ toast }) {
     }
     setRodando(false);
   };
+  const [nomeCaso, setNomeCaso] = useState(null); // null = fechado
   const salvarCaso = async () => {
-    const titulo = window.prompt("Nome do caso de teste:", msgs.find((m) => m.de === "pessoa")?.texto?.slice(0, 50) || "");
+    const titulo = (nomeCaso || "").trim();
     if (!titulo) return;
     const me = await base44.auth.me();
     await base44.entities.LeoCasoTeste.create({ titulo, modo, mensagens: msgs.map((m) => ({ de: m.de, texto: m.texto })), criado_por: me?.email || "" });
     toast({ title: "Caso salvo", description: "A execução automática dos casos fica para a V2." });
+    setNomeCaso(null);
     carregarCasos();
   };
   const abrirCaso = (c) => { setModo(c.modo); setEstado({}); setMsgs((c.mensagens || []).map((m) => ({ de: m.de, texto: m.texto }))); };
@@ -370,7 +372,15 @@ function AbaSimular({ toast }) {
               <SelectContent><SelectItem value="cliente">Eu sou um cliente</SelectItem><SelectItem value="gerente">Eu sou o dono (modo gerente)</SelectItem></SelectContent>
             </Select>
             <Button variant="outline" onClick={() => recomecar()} className="gap-1.5"><RotateCcw className="h-4 w-4" />Recomeçar</Button>
-            <Button variant="outline" onClick={salvarCaso} disabled={!msgs.length} className="gap-1.5"><Save className="h-4 w-4" />Salvar como caso de teste</Button>
+            {nomeCaso === null ? (
+              <Button variant="outline" onClick={() => setNomeCaso(msgs.find((m) => m.de === "pessoa")?.texto?.slice(0, 50) || "")} disabled={!msgs.length} className="gap-1.5"><Save className="h-4 w-4" />Salvar como caso de teste</Button>
+            ) : (
+              <div className="flex items-center gap-1.5">
+                <Input autoFocus value={nomeCaso} onChange={(e) => setNomeCaso(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter") salvarCaso(); if (e.key === "Escape") setNomeCaso(null); }} placeholder="Nome do caso de teste" className="h-9 w-56" aria-label="Nome do caso de teste" />
+                <Button onClick={salvarCaso} disabled={!nomeCaso.trim()} className="gap-1.5"><Save className="h-4 w-4" />Salvar</Button>
+                <Button variant="ghost" onClick={() => setNomeCaso(null)}>Cancelar</Button>
+              </div>
+            )}
           </div>
           <div className="rounded-lg border border-violet-200 bg-violet-50 p-2 text-xs text-violet-900">
             <FlaskConical className="mr-1 inline h-3.5 w-3.5" />SIMULAÇÃO com as regras do <b>rascunho</b> (inclui as publicadas). Nunca envia WhatsApp e nunca grava Cliente, orçamento ou conversa: lê o catálogo e o CRM reais, e o que seria gravado aparece marcado SIMULAÇÃO.
