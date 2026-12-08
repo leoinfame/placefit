@@ -9,8 +9,8 @@ import { PROMPT_GERENTE } from './gerenteRespondedor.ts';
 import { REGRAS_ORCAMENTO_FIXAS } from './orcamentoGerente.ts';
 import type { Regra } from './leoRegras.ts';
 
-const CHEFE_LEO = '- Nunca chame ninguém de "chefe" (nem patrão, mestre, querido...). Sem vocativo de tratamento.\n';
-const CHEFE_GERENTE = '- Nunca chame o dono de "chefe" nem use outro tratamento (patrão, mestre...). Fale direto, sem vocativo.\n';
+// Linha do "chefe" (onde quer que esteja na seção, inclusive a última, sem \n depois)
+const tiraChefe = (t: string) => t.split('\n').filter((l) => !/^- Nunca chame .*"chefe"/.test(l.trim())).join('\n');
 
 /** Corta o prompt nas seções (títulos em maiúsculas sozinhos na linha). */
 export function secoes(prompt: string, fim: string): Array<{ titulo: string; texto: string }> {
@@ -40,7 +40,7 @@ export function regrasSemente(): Regra[] {
     out.push({
       chave: 'vendedor-' + (persona ? 'persona' : (nomesLeo[s.titulo] || 'secao-' + i)), escopo: 'vendedor', ordem: 10 + i * 10,
       tipo: 'instrucao', ativa: true, motivo: MOTIVO_SEMENTE,
-      texto: s.texto.replace(CHEFE_LEO, '')
+      texto: tiraChefe(s.texto)
     });
   });
 
@@ -51,7 +51,7 @@ export function regrasSemente(): Regra[] {
     out.push({
       chave: 'gerente-' + (i === 0 ? 'persona' : (nomesGer[s.titulo] || 'secao-' + i)), escopo: 'gerente', ordem: 110 + i * 10,
       tipo: 'instrucao', ativa: true, motivo: MOTIVO_SEMENTE,
-      texto: s.texto.replace(CHEFE_GERENTE, '')
+      texto: tiraChefe(s.texto)
     });
   });
 
