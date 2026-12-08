@@ -1,0 +1,14 @@
+{
+  "name": "LeoCasoTeste",
+  "type": "object",
+  "description": "Conversa salva na simulação para virar teste (execução automática fica para a V2).",
+  "properties": {
+    "titulo": { "type": "string" },
+    "modo": { "type": "string", "enum": ["cliente", "gerente"] },
+    "mensagens": { "type": "array", "items": { "type": "object", "additionalProperties": true } },
+    "observacao": { "type": "string" },
+    "criado_por": { "type": "string" }
+  },
+  "required": ["titulo", "modo", "mensagens"],
+  "rls": {"read": {"user_condition": {"role": "admin"}}, "create": {"user_condition": {"role": "admin"}}, "update": {"user_condition": {"role": "admin"}}, "delete": {"user_condition": {"role": "admin"}}}
+}

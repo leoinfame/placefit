@@ -1,0 +1,19 @@
+{
+  "name": "LeoRegraHistorico",
+  "type": "object",
+  "description": "Versão anterior de uma LeoRegra, gravada a cada edição.",
+  "properties": {
+    "regra_id": { "type": "string" },
+    "versao": { "type": "number" },
+    "acao": { "type": "string", "enum": ["criada", "editada", "ligada", "desligada", "reordenada", "apagada", "restaurada"] },
+    "texto": { "type": "string" },
+    "escopo": { "type": "string" },
+    "ativa": { "type": "boolean" },
+    "ordem": { "type": "number" },
+    "motivo": { "type": "string" },
+    "alterada_por": { "type": "string" },
+    "alterada_em": { "type": "string", "format": "date-time" }
+  },
+  "required": ["regra_id"],
+  "rls": {"read": {"user_condition": {"role": "admin"}}, "create": {"user_condition": {"role": "admin"}}, "update": {"user_condition": {"role": "admin"}}, "delete": {"user_condition": {"role": "admin"}}}
+}

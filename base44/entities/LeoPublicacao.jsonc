@@ -1,0 +1,16 @@
+{
+  "name": "LeoPublicacao",
+  "type": "object",
+  "description": "Versão publicada das regras do Léo. O respondedor usa a de maior número. Cada uma é um ponto de restauração.",
+  "properties": {
+    "versao": { "type": "number" },
+    "regras": { "type": "array", "items": { "type": "object", "additionalProperties": true }, "description": "Cópia congelada de todas as regras do rascunho no momento da publicação" },
+    "diff": { "type": "string", "description": "O que mudou em relação à versão anterior" },
+    "origem": { "type": "string", "enum": ["publicacao", "volta"], "default": "publicacao" },
+    "volta_de": { "type": "number", "description": "Versão restaurada, quando origem = volta" },
+    "publicada_por": { "type": "string" },
+    "publicada_em": { "type": "string", "format": "date-time" }
+  },
+  "required": ["versao", "regras"],
+  "rls": {"read": {"user_condition": {"role": "admin"}}, "create": {"user_condition": {"role": "admin"}}, "update": {"user_condition": {"role": "admin"}}, "delete": {"user_condition": {"role": "admin"}}}
+}

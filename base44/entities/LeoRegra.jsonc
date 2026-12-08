@@ -1,0 +1,20 @@
+{
+  "name": "LeoRegra",
+  "type": "object",
+  "description": "Treinar o Léo: regras do respondedor do 8509 (rascunho). O respondedor só lê o que foi publicado (LeoPublicacao).",
+  "properties": {
+    "texto": { "type": "string", "description": "Texto da regra, como vai no prompt" },
+    "escopo": { "type": "string", "enum": ["geral", "vendedor", "gerente", "orcamento"], "default": "geral" },
+    "ativa": { "type": "boolean", "default": true },
+    "ordem": { "type": "number", "default": 100 },
+    "motivo": { "type": "string", "description": "Por que a regra existe" },
+    "tipo": { "type": "string", "enum": ["instrucao", "trava"], "default": "instrucao", "description": "instrucao vai no prompt; trava é garantida pelo código e só aparece para consulta" },
+    "chave": { "type": "string", "description": "Identificador estável das regras semeadas" },
+    "criada_em": { "type": "string", "format": "date-time" },
+    "criada_por": { "type": "string" },
+    "versao": { "type": "number", "default": 1 },
+    "correcao_id": { "type": "string", "description": "LeoCorrecao que originou a regra" }
+  },
+  "required": ["texto", "escopo"],
+  "rls": {"read": {"user_condition": {"role": "admin"}}, "create": {"user_condition": {"role": "admin"}}, "update": {"user_condition": {"role": "admin"}}, "delete": {"user_condition": {"role": "admin"}}}
+}
