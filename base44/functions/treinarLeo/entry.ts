@@ -1,3 +1,4 @@
+// diff sem travas (v1.1)
 // ─── Treinar o Léo V1 (só Administrador) ─────────────────────────────────────
 // Ações: estado, semear, salvarRegra, alternarRegra, reordenar, apagarRegra, proporRegra,
 // aprovarCorrecao, descartarCorrecao, simular, publicar, voltar.
