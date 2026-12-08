@@ -58,6 +58,10 @@ SOMENTE LEITURA
 
 Responda só com o texto da mensagem, sem aspas nem explicações.`;
 
+// Treinar o Léo V1: com regras publicadas, o prompt é regras + este fecho fixo; sem publicação, PROMPT_GERENTE
+export const FECHO_GERENTE = 'Responda só com o texto da mensagem, sem aspas nem explicações.';
+export const baseGerente = (regras: string | null) => (regras === null ? PROMPT_GERENTE : `${regras}\n\n${FECHO_GERENTE}`);
+
 const TZ = 'America/Sao_Paulo';
 const brl = (v: number) => 'R$ ' + (Number(v) || 0).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const quando = (s: string) => new Date(/Z|[+-]\d\d:?\d\d$/.test(String(s)) ? s : String(s) + 'Z');

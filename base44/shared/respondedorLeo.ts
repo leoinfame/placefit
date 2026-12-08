@@ -17,7 +17,8 @@
 import { onlyDigits } from './whatsappCoexistence.ts';
 import { carregarCatalogo, buscarNoCatalogo, catalogoParaPrompt } from './catalogoRespondedor.ts';
 import { transcreverAudio } from './audioRespondedor.ts';
-import { montarResumoGerente, PROMPT_GERENTE } from './gerenteRespondedor.ts';
+import { montarResumoGerente, baseGerente } from './gerenteRespondedor.ts';
+import { regrasPublicadas, textoDasRegras } from './leoRegras.ts';
 import { tratarOrcamentoGerente, statusRascunho } from './orcamentoGerente.ts';
 import { clienteDaConversa, atualizarCadastro } from './cadastroCliente.ts';
 import {
@@ -144,7 +145,57 @@ FORMATO DA RESPOSTA (JSON)
   uma linha curta dizendo o que o cliente quer saber (ex.: "preço anilha olímpica 25 kg, 4 un,
   frete pra Divinópolis").`;
 
-const SCHEMA_RESPOSTA = {
+// ── Treinar o Léo V1 (08/12/2026) ──
+// Com regras publicadas: prompt = regras (geral + vendedor) + este formato fixo. Sem publicação: PROMPT_LEO.
+// Os montadores abaixo são os MESMOS na produção e na simulação (treinarLeo), para não divergirem.
+export const FORMATO_LEO = PROMPT_LEO.slice(PROMPT_LEO.indexOf('FORMATO DA RESPOSTA (JSON)'));
+export const baseLeo = (regras: string | null) => (regras === null ? PROMPT_LEO : `${regras}\n\n${FORMATO_LEO}`);
+
+export function linhaDeAndamento(minutosDesdeUltimaNossa: number | null, ehAudio: boolean) {
+  const emAndamento = minutosDesdeUltimaNossa !== null && minutosDesdeUltimaNossa < 360;
+  return (emAndamento
+    ? `\n\nCONVERSA EM ANDAMENTO: sim (última resposta nossa há ${Math.round(minutosDesdeUltimaNossa as number)} min)`
+    : '\n\nCONVERSA EM ANDAMENTO: não') +
+    `\nORIGEM DA ÚLTIMA MENSAGEM: ${ehAudio ? 'áudio transcrito automaticamente (pode ter erro)' : 'texto digitado'}`;
+}
+
+export function linhasDoCadastro(clienteVinc: any) {
+  const linhaNome = clienteVinc?.nome
+    ? `\n\nNOME DO CONTATO: ${clienteVinc.nome} (cadastrado)`
+    : '\n\nNOME DO CONTATO: ainda não informado pela pessoa (o nome do perfil do WhatsApp não conta; pergunte)';
+  const camposCadastro: Array<[string, string]> = [['cpf_cnpj', 'CPF/CNPJ'], ['cidade', 'cidade'], ['estado', 'UF'], ['endereco', 'endereço'], ['cep', 'CEP'], ['email', 'e-mail']];
+  const linhaCadastro = clienteVinc
+    ? `\nCADASTRO: preenchido = ${camposCadastro.filter(([k]) => clienteVinc[k]).map(([, r]) => r).join(', ') || 'nada além do nome'}; vazio = ${camposCadastro.filter(([k]) => !clienteVinc[k]).map(([, r]) => r).join(', ') || 'nada'}`
+    : '\nCADASTRO: ainda não existe (é criado quando a pessoa disser o nome)';
+  return linhaNome + linhaCadastro;
+}
+
+export function promptVendedor(regras: string | null, linhasCadastro: string, catalogoTexto: string, conversaTexto: string, andamento: string) {
+  return baseLeo(regras) +
+    linhasCadastro +
+    `\n\nCATÁLOGO (itens que casam com a conversa):\n${catalogoTexto}` +
+    `\n\nCONVERSA ATÉ AGORA (mais antiga primeiro):\n${conversaTexto}` +
+    andamento +
+    `\n\nEscreva a próxima mensagem do Léo, respondendo à última mensagem do cliente.`;
+}
+
+export function promptGerente(regras: string | null, resumo: string, conversaTexto: string, andamento: string) {
+  return baseGerente(regras) +
+    `\n\nRESUMO DO CRM (dados reais, lidos agora):\n${resumo}` +
+    `\n\nCONVERSA ATÉ AGORA (mais antiga primeiro):\n${conversaTexto}` +
+    andamento +
+    `\n\nResponda à última mensagem do dono.`;
+}
+
+/** Travas da consulta do gerente: nunca diz que gravou, nunca manda pro painel por preço/frete. */
+export function travarRespostaGerente(texto: string) {
+  let r = String(texto || '').trim().replace(/^["“]|["”]$/g, '').slice(0, 3000);
+  if (AFIRMA_GRAVACAO.test(r)) r = NADA_GRAVADO;
+  if (MANDA_PRO_PAINEL.test(r)) r = PEDIR_PEDIDO;
+  return r;
+}
+
+export const SCHEMA_RESPOSTA = {
   type: 'object',
   properties: {
     resposta: { type: 'string' },
@@ -162,7 +213,7 @@ const SCHEMA_RESPOSTA = {
   required: ['resposta', 'pendencia', 'nome_cliente', 'dados_cliente']
 };
 
-function lerSaidaIA(ai: any): { resposta: string; pendencia: string; nome: string; dados: any } {
+export function lerSaidaIA(ai: any): { resposta: string; pendencia: string; nome: string; dados: any } {
   let obj: any = ai;
   if (typeof ai === 'string') {
     try { obj = JSON.parse(ai); } catch { obj = { resposta: ai, pendencia: '' }; }
@@ -411,11 +462,7 @@ export async function responderSeCabivel(base44: any, connection: any, ev: any, 
     }
     // Conversa em andamento: respondemos há menos de 6 h → nada de saudação de novo
     const ultimaNossa = (enviadas || [])[0];
-    const emAndamento = Boolean(ultimaNossa) && minutosDesde(ultimaNossa) < 360;
-    const linhaAndamento = (emAndamento
-      ? `\n\nCONVERSA EM ANDAMENTO: sim (última resposta nossa há ${Math.round(minutosDesde(ultimaNossa))} min)`
-      : '\n\nCONVERSA EM ANDAMENTO: não') +
-      `\nORIGEM DA ÚLTIMA MENSAGEM: ${ehAudio ? 'áudio transcrito automaticamente (pode ter erro)' : 'texto digitado'}`;
+    const linhaAndamento = linhaDeAndamento(ultimaNossa ? minutosDesde(ultimaNossa) : null, ehAudio);
     const naUltimaHora = (enviadas || []).filter(
       (m: any) => m.origem === 'respondedor_ia' && minutosDesde(m) < 60
     ).length;
@@ -425,6 +472,10 @@ export async function responderSeCabivel(base44: any, connection: any, ev: any, 
 
     // 6. trava o evento antes de gastar IA
     await marcar(base44, eventId, { reply_status: 'respondendo' });
+
+    // Treinar o Léo V1: só a versão PUBLICADA das regras (rascunho nunca chega aqui); sem publicação = prompt fixo
+    const pub = await regrasPublicadas(base44);
+    if (pub.regras) console.log('[RESPONDEDOR] regras publicadas v' + pub.versao);
 
     // Áudio: transcreve e grava a transcrição na mensagem recebida.
     // Falhou ou veio vazio → pede texto, sem travar o fluxo.
@@ -477,7 +528,8 @@ export async function responderSeCabivel(base44: any, connection: any, ev: any, 
       // pedido está completo e nunca envia ao cliente nem converte em pedido (item 009).
       let orc: { tratou: boolean; resposta: string; gravou?: string; pdf?: string } = { tratou: false, resposta: '' };
       try {
-        orc = await tratarOrcamentoGerente(base44, tenantGerente, conversa, textoCliente, conversaTexto);
+        orc = await tratarOrcamentoGerente(base44, tenantGerente, conversa, textoCliente, conversaTexto,
+          { regrasOrcamento: textoDasRegras(pub.regras, 'orcamento') });
       } catch (e) {
         console.error('[RESPONDEDOR] orçamento gerente falhou', e);
         orc = { tratou: true, resposta: 'Deu erro montando o orçamento, nada foi gravado. Tenta de novo ou faz pelo painel.' };
@@ -495,17 +547,9 @@ export async function responderSeCabivel(base44: any, connection: any, ev: any, 
 
       // Consulta: somente leitura; a resposta vai exclusivamente para o dono (cliente === dono).
       const resumo = await montarResumoGerente(base44, tenantGerente, numeroGerente, statusRascunho(conversa));
-      const promptGerente = PROMPT_GERENTE +
-        `\n\nRESUMO DO CRM (dados reais, lidos agora):\n${resumo}` +
-        `\n\nCONVERSA ATÉ AGORA (mais antiga primeiro):\n${conversaTexto}` +
-        linhaAndamento +
-        `\n\nResponda à última mensagem do dono.`;
-      const ai = await invocarIA(base44, { prompt: promptGerente });
-      let respostaGerente = String(ai || '').trim().replace(/^["“]|["”]$/g, '').slice(0, 3000);
-      // Trava: a consulta nunca grava, então nunca pode dizer que gravou
-      if (AFIRMA_GRAVACAO.test(respostaGerente)) respostaGerente = NADA_GRAVADO;
-      // Trava (B4): preço/frete são do fluxo de orçamento, nunca "consulte no painel"
-      if (MANDA_PRO_PAINEL.test(respostaGerente)) respostaGerente = PEDIR_PEDIDO;
+      const ai = await invocarIA(base44, { prompt: promptGerente(textoDasRegras(pub.regras, 'gerente'), resumo, conversaTexto, linhaAndamento) });
+      // Travas: a consulta nunca diz que gravou; preço/frete são do fluxo de orçamento (B4)
+      const respostaGerente = travarRespostaGerente(String(ai || ''));
       if (!respostaGerente) {
         await marcar(base44, eventId, { reply_status: 'erro', reply_reason: 'modo_gerente', reply_error: 'IA devolveu vazio' });
         return;
@@ -532,20 +576,7 @@ export async function responderSeCabivel(base44: any, connection: any, ev: any, 
     let clienteVinc: any = null;
     try { clienteVinc = await clienteDaConversa(base44, connection.tenant_id, conversa, cliente); }
     catch (e) { console.error('[RESPONDEDOR] leitura do cadastro falhou', e); }
-    const linhaNome = clienteVinc?.nome
-      ? `\n\nNOME DO CONTATO: ${clienteVinc.nome} (cadastrado)`
-      : '\n\nNOME DO CONTATO: ainda não informado pela pessoa (o nome do perfil do WhatsApp não conta; pergunte)';
-    const camposCadastro: Array<[string, string]> = [['cpf_cnpj', 'CPF/CNPJ'], ['cidade', 'cidade'], ['estado', 'UF'], ['endereco', 'endereço'], ['cep', 'CEP'], ['email', 'e-mail']];
-    const linhaCadastro = clienteVinc
-      ? `\nCADASTRO: preenchido = ${camposCadastro.filter(([k]) => clienteVinc[k]).map(([, r]) => r).join(', ') || 'nada além do nome'}; vazio = ${camposCadastro.filter(([k]) => !clienteVinc[k]).map(([, r]) => r).join(', ') || 'nada'}`
-      : '\nCADASTRO: ainda não existe (é criado quando a pessoa disser o nome)';
-
-    const prompt = PROMPT_LEO +
-      linhaNome + linhaCadastro +
-      `\n\nCATÁLOGO (itens que casam com a conversa):\n${catalogoTexto}` +
-      `\n\nCONVERSA ATÉ AGORA (mais antiga primeiro):\n${conversaTexto}` +
-      linhaAndamento +
-      `\n\nEscreva a próxima mensagem do Léo, respondendo à última mensagem do cliente.`;
+    const prompt = promptVendedor(textoDasRegras(pub.regras, 'vendedor'), linhasDoCadastro(clienteVinc), catalogoTexto, conversaTexto, linhaAndamento);
 
     const ai = await invocarIA(base44, { prompt, response_json_schema: SCHEMA_RESPOSTA });
     const { resposta, pendencia, nome, dados } = lerSaidaIA(ai);

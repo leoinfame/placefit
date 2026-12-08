@@ -27,7 +27,8 @@ import {
   Truck,
   CreditCard,
   Warehouse,
-  Wallet
+  Wallet,
+  GraduationCap
 } from "lucide-react";
 import {
   Sidebar,
@@ -306,6 +307,11 @@ export default function Layout({ children, currentPageName }) {
           title: "Custos do sistema",
           url: createPageUrl("CustosSistema"),
           icon: Wallet,
+        },
+        {
+          title: "Treinar o Léo",
+          url: createPageUrl("TreinarLeo"),
+          icon: GraduationCap,
         },
         {
           title: "Produtos",

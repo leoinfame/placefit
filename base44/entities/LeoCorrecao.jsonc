@@ -1,0 +1,22 @@
+{
+  "name": "LeoCorrecao",
+  "type": "object",
+  "description": "Correção de uma resposta do Léo feita no CRM. Só vira regra (em rascunho) com aprovação.",
+  "properties": {
+    "conversa_id": { "type": "string" },
+    "mensagem_id": { "type": "string" },
+    "resposta_original": { "type": "string" },
+    "resposta_certa": { "type": "string" },
+    "escopo": { "type": "string", "enum": ["geral", "vendedor", "gerente", "orcamento"], "default": "vendedor" },
+    "contexto": { "type": "string", "description": "Últimas mensagens antes da resposta corrigida" },
+    "status": { "type": "string", "enum": ["pendente", "aprovada", "descartada"], "default": "pendente" },
+    "proposta_tipo": { "type": "string", "enum": ["regra", "exemplo"] },
+    "proposta_texto": { "type": "string" },
+    "proposta_motivo": { "type": "string" },
+    "regra_id": { "type": "string" },
+    "criada_por": { "type": "string" },
+    "decidida_em": { "type": "string", "format": "date-time" }
+  },
+  "required": ["resposta_original", "resposta_certa"],
+  "rls": {"read": {"user_condition": {"role": "admin"}}, "create": {"user_condition": {"role": "admin"}}, "update": {"user_condition": {"role": "admin"}}, "delete": {"user_condition": {"role": "admin"}}}
+}
