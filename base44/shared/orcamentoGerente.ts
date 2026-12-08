@@ -183,6 +183,16 @@ REGRAS DO ORÇAMENTO (valem em toda mensagem):
 
 Nunca invente produto, cliente nem valor. Quando for "consulta", devolva cliente vazio, cep_entrega "", itens [] e frete_informado -1.`;
 
+// Treinar o Léo V1 (só 8509): o bloco REGRAS DO ORÇAMENTO vem das regras publicadas (escopo orçamento).
+// PROMPT_PARSER não muda: o vendedor do 7206 (PROMPT_LEAD) continua com o texto fixo.
+const CAB_REGRAS_ORC = 'REGRAS DO ORÇAMENTO (valem em toda mensagem):\n';
+const INICIO_REGRAS_ORC = PROMPT_PARSER.indexOf(CAB_REGRAS_ORC) + CAB_REGRAS_ORC.length;
+const FIM_REGRAS_ORC = PROMPT_PARSER.indexOf('\n\nNunca invente produto, cliente nem valor.');
+export const REGRAS_ORCAMENTO_FIXAS = PROMPT_PARSER.slice(INICIO_REGRAS_ORC, FIM_REGRAS_ORC);
+/** Prompt do interpretador com as regras de orçamento dadas; null = PROMPT_PARSER exatamente como está. */
+export const parserComRegras = (regras: string | null | undefined) =>
+  (regras === null || regras === undefined ? PROMPT_PARSER : PROMPT_PARSER.slice(0, INICIO_REGRAS_ORC) + regras + PROMPT_PARSER.slice(FIM_REGRAS_ORC));
+
 /** Item cujas palavras (pelo menos metade) não aparecem na mensagem nem no rascunho veio de outro lugar. */
 export function itensComOrigem(itens: any[], fonte: string) {
   const toks = normalizar(fonte).split(' ');
@@ -690,7 +700,7 @@ export async function gravar(base44: any, tenantId: string, r: any, opcoes: { ob
  * Trata a mensagem do dono se ela for sobre CRIAR/AJUSTAR orçamento.
  * Devolve { tratou: false } para cair no fluxo normal de consulta do gerente.
  */
-export async function tratarOrcamentoGerente(base44: any, tenantId: string, conversa: any, texto: string, conversaTexto: string): Promise<{ tratou: boolean; resposta: string; gravou?: string; pdf?: string }> {
+export async function tratarOrcamentoGerente(base44: any, tenantId: string, conversa: any, texto: string, conversaTexto: string, opcoes: { regrasOrcamento?: string | null } = {}): Promise<{ tratou: boolean; resposta: string; gravou?: string; pdf?: string }> {
   const t = normalizar(texto).replace(/\./g, ' ').trim();
   const lido = lerRascunho(conversa);
   const atual = lido && !lido.vencido ? lido.r : null;
@@ -743,7 +753,7 @@ export async function tratarOrcamentoGerente(base44: any, tenantId: string, conv
   const base = outroCliente ? null : atual;
   const rascunhoTexto = base ? JSON.stringify(base.pedido) : 'nenhum';
   const ai: any = await invocarIA(base44, {
-    prompt: PROMPT_PARSER +
+    prompt: parserComRegras(opcoes.regrasOrcamento) +
       `\n\nRASCUNHO ATUAL (pedido): ${rascunhoTexto}` +
       (base?.perguntas?.length ? `\nPERGUNTAS QUE FIZEMOS AO DONO: ${base.perguntas.map((p: string, n: number) => `${n + 1}. ${p}`).join(' | ')}` : '') +
       (!base?.perguntas?.length && base?.revisar?.length ? `\nPERGUNTAS QUE FIZEMOS AO DONO (conferência; "Sim" mantém o item como está): ${base.revisar.map((p: string, n: number) => `${n + 1}. ${p}`).join(' | ')}` : '') +
