@@ -65,10 +65,12 @@ const chaveDe = (r: Regra) => r.chave || r.id || '';
 
 /** O que muda do publicado para o rascunho, em linhas legíveis. */
 export function diffRegras(publicadas: Regra[] | null, rascunho: Regra[]): string[] {
-  const antes = new Map((publicadas || []).map((r) => [chaveDe(r), r]));
-  const depois = new Map((rascunho || []).map((r) => [chaveDe(r), r]));
+  // Travas são código: não mudam por publicação, então ficam fora do diff.
+  const semTravas = (rs: Regra[] | null) => (rs || []).filter((r) => r.tipo !== 'trava');
+  const antes = new Map(semTravas(publicadas).map((r) => [chaveDe(r), r]));
+  const depois = new Map(semTravas(rascunho).map((r) => [chaveDe(r), r]));
   const linhas: string[] = [];
-  if (!publicadas) linhas.push('Primeira publicação: o Léo deixa o prompt fixo do código e passa a usar estas regras.');
+  if (!publicadas && depois.size) linhas.push('Primeira publicação: o Léo deixa o prompt fixo do código e passa a usar estas regras.');
   for (const [k, r] of depois) {
     const a = antes.get(k);
     const rot = `[${r.escopo}] "${resumo(r.texto)}"`;

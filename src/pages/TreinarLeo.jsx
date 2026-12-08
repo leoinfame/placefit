@@ -510,7 +510,7 @@ export default function TreinarLeo() {
   })(); }, []);
 
   if (!autorizado || !estado) return <div className="flex justify-center py-24"><Loader2 className="h-8 w-8 animate-spin text-slate-400" /></div>;
-  const mudancas = (estado.diff || []).length;
+  const mudancas = (estado.diff || []).filter((l) => !l.startsWith("Primeira publicação")).length;
 
   return (
     <div className="mx-auto max-w-6xl space-y-4 p-4 md:p-6">
