@@ -7,7 +7,7 @@ export const STAGES = [
   { value: "orcamento", label: "Orçamento", color: "bg-amber-100 text-amber-700", dot: "bg-amber-500" },
   { value: "aguardando_resposta", label: "Aguardando resposta", color: "bg-orange-100 text-orange-800", dot: "bg-orange-500" },
   { value: "negociacao", label: "Negociação", color: "bg-violet-100 text-violet-700", dot: "bg-violet-500" },
-  { value: "ganho", label: "Em operação (expedição)", color: "bg-emerald-100 text-emerald-700", dot: "bg-emerald-500" },
+  { value: "ganho", label: "Em operação", color: "bg-emerald-100 text-emerald-700", dot: "bg-emerald-500" },
   { value: "perdido", label: "Não convertido", color: "bg-rose-100 text-rose-700", dot: "bg-rose-500" }
 ];
 

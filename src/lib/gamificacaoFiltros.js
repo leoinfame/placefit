@@ -8,7 +8,7 @@ export const ETAPAS_GAMIFICACAO = [
   { value: "orcamento", label: "Orçamento", color: "bg-amber-100 text-amber-700" },
   { value: "aguardando_resposta", label: "Aguardando resposta", color: "bg-orange-100 text-orange-800" },
   { value: "negociacao", label: "Negociação", color: "bg-violet-100 text-violet-700" },
-  { value: "ganho", label: "Em operação (expedição)", color: "bg-emerald-100 text-emerald-700" },
+  { value: "ganho", label: "Em operação", color: "bg-emerald-100 text-emerald-700" },
   { value: "perdido", label: "Não convertido", color: "bg-rose-100 text-rose-700" }
 ];
 

@@ -25,7 +25,7 @@ export const ETAPAS_PADRAO = [
   { chave: "orcamento", nome: "Orçamento", cor: "amber", sistema: true },
   { chave: "aguardando_resposta", nome: "Aguardando resposta", cor: "orange", sistema: true },
   { chave: "negociacao", nome: "Negociação", cor: "violet", sistema: true },
-  { chave: "ganho", nome: "Em operação (expedição)", cor: "emerald", sistema: true },
+  { chave: "ganho", nome: "Em operação", cor: "emerald", sistema: true },
   { chave: "perdido", nome: "Não convertido", cor: "rose", sistema: true }
 ];
 

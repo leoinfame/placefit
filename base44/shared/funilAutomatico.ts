@@ -10,7 +10,7 @@
 //   além de "ok/obrigado"), ou respondemos pelo painel
 // - cliente passou dados + lista de produtos            → orcamento (vendedorLead.ts)
 // - orçamento feito                                     → negociacao
-// - pedido virou venda / pago                           → ganho, exibido como "Em operação (expedição)"
+// - pedido virou venda / pago                           → ganho, exibido como "Em operação"
 // A auto resposta e o robô NÃO tiram o lead de novo (antes tiravam: todo mundo ia para atendimento).
 // Nada aqui envia mensagem: só lê e grava a etapa da conversa.
 
