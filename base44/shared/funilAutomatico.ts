@@ -4,11 +4,14 @@
 // painel sempre vale e "perdido" só sai da mão de quem atende.
 //
 // Ordem: novo < atendimento < orcamento < aguardando_resposta < negociacao < ganho
-// - nós respondemos numa conversa em "novo"            → atendimento
-// - orçamento criado                                    → orcamento → aguardando_resposta
-//   (o envio ao cliente não é rastreado, então a conversa já espera a resposta)
-// - cliente responde depois do orçamento                → negociacao
-// - pedido virou venda                                  → ganho (funilCrm.js, item 028)
+// Regra do Sr. Leo (16/12/2026):
+// - contato chegou e só recebeu a auto resposta        → fica em novo
+// - cliente RESPONDEU depois da auto resposta (algo     → atendimento
+//   além de "ok/obrigado"), ou respondemos pelo painel
+// - cliente passou dados + lista de produtos            → orcamento (vendedorLead.ts)
+// - orçamento feito                                     → negociacao
+// - pedido virou venda / pago                           → ganho, exibido como "Em operação (expedição)"
+// A auto resposta e o robô NÃO tiram o lead de novo (antes tiravam: todo mundo ia para atendimento).
 // Nada aqui envia mensagem: só lê e grava a etapa da conversa.
 
 export const ORDEM_FUNIL = ['novo', 'atendimento', 'orcamento', 'aguardando_resposta', 'negociacao', 'ganho'];
@@ -43,7 +46,7 @@ async function gravar(entities: any, conversa: any, alvo: string) {
   }
 }
 
-/** Nós respondemos (dono no painel, bot respondedor ou eco do WhatsApp Business). */
+/** Nós respondemos à mão (dono pelo painel). O robô e a auto resposta não chamam isto. */
 export async function respostaNossa(entities: any, conversa: any) {
   return gravar(entities, conversa, 'atendimento');
 }
@@ -60,18 +63,31 @@ export async function respostaNossaPorId(entities: any, conversaId: string) {
   }
 }
 
-/** O cliente respondeu depois do orçamento: em espera → negociação. */
-export async function respostaDoCliente(entities: any, conversa: any) {
+/**
+ * O cliente mandou mensagem.
+ * - em "novo": se já mandamos algo antes (a auto resposta) e a mensagem não é só cortesia,
+ *   ele respondeu de verdade → atendimento. A 1ª mensagem (antes da auto resposta) não move.
+ * - esperando resposta do orçamento (conversas antigas) → negociação.
+ * `jaRespondemos` diz se a conversa já tem mensagem nossa; `cortesia` se o texto é só "ok/obrigado".
+ */
+export async function respostaDoCliente(entities: any, conversa: any, info: { jaRespondemos?: boolean; cortesia?: boolean } = {}) {
   const atual = String(conversa?.etapa || 'novo');
+  if (atual === 'novo') {
+    if (!info.jaRespondemos || info.cortesia) return false;
+    return gravar(entities, conversa, 'atendimento');
+  }
   if (atual !== 'orcamento' && atual !== ETAPA_AGUARDANDO_RESPOSTA) return false;
   return gravar(entities, conversa, 'negociacao');
 }
 
-/** Orçamento criado para o cliente: entra em orçamento e fica aguardando resposta. */
+/** Cliente passou os dados e a lista do que quer comprar: falta fazer o orçamento. */
+export async function pediuOrcamento(entities: any, conversa: any) {
+  return gravar(entities, conversa, 'orcamento');
+}
+
+/** Orçamento feito para o cliente → negociação (regra de 16/12/2026). */
 export async function orcamentoCriado(entities: any, conversa: any) {
-  const mudou = await gravar(entities, conversa, 'orcamento');
-  const esperando = await gravar(entities, conversa, ETAPA_AGUARDANDO_RESPOSTA);
-  return mudou || esperando;
+  return gravar(entities, conversa, 'negociacao');
 }
 
 /**
