@@ -26,6 +26,16 @@ export const tempoDesde = (iso, agora) => {
   return d + "d" + (resto ? " " + resto + "h" : "");
 };
 
+// 16/12/2026 (pedido do Sr. Leo): "Novo contato" mostra só quem chegou nos últimos 15 dias.
+// Quem chegou antes e continua em "novo" (ninguém mexeu) aparece em "Antigos". Só exibição:
+// a etapa gravada continua "novo" e a automação do funil não muda.
+export const DIAS_NOVO = 15;
+export const ANTIGOS = "__antigos";
+export const ehAntigo = (conversa, agora = Date.now()) => {
+  if ((conversa?.etapa || "novo") !== "novo" || !conversa?.created_date) return false;
+  return agora - quandoUTC(conversa.created_date).getTime() > DIAS_NOVO * 86400000;
+};
+
 export const corDoTempo = (iso, agora) => {
   const horas = (agora - quandoUTC(iso).getTime()) / 3600000;
   if (horas >= 72) return "bg-red-100 text-red-700";
