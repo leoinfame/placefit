@@ -10,7 +10,8 @@ import {
   onlyDigits
 } from '../../shared/whatsappCoexistence.ts';
 import { responderSeCabivel } from '../../shared/respondedorLeo.ts';
-import { respostaNossa, respostaDoCliente } from '../../shared/funilAutomatico.ts';
+import { respostaDoCliente } from '../../shared/funilAutomatico.ts';
+import { soCortesia } from '../../shared/gatilhoLead.ts';
 
 // ─── Webhook oficial Meta (Cloud API + Coexistence) v2 ───────────────────────
 // Handler robusto para os eventos da Meta: messages, history,
@@ -114,8 +115,14 @@ async function registrarMensagem(base44: any, connection: any, msg: any, direcao
   });
   // Item 029: funil automático — respondemos (eco do Business) → atendimento;
   // cliente respondeu depois do orçamento → negociação.
-  if (direcao === 'enviada') await respostaNossa(base44.asServiceRole.entities, conversa);
-  else await respostaDoCliente(base44.asServiceRole.entities, conversa);
+  // 16/12/2026: só a resposta do cliente depois da nossa (auto resposta) leva para atendimento.
+  if (direcao === 'recebida') {
+    const ents = base44.asServiceRole.entities;
+    const jaRespondemos = String(conversa?.etapa || 'novo') === 'novo'
+      ? !!(await ents.CRMMensagem.filter({ conversa_id: conversa.id, direcao: 'enviada' }, '-created_date', 1))?.length
+      : false;
+    await respostaDoCliente(ents, conversa, { jaRespondemos, cortesia: soCortesia(textoDaMensagem(msg)) });
+  }
   return { dedup: false, ok: true, conversa };
 }
 
