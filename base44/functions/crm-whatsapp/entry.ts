@@ -9,6 +9,7 @@ import { nomeNaAgenda, nomeUtil } from "../../shared/nomeAgendaWaha.ts";
 import { clientePorTelefone } from "../../shared/conversaWaha.ts";
 import { juntarDuplicadas } from "../../shared/juntarConversas.ts";
 import { funilAvanca, chaveTelefoneFunil } from "../../shared/funilCrm.js";
+import { soCortesia } from "../../shared/gatilhoLead.ts";
 
 // ─── CRM WhatsApp via WAHA ────────────────────────────────────────────────────
 // Motor não-oficial (https://waha.devlike.pro) pareado por QR Code como
@@ -294,6 +295,38 @@ Deno.serve(async (req) => {
         }
       }
       return Response.json({ orcamentos: orcs.length, clientes: clienteIds.length, conversas: conversas.length, a_mover: mover.length, movidas, simulado: Boolean(body.simular), detalhe: mover });
+    }
+
+    // 16/12/2026 (Sr. Leo): a regra antiga levava para "atendimento" só pela auto resposta/robô.
+    // Devolve para "novo" a conversa em atendimento em que (a) ninguém mandou mensagem à mão
+    // (só sistema/robô) e (b) o cliente não respondeu nada além de cortesia depois da 1ª mensagem nossa.
+    // Na dúvida fica onde está. Em lotes: `limite`, `pular`; `simular: true` só lista.
+    if (action === "reavaliar_atendimento") {
+      const db = base44.asServiceRole.entities;
+      const limite = Math.min(Number(body.limite) || 60, 120);
+      const pular = Number(body.pular) || 0;
+      const lote = (await db.CRMConversa.filter({ owner_id: owner.id, ativo: true, etapa: "atendimento" }, "created_date", limite, pular)) || [];
+      const AUTOMATICAS = ["sistema", "respondedor_ia"];
+      const resultado: any[] = [];
+      for (const c of lote) {
+        const msgs = (await db.CRMMensagem.filter({ conversa_id: c.id }, "created_date", 300)) || [];
+        const enviadas = msgs.filter((m: any) => m.direcao === "enviada");
+        const humana = enviadas.find((m: any) => !AUTOMATICAS.includes(String(m.origem || "")));
+        const primeiraNossa = enviadas[0];
+        const respondeu = primeiraNossa ? msgs.find((m: any) => m.direcao === "recebida"
+          && String(m.created_date) > String(primeiraNossa.created_date) && !soCortesia(String(m.conteudo || ""))) : null;
+        const volta = !humana && !respondeu;
+        resultado.push({ id: c.id, nome: c.nome_contato, volta, msgs: msgs.length,
+          motivo: humana ? "falamos à mão" : respondeu ? "cliente respondeu: " + String(respondeu.conteudo || "").slice(0, 40) : "só auto resposta" });
+      }
+      let movidas = 0;
+      if (!body.simular) {
+        for (const r of resultado.filter((x) => x.volta)) {
+          await db.CRMConversa.update(r.id, { etapa: "novo" });
+          movidas++;
+        }
+      }
+      return Response.json({ lote: lote.length, voltam: resultado.filter((x) => x.volta).length, movidas, simulado: Boolean(body.simular), detalhe: resultado });
     }
 
     // Confirma a mensagem de teste: alguma mensagem RECEBIDA nesta conta depois de `desde`.
