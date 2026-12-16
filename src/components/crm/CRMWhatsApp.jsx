@@ -21,7 +21,7 @@ import GamificacaoTab from "@/components/crm/gamificacao/GamificacaoTab";
 import { ChipLista, FiltroListas, ListasDaConversa } from "@/components/crm/ListasCRM";
 import FunilBoard from "@/components/crm/funil/FunilBoard";
 import ConfigEtapas from "@/components/crm/config/ConfigEtapas";
-import { quandoUTC } from "@/components/crm/funil/etapasFunil";
+import { ANTIGOS, DIAS_NOVO, ehAntigo, quandoUTC } from "@/components/crm/funil/etapasFunil";
 import { carregarEtapas, chaveDeEtapa, ordenarEtapas, visualDaEtapa } from "@/lib/crmEtapas";
 import CorrigirLeo from "@/components/crm/CorrigirLeo";
 import {
@@ -54,9 +54,11 @@ const contactPhone = (conversation) => {
   const digits = telefoneReal(conversation);
   return digits ? formatPhone(digits) : NAO_IDENTIFICADO;
 };
+// 16/12/2026: "Não identificado" gravado no nome não esconde o telefone real — o card mostra o número.
+const NOMES_VAZIOS = [NAO_IDENTIFICADO.toLowerCase(), "unknown", "desconhecido"];
 const contactName = (conversation) => {
   const nome = String(conversation?.nome_contato || "").trim();
-  if (!nome || /^[\d\s+()-]+$/.test(nome)) return telefoneReal(conversation) ? formatPhone(telefoneReal(conversation)) : NAO_IDENTIFICADO;
+  if (!nome || /^[\d\s+()-]+$/.test(nome) || NOMES_VAZIOS.includes(nome.toLowerCase())) return telefoneReal(conversation) ? formatPhone(telefoneReal(conversation)) : NAO_IDENTIFICADO;
   return nome;
 };
 // Item 022d: tempo desde o orçamento, para o follow-up do funil.
@@ -93,6 +95,9 @@ export default function CRMWhatsApp() {
   // Etapas do funil (CRMEtapa): configuráveis em Configuração. A ordem define as colunas.
   const [etapas, setEtapas] = useState([]);
   const [filtroLista, setFiltroLista] = useState("todas");
+  // 16/12/2026: filtro por etapa na lista de conversas. "todas" esconde os Antigos (novos com +15 dias),
+  // que continuam aparecendo na busca e no filtro "Antigos".
+  const [filtroEtapa, setFiltroEtapa] = useState("todas");
   const [selectedId, setSelectedId] = useState("");
   const [tab, setTab] = useState("conversas");
   const [search, setSearch] = useState("");
@@ -265,11 +270,30 @@ export default function CRMWhatsApp() {
     if (filtroLista === "sem_lista") rows = rows.filter((item) => !(item.listas || []).some((id) => listasPorId[id]));
     else if (filtroLista !== "todas") rows = rows.filter((item) => (item.listas || []).includes(filtroLista));
     const value = search.toLowerCase().trim();
+    if (filtroEtapa === ANTIGOS) rows = rows.filter((item) => ehAntigo(item, agora));
+    else if (filtroEtapa !== "todas") rows = rows.filter((item) => (item.etapa || "novo") === filtroEtapa && !ehAntigo(item, agora));
+    else if (!value) rows = rows.filter((item) => !ehAntigo(item, agora));
     if (!value) return rows;
+    const digitos = value.replace(/\D/g, "");
     return rows.filter((item) =>
-      [item.nome_contato, item.telefone, item.ultima_mensagem].some((field) => String(field || "").toLowerCase().includes(value))
+      [item.nome_contato, item.ultima_mensagem].some((field) => String(field || "").toLowerCase().includes(value)) ||
+      (digitos.length >= 3 && String(item.telefone || "").includes(digitos))
     );
-  }, [conversations, search, filtroLista, listasPorId]);
+  }, [conversations, search, filtroLista, filtroEtapa, listasPorId, agora]);
+
+  // Chips de etapa: contagem sobre o filtro de lista atual (sem busca), Antigos separados.
+  const contagemEtapas = useMemo(() => {
+    const conta = { todas: 0, [ANTIGOS]: 0 };
+    for (const item of conversations) {
+      if (ehAntigo(item, agora)) { conta[ANTIGOS] += 1; continue; }
+      conta.todas += 1;
+      const chave = item.etapa || "novo";
+      conta[chave] = (conta[chave] || 0) + 1;
+    }
+    return conta;
+  }, [conversations, agora]);
+  // Filtro de listas só aparece se a conta usa listas (na MuscularFit eram chips do curso, todos zerados).
+  const usaListas = useMemo(() => conversations.some((item) => (item.listas || []).some((id) => listasPorId[id])), [conversations, listasPorId]);
 
   async function toggleLista(conversation, listaId) {
     const atuais = conversation.listas || [];
@@ -360,7 +384,8 @@ export default function CRMWhatsApp() {
 
   // Etapas configuráveis (CRM → Configuração): a coluna do funil, o seletor da
   // conversa e os selos leem esta lista; a primeira etapa é o destino padrão.
-  const etapaVisual = (valor) => {
+  const etapaVisual = (valor, conversa) => {
+    if (conversa && ehAntigo(conversa, agora)) return { nome: "Antigo", color: "bg-slate-100 text-slate-500", dot: "bg-slate-300" };
     const encontrada = etapas.find((item) => item.chave === (valor || "")) || etapas[0];
     return { nome: encontrada?.nome || "Novo contato", ...visualDaEtapa(encontrada?.cor) };
   };
@@ -621,7 +646,22 @@ export default function CRMWhatsApp() {
             <aside className="border-b border-slate-200 lg:border-b-0 lg:border-r">
               <div className="border-b border-slate-100 p-4">
                 <div className="relative"><Search className="absolute left-3 top-3 h-4 w-4 text-slate-400" /><Input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Buscar contato ou mensagem..." className="h-10 border-slate-200 pl-9" /></div>
-                <FiltroListas listas={listas} conversas={conversations} valor={filtroLista} onChange={setFiltroLista} />
+                <div className="mt-3 flex flex-wrap gap-1.5">
+                  {[
+                    { chave: "todas", nome: "Todas" },
+                    ...etapas.map((etapa) => ({ chave: etapa.chave, nome: etapa.chave === "novo" ? "Novos (" + DIAS_NOVO + " dias)" : etapa.nome })),
+                    { chave: ANTIGOS, nome: "Antigos" }
+                  ].filter((chip) => chip.chave === "todas" || chip.chave === filtroEtapa || contagemEtapas[chip.chave]).map((chip) => (
+                    <button
+                      key={chip.chave}
+                      onClick={() => setFiltroEtapa(chip.chave)}
+                      className={"rounded-full border px-2.5 py-1 text-[11px] font-medium transition " + (filtroEtapa === chip.chave ? "border-emerald-600 bg-emerald-600 text-white" : "border-slate-200 bg-white text-slate-600 hover:border-emerald-300")}
+                    >
+                      {chip.nome} <span className="opacity-70">{contagemEtapas[chip.chave] || 0}</span>
+                    </button>
+                  ))}
+                </div>
+                {usaListas && <FiltroListas listas={listas} conversas={conversations} valor={filtroLista} onChange={setFiltroLista} />}
               </div>
               <div className="max-h-[560px] overflow-y-auto">
                 {filtered.length === 0 ? (
@@ -632,7 +672,7 @@ export default function CRMWhatsApp() {
                     <div className="min-w-0 flex-1">
                       <div className="flex items-center justify-between gap-2"><p className="truncate text-sm font-semibold text-slate-900">{contactName(conversation)}</p><div className="flex shrink-0 items-center gap-1.5"><SemaforoBadge compacto semaforo={gam.dadosPorConversa[conversation.id]?.semaforo} /><span className="text-[11px] text-slate-400">{formatTime(conversation.ultima_interacao)}</span></div></div>
                       <p className="mt-0.5 truncate text-xs text-slate-500">{conversation.ultima_mensagem || contactPhone(conversation)}</p>
-                      <div className="mt-2 flex items-center justify-between"><div className="flex items-center gap-1.5"><Badge className={"border-0 text-[10px] " + etapaVisual(conversation.etapa).color}>{etapaVisual(conversation.etapa).nome}</Badge><PlacarBadge compacto dados={gam.dadosPorConversa[conversation.id]} /></div>{conversation.nao_lidas > 0 && <span className="rounded-full bg-emerald-600 px-2 py-0.5 text-[10px] font-semibold text-white">{conversation.nao_lidas}</span>}</div>
+                      <div className="mt-2 flex items-center justify-between"><div className="flex items-center gap-1.5"><Badge className={"border-0 text-[10px] " + etapaVisual(conversation.etapa, conversation).color}>{etapaVisual(conversation.etapa, conversation).nome}</Badge><PlacarBadge compacto dados={gam.dadosPorConversa[conversation.id]} /></div>{conversation.nao_lidas > 0 && <span className="rounded-full bg-emerald-600 px-2 py-0.5 text-[10px] font-semibold text-white">{conversation.nao_lidas}</span>}</div>
                       {(conversation.listas || []).some((id) => listasPorId[id]) && (
                         <div className="mt-1.5 flex flex-wrap gap-1">{(conversation.listas || []).filter((id) => listasPorId[id]).map((id) => <ChipLista key={id} compacto lista={listasPorId[id]} />)}</div>
                       )}
@@ -706,9 +746,9 @@ export default function CRMWhatsApp() {
 
         <TabsContent value="funil" className="mt-0 space-y-3">
           {/* Item 029: o funil usa o mesmo filtro por lista da aba Conversas. */}
-          <FiltroListas listas={listas} conversas={conversations} valor={filtroLista} onChange={setFiltroLista} />
+          {usaListas && <FiltroListas listas={listas} conversas={conversations} valor={filtroLista} onChange={setFiltroLista} />}
           <FunilBoard
-            conversas={filtered}
+            conversas={filtroLista === "todas" ? conversations : conversations.filter((item) => filtroLista === "sem_lista" ? !(item.listas || []).some((id) => listasPorId[id]) : (item.listas || []).includes(filtroLista))}
             etapas={etapas}
             orcInfo={orcInfo}
             agora={agora}
