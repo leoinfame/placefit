@@ -2,12 +2,12 @@ import { createClientFromRequest } from "npm:@base44/sdk";
 import { identificar, meusIdsDoCorpo, resolverLidNoWaha, ignorado } from "../../shared/identidadeWaha.ts";
 import { conversaDoContato, garantirCliente, textoBoasVindas, atendenteDaConta } from "../../shared/conversaWaha.ts";
 import { nomeNaAgenda } from "../../shared/nomeAgendaWaha.ts";
-import { respostaNossa, respostaDoCliente } from "../../shared/funilAutomatico.ts";
+import { respostaDoCliente } from "../../shared/funilAutomatico.ts";
 import { base64 } from "../../shared/tabelaAtacado.ts";
 import { itensSuaTabela, htmlSuaTabela, imprimirPdf } from "../../shared/tabelaPdf.ts";
 import { linkDaTabela } from "../../shared/linkTabela.ts";
 import { atenderLead } from "../../shared/vendedorLead.ts";
-import { conteudoUtil, SILENCIO } from "../../shared/gatilhoLead.ts";
+import { conteudoUtil, SILENCIO, soCortesia } from "../../shared/gatilhoLead.ts";
 import { notificar } from "../../shared/monitorCrm.ts";
 import { timestampDaMensagem, ehHistorico, idDoPayload, decideBoasVindas, respostaDeErro, MINUTOS_REENTREGA } from "../../shared/protecaoReentrega.ts";
 
@@ -280,13 +280,17 @@ Deno.serve(async (req) => {
     }
 
     // Item 029: funil automático (regra em shared/funilAutomatico.ts). Só para frente.
-    // Cliente respondeu depois do orçamento ("aguardando resposta") → negociação.
-    // Nós respondemos numa conversa nova (dono pelo celular ou eco do Business) → atendimento.
+    // 16/12/2026 (Sr. Leo): quem move é o CLIENTE responder depois da auto resposta → atendimento.
+    // Mensagem nossa pelo WhatsApp (auto resposta, robô ou eco) não move mais: o eco do robô
+    // chegava aqui como "fromMe" e levava todo contato novo para atendimento.
     // Item 030: histórico nunca mexe na etapa.
-    if (!historico) {
+    if (!historico && !fromMe) {
       try {
-        if (fromMe) await respostaNossa(db, conversation);
-        else await respostaDoCliente(db, conversation);
+        let jaRespondemos = false;
+        if (String((conversation as any)?.etapa || "novo") === "novo") {
+          jaRespondemos = !!(await db.CRMMensagem.filter({ conversa_id: conversation.id, direcao: "enviada" }, "-created_date", 1))?.length;
+        }
+        await respostaDoCliente(db, conversation, { jaRespondemos, cortesia: soCortesia(messageText) });
       } catch (e) {
         console.error("[CRM_WEBHOOK] funil automático falhou", e);
       }
