@@ -1,6 +1,7 @@
 import { createClientFromRequest } from "npm:@base44/sdk";
 import { identificar, meusIdsDoCorpo, resolverLidNoWaha, ignorado } from "../../shared/identidadeWaha.ts";
 import { conversaDoContato, garantirCliente, textoBoasVindas, atendenteDaConta } from "../../shared/conversaWaha.ts";
+import { nomeNaAgenda } from "../../shared/nomeAgendaWaha.ts";
 import { respostaNossa, respostaDoCliente } from "../../shared/funilAutomatico.ts";
 import { base64 } from "../../shared/tabelaAtacado.ts";
 import { itensSuaTabela, htmlSuaTabela, imprimirPdf } from "../../shared/tabelaPdf.ts";
@@ -235,7 +236,10 @@ Deno.serve(async (req) => {
     const messageText = String(payload?.body || "") || (payload?.hasMedia ? "[Mídia]" : "[Mensagem não textual]");
     const now = new Date().toISOString();
 
-    const conversation = await conversaDoContato(db, owner.id, ident, fromMe, messageText, now);
+    // 16/12/2026: sem nome, procura o nome salvo na agenda do celular conectado (WAHA, só leitura)
+    const buscarNomeAgenda = async () =>
+      (await nomeNaAgenda(baseUrlDe(owner), env("WAHA_API_KEY"), sessionName, ident.telefone, ident.lid)).nome;
+    const conversation = await conversaDoContato(db, owner.id, ident, fromMe, messageText, now, buscarNomeAgenda);
 
     // Item 030: a mensagem é gravada ANTES de qualquer automação. Se algo falhar
     // depois, a reentrega do WAHA encontra o evento gravado e para aqui — nada de
