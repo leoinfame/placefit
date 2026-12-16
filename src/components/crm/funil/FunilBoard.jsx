@@ -87,7 +87,12 @@ export default function FunilBoard({ conversas = [], etapas = [], orcInfo = {}, 
                               <p className="text-sm font-semibold text-slate-900">{nomeContato(conversation)}</p>
                               <p className="mt-1 text-xs text-slate-500">{nomeTelefone(conversation)}</p>
                               <p className="mt-2 truncate text-xs text-slate-400">{conversation.ultima_mensagem || "Sem mensagens"}</p>
-                              {orcInfo[conversation.id] && (
+                              {orcInfo[conversation.id]?.qtd > 0 && (
+                                <p className="mt-2 inline-flex rounded-md border border-amber-300 bg-amber-50 px-2 py-0.5 text-[11px] font-medium text-amber-800" title="Clique para ver e abrir os orçamentos">
+                                  {orcInfo[conversation.id].qtd === 1 ? "1 orçamento" : orcInfo[conversation.id].qtd + " orçamentos"}
+                                </p>
+                              )}
+                              {orcInfo[conversation.id]?.criado && (
                                 <div className="mt-2 space-y-1">
                                   <div
                                     className={"inline-flex rounded-md px-2 py-0.5 text-[11px] font-medium " + corDoTempo(orcInfo[conversation.id].criado, agora)}
