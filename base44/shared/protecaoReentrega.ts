@@ -47,6 +47,26 @@ export function idDoPayload(payload: any): string {
   return String(bruto).trim();
 }
 
+/**
+ * 16/12/2026: id da mensagem que o WAHA devolve ao ENVIAR. O motor NOWEB responde
+ * { key: { id, remoteJid, fromMe } } (sem `id`), então o CRM gravava o envio sem id e o eco
+ * do WhatsApp entrava de novo como mensagem "waha" (auto resposta em dobro no histórico).
+ */
+export function idDoEnvioWaha(data: any): string {
+  const bruto = data?.id ?? data?._data?.id;
+  if (bruto && typeof bruto === "object") { const s = String(bruto._serialized || bruto.id || "").trim(); if (s) return s; }
+  if (bruto && typeof bruto !== "object") return String(bruto).trim();
+  return String(data?.key?.id || "").trim();
+}
+
+/** Ids para procurar um evento já gravado: o completo ("true_55..@c.us_3EB0..") e o curto ("3EB0.."). */
+export function idsParaDedup(messageId: string): string[] {
+  const id = String(messageId || "").trim();
+  if (!id) return [];
+  const curto = id.includes("_") ? id.slice(id.lastIndexOf("_") + 1) : "";
+  return [...new Set([id, curto].filter((x) => x.length >= 8))];
+}
+
 /** O mesmo evento já foi gravado? (reentrega do WAHA não grava nem envia de novo) */
 export function eventoJaGravado(existentes: any[], messageId: string): boolean {
   if (!messageId) return false;
