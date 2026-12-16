@@ -21,7 +21,12 @@ export async function clientePorTelefone(db: any, ownerId: string, telefone: str
  * no lugar do telefone). Criação protegida contra entrega simultânea: depois de criar, relê pela
  * mesma chave e, se outra entrega criou junto, fica a mais antiga e a nova sai da lista (ativo=false).
  */
-export async function conversaDoContato(db: any, ownerId: string, ident: any, fromMe: boolean, texto: string, agora: string) {
+export async function conversaDoContato(
+  db: any, ownerId: string, ident: any, fromMe: boolean, texto: string, agora: string,
+  // 16/12/2026: nome salvo na agenda do celular (WAHA), consultado só quando falta nome
+  buscarNomeAgenda?: () => Promise<string>
+) {
+  const agenda = async () => { try { return (await buscarNomeAgenda?.()) || ""; } catch (_) { return ""; } };
   const tel = ident.telefone || "";
   const lid = ident.lid || "";
   let conversa: any = null;
@@ -44,17 +49,18 @@ export async function conversaDoContato(db: any, ownerId: string, ident: any, fr
       if (cli) { patch.cliente_id = cli.id; if (cli.nome) patch.nome_contato = cli.nome; }
     }
     if (!patch.nome_contato && nomeVazio(conversa.nome_contato)) {
-      patch.nome_contato = ident.nome || NAO_IDENTIFICADO;
+      patch.nome_contato = (await agenda()) || ident.nome || NAO_IDENTIFICADO;
     }
     await db.CRMConversa.update(conversa.id, patch);
     return { ...conversa, ...patch };
   }
 
   const cliente = tel ? await clientePorTelefone(db, ownerId, tel) : null;
+  const nomeAgenda = cliente?.nome ? "" : await agenda();
   const criada = await db.CRMConversa.create({
     owner_id: ownerId,
     cliente_id: cliente?.id || "",
-    nome_contato: cliente?.nome || ident.nome || NAO_IDENTIFICADO,
+    nome_contato: cliente?.nome || nomeAgenda || ident.nome || NAO_IDENTIFICADO,
     telefone: tel,
     contato_lid: lid,
     etapa: "novo",
