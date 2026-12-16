@@ -213,7 +213,8 @@ export default function CRMWhatsApp() {
   }
 
   async function loadConversations(id) {
-    const rows = await base44.entities.CRMConversa.filter({ owner_id: id, ativo: true }, "-ultima_interacao", 500);
+    // 16/12/2026: a MuscularFit passou de 500 conversas; as mais paradas sumiam da lista.
+    const rows = await base44.entities.CRMConversa.filter({ owner_id: id, ativo: true }, "-ultima_interacao", 1000);
     setConversations(rows || []);
     return rows || [];
   }
