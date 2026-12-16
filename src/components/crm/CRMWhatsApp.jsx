@@ -193,19 +193,27 @@ export default function CRMWhatsApp() {
   // e se o cliente mandou mensagem depois dele. Só leitura.
   async function loadOrcamentoInfo(id, rows) {
     try {
-      const alvo = (rows || []).filter((c) => ETAPAS_COM_ORCAMENTO.includes(c.etapa) && c.cliente_id);
-      if (!alvo.length) { setOrcInfo({}); return; }
-      const orcs = await base44.entities.Pedido.filter({ fornecedor_id: id, tipo: "orcamento" }, "-created_date", 500).catch(() => []);
+      const comCliente = (rows || []).filter((c) => c.cliente_id);
+      const alvo = comCliente.filter((c) => ETAPAS_COM_ORCAMENTO.includes(c.etapa));
+      if (!comCliente.length) { setOrcInfo({}); return; }
+      const orcs = await base44.entities.Pedido.filter({ fornecedor_id: id, tipo: "orcamento" }, "-created_date", 1000).catch(() => []);
       const ultimoPorCliente = {};
-      for (const o of orcs || []) if (o.cliente_id && !ultimoPorCliente[o.cliente_id]) ultimoPorCliente[o.cliente_id] = o;
+      const qtdPorCliente = {};
+      for (const o of orcs || []) {
+        if (!o.cliente_id || String(o.status || "") === "cancelado") continue;
+        if (!ultimoPorCliente[o.cliente_id]) ultimoPorCliente[o.cliente_id] = o;
+        qtdPorCliente[o.cliente_id] = (qtdPorCliente[o.cliente_id] || 0) + 1;
+      }
       const info = {};
+      // 16/12/2026: todo card mostra quantos orçamentos o cliente tem (abre a conversa com a lista).
+      for (const c of comCliente) if (qtdPorCliente[c.cliente_id]) info[c.id] = { qtd: qtdPorCliente[c.cliente_id] };
       await Promise.all(alvo.map(async (c) => {
         const orc = ultimoPorCliente[c.cliente_id];
         if (!orc) return;
         const recebidas = await base44.entities.CRMMensagem.filter({ conversa_id: c.id, direcao: "recebida" }, "-created_date", 1).catch(() => []);
         const ultima = recebidas?.[0]?.created_date || "";
         const respondeu = ultima && quandoUTC(ultima) > quandoUTC(orc.created_date);
-        info[c.id] = { numero: orc.numero_pedido, criado: orc.created_date, retorno: respondeu ? ultima : "" };
+        info[c.id] = { ...(info[c.id] || {}), numero: orc.numero_pedido, criado: orc.created_date, retorno: respondeu ? ultima : "" };
       }));
       setOrcInfo(info);
     } catch {
