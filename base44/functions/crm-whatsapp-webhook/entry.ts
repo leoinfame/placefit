@@ -9,7 +9,7 @@ import { linkDaTabela } from "../../shared/linkTabela.ts";
 import { atenderLead } from "../../shared/vendedorLead.ts";
 import { conteudoUtil, SILENCIO, soCortesia } from "../../shared/gatilhoLead.ts";
 import { notificar } from "../../shared/monitorCrm.ts";
-import { timestampDaMensagem, ehHistorico, idDoPayload, decideBoasVindas, respostaDeErro, MINUTOS_REENTREGA } from "../../shared/protecaoReentrega.ts";
+import { timestampDaMensagem, ehHistorico, idDoPayload, decideBoasVindas, respostaDeErro, MINUTOS_REENTREGA, idDoEnvioWaha, idsParaDedup } from "../../shared/protecaoReentrega.ts";
 
 // ─── Webhook do CRM WhatsApp (WAHA) ───────────────────────────────────────────
 // Recebe os eventos do servidor WAHA. Assina apenas "message.any", que entrega
@@ -88,7 +88,7 @@ async function sendText(owner: any, chatId: string, text: string) {
   const data = await response.json().catch(() => null);
   return {
     ok: response.ok,
-    id: String(data?.id?._serialized || data?.id || ""),
+    id: idDoEnvioWaha(data),
     error: response.ok ? "" : (data?.message || data?.error || "Falha no envio automático")
   };
 }
@@ -111,7 +111,7 @@ async function sendPdf(owner: any, chatId: string, bytes: Uint8Array, filename: 
   const data = await response.json().catch(() => null);
   return {
     ok: response.ok,
-    id: String(data?.id?._serialized || data?.id || ""),
+    id: idDoEnvioWaha(data),
     error: response.ok ? "" : String(data?.message || data?.error || ("HTTP " + response.status))
   };
 }
@@ -174,7 +174,7 @@ Deno.serve(async (req) => {
       if (!messageId) return new Response("ok");
       const mapped = ACK_TO_STATUS[String(payload?.ack)];
       if (!mapped) return new Response("ok");
-      const rows = await base44.asServiceRole.entities.CRMMensagem.filter({ meta_message_id: messageId });
+      const rows = await base44.asServiceRole.entities.CRMMensagem.filter({ meta_message_id: { $in: idsParaDedup(messageId) } });
       for (const row of rows || []) {
         await base44.asServiceRole.entities.CRMMensagem.update(row.id, { status: mapped });
       }
@@ -224,7 +224,10 @@ Deno.serve(async (req) => {
     // Item 030: o WAHA reentrega em caso de falha e repete eventos na reconexão.
     // O mesmo id do payload nunca é processado duas vezes: não grava e não envia.
     if (messageId) {
-      const existing = await db.CRMMensagem.filter({ meta_message_id: messageId }, "-created_date", 1);
+      // 16/12/2026: o envio do NOWEB só devolve o id curto ("3EB0.."); o eco traz o completo.
+      // Mensagem nossa: espera 2s para o envio automático terminar de gravar antes de conferir.
+      if (fromMe) await new Promise((r) => setTimeout(r, Number(env("CRM_ESPERA_ECO_MS") || 2000)));
+      const existing = await db.CRMMensagem.filter({ meta_message_id: { $in: idsParaDedup(messageId) } }, "-created_date", 1);
       if (existing?.length) {
         console.log("[CRM_WEBHOOK] evento já processado, ignorado", messageId);
         return new Response("ok");
