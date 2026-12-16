@@ -7,6 +7,7 @@ import {
 import { respostaNossaPorId } from "../../shared/funilAutomatico.ts";
 import { nomeNaAgenda, nomeUtil } from "../../shared/nomeAgendaWaha.ts";
 import { clientePorTelefone } from "../../shared/conversaWaha.ts";
+import { juntarDuplicadas } from "../../shared/juntarConversas.ts";
 
 // ─── CRM WhatsApp via WAHA ────────────────────────────────────────────────────
 // Motor não-oficial (https://waha.devlike.pro) pareado por QR Code como
@@ -234,6 +235,21 @@ Deno.serve(async (req) => {
         resultado.push({ id: c.id, final: tel.slice(-4), nome, fonte, ...(body.diagnostico ? { respostas } : {}) });
       }
       return Response.json({ sem_nome: semNome.length, processados: lote.length, preenchidos, simulado: Boolean(body.simular), resultado });
+    }
+
+    // 16/12/2026: um lead = uma conversa. Junta as conversas do mesmo contato (mesmo telefone, ou LID
+    // ligado ao telefone). `simular: true` só lista os grupos.
+    if (action === "juntar_duplicadas") {
+      const db = base44.asServiceRole.entities;
+      const todas: any[] = [];
+      for (let pagina = 0; pagina < 10; pagina++) {
+        const rows = (await db.CRMConversa.filter({ owner_id: owner.id, ativo: true }, "created_date", 500, pagina * 500)) || [];
+        todas.push(...rows);
+        if (rows.length < 500) break;
+      }
+      const hoje = new Date().toISOString().slice(0, 10);
+      const grupos = await juntarDuplicadas(db, todas, Boolean(body.simular), hoje);
+      return Response.json({ conversas: todas.length, grupos: grupos.length, simulado: Boolean(body.simular), detalhe: grupos });
     }
 
     // Confirma a mensagem de teste: alguma mensagem RECEBIDA nesta conta depois de `desde`.
