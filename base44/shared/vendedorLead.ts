@@ -12,6 +12,7 @@
 import { SCHEMA_PEDIDO, PROMPT_PARSER, montarRascunho, gravar, itensComOrigem } from './orcamentoGerente.ts';
 import { invocarIA } from './iaComRetry.ts';
 import { moverLeadParaOrcamento } from './funilCrm.js';
+import { pediuOrcamento } from './funilAutomatico.ts';
 import { conteudoUtil, soCortesia, veioDe, ehComercial, midiaHumana, mensagensNovas, temNovidade, chaveDuvida, jaAvisado } from './gatilhoLead.ts';
 import { montarHtmlPedido } from './pedidoPdfHtml.js';
 import { scriptCores, imprimirPdf, logoComoDataUrl } from './tabelaPdf.ts';
@@ -162,7 +163,8 @@ async function escalar(ctx: Ctx, msgs: any[], motivos: string[], resumo: string,
 export async function atenderLead(ctx: Ctx): Promise<{ atuou: boolean; motivo: string }> {
   try {
     if (String(Deno.env.get('CRM_VENDEDOR') || '').trim().toLowerCase() === 'off') return { atuou: false, motivo: 'desligado' };
-    if (!['novo', 'atendimento'].includes(String(ctx.conversa?.etapa || 'novo'))) return { atuou: false, motivo: 'etapa' };
+    // "orcamento" = cliente já passou dados e lista, falta o orçamento: o vendedor ainda pode montá-lo.
+    if (!['novo', 'atendimento', 'orcamento'].includes(String(ctx.conversa?.etapa || 'novo'))) return { atuou: false, motivo: 'etapa' };
     if (!/^55\d{10,11}$/.test(digitos(ctx.conversa?.telefone))) return { atuou: false, motivo: 'sem_telefone' };
 
     // Só conversa que começou como lead (recebeu boas-vindas): conversa pessoal sai aqui, sem esperar nada
@@ -233,6 +235,8 @@ export async function atenderLead(ctx: Ctx): Promise<{ atuou: boolean; motivo: s
       ctx.conversa.cliente_id = r.cliente.id;
     }
     d = decidir(pedido, r);
+    // 16/12/2026 (Sr. Leo): passou os dados e a lista do que quer comprar → etapa "orcamento".
+    if (d.acao !== 'pedir_dados' && pedido.itens.length) await pediuOrcamento(ctx.db, ctx.conversa);
     if (d.acao === 'pedir_dados') return { atuou: await mandarUmaVez(ctx, msgs, MSG_PEDIR_DADOS), motivo: 'pedir_dados' };
     if (d.acao !== 'enviar') {
       const motivo = await escalar(ctx, msgs, d.motivos, `Pedido: ${itensTexto}`);
