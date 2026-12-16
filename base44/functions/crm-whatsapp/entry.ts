@@ -661,6 +661,19 @@ Deno.serve(async (req) => {
       return Response.json({ ok: true, session_status: status, qr });
     }
 
+    // 16/12/2026: código de pareamento (alternativa ao QR): o dono digita o código em
+    // WhatsApp → Aparelhos conectados → Conectar com número de telefone. Só com a sessão em SCAN_QR_CODE.
+    if (action === "pair_code") {
+      const numero = toMsisdn(String(body.numero || owner.whatsapp || ""));
+      if (!/^55\d{10,11}$/.test(numero)) return Response.json({ error: "Informe o número do WhatsApp com DDD." }, { status: 400 });
+      const r = await waha(cfg, "/api/" + encodeURIComponent(cfg.session) + "/auth/request-code", {
+        method: "POST",
+        body: JSON.stringify({ phoneNumber: numero })
+      });
+      if (!r.ok) return Response.json({ error: r.error || "Não foi possível gerar o código" }, { status: 400 });
+      return Response.json({ ok: true, code: String(r.data?.code || ""), final: numero.slice(-4) });
+    }
+
     if (action === "qr") {
       const qr = await buscarQr();
       if (!qr) {
