@@ -38,13 +38,31 @@ const CANCELA = /^(cancela|cancelar|descarta|descartar|esquece|apaga o rascunho|
 const SO_CUMPRIMENTO = /^(oi|ola|opa|e ai|eai|bom dia|boa tarde|boa noite|tudo bem|tudo bom|blz|beleza|valeu|obrigad[oa]|ok)( [a-z]+)?$/;
 
 // ── Conferência e PDF na conversa do dono (24/11/2026) ──
-/** Pedido curto de PDF ("manda o pdf", "pdf do ORC-123"). Mensagem com itens segue para o interpretador. */
+/**
+ * Pedido curto de PDF ("manda o pdf", "pdf do ORC-123", "pdf do ORC- Ricardo Fornasieri - +54 9 11 4048-1277").
+ * Mensagem com itens segue para o interpretador. Nome novo (16/12/2026): tudo depois de "ORC- " é o nome.
+ */
 export function pedidoDePdf(texto: string): { pediu: boolean; numero: string; paraCliente: boolean } {
   const bruto = String(texto || '').trim();
-  const numero = (bruto.match(/\bORC-?\s?(\d{6,})\b/i) || ['', ''])[1];
-  const t = normalizar(bruto.replace(/\bORC-?\s?\d{6,}\b/ig, ' '));
+  const antigo = (bruto.match(/\bORC-?\s?(\d{6,})\b/i) || ['', ''])[1];
+  const novo = antigo ? '' : ((bruto.match(/\bORC-\s+(\S.*)$/i) || ['', ''])[1]).trim();
+  const resto = antigo ? bruto.replace(/\bORC-?\s?\d{6,}\b/ig, ' ') : novo ? bruto.replace(/\bORC-\s+\S.*$/i, ' ') : bruto;
+  const t = normalizar(resto);
   const pediu = /\bpdf\b/.test(t) && t.length <= 60 && !/\d/.test(t) && !/\b(nao|sem|depois)\b/.test(t);
-  return { pediu, numero: numero ? `ORC-${numero}` : '', paraCliente: /\b(cliente|ele|ela)\b/.test(t) };
+  const numero = antigo ? `ORC-${antigo}` : novo ? `ORC- ${novo}` : '';
+  return { pediu, numero, paraCliente: /\b(cliente|ele|ela)\b/.test(t) };
+}
+
+/** Acha o orçamento citado: nome exato ou, no formato novo, o nome mais longo que abre o texto citado. */
+async function acharOrcamentoCitado(db: any, tenantId: string, numero: string) {
+  const exato = (await db.Pedido.filter({ numero_pedido: numero, fornecedor_id: tenantId }, '-created_date', 1))?.[0];
+  if (exato || !/^ORC- /.test(numero)) return exato || null;
+  const chave = (s: string) => normalizar(s).replace(/[^a-z0-9]+/g, ' ').trim();
+  const citado = chave(numero);
+  const recentes = (await db.Pedido.filter({ fornecedor_id: tenantId, tipo: 'orcamento' }, '-created_date', 500)) || [];
+  return recentes
+    .filter((p: any) => /^ORC- /.test(String(p.numero_pedido || '')) && (citado + ' ').startsWith(chave(p.numero_pedido) + ' '))
+    .sort((a: any, b: any) => String(b.numero_pedido).length - String(a.numero_pedido).length)[0] || null;
 }
 
 /**
@@ -710,7 +728,7 @@ export async function tratarOrcamentoGerente(base44: any, tenantId: string, conv
   const querPdf = pedidoDePdf(texto);
   if (querPdf.pediu) {
     const alvo = querPdf.numero
-      ? (await base44.asServiceRole.entities.Pedido.filter({ numero_pedido: querPdf.numero, fornecedor_id: tenantId }, '-created_date', 1))?.[0]
+      ? await acharOrcamentoCitado(base44.asServiceRole.entities, tenantId, querPdf.numero)
       : lido?.r?.gravado_id ? { id: lido.r.gravado_id, numero_pedido: lido.r.gravado_numero } : null;
     if (!alvo) return { tratou: true, resposta: querPdf.numero ? `Não achei o ${querPdf.numero} na sua conta.` : 'Qual orçamento? Me manda o número (ORC-...).' };
     const falta = lido?.r?.gravado_id === alvo.id ? (lido?.r?.revisar || []) : [];
