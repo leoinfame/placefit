@@ -76,7 +76,8 @@ export async function respostaDoCliente(entities: any, conversa: any, info: { ja
     if (!info.jaRespondemos || info.cortesia) return false;
     return gravar(entities, conversa, 'atendimento');
   }
-  if (atual !== 'orcamento' && atual !== ETAPA_AGUARDANDO_RESPOSTA) return false;
+  // "orcamento" agora quer dizer "falta fazer o orçamento": mensagem do cliente ali não pula etapa.
+  if (atual !== ETAPA_AGUARDANDO_RESPOSTA) return false;
   return gravar(entities, conversa, 'negociacao');
 }
 
