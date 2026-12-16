@@ -20,6 +20,19 @@ Deno.serve(async (req) => {
             { aprovado: true, ativo: true }, 'nome_fantasia', 5000
         );
 
+        // 16/12/2026: a logo costuma ser salva no perfil do usuario (Perfil / tela de usuarios),
+        // e nao no cadastro de Fabricante. Quando o cadastro estiver sem logo, usa a do usuario vinculado.
+        const userIds = lista.filter((f: any) => !f.logomarca && f.user_id).map((f: any) => f.user_id);
+        const logoDoUsuario: Record<string, string> = {};
+        if (userIds.length) {
+            try {
+                const users = await base44.asServiceRole.entities.User.filter({ id: { $in: userIds } }, null, 5000);
+                for (const u of users) if (u?.logomarca) logoDoUsuario[u.id] = u.logomarca;
+            } catch (e) {
+                console.error('Falha ao buscar logos dos usuarios:', e);
+            }
+        }
+
         const fabricantes = lista.map((f: any) => {
             const nome = (f.nome_fantasia || f.razao_social || '').trim();
             return {
@@ -39,7 +52,7 @@ Deno.serve(async (req) => {
                 endereco: f.endereco || '',
                 cidade: f.cidade || '',
                 estado: f.estado || '',
-                logomarca: f.logomarca || '',
+                logomarca: f.logomarca || (f.user_id && logoDoUsuario[f.user_id]) || '',
                 historia_empresa: f.historia_empresa || '',
                 formas_pagamento: f.formas_pagamento || '',
                 condicoes_pagamento: f.condicoes_pagamento || '',
