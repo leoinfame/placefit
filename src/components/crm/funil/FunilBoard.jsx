@@ -1,7 +1,7 @@
 import React, { useMemo, useRef } from "react";
 import { DragDropContext, Droppable, Draggable } from "@hello-pangea/dnd";
 import { Badge } from "@/components/ui/badge";
-import { STAGES, corDoTempo, tempoDesde } from "@/components/crm/funil/etapasFunil";
+import { ANTIGOS, DIAS_NOVO, STAGES, corDoTempo, ehAntigo, tempoDesde } from "@/components/crm/funil/etapasFunil";
 import { visualDaEtapa } from "@/lib/crmEtapas";
 
 // Funil comercial arrastável: cada coluna é uma etapa da CRMConversa.
@@ -15,17 +15,25 @@ export default function FunilBoard({ conversas = [], etapas = [], orcInfo = {}, 
   // Colunas = etapas configuradas na conta (CRM → Configuração). Antes de
   // carregarem, cai na lista padrão para o quadro nunca ficar vazio.
   const colunas = useMemo(() => {
-    if (etapas.length) return etapas.map((etapa) => ({ chave: etapa.chave, nome: etapa.nome, ...visualDaEtapa(etapa.cor) }));
-    return STAGES.map((stage) => ({ chave: stage.value, nome: stage.label, color: stage.color, dot: stage.dot }));
+    const base = etapas.length
+      ? etapas.map((etapa) => ({ chave: etapa.chave, nome: etapa.nome, ...visualDaEtapa(etapa.cor) }))
+      : STAGES.map((stage) => ({ chave: stage.value, nome: stage.label, color: stage.color, dot: stage.dot }));
+    // Coluna só de exibição, no fim: novos contatos com mais de 15 dias sem andamento.
+    return [...base, { chave: ANTIGOS, nome: "Antigos (+" + DIAS_NOVO + " dias)", dot: "bg-slate-300", virtual: true }];
   }, [etapas]);
 
   // Conversa numa etapa que não existe mais aparece na primeira coluna, em vez de sumir.
-  const chaveDa = (conversa) => colunas.some((coluna) => coluna.chave === conversa.etapa) ? conversa.etapa : colunas[0]?.chave;
+  const chaveDa = (conversa) => {
+    if (ehAntigo(conversa, agora)) return ANTIGOS;
+    return colunas.some((coluna) => !coluna.virtual && coluna.chave === conversa.etapa) ? conversa.etapa : colunas[0]?.chave;
+  };
+  const LIMITE_ANTIGOS = 40;
 
   function aoSoltar({ source, destination, draggableId }) {
     ultimoArrasto.current = Date.now();
     if (!destination) return;
     if (destination.droppableId === source.droppableId) return;
+    if (destination.droppableId === ANTIGOS) return;
     const conversa = conversas.find((item) => item.id === draggableId);
     if (!conversa) return;
     onMover(conversa, destination.droppableId);
@@ -41,9 +49,10 @@ export default function FunilBoard({ conversas = [], etapas = [], orcInfo = {}, 
     <DragDropContext onDragEnd={aoSoltar}>
       <div className="grid gap-3 overflow-x-auto pb-3 md:grid-cols-5">
         {colunas.map((stage) => {
-          const rows = conversas.filter((conversation) => chaveDa(conversation) === stage.chave);
+          const todas = conversas.filter((conversation) => chaveDa(conversation) === stage.chave);
+          const rows = stage.virtual ? todas.slice(0, LIMITE_ANTIGOS) : todas;
           return (
-            <Droppable droppableId={stage.chave} key={stage.chave}>
+            <Droppable droppableId={stage.chave} key={stage.chave} isDropDisabled={Boolean(stage.virtual)}>
               {(dropProvided, dropSnapshot) => (
                 <div
                   ref={dropProvided.innerRef}
@@ -55,8 +64,11 @@ export default function FunilBoard({ conversas = [], etapas = [], orcInfo = {}, 
                       <span className={"h-2.5 w-2.5 rounded-full " + stage.dot} />
                       <span className="text-sm font-semibold text-slate-800">{stage.nome}</span>
                     </div>
-                    <Badge variant="secondary">{rows.length}</Badge>
+                    <Badge variant="secondary">{todas.length}</Badge>
                   </div>
+                  {stage.virtual && (
+                    <p className="mb-2 text-[11px] text-slate-500">Chegaram há mais de {DIAS_NOVO} dias e ninguém mexeu. Arraste para uma etapa para retomar.</p>
+                  )}
                   <div className="space-y-2">
                     {rows.map((conversation, index) => (
                       <Draggable draggableId={conversation.id} index={index} key={conversation.id} disableInteractiveElementBlocking>
@@ -96,6 +108,9 @@ export default function FunilBoard({ conversas = [], etapas = [], orcInfo = {}, 
                       </Draggable>
                     ))}
                     {dropProvided.placeholder}
+                    {todas.length > rows.length && (
+                      <p className="pt-1 text-center text-[11px] text-slate-500">e mais {todas.length - rows.length} — veja todos em Conversas → Antigos</p>
+                    )}
                   </div>
                 </div>
               )}
