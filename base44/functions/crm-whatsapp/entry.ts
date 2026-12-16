@@ -8,6 +8,7 @@ import { respostaNossaPorId } from "../../shared/funilAutomatico.ts";
 import { nomeNaAgenda, nomeUtil } from "../../shared/nomeAgendaWaha.ts";
 import { clientePorTelefone } from "../../shared/conversaWaha.ts";
 import { juntarDuplicadas } from "../../shared/juntarConversas.ts";
+import { funilAvanca, chaveTelefoneFunil } from "../../shared/funilCrm.js";
 
 // ─── CRM WhatsApp via WAHA ────────────────────────────────────────────────────
 // Motor não-oficial (https://waha.devlike.pro) pareado por QR Code como
@@ -250,6 +251,49 @@ Deno.serve(async (req) => {
       const hoje = new Date().toISOString().slice(0, 10);
       const grupos = await juntarDuplicadas(db, todas, Boolean(body.simular), hoje);
       return Response.json({ conversas: todas.length, grupos: grupos.length, simulado: Boolean(body.simular), detalhe: grupos });
+    }
+
+    // 16/12/2026 (Sr. Leo): cliente que já tem orçamento no PlaceFit vai para negociação.
+    // Só avança (nunca tira de "em operação"/perdido nem rebaixa). `simular: true` só lista.
+    if (action === "funil_orcamentos") {
+      const db = base44.asServiceRole.entities;
+      const orcs: any[] = [];
+      for (let pagina = 0; pagina < 20; pagina++) {
+        const rows = (await db.Pedido.filter({ fornecedor_id: owner.id, tipo: "orcamento" }, "-created_date", 500, pagina * 500)) || [];
+        orcs.push(...rows);
+        if (rows.length < 500) break;
+      }
+      const clienteIds = [...new Set(orcs.filter((p) => String(p.status || "") !== "cancelado" && p.cliente_id).map((p) => String(p.cliente_id)))];
+      const clientes: any[] = [];
+      for (let i = 0; i < clienteIds.length; i += 100) {
+        clientes.push(...((await db.Cliente.filter({ id: { $in: clienteIds.slice(i, i + 100) } }, "-created_date", 100)) || []));
+      }
+      const porChave = new Map<string, string>();
+      for (const c of clientes) { const k = chaveTelefoneFunil(c.telefone); if (k) porChave.set(k, String(c.id)); }
+      const comOrcamento = new Set(clienteIds);
+      const conversas: any[] = [];
+      for (let pagina = 0; pagina < 10; pagina++) {
+        const rows = (await db.CRMConversa.filter({ owner_id: owner.id, ativo: true }, "created_date", 500, pagina * 500)) || [];
+        conversas.push(...rows);
+        if (rows.length < 500) break;
+      }
+      const mover: any[] = [];
+      for (const c of conversas) {
+        const cli = (c.cliente_id && comOrcamento.has(String(c.cliente_id))) ? String(c.cliente_id)
+          : (!c.cliente_id ? porChave.get(chaveTelefoneFunil(c.telefone)) || "" : "");
+        if (!cli) continue;
+        const nova = funilAvanca(c.etapa, "orcamento");
+        if (nova) mover.push({ id: c.id, nome: c.nome_contato, de: c.etapa || "novo", para: nova, cliente_id: cli, ligar: !c.cliente_id });
+      }
+      let movidas = 0;
+      if (!body.simular) {
+        for (const m of mover) {
+          await db.CRMConversa.update(m.id, { etapa: m.para, ...(m.ligar ? { cliente_id: m.cliente_id } : {}) });
+          movidas++;
+          if (movidas % 100 === 0) await new Promise((r) => setTimeout(r, 45000));
+        }
+      }
+      return Response.json({ orcamentos: orcs.length, clientes: clienteIds.length, conversas: conversas.length, a_mover: mover.length, movidas, simulado: Boolean(body.simular), detalhe: mover });
     }
 
     // Confirma a mensagem de teste: alguma mensagem RECEBIDA nesta conta depois de `desde`.
