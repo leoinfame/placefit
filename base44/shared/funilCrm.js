@@ -102,9 +102,10 @@ export function etapaAlvoDoPedido(pedido) {
 /** Só avança: devolve a etapa nova, ou "" quando a conversa fica como está. */
 export function funilAvanca(etapaAtual, alvo) {
   const atual = etapaAtual || "novo";
-  if (!alvo || atual === alvo || ETAPAS_FINAIS.includes(atual)) return "";
-  // Item 029: orçamento criado já sai para o cliente, então vai direto para "aguardando resposta".
+  if (!alvo || ETAPAS_FINAIS.includes(atual)) return "";
+  // Orçamento feito: de qualquer etapa anterior (inclusive "orcamento", que é "falta orçar") → negociação.
   if (alvo === "orcamento") return avancarPara(atual, ETAPA_DO_ORCAMENTO_FEITO);
+  if (atual === alvo) return "";
   if (alvo === "ganho") return "ganho";
   return "";
 }
