@@ -61,6 +61,7 @@ import ClienteAutoComplete from "@/components/ClienteAutoComplete";
 import { expandTemplates } from "@/utils/expandTemplates";
 import { sugerirFrete } from "@/utils/frete";
 import { moverLeadParaOrcamento, moverLeadParaGanho } from "../../base44/shared/funilCrm.js";
+import { proximoNumeroOrcamento } from "../../base44/shared/numeroOrcamento.js";
 
 // Preco de venda do revendedor: promocional (sale_price) tem prioridade,
 // caso contrario aplica a margem (%) sobre o preco de fabrica.
@@ -291,7 +292,7 @@ export default function Orcamentos() {
         ...data,
         fornecedor_id: user.id,
         cliente_nome: cliente?.nome || "",
-        numero_pedido: `ORC-${Date.now()}`,
+        numero_pedido: await proximoNumeroOrcamento(base44.entities, user.id, cliente),
         data_pedido: new Date().toISOString().split('T')[0],
         tipo: 'orcamento',
         subtotal,
