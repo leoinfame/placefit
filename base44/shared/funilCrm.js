@@ -6,7 +6,8 @@
 
 import { avancarPara } from "./funilAutomatico.ts";
 
-const ETAPAS_ANTES_DO_ORCAMENTO = ["novo", "atendimento"];
+// 16/12/2026 (Sr. Leo): orçamento feito leva o lead para "negociacao" (antes: "aguardando_resposta").
+const ETAPA_DO_ORCAMENTO_FEITO = "negociacao";
 
 const digitos = (s) => String(s || "").replace(/\D/g, "");
 
@@ -41,7 +42,7 @@ export async function moverLeadParaOrcamento(entities, ownerId, cliente) {
       const patch = {};
       // Item 029: o orçamento já sai para o cliente, então a conversa entra em orçamento
       // e fica aguardando resposta (a ordem do funil vive em funilAutomatico.ts).
-      const proxima = avancarPara(c.etapa, "aguardando_resposta");
+      const proxima = avancarPara(c.etapa, ETAPA_DO_ORCAMENTO_FEITO);
       if (proxima) patch.etapa = proxima;
       if (!c.cliente_id) patch.cliente_id = cliente.id;
       if (Object.keys(patch).length) {
@@ -103,7 +104,7 @@ export function funilAvanca(etapaAtual, alvo) {
   const atual = etapaAtual || "novo";
   if (!alvo || atual === alvo || ETAPAS_FINAIS.includes(atual)) return "";
   // Item 029: orçamento criado já sai para o cliente, então vai direto para "aguardando resposta".
-  if (alvo === "orcamento") return ETAPAS_ANTES_DO_ORCAMENTO.includes(atual) ? avancarPara(atual, "aguardando_resposta") : "";
+  if (alvo === "orcamento") return avancarPara(atual, ETAPA_DO_ORCAMENTO_FEITO);
   if (alvo === "ganho") return "ganho";
   return "";
 }
