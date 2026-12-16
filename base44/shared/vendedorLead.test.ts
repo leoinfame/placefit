@@ -137,7 +137,7 @@ Deno.test('travas: conversa pessoal, mensagem que não é a mais nova, humano no
   h.t.CRMMensagem.push({ id: 'h', conversa_id: 'c1', direcao: 'enviada', origem: 'waha', conteudo: 'Carlos, já te mando o orçamento', created_date: new Date(Date.now() - 1000).toISOString().replace('Z', '') });
   ok((await atenderLead(h.ctx)).motivo === 'humano', 'humano assumiu');
   const e = cenario(['10 anilhas'], { acao: 'orcamento', cliente: {}, itens: [item()] }, rOk());
-  e.ctx.conversa.etapa = 'orcamento';
-  ok((await atenderLead(e.ctx)).motivo === 'etapa', 'já em orçamento: humano conduz');
+  e.ctx.conversa.etapa = 'negociacao';
+  ok((await atenderLead(e.ctx)).motivo === 'etapa', 'já em negociação: humano conduz');
 });
 

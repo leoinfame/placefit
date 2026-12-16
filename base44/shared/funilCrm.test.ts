@@ -24,14 +24,14 @@ function banco(conversas: any[]) {
 Deno.test('lead novo do cliente vai para orçamento', async () => {
   const b = banco([{ id: 'c1', owner_id: 'dono', cliente_id: 'cli', etapa: 'novo', telefone: '553172070371', ativo: true }]);
   eq(await moverLeadParaOrcamento(b.entities, 'dono', { id: 'cli', telefone: '553172070371' }), 1, 'mudou 1');
-  eq(b.rows[0].etapa, 'aguardando_resposta', 'etapa');
+  eq(b.rows[0].etapa, 'negociacao', 'etapa');
 });
 
 Deno.test('conversa do mesmo telefone ainda sem cliente é ligada e movida', async () => {
   const b = banco([{ id: 'c1', owner_id: 'dono', cliente_id: '', etapa: 'atendimento', telefone: '553172070371', ativo: true }]);
   await moverLeadParaOrcamento(b.entities, 'dono', { id: 'cli', telefone: '(31) 7207-0371' });
   eq(b.rows[0].cliente_id, 'cli', 'ligada');
-  eq(b.rows[0].etapa, 'aguardando_resposta', 'movida');
+  eq(b.rows[0].etapa, 'negociacao', 'movida');
 });
 
 Deno.test('negociação, ganho e perdido não voltam; outro dono não é tocado', async () => {
@@ -47,4 +47,21 @@ Deno.test('negociação, ganho e perdido não voltam; outro dono não é tocado'
 Deno.test('falha no CRM não derruba o orçamento', async () => {
   const quebrado = { CRMConversa: { async filter() { throw new Error('fora'); } } };
   eq(await moverLeadParaOrcamento(quebrado, 'dono', { id: 'cli' }), 0, 'devolve 0 sem lançar');
+});
+
+// 16/12/2026 (Sr. Leo): auto resposta não move; cliente respondendo de verdade → atendimento.
+import { respostaDoCliente, orcamentoCriado, pediuOrcamento } from './funilAutomatico.ts';
+const ents = () => { const rows: any = {}; return { rows, e: { CRMConversa: { update: async (id: string, p: any) => { rows[id] = p; } } } }; };
+Deno.test('funil 16/12: novo só sai quando o cliente responde depois da auto resposta', async () => {
+  const a = ents(); const c1: any = { id: 'a', etapa: 'novo' };
+  eq(await respostaDoCliente(a.e, c1, { jaRespondemos: false }), false, '1ª mensagem fica em novo');
+  eq(await respostaDoCliente(a.e, c1, { jaRespondemos: true, cortesia: true }), false, 'só ok/obrigado fica');
+  eq(await respostaDoCliente(a.e, c1, { jaRespondemos: true }), true, 'respondeu de verdade');
+  eq(c1.etapa, 'atendimento', 'atendimento');
+  const c2: any = { id: 'b', etapa: 'orcamento' };
+  eq(await respostaDoCliente(a.e, c2, { jaRespondemos: true }), false, 'falta orçar: mensagem não pula etapa');
+  eq(await pediuOrcamento(a.e, { id: 'c', etapa: 'atendimento' }), true, 'dados + lista → orçamento');
+  const c3: any = { id: 'd', etapa: 'orcamento' };
+  eq(await orcamentoCriado(a.e, c3), true, 'orçamento feito'); eq(c3.etapa, 'negociacao', 'negociação');
+  eq(await orcamentoCriado(a.e, { id: 'e', etapa: 'ganho' }), false, 'em operação não volta');
 });
