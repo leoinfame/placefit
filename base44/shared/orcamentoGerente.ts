@@ -23,6 +23,7 @@ import { chaveTelefone } from './cadastroCliente.ts';
 import { sugerirFrete, resolverUF } from './freteCrm.js';
 import { invocarIA } from './iaComRetry.ts';
 import { moverLeadParaOrcamento } from './funilCrm.js';
+import { proximoNumeroOrcamento } from './numeroOrcamento.js';
 
 const VALIDADE_MIN = 30;
 // Link do painel: abre o orçamento já na visualização (mesmo botão de PDF do painel)
@@ -663,10 +664,10 @@ export async function gravar(base44: any, tenantId: string, r: any, opcoes: { ob
     }
   }
   if (!p) {
-    // Mesmo formato e numeração do painel (Orcamentos.jsx → createOrcamentoMutation)
+    // Mesmo formato do painel (Orcamentos.jsx): "ORC- Nome - telefone" (numeroOrcamento.js)
     p = await db.Pedido.create({
       fornecedor_id: tenantId,
-      numero_pedido: `ORC-${Date.now()}`,
+      numero_pedido: await proximoNumeroOrcamento(db, tenantId, { id: clienteId, nome: r.cliente.nome, telefone: r.cliente.telefone }),
       data_pedido: new Date().toISOString().split('T')[0],
       ...dados
     });
