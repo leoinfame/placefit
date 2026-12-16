@@ -311,7 +311,14 @@ Deno.serve(async (req) => {
       for (const c of lote) {
         const msgs = (await db.CRMMensagem.filter({ conversa_id: c.id }, "created_date", 300)) || [];
         const enviadas = msgs.filter((m: any) => m.direcao === "enviada");
-        const humana = enviadas.find((m: any) => !AUTOMATICAS.includes(String(m.origem || "")));
+        // O eco do WhatsApp chega antes de a mensagem automática ser gravada e vira uma cópia "waha"
+        // ("[Mídia]" do PDF da tabela, ou o mesmo texto). Cópia a até 3 min de uma automática não é humana.
+        const ms = (d: any) => Date.parse(String(d || "") + (/Z$/.test(String(d || "")) ? "" : "Z"));
+        const auto = enviadas.filter((m: any) => AUTOMATICAS.includes(String(m.origem || "")));
+        const ecoDeAutomatica = (m: any) => auto.some((a: any) => Math.abs(ms(a.created_date) - ms(m.created_date)) < 180000
+          && (/^\[(Mídia|Mensagem não textual)\]$/.test(String(m.conteudo || "").trim())
+            || String(a.conteudo || "").includes(String(m.conteudo || "").slice(0, 40))));
+        const humana = enviadas.find((m: any) => !AUTOMATICAS.includes(String(m.origem || "")) && !ecoDeAutomatica(m));
         const primeiraNossa = enviadas[0];
         const respondeu = primeiraNossa ? msgs.find((m: any) => m.direcao === "recebida"
           && String(m.created_date) > String(primeiraNossa.created_date) && !soCortesia(String(m.conteudo || ""))) : null;
