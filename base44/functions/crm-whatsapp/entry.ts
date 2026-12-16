@@ -584,6 +584,10 @@ Deno.serve(async (req) => {
     // Cria (ou atualiza) a sessão já apontando o webhook para esta app, e inicia.
     async function garantirSessao(webhookUrl: string) {
       const config = {
+        // 16/12/2026: store do NOWEB ligado para o WAHA guardar os contatos (nome salvo na agenda do
+        // celular). Sem ele, GET /api/contacts responde 400 e o CRM não consegue o nome. Vale a partir
+        // da próxima conexão da sessão (o WAHA só lê isso ao iniciar).
+        noweb: { store: { enabled: true, fullSync: true } },
         webhooks: [{
           url: webhookUrl,
           // Só message.any: ele já entrega as recebidas E as que o dono manda
