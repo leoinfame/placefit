@@ -38,13 +38,35 @@ export const chaveDeEtapa = (nome) =>
 export const ordenarEtapas = (rows = []) =>
   [...rows].sort((a, b) => Number(a.ordem || 0) - Number(b.ordem || 0) || String(a.nome || "").localeCompare(String(b.nome || ""), "pt-BR"));
 
-// Carrega as etapas da conta e, na primeira abertura, cria as sete padrão.
+// Uma etapa por chave: se houver cópias (criação repetida), fica a mais antiga.
+// 16/12/2026: a MuscularFit chegou a ter cada etapa 10 vezes e o funil repetia todos os leads.
+export const semEtapasRepetidas = (rows = []) => {
+  const vistas = new Set();
+  return [...rows]
+    .sort((a, b) => String(a.created_date || "").localeCompare(String(b.created_date || "")))
+    .filter((etapa) => {
+      const chave = etapa.chave || chaveDeEtapa(etapa.nome);
+      if (vistas.has(chave)) return false;
+      vistas.add(chave);
+      return true;
+    });
+};
+
+const lista = (resposta) => Array.isArray(resposta) ? resposta : (resposta?.items || []);
+const criacaoEmAndamento = {};
+
+// Carrega as etapas da conta e, só na primeira abertura de verdade, cria as sete padrão.
+// Falha na leitura NÃO cria nada (era isso que duplicava): o erro sobe e o painel mostra o padrão.
 export async function carregarEtapas(ownerId) {
-  const resposta = await base44.entities.CRMEtapa.filter({ owner_id: ownerId, ativo: true }, "ordem", 200).catch(() => []);
-  const rows = Array.isArray(resposta) ? resposta : (resposta?.items || []);
-  if (rows.length) return ordenarEtapas(rows);
-  const criadas = await base44.entities.CRMEtapa.bulkCreate(
-    ETAPAS_PADRAO.map((etapa, indice) => ({ owner_id: ownerId, ...etapa, ordem: indice, ativo: true }))
-  ).catch(() => []);
-  return ordenarEtapas(Array.isArray(criadas) ? criadas : (criadas?.items || []));
+  const rows = lista(await base44.entities.CRMEtapa.filter({ owner_id: ownerId }, "ordem", 500));
+  if (rows.length) return ordenarEtapas(semEtapasRepetidas(rows.filter((e) => e.ativo !== false)));
+  // Duas aberturas ao mesmo tempo dividem a mesma criação
+  if (!criacaoEmAndamento[ownerId]) {
+    criacaoEmAndamento[ownerId] = base44.entities.CRMEtapa.bulkCreate(
+      ETAPAS_PADRAO.map((etapa, indice) => ({ owner_id: ownerId, ...etapa, ordem: indice, ativo: true }))
+    ).finally(() => { delete criacaoEmAndamento[ownerId]; });
+  }
+  await criacaoEmAndamento[ownerId];
+  const relidas = lista(await base44.entities.CRMEtapa.filter({ owner_id: ownerId, ativo: true }, "ordem", 500));
+  return ordenarEtapas(semEtapasRepetidas(relidas));
 }
