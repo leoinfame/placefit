@@ -5,6 +5,8 @@ import {
   lerEstadoSync
 } from "../../shared/whatsappCoexistence.ts";
 import { respostaNossaPorId } from "../../shared/funilAutomatico.ts";
+import { nomeNaAgenda, nomeUtil } from "../../shared/nomeAgendaWaha.ts";
+import { clientePorTelefone } from "../../shared/conversaWaha.ts";
 
 // ─── CRM WhatsApp via WAHA ────────────────────────────────────────────────────
 // Motor não-oficial (https://waha.devlike.pro) pareado por QR Code como
@@ -199,6 +201,39 @@ Deno.serve(async (req) => {
       if (st === "FAILED") return Response.json({ fase: "falhou" });
       if (st === "STOPPED") return Response.json({ fase: "desconectado" });
       return Response.json({ fase: "iniciando" });
+    }
+
+    // 16/12/2026: preenche o nome das conversas sem nome ("Não identificado", vazio ou só número).
+    // Ordem: cadastro em Meus Clientes > nome salvo na agenda do celular (WAHA) > perfil. Só grava nome;
+    // não mexe em etapa, não envia nada. `limite` por chamada; `diagnostico` mostra a resposta crua do WAHA.
+    if (action === "nomes_agenda") {
+      const db = base44.asServiceRole.entities;
+      const limite = Math.min(Math.max(Number(body.limite) || 60, 1), 200);
+      const todas = (await db.CRMConversa.filter({ owner_id: owner.id, ativo: true }, "-ultima_interacao", 1000)) || [];
+      const semNome = todas.filter((c: any) => !nomeUtil(c.nome_contato));
+      const lote = semNome.slice(Number(body.pular) || 0, (Number(body.pular) || 0) + limite);
+      const resultado: any[] = [];
+      let preenchidos = 0;
+      for (const c of lote) {
+        const tel = /^55\d{10,11}$/.test(String(c.telefone || "")) ? String(c.telefone) : "";
+        let nome = "";
+        let fonte = "";
+        if (tel) {
+          const cli = await clientePorTelefone(db, owner.id, tel).catch(() => null);
+          if (nomeUtil(cli?.nome)) { nome = nomeUtil(cli.nome); fonte = "cliente"; }
+        }
+        let respostas: any[] = [];
+        if (!nome && cfg.configured) {
+          const r = await nomeNaAgenda(cfg.baseUrl, cfg.apiKey, cfg.session, tel, String(c.contato_lid || ""));
+          nome = r.nome; respostas = r.respostas; if (nome) fonte = "agenda";
+        }
+        if (nome && !body.simular) {
+          await db.CRMConversa.update(c.id, { nome_contato: nome });
+          preenchidos += 1;
+        }
+        resultado.push({ id: c.id, final: tel.slice(-4), nome, fonte, ...(body.diagnostico ? { respostas } : {}) });
+      }
+      return Response.json({ sem_nome: semNome.length, processados: lote.length, preenchidos, simulado: Boolean(body.simular), resultado });
     }
 
     // Confirma a mensagem de teste: alguma mensagem RECEBIDA nesta conta depois de `desde`.
