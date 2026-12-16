@@ -21,6 +21,8 @@ export function nomeDoContatoWaha(contato: any): string {
     nomeUtil(contato?.notify) || nomeUtil(contato?.verifiedName) || nomeUtil(contato?.shortName);
 }
 
+let ultimoErro = "";
+
 async function contatoNoWaha(
   baseUrl: string, apiKey: string, sessao: string, contactId: string, fetchFn: typeof fetch
 ): Promise<any> {
@@ -31,9 +33,14 @@ async function contatoNoWaha(
     if (apiKey) headers["X-Api-Key"] = apiKey;
     const url = `${baseUrl}/api/contacts?contactId=${encodeURIComponent(contactId)}&session=${encodeURIComponent(sessao)}`;
     const res = await fetchFn(url, { method: "GET", headers, signal: ctrl.signal });
-    if (!res.ok) return null;
+    if (!res.ok) {
+      ultimoErro = "HTTP " + res.status + " " + (await res.text().catch(() => "")).slice(0, 200);
+      return null;
+    }
+    ultimoErro = "";
     return await res.json().catch(() => null);
-  } catch (_) {
+  } catch (e) {
+    ultimoErro = String((e as any)?.message || e).slice(0, 200);
     return null;
   } finally {
     clearTimeout(timer);
@@ -56,7 +63,7 @@ export async function nomeNaAgenda(
   ].filter((id) => id.length > 6);
   for (const id of ids) {
     const contato = await contatoNoWaha(baseUrl, apiKey, sessao, id, fetchFn);
-    respostas.push({ id, contato });
+    respostas.push({ id, contato, erro: contato ? "" : ultimoErro });
     const nome = nomeDoContatoWaha(contato);
     if (nome) return { nome, respostas };
   }
