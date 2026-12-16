@@ -58,7 +58,7 @@ export function base44Simulado(base44: any, estado: EstadoSim, efeitos: string[]
         },
         async create(d: any) {
           const r: any = { ...d, id: 'sim-' + crypto.randomUUID().slice(0, 8), created_date: new Date().toISOString() };
-          if (nome === 'Pedido' && d?.numero_pedido) r.numero_pedido = 'SIMULAÇÃO-' + String(d.numero_pedido).replace(/^ORC-/, '');
+          if (nome === 'Pedido' && d?.numero_pedido) r.numero_pedido = 'SIMULAÇÃO-' + String(d.numero_pedido).replace(/^ORC-\s*/, '');
           mem.push(r);
           efeitos.push(`SIMULAÇÃO: criaria ${nome} (${resumir(r)})`);
           return r;
