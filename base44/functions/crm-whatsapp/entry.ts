@@ -570,7 +570,10 @@ Deno.serve(async (req) => {
         status,
         engine: result.data?.engine?.engine || result.data?.engine || "",
         display_phone_number: result.data?.me?.id ? onlyDigits(String(result.data.me.id).split("@")[0]) : "",
-        push_name: result.data?.me?.pushName || ""
+        push_name: result.data?.me?.pushName || "",
+        // 16/12/2026: diagnóstico de sessão em FAILED (sem chaves)
+        config_noweb: result.data?.config?.noweb || null,
+        detalhe: body.detalhe ? { ...result.data, config: undefined } : undefined
       });
     }
 
