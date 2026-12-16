@@ -24,6 +24,7 @@ import ConfigEtapas from "@/components/crm/config/ConfigEtapas";
 import { ANTIGOS, DIAS_NOVO, ehAntigo, quandoUTC } from "@/components/crm/funil/etapasFunil";
 import { carregarEtapas, chaveDeEtapa, ordenarEtapas, visualDaEtapa } from "@/lib/crmEtapas";
 import CorrigirLeo from "@/components/crm/CorrigirLeo";
+import ClienteDaConversa from "@/components/crm/ClienteDaConversa";
 import {
   ArrowUpRight, Check, CheckCheck, CircleAlert, Copy,
   FileText, LayoutGrid, Loader2, MessageCircle, MessageSquare, Plus, RefreshCw,
@@ -383,6 +384,20 @@ export default function CRMWhatsApp() {
     }
   }
 
+  // 16/12/2026: liga a conversa a um cadastro de Meus Clientes (mostra orçamentos e vendas dele).
+  async function vincularCliente(conversation, clienteId) {
+    if (!conversation?.id || !clienteId) return;
+    const anterior = conversation.cliente_id || "";
+    setConversations((items) => items.map((item) => item.id === conversation.id ? { ...item, cliente_id: clienteId } : item));
+    try {
+      await base44.entities.CRMConversa.update(conversation.id, { cliente_id: clienteId });
+      toast({ title: "Cliente vinculado à conversa" });
+    } catch (error) {
+      setConversations((items) => items.map((item) => item.id === conversation.id ? { ...item, cliente_id: anterior } : item));
+      toast({ title: "Erro ao vincular o cliente", description: error?.message, variant: "destructive" });
+    }
+  }
+
   // Etapas configuráveis (CRM → Configuração): a coluna do funil, o seletor da
   // conversa e os selos leem esta lista; a primeira etapa é o destino padrão.
   const etapaVisual = (valor, conversa) => {
@@ -695,6 +710,7 @@ export default function CRMWhatsApp() {
                       <Button variant="outline" size="icon" disabled={!telefoneReal(selected)} onClick={() => window.open("https://wa.me/" + telefoneReal(selected), "_blank", "noopener,noreferrer")} title={telefoneReal(selected) ? "Abrir no WhatsApp" : "Contato não identificado: sem telefone real"}><ArrowUpRight className="h-4 w-4" /></Button>
                     </div>
                   </div>
+                  <ClienteDaConversa conversa={selected} ownerId={ownerId} clientes={customers} onVincular={vincularCliente} />
                   <ListasDaConversa conversa={selected} listas={listas} onToggle={toggleLista} onCriar={criarLista} />
                   {/* Item 024: placar com motivo, semáforo da etapa e controle do bot nesta conversa. */}
                   <div className="flex flex-wrap items-center gap-2">
