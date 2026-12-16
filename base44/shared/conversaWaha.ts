@@ -71,6 +71,9 @@ export async function conversaDoContato(
     ativo: true
   });
   // Corrida: duas entregas do mesmo contato ao mesmo tempo. Fica a mais antiga.
+  // 16/12/2026: a releitura logo após criar às vezes ainda não via a outra (Karen, Cristiano Patrício
+  // ficaram em dobro com 0,1–0,3 s de diferença). Espera um instante antes de conferir.
+  await new Promise((r) => setTimeout(r, Number(Deno?.env?.get?.("CRM_ESPERA_DUPLICADA_MS") ?? 900)));
   const chave = tel ? { telefone: tel } : { contato_lid: lid };
   const iguais = (await db.CRMConversa.filter({ owner_id: ownerId, ...chave, ativo: true }, "created_date", 5)) || [];
   if (iguais.length > 1 && iguais[0].id !== criada.id) {
