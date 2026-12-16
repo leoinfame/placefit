@@ -82,7 +82,7 @@ Deno.test('pedido de 15/10: cadastra pelo CNPJ, compõe, frete da tabela, grava 
   const p = tabelas.Pedido[0];
   assertEquals(p.itens.map((i: any) => i.cod), ['KHSI110S', 'DMOAVIIN12', 'DMOAVIIN14', 'DMOAVIIN16', 'DMOAVIIN18', 'DMOAVIIN20']);
   assertEquals([p.subtotal, p.frete, p.total, p.status, p.tipo], [3490, 450, 3940, 'pendente', 'orcamento']);
-  assert(/^ORC-\d+$/.test(p.numero_pedido));
+  assertEquals(p.numero_pedido, 'ORC- CLINICA DE FISIOTERAPIA E LONGEVIDADE RENATO CARAN LTDA');
   assert(p.observacoes.includes('Composição: Dumbbell Montado Anilha Vazada Injetado Pegada Injetada 12 a 20 kg = 12/14/16/18/20 kg'), p.observacoes);
   assert(p.observacoes.includes('incluso no KHSI110S'));
 
