@@ -10,6 +10,7 @@ import { clientePorTelefone } from "../../shared/conversaWaha.ts";
 import { juntarDuplicadas } from "../../shared/juntarConversas.ts";
 import { funilAvanca, chaveTelefoneFunil } from "../../shared/funilCrm.js";
 import { soCortesia } from "../../shared/gatilhoLead.ts";
+import { idDoEnvioWaha } from "../../shared/protecaoReentrega.ts";
 
 // ─── CRM WhatsApp via WAHA ────────────────────────────────────────────────────
 // Motor não-oficial (https://waha.devlike.pro) pareado por QR Code como
@@ -116,8 +117,8 @@ async function resolveChatId(cfg: Waha, phone: string) {
   return result.data.chatId || result.data.pn || fallback;
 }
 
-const messageIdOf = (data: any) =>
-  String(data?.id?._serialized || data?.id || data?._data?.id?._serialized || "");
+// 16/12/2026: o NOWEB devolve { key: { id } } ao enviar; sem isso o eco gravava a mensagem em dobro.
+const messageIdOf = (data: any) => idDoEnvioWaha(data);
 
 /** QR da sessao como data URL (o navegador nunca fala direto com o WAHA). */
 async function qrDaSessao(cfg: Waha): Promise<string> {
