@@ -5,6 +5,9 @@ import { LOJAS_COM_FICHA, fichaParaCliente, midiasDe } from '../../shared/fichaP
 // Item 034, etapa 2 — ficha LIBERADA para o cliente da loja. Pública e só de leitura.
 // Com `cod`: a ficha daquele produto. Sem `cod`: todas as da loja (usado pelo gerador do site).
 // Rascunho nunca sai daqui: a resposta é montada apenas a partir de `publicada`.
+// O Base44 atende a função assim que ela é gravada, antes de publicar o app.
+// Enquanto false, só admin recebe a ficha. Passar para true somente com o "publica" do Sr. Leo.
+const ABERTA_AO_PUBLICO = false;
 const VALIDADE = 6 * 3600; // segundos; cobre quem deixa a página aberta
 
 const chaveDe = async (uri: string) => {
@@ -23,7 +26,9 @@ export default async function (req) {
     const vazio = () => Response.json({ fichas: [] });
     if (!LOJAS_COM_FICHA.includes(slug)) return vazio();
 
-    const svc = createClientFromRequest(req).asServiceRole;
+    const base44 = createClientFromRequest(req);
+    if (!ABERTA_AO_PUBLICO && (await base44.auth.me().catch(() => null))?.role !== 'admin') return vazio();
+    const svc = base44.asServiceRole;
     const [loja] = await svc.entities.LojaConfig.filter({ slug });
     if (!loja?.ativo) return vazio();
 
