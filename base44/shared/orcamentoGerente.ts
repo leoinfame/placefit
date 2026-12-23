@@ -543,23 +543,31 @@ export async function montarRascunho(base44: any, tenantId: string, pedido: any,
   if (porNome.length) ressalvas.push(`Peso pelo nome do produto (sem peso cadastrado): ${porNome.join(', ')}.`);
   if (semPeso.length) ressalvas.push(`Sem peso cadastrado nem no nome (fora do peso do frete): ${semPeso.join(', ')}.`);
 
+  // Retirada confirmada pelo cliente: frete zero só com confirmação (nunca por CEP ausente ou frete zerado)
+  const retiradaConfirmada = pedido.retirada_confirmada === true;
+
   // Destino do frete: CEP de entrega informado, senão o endereço do cliente (CNPJ)
   let destino: any = cliente ? { cidade: cliente.cidade, estado: cliente.estado } : null;
-  if (cliente && !destino.estado && digitos(pedido.cliente?.cep).length === 8) {
-    const cep = await consultarCep(pedido.cliente.cep);
-    if (cep) destino = { cidade: cep.cidade, estado: cep.estado, cep: cep.cep };
-  }
-  if (digitos(pedido.cep_entrega).length === 8) {
-    const cep = await consultarCep(pedido.cep_entrega);
-    if (cep) destino = { cidade: cep.cidade, estado: cep.estado, cep: cep.cep };
-    else perguntas.push(`Não achei o CEP de entrega ${pedido.cep_entrega}. Qual a cidade/UF da entrega?`);
+  if (!retiradaConfirmada) {
+    if (cliente && !destino.estado && digitos(pedido.cliente?.cep).length === 8) {
+      const cep = await consultarCep(pedido.cliente.cep);
+      if (cep) destino = { cidade: cep.cidade, estado: cep.estado, cep: cep.cep };
+    }
+    if (digitos(pedido.cep_entrega).length === 8) {
+      const cep = await consultarCep(pedido.cep_entrega);
+      if (cep) destino = { cidade: cep.cidade, estado: cep.estado, cep: cep.cep };
+      else perguntas.push(`Não achei o CEP de entrega ${pedido.cep_entrega}. Qual a cidade/UF da entrega?`);
+    }
   }
 
   let frete: number | null = null;
   let freteOrigem = '';
   let freteObs = '';
   const informado = Number(pedido.frete_informado);
-  if (informado > 0) {
+  if (retiradaConfirmada) {
+    frete = 0;
+    freteOrigem = 'retirada confirmada';
+  } else if (informado > 0) {
     frete = r2(informado);
     freteOrigem = 'informado por você';
   } else if (destino?.estado && resolverUF(destino.estado)) {
@@ -591,6 +599,7 @@ export async function montarRascunho(base44: any, tenantId: string, pedido: any,
   return {
     pedido, cliente, itens, subtotal, peso_total: pesoTotal, frete, frete_origem: freteOrigem, frete_obs: freteObs, total,
     composicoes: comp.composicoes, suposicoes, ressalvas, perguntas, pronto, nao_cotados: comp.naoCotados, revisar: comp.revisar,
+    padroes: comp.padroes || [], retirada_confirmada: retiradaConfirmada,
     gravado_id: anterior?.gravado_id || '', gravado_numero: anterior?.gravado_numero || ''
   };
 }
@@ -698,7 +707,17 @@ export async function gravar(base44: any, tenantId: string, r: any, opcoes: { ob
     const divergencias: string[] = [];
     if (!salvo) divergencias.push('não consegui reler o orçamento salvo');
     else {
+      if (String(salvo.cliente_id || '') !== String(clienteId || '')) divergencias.push('cliente diferente do registrado');
+      if (String(salvo.cliente_nome || '') !== String(r.cliente.nome || '')) divergencias.push('nome do cliente diferente do registrado');
+      if (!salvo.data_pedido) divergencias.push('orçamento salvo sem data de emissão');
       if ((salvo.itens || []).length !== r.itens.length) divergencias.push(`itens: ${(salvo.itens || []).length} salvos x ${r.itens.length} montados`);
+      for (let i = 0; i < Math.min((salvo.itens || []).length, r.itens.length); i++) {
+        const a = salvo.itens[i] || {}; const b = r.itens[i] || {};
+        if (String(a.cod || '') !== String(b.cod || '') || String(a.nome || '') !== String(b.nome || '') ||
+          Number(a.quantidade) !== Number(b.quantidade) || r2(a.preco_unitario) !== r2(b.preco_unitario) || r2(a.subtotal) !== r2(b.subtotal)) {
+          divergencias.push(`item ${i + 1} diferente do montado`);
+        }
+      }
       const somaItens = r2((salvo.itens || []).reduce((s: number, i: any) => s + (Number(i.subtotal) || 0), 0));
       if (somaItens !== r.subtotal) divergencias.push(`subtotal: ${brl(somaItens)} salvo x ${brl(r.subtotal)}`);
       if (r2(salvo.frete) !== r2(r.frete || 0)) divergencias.push(`frete: ${brl(salvo.frete)} salvo x ${brl(r.frete || 0)}`);

@@ -132,21 +132,28 @@ async function sendPdf(owner: any, chatId: string, bytes: Uint8Array, filename: 
   const apiKey = env("WAHA_API_KEY");
   const headers: Record<string, string> = { "Content-Type": "application/json" };
   if (apiKey) headers["X-Api-Key"] = apiKey;
-  const response = await fetch(baseUrlDe(owner) + "/api/sendFile", {
-    method: "POST",
-    headers,
-    body: JSON.stringify({
-      session: sessionDe(owner),
-      chatId,
-      file: { mimetype: "application/pdf", filename, data: base64(bytes) },
-      caption
-    })
-  });
+  let response: Response;
+  try {
+    response = await fetch(baseUrlDe(owner) + "/api/sendFile", {
+      method: "POST",
+      headers,
+      body: JSON.stringify({
+        session: sessionDe(owner),
+        chatId,
+        file: { mimetype: "application/pdf", filename, data: base64(bytes) },
+        caption
+      })
+    });
+  } catch (e) {
+    // Sem resposta do WAHA: o PDF pode ou não ter saído → incerto (não reenviar às cegas).
+    return { ok: false, id: "", error: String((e as any)?.message || e), incerto: true };
+  }
   const data = await response.json().catch(() => null);
   return {
     ok: response.ok,
     id: idDoEnvioWaha(data),
-    error: response.ok ? "" : String(data?.message || data?.error || ("HTTP " + response.status))
+    error: response.ok ? "" : String(data?.message || data?.error || ("HTTP " + response.status)),
+    incerto: false
   };
 }
 
@@ -486,7 +493,7 @@ Deno.serve(async (req) => {
     // pedido de dado ou orçamento pronto). Alerta ao dono, cortesia e silêncio não contam:
     // o lead novo continua recebendo a tabela. Assim nunca saem duas mensagens pela mesma mensagem.
     // 22/12/2026: o vendedor também "falou" quando respondeu ao pedido de imagem (foto/ilustração ou pergunta).
-    const VENDEDOR_FALOU = new Set(["pedir_dados", "pedir_lista", "cadastro_pergunta", "perguntou", "orcamento_pdf", "orcamento_texto", "orcamento_preparado", "imagem_enviada", "imagem_perguntou", "imagem_sem_foto", "imagem_limite"]);
+    const VENDEDOR_FALOU = new Set(["pedir_dados", "pedir_lista", "cadastro_pergunta", "perguntou", "orcamento_pdf", "orcamento_texto", "orcamento_preparado", "retirada_confirmar", "revisao_pdf", "envio_incerto", "erro_envio", "ja_enviado", "imagem_enviada", "imagem_perguntou", "imagem_sem_foto", "imagem_limite"]);
     const vendedorResolveu = vendedorAvaliado && VENDEDOR_FALOU.has(vendedorMotivo);
     if (leadNovo && baseUrlDe(owner) && !vendedorResolveu) {
       try {

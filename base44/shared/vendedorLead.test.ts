@@ -7,7 +7,7 @@ import { montarHtmlPedido } from './pedidoPdfHtml.js';
 
 function ok(c: boolean, m: string) { if (!c) throw new Error('falhou: ' + m); }
 const item = (d = 'anilha vazada pintada 25kg', q = 2) => ({ descricao: d, quantidade: q });
-const rOk = () => ({ pronto: true, perguntas: [], nao_cotados: [], frete: 450, frete_origem: 'tabela MG piso até 500 kg, 50 kg', ressalvas: [], total: 791, itens: [{ nome: 'Anilha', quantidade: 2, subtotal: 341 }], cliente: { id: 'cl1', nome: 'MIC', cidade: 'Belo Horizonte', estado: 'MG' }, composicoes: [], suposicoes: [], peso_total: 50 });
+const rOk = () => ({ pronto: true, perguntas: [], nao_cotados: [], subtotal: 341, frete: 450, frete_origem: 'tabela MG piso até 500 kg, 50 kg', ressalvas: [], total: 791, itens: [{ nome: 'Anilha', quantidade: 2, subtotal: 341 }], cliente: { id: 'cl1', nome: 'MIC', cidade: 'Belo Horizonte', estado: 'MG' }, composicoes: [], suposicoes: [], peso_total: 50 });
 
 Deno.test('decidir: lista sem documento pede dados; documento sem lista pede lista; nada = silêncio', () => {
   ok(decidir({ itens: [item()], cliente: {} }, null).acao === 'pedir_dados', 'pede CNPJ');
@@ -66,7 +66,7 @@ function banco(seed: Record<string, any[]>) {
   return { db, t };
 }
 
-function cenario(textos: string[], pedidoLido: any, r: any) {
+function cenario(textos: string[], pedidoLido: any, r: any, opts: { cliente?: any; conversa?: any } = {}) {
   const base = Date.now() - 60000;
   const iso = (ms: number) => new Date(ms).toISOString().replace('Z', '');
   const msgs = [
@@ -74,7 +74,11 @@ function cenario(textos: string[], pedidoLido: any, r: any) {
     { id: 'bv', conversa_id: 'c1', direcao: 'enviada', origem: 'sistema', conteudo: '[PDF: Tabela.pdf]\nOlá!', created_date: iso(base + 2000) },
     ...textos.map((x, i) => ({ id: 'r' + i, conversa_id: 'c1', direcao: 'recebida', origem: 'waha', conteudo: x, meta_message_id: 'w' + (i + 1), created_date: iso(base + 10000 + i * 1000) }))
   ];
-  const { db, t } = banco({ CRMMensagem: msgs, CRMConversa: [{ id: 'c1', etapa: 'novo' }], Cliente: [{ id: 'cl1', nome: 'MIC TRANSPORTES', observacoes: 'Telefone da Receita: 3133333333' }] });
+  const { db, t } = banco({
+    CRMMensagem: msgs,
+    CRMConversa: [{ id: 'c1', etapa: 'novo', ...(opts.conversa || {}) }],
+    Cliente: opts.cliente ? [opts.cliente] : [{ id: 'cl1', nome: 'MIC TRANSPORTES', observacoes: 'Telefone da Receita: 3133333333' }]
+  });
   const out: any = { textos: [], pdfs: [], avisos: [], gravou: 0, html: '' };
   const ctx: any = {
     db, base44: {}, owner: { id: 'u1', empresa: 'MuscularFit', condicoes_pagamento: '3x' },
@@ -87,7 +91,21 @@ function cenario(textos: string[], pedidoLido: any, r: any) {
     deps: {
       ler: async (prompt: string) => { out.prompt = prompt; return structuredClone(pedidoLido); },
       montar: async () => r,
-      gravar: async () => { out.gravou++; return { pedido: { id: 'p1', numero_pedido: 'ORC-9', cliente_id: 'cl1', total: 791, itens: [], subtotal: 341, frete: 450, data_pedido: '2026-11-03' }, divergencias: [] }; },
+      gravar: async () => {
+        out.gravou++;
+        return {
+          pedido: {
+            id: 'p1', numero_pedido: 'ORC-9', cliente_id: r?.cliente?.id || 'cl1', cliente_nome: r?.cliente?.nome || 'MIC TRANSPORTES',
+            total: r?.total ?? 791, subtotal: r?.subtotal ?? (r?.itens || []).reduce((s: number, i: any) => s + (Number(i.subtotal) || 0), 0), frete: r?.frete ?? 450,
+            itens: (r?.itens || []).map((i: any, n: number) => ({
+              cod: 'COD' + (n + 1), nome: i.nome, quantidade: i.quantidade,
+              preco_unitario: (Number(i.subtotal) || 0) / (Number(i.quantidade) || 1), subtotal: i.subtotal
+            })),
+            data_pedido: '2026-11-03'
+          },
+          divergencias: []
+        };
+      },
       pdf: async (html: string) => { out.html = html; return new Uint8Array([37, 80, 68, 70]); }
     }
   };
@@ -97,6 +115,7 @@ function cenario(textos: string[], pedidoLido: any, r: any) {
 Deno.test('fluxo: pedido completo → orçamento salvo 1x, PDF gerado e retorno preparado (aprovação manual, nada enviado)', async () => {
   const { ctx, out, t } = cenario(['10 anilhas vazadas pintadas de 25kg', '05594733000115'],
     { acao: 'orcamento', cliente: { cpf_cnpj: '05594733000115' }, itens: [item('anilha vazada pintada 25kg', 10)], pergunta: '', endereco: '' }, rOk());
+  ctx.envioAutomatico = false; // aprovação manual (fluxo fora da exceção)
   const res = await atenderLead(ctx);
   ok(res.motivo === 'orcamento_preparado', 'retorno preparado: ' + res.motivo);
   ok(out.gravou === 1 && out.pdfs.length === 0 && out.textos.length === 0, 'gravou 1x, nada foi enviado ao cliente');
@@ -114,6 +133,7 @@ Deno.test('fluxo: pedido completo → orçamento salvo 1x, PDF gerado e retorno 
 Deno.test('fluxo: reentrega da mesma mensagem não prepara nem avisa de novo', async () => {
   const { ctx, out, t } = cenario(['10 anilhas vazadas pintadas de 25kg', '05594733000115'],
     { acao: 'orcamento', cliente: { cpf_cnpj: '05594733000115' }, itens: [item('anilha vazada pintada 25kg', 10)], pergunta: '', endereco: '' }, rOk());
+  ctx.envioAutomatico = false;
   await atenderLead(ctx);
   ok(out.gravou === 1, 'primeira vez gravou');
   // o orçamento ficou pendente no banco: é o pedido ativo da conversa
@@ -176,6 +196,7 @@ Deno.test('primeiro contato: pedido completo monta orçamento e dispensa a sauda
   const c = cenario(['10 anilhas vazadas pintadas de 25kg', '05594733000115'],
     { acao: 'orcamento', cliente: { cpf_cnpj: '05594733000115' }, itens: [item('anilha vazada pintada 25kg', 10)], pergunta: '', endereco: '' }, rOk());
   c.ctx.boasVindasPendente = true;
+  c.ctx.envioAutomatico = false;
   const r = await atenderLead(c.ctx);
   ok(r.motivo === 'orcamento_preparado' && r.atuou, 'pedido completo no 1º contato: sem saudação');
   const s = cenario(['oi, quanto custa?'], { acao: 'consulta', cliente: {}, itens: [], pergunta: 'quanto custa?' }, rOk());
