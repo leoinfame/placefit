@@ -1,0 +1,18 @@
+Restore point manual — autoatendimento WhatsApp (pilot MuscularFit / 7206).
+Criado em 2026-12-22 23:04 (America/Sao_Paulo).
+Para desfazer: copie o arquivo de volta para o mesmo caminho dentro do app.
+
+Arquivos (sha256 curto):
+  515386a015548b96  base44/shared/vendedorLead.ts
+  bf73e721c2ba6855  base44/shared/funilAutomatico.ts
+  58b6a271e4d7818e  base44/shared/gatilhoLead.ts
+  8cab48c82ea7df77  base44/shared/orcamentoGerente.ts
+  0dce1dbc311796dd  base44/shared/cadastroCliente.ts
+  0010b9cb0dd15156  base44/functions/crm-whatsapp-webhook/entry.ts
+  140d25759455c5f7  base44/functions/crm-companion/entry.ts
+  093774e24d632892  base44/shared/vendedorLead.test.ts
+  7c0c8b66b7549f1b  base44/shared/gatilhoLead.test.ts
+  237febdd06435cc6  src/lib/crmEtapas.js
+  3c1cff012c669c35  src/components/crm/funil/etapasFunil.js
+  cb3c7b34688f72c5  src/lib/gamificacaoFiltros.js
+  63bb597fba5f04b7  src/components/crm/CRMWhatsApp.jsx

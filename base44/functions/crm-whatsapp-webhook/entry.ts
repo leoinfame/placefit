@@ -2,7 +2,7 @@ import { createClientFromRequest } from "npm:@base44/sdk";
 import { identificar, meusIdsDoCorpo, resolverLidNoWaha, ignorado } from "../../shared/identidadeWaha.ts";
 import { conversaDoContato, garantirCliente, textoBoasVindas, atendenteDaConta } from "../../shared/conversaWaha.ts";
 import { nomeNaAgenda } from "../../shared/nomeAgendaWaha.ts";
-import { respostaDoCliente } from "../../shared/funilAutomatico.ts";
+import { respostaDoCliente, marcarAguardandoAutomatica } from "../../shared/funilAutomatico.ts";
 import { base64 } from "../../shared/tabelaAtacado.ts";
 import { itensSuaTabela, htmlSuaTabela, imprimirPdf } from "../../shared/tabelaPdf.ts";
 import { linkDaTabela } from "../../shared/linkTabela.ts";
@@ -229,7 +229,8 @@ Deno.serve(async (req) => {
       // 16/12/2026: o envio do NOWEB só devolve o id curto ("3EB0.."); o eco traz o completo.
       // Mensagem nossa: espera 2s para o envio automático terminar de gravar antes de conferir.
       if (fromMe) await new Promise((r) => setTimeout(r, Number(env("CRM_ESPERA_ECO_MS") || 2000)));
-      const existing = await db.CRMMensagem.filter({ meta_message_id: { $in: idsParaDedup(messageId) } }, "-created_date", 1);
+      // 22/12/2026: dedup pelo ID original da mensagem com o escopo da conta (e da conversa, abaixo)
+      const existing = await db.CRMMensagem.filter({ owner_id: owner.id, meta_message_id: { $in: idsParaDedup(messageId) } }, "-created_date", 1);
       if (existing?.length) {
         console.log("[CRM_WEBHOOK] evento já processado, ignorado", messageId);
         return new Response("ok");
@@ -264,7 +265,7 @@ Deno.serve(async (req) => {
     });
     // Entrega simultânea do mesmo evento: fica a primeira gravação; esta sai sem automação.
     if (messageId) {
-      const iguais = (await db.CRMMensagem.filter({ meta_message_id: messageId }, "created_date", 5)) || [];
+      const iguais = (await db.CRMMensagem.filter({ owner_id: owner.id, conversa_id: conversation.id, meta_message_id: messageId }, "created_date", 5)) || [];
       if (iguais.length > 1 && iguais[0].id !== gravada.id) {
         await db.CRMMensagem.delete(gravada.id);
         console.log("[CRM_WEBHOOK] entrega simultânea do mesmo evento evitada", messageId);
@@ -295,7 +296,7 @@ Deno.serve(async (req) => {
         if (String((conversation as any)?.etapa || "novo") === "novo") {
           jaRespondemos = !!(await db.CRMMensagem.filter({ conversa_id: conversation.id, direcao: "enviada" }, "-created_date", 1))?.length;
         }
-        await respostaDoCliente(db, conversation, { jaRespondemos, cortesia: soCortesia(messageText) });
+        await respostaDoCliente(db, conversation, { jaRespondemos, cortesia: soCortesia(messageText), util: conteudoUtil(messageText) });
       } catch (e) {
         console.error("[CRM_WEBHOOK] funil automático falhou", e);
       }
@@ -326,9 +327,43 @@ Deno.serve(async (req) => {
       }
     }
 
+    // ── Vendedor automático do lead + boas-vindas: UMA resposta automática por mensagem ──
+    // Item 023 fase 2: vendedor automático do lead (só conversa que começou como lead; para se um
+    // humano respondeu). Item 030: histórico não aciona. 22/12/2026: no 1º contato, se o pedido já
+    // vier completo o vendedor monta o orçamento e a saudação não sai; senão a saudação é a única resposta.
+    let vendedorAvaliado = false;
+    let vendedorMotivo = "";
+    if (!fromMe && !historico && ident.telefone && baseUrlDe(owner)) {
+      const destinoLead = `${ident.telefone}@c.us`;
+      const vend = await atenderLead({
+        db, base44, owner, conversa: { ...conversation, telefone: ident.telefone }, messageId,
+        boasVindasPendente: leadNovo,
+        enviarTexto: (texto: string) => sendText(owner, destinoLead, texto),
+        enviarPdf: (bytes: Uint8Array, nome: string, legenda: string) => sendPdf(owner, destinoLead, bytes, nome, legenda),
+        pdfCfg: { url: env("PDF_SERVICE_URL"), user: env("PDF_SERVICE_USER"), pass: env("PDF_SERVICE_PASS") },
+        avisarDono: async (alertas: any[]) => {
+          try {
+            const c8509 = (await db.whatsapp_connections.filter({ display_phone: "5537999458509" }, "-created_date", 1))?.[0];
+            const painelUrl = env("PAINEL_URL") && !/base44/i.test(env("PAINEL_URL")) ? env("PAINEL_URL") : "https://app.placefit.com.br";
+            await notificar(db, {
+              wahaUrl: "", wahaKey: "", metaToken: env("META_ACCESS_TOKEN"), phoneNumberId: String(c8509?.phone_number_id || ""),
+              tenant8509: String(c8509?.tenant_id || ""), ownerPhone: env("OWNER_PHONE"), painel: painelUrl
+            }, owner.id, owner.empresa || "", alertas);
+          } catch (e) {
+            console.error("[CRM_WEBHOOK] aviso ao dono falhou", e);
+          }
+        }
+      });
+      vendedorAvaliado = vend.motivo !== "nao_lead";
+      vendedorMotivo = vend.motivo;
+      if (vend.motivo !== "nao_lead" && vend.motivo !== "etapa") console.log("[CRM_WEBHOOK] vendedor", vend.motivo, conversation.id);
+    }
+
     // Item 022e: resposta automática ao lead NOVO com a tabela de atacado (uma vez por contato).
     // Desliga com o segredo CRM_BOAS_VINDAS=off. Teto de 20 por hora por conta (proteção do número).
-    if (leadNovo && baseUrlDe(owner)) {
+    // 22/12/2026: a saudação só sai quando o vendedor não respondeu por um orçamento completo.
+    const vendedorResolveu = vendedorAvaliado && vendedorMotivo !== "boas_vindas" && vendedorMotivo !== "erro";
+    if (leadNovo && baseUrlDe(owner) && !vendedorResolveu) {
       try {
         const ultimas = await db.CRMMensagem.filter({ owner_id: owner.id, origem: "sistema", direcao: "enviada" }, "-created_date", 25);
         const naUltimaHora = (ultimas || []).filter((m: any) => Date.now() - new Date(m.created_date).getTime() < 3600000).length;
@@ -339,40 +374,51 @@ Deno.serve(async (req) => {
           const destino = ident.telefone ? `${ident.telefone}@c.us` : counterpartChatId;
           // Item 022f: uma mensagem só — o PDF da tabela com o texto na legenda.
           // Se o arquivo não sair (ex.: WAHA sem envio de mídia), manda o texto com o link.
-          let texto = textoBoasVindas(owner.empresa || "", ident.nome || "", "", atendenteDaConta(owner));
-          let sent: any = { ok: false, id: "", error: "" };
+          const texto = textoBoasVindas(owner.empresa || "", ident.nome || "", "", atendenteDaConta(owner));
+          let pdfBytes: Uint8Array | null = null;
+          let nomeArq = "";
           try {
             const itens = await itensSuaTabela(db, owner.id);
             if (itens.length) {
               // Mesmo PDF do botão "Gerar PDF" da Sua Tabela, impresso pelo serviço de PDF (Railway)
-              const pdf = await imprimirPdf(await htmlSuaTabela(owner, itens),
+              pdfBytes = await imprimirPdf(await htmlSuaTabela(owner, itens),
                 { url: env("PDF_SERVICE_URL"), user: env("PDF_SERVICE_USER"), pass: env("PDF_SERVICE_PASS") });
-              const nomeArq = `Tabela atacado ${String(owner.empresa || "MuscularFit").replace(/[^\p{L}\p{N} ]/gu, "").trim()} ${new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" }).replace(/\//g, "-")}.pdf`;
-              sent = await sendPdf(owner, destino, pdf, nomeArq, texto);
-              if (sent.ok) texto = "[PDF: " + nomeArq + "]\n" + texto;
-              else console.warn("[CRM_WEBHOOK] PDF da tabela não saiu, vai o link", sent.error);
+              nomeArq = `Tabela atacado ${String(owner.empresa || "MuscularFit").replace(/[^\p{L}\p{N} ]/gu, "").trim()} ${new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" }).replace(/\//g, "-")}.pdf`;
             }
           } catch (e) {
             console.warn("[CRM_WEBHOOK] PDF da tabela falhou, vai o link", e);
+            pdfBytes = null;
           }
-          if (!sent.ok) {
-            texto = textoBoasVindas(owner.empresa || "", ident.nome || "", linkDaTabela(painel, owner.id), atendenteDaConta(owner));
-            sent = await sendText(owner, destino, texto);
+          const textoLink = textoBoasVindas(owner.empresa || "", ident.nome || "", linkDaTabela(painel, owner.id), atendenteDaConta(owner));
+          const conteudoPdf = "[PDF: " + nomeArq + "]\n" + texto;
+          // 22/12/2026: a linha fica "pendente" ANTES do envio. Resultado incerto (timeout/crash)
+          // não vira reenvio às cegas: a reentrega encontra a linha e não manda de novo.
+          const pendente = await db.CRMMensagem.create({
+            owner_id: owner.id, conversa_id: conversation.id, telefone: phone, direcao: "enviada",
+            tipo: pdfBytes ? "documento" : "texto", conteudo: pdfBytes ? conteudoPdf : textoLink,
+            status: "pendente", meta_message_id: "", erro: "", origem: "sistema"
+          });
+          let sent: any = { ok: false, id: "", error: "" };
+          let textoFinal = pdfBytes ? conteudoPdf : textoLink;
+          if (pdfBytes) {
+            try { sent = await sendPdf(owner, destino, pdfBytes, nomeArq, texto); } catch (e) { sent = { ok: false, id: "", error: String((e as any)?.message || e) }; }
+            if (!sent.ok) {
+              console.warn("[CRM_WEBHOOK] PDF da tabela não saiu, vai o link", sent.error);
+              textoFinal = textoLink;
+              try { sent = await sendText(owner, destino, textoLink); } catch (e) { sent = { ok: false, id: "", error: String((e as any)?.message || e) }; }
+            }
+          } else {
+            try { sent = await sendText(owner, destino, textoLink); } catch (e) { sent = { ok: false, id: "", error: String((e as any)?.message || e) }; }
           }
-          await db.CRMMensagem.create({
-            owner_id: owner.id,
-            conversa_id: conversation.id,
-            telefone: phone,
-            direcao: "enviada",
-            tipo: texto.startsWith("[PDF:") ? "documento" : "texto",
-            conteudo: texto,
-            status: sent.ok ? "enviada" : "erro",
-            meta_message_id: sent.id,
-            erro: sent.error,
-            origem: "sistema"
+          await db.CRMMensagem.update(pendente.id, {
+            conteudo: textoFinal, tipo: textoFinal.startsWith("[PDF:") ? "documento" : "texto",
+            status: sent.ok ? "enviada" : "erro", meta_message_id: sent.id || "", erro: sent.error || ""
           });
           if (sent.ok) {
-            await db.CRMConversa.update(conversation.id, { ultima_mensagem: texto.slice(0, 200), ultima_interacao: new Date().toISOString() });
+            await db.CRMConversa.update(conversation.id, { ultima_mensagem: textoFinal.slice(0, 200), ultima_interacao: new Date().toISOString() });
+            // 22/12/2026: contato que só recebeu a resposta automática fica em "Aguardando resposta à
+            // automática" (antes de "Novo contato") até mandar outra mensagem. Envio com falha não muda.
+            await marcarAguardandoAutomatica(db, conversation, { enviado: true });
           }
           console.log("[CRM_WEBHOOK] boas-vindas", sent.ok ? "enviada" : "falhou", conversation.id);
           if (!sent.ok) {
@@ -392,32 +438,9 @@ Deno.serve(async (req) => {
     }
 
 
-    // Item 023 fase 2: vendedor automático do lead (só conversa que começou como lead; para se um humano respondeu)
-    // Item 030: mensagem de histórico não aciona o vendedor automático.
-    if (!fromMe && !historico && ident.telefone && baseUrlDe(owner)) {
-      const destinoLead = `${ident.telefone}@c.us`;
-      const vend = await atenderLead({
-        db, base44, owner, conversa: { ...conversation, telefone: ident.telefone }, messageId,
-        enviarTexto: (texto: string) => sendText(owner, destinoLead, texto),
-        enviarPdf: (bytes: Uint8Array, nome: string, legenda: string) => sendPdf(owner, destinoLead, bytes, nome, legenda),
-        pdfCfg: { url: env("PDF_SERVICE_URL"), user: env("PDF_SERVICE_USER"), pass: env("PDF_SERVICE_PASS") },
-        avisarDono: async (alertas: any[]) => {
-          try {
-            const c8509 = (await db.whatsapp_connections.filter({ display_phone: "5537999458509" }, "-created_date", 1))?.[0];
-            const painelUrl = env("PAINEL_URL") && !/base44/i.test(env("PAINEL_URL")) ? env("PAINEL_URL") : "https://app.placefit.com.br";
-            await notificar(db, {
-              wahaUrl: "", wahaKey: "", metaToken: env("META_ACCESS_TOKEN"), phoneNumberId: String(c8509?.phone_number_id || ""),
-              tenant8509: String(c8509?.tenant_id || ""), ownerPhone: env("OWNER_PHONE"), painel: painelUrl
-            }, owner.id, owner.empresa || "", alertas);
-          } catch (e) {
-            console.error("[CRM_WEBHOOK] aviso ao dono falhou", e);
-          }
-        }
-      });
-      if (vend.motivo !== "nao_lead" && vend.motivo !== "etapa") console.log("[CRM_WEBHOOK] vendedor", vend.motivo, conversation.id);
-      // Negociação em diante é com uma pessoa: a IA reserva também não fala
-      if (vend.atuou || vend.motivo === "etapa" || SILENCIO.has(vend.motivo)) return new Response("ok");
-    }
+    // Conversa que já é lead: o vendedor (acima) é o único respondedor desta mensagem.
+    // (Atendente IA genérico continua valendo só para conversa que NÃO é lead — motivo "nao_lead".)
+    if (vendedorAvaliado) return new Response("ok");
 
     // ── Atendente automático ─────────────────────────────────────────────────
     // Três travas, todas obrigatórias:

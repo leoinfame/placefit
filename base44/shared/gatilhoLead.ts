@@ -106,4 +106,4 @@ export const jaAvisado = (alertas: any[], chave: string, agora = Date.now()) =>
   (alertas || []).some((a) => a.chave === chave && (a.status === 'aberto' || agora - quandoMs(a) < DIAS_REPETIDO * 86400000));
 
 /** Motivos em que o vendedor decidiu ficar quieto: o atendente genérico também não responde. */
-export const SILENCIO = new Set(['sem_conteudo', 'cortesia', 'sem_novidade', 'repetido', 'alerta_discreto', 'humano']);
+export const SILENCIO = new Set(['sem_conteudo', 'cortesia', 'sem_novidade', 'repetido', 'alerta_discreto', 'humano', 'ja_respondido', 'ja_preparado']);

@@ -3,9 +3,10 @@
 // Regra geral: a etapa só anda para frente e nunca volta; a troca manual no
 // painel sempre vale e "perdido" só sai da mão de quem atende.
 //
-// Ordem: novo < atendimento < orcamento < aguardando_resposta < negociacao < ganho
+// Ordem: aguardando_automatica < novo < atendimento < orcamento < aguardando_resposta < negociacao < ganho
 // Regra do Sr. Leo (16/12/2026):
-// - contato chegou e só recebeu a auto resposta        → fica em novo
+// - contato chegou e só recebeu a auto resposta        → aguardando_automatica (22/12/2026:
+//   etapa própria, logo antes de "Novo contato"; o "oi" que disparou a resposta não conta)
 // - cliente RESPONDEU depois da auto resposta (algo     → atendimento
 //   além de "ok/obrigado"), ou respondemos pelo painel
 // - cliente passou dados + lista de produtos            → orcamento (vendedorLead.ts)
@@ -14,9 +15,10 @@
 // A auto resposta e o robô NÃO tiram o lead de novo (antes tiravam: todo mundo ia para atendimento).
 // Nada aqui envia mensagem: só lê e grava a etapa da conversa.
 
-export const ORDEM_FUNIL = ['novo', 'atendimento', 'orcamento', 'aguardando_resposta', 'negociacao', 'ganho'];
+export const ORDEM_FUNIL = ['aguardando_automatica', 'novo', 'atendimento', 'orcamento', 'aguardando_resposta', 'negociacao', 'ganho'];
 
 export const ETAPA_AGUARDANDO_RESPOSTA = 'aguardando_resposta';
+export const ETAPA_AGUARDANDO_AUTOMATICA = 'aguardando_automatica';
 
 const posicao = (etapa: string) => ORDEM_FUNIL.indexOf(String(etapa || 'novo'));
 const acabada = (etapa: string) => etapa === 'perdido';
@@ -64,14 +66,41 @@ export async function respostaNossaPorId(entities: any, conversaId: string) {
 }
 
 /**
+ * 22/12/2026: contato que acabou de receber a resposta automática de primeiro atendimento.
+ * Fica em "Aguardando resposta à automática" (antes de "Novo contato") enquanto o cliente
+ * não manda outra mensagem. Só sai de "novo" e só quando o envio foi aceito pelo canal
+ * (status "enviada" ou posterior) — envio pendente ou com falha não muda a etapa.
+ */
+export async function marcarAguardandoAutomatica(entities: any, conversa: any, info: { enviado?: boolean } = {}) {
+  if (!info.enviado || !conversa?.id) return false;
+  const atual = String(conversa?.etapa || 'novo');
+  if (atual !== 'novo') return false;
+  try {
+    await entities.CRMConversa.update(conversa.id, { etapa: ETAPA_AGUARDANDO_AUTOMATICA });
+    conversa.etapa = ETAPA_AGUARDANDO_AUTOMATICA;
+    return true;
+  } catch (e) {
+    console.error('[FUNIL] não consegui marcar aguardando resposta à automática', e);
+    return false;
+  }
+}
+
+/**
  * O cliente mandou mensagem.
+ * - em "aguardando_automatica": a primeira mensagem nova e válida dele depois da resposta
+ *   automática volta para "Novo contato" (sem disparar mensagem nem orçamento).
  * - em "novo": se já mandamos algo antes (a auto resposta) e a mensagem não é só cortesia,
  *   ele respondeu de verdade → atendimento. A 1ª mensagem (antes da auto resposta) não move.
  * - esperando resposta do orçamento (conversas antigas) → negociação.
- * `jaRespondemos` diz se a conversa já tem mensagem nossa; `cortesia` se o texto é só "ok/obrigado".
+ * `jaRespondemos` diz se a conversa já tem mensagem nossa; `cortesia` se o texto é só "ok/obrigado";
+ * `util` = mensagem com conteúdo legível (reação/mídia/vazio não conta como resposta).
  */
-export async function respostaDoCliente(entities: any, conversa: any, info: { jaRespondemos?: boolean; cortesia?: boolean } = {}) {
+export async function respostaDoCliente(entities: any, conversa: any, info: { jaRespondemos?: boolean; cortesia?: boolean; util?: boolean } = {}) {
   const atual = String(conversa?.etapa || 'novo');
+  if (atual === ETAPA_AGUARDANDO_AUTOMATICA) {
+    if (info.util === false) return false;
+    return gravar(entities, conversa, 'novo');
+  }
   if (atual === 'novo') {
     if (!info.jaRespondemos || info.cortesia) return false;
     return gravar(entities, conversa, 'atendimento');
