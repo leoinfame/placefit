@@ -28,7 +28,9 @@ export type LinhaPedido = {
 export type ItemComposto = { item: ItemCatalogo; quantidade: number; origem: string };
 export type Composicao = { itens: ItemComposto[]; perguntas: string[]; suposicoes: string[]; composicoes: string[]; naoCotados: string[];
   // Etapa 2 (24/11/2026): escolhas que uma pessoa precisa conferir antes de ir ao cliente (bloqueiam só o envio automático)
-  revisar: string[] };
+  revisar: string[];
+  // Padrões já aprovados usados na montagem (vão indicados no orçamento do cliente)
+  padroes: string[] };
 
 const FAIXA = /\b(\d+(?:\.\d+)?) (?:a|ate) (\d+(?:\.\d+)?)\b/;
 const kg = (n: number) => String(n).replace('.', ',');
@@ -408,6 +410,7 @@ function comporPorFicha(catalogo: ItemCatalogo[], l: LinhaPedido, qtd: number, r
   res.suposicoes.push(`"${l.descricao}": considerei ${nomeComCod(e)}${alt ? ` — se for ${alt}, me avisa` : ''}.`);
   // Padrão já aprovado pelo dono para barra (cromada, 4 rolamentos, 20 kg) e nome citado por inteiro não precisam de conferência
   const padraoBarra = /^barra/.test(tipo) && obvio(e) === 3;
+  if (padraoBarra && ordem.length > 1) res.padroes.push(`${e.nome} (padrão aprovado: cromada, 4 rolamentos, 20 kg)`);
   if (ordem.length > 1 && !padraoBarra && extrasDoItem(e, l.descricao) > 0) {
     res.revisar.push(`"${l.descricao}": ${ordem.length} produtos atendem (escolhido: ${nomeComCod(e)}).`);
   }
@@ -440,7 +443,7 @@ function resolverLinha(catalogo: ItemCatalogo[], l: LinhaPedido, res: Composicao
   // Item de outro tipo (kettlebell → suporte de kettlebell) nunca entra direto
   if (r.status === 'ok' && (!tipoPedido || mesmoTipo(primeiraPalavra(r.item.nome), tipoPedido))) {
     res.itens.push({ item: r.item, quantidade: qtd, origem: l.descricao });
-    if (r.suposicao) res.suposicoes.push(`"${l.descricao}": ${r.suposicao}`);
+    if (r.suposicao) { res.suposicoes.push(`"${l.descricao}": ${r.suposicao}`); res.padroes.push(`${r.item.nome} (versão padrão)`); }
     return;
   }
   if (r.status === 'ambiguo') {
@@ -579,7 +582,7 @@ const porPesoHalter = (i: ItemCatalogo) => tiposAceitos('halter').includes(prime
 
 /** Resolve todas as linhas do pedido em itens do catálogo, perguntas e suposições. */
 export function comporPedido(catalogo: ItemCatalogo[], linhas: LinhaPedido[]): Composicao {
-  const res: Composicao = { itens: [], perguntas: [], suposicoes: [], composicoes: [], naoCotados: [], revisar: [] };
+  const res: Composicao = { itens: [], perguntas: [], suposicoes: [], composicoes: [], naoCotados: [], revisar: [], padroes: [] };
   const n = (d: string) => normalizar(d);
   let restantes = [...(linhas || [])].filter((l) => String(l?.descricao || '').trim());
 
@@ -588,6 +591,7 @@ export function comporPedido(catalogo: ItemCatalogo[], linhas: LinhaPedido[]): C
   if (olimpicas.length) {
     res.suposicoes.push(`Furação olímpica em todo o orçamento: ${olimpicas.map((d) => `"${d}"`).join(', ')} ` +
       `também ${olimpicas.length > 1 ? 'ficaram olímpicas' : 'ficou olímpica'} (barra de 1,5 m e barra W incluídas), para não misturar furo padrão com olímpico.`);
+    res.padroes.push('Furação olímpica unificada em todo o orçamento (barra de 1,5 m e barra W incluídas)');
   }
   res.suposicoes.push(...paresEmUnidades(restantes));
 
@@ -600,7 +604,7 @@ export function comporPedido(catalogo: ItemCatalogo[], linhas: LinhaPedido[]): C
     if (r.status !== 'ok' || !/\b(suporte|sup)\b/.test(n(r.item.nome))) continue;
     const qtd = Number(kit.quantidade) > 0 && kit.quantidade_informada !== false ? Number(kit.quantidade) : 1;
     res.itens.push({ item: r.item, quantidade: qtd, origem: kit.descricao });
-    if (r.suposicao) res.suposicoes.push(`"${kit.descricao}": ${r.suposicao}`);
+    if (r.suposicao) { res.suposicoes.push(`"${kit.descricao}": ${r.suposicao}`); res.padroes.push(`${r.item.nome} (versão padrão)`); }
     if (suportes.length) {
       res.suposicoes.push(`${suportes.map((s) => `"${s.descricao}"`).join(', ')}: considerei incluso no ${r.item.cod || r.item.nome} (kit com suporte), sem somar o suporte de novo.`);
     }

@@ -36,7 +36,7 @@ async function clientesDoTenant(db: any, ownerId: string) {
 }
 
 /** Cadastro do contato: o ligado à conversa; senão o do mesmo telefone (chave completa). */
-async function clienteDoContato(db: any, ownerId: string, conversa: any, telefone: string) {
+export async function clienteDoContato(db: any, ownerId: string, conversa: any, telefone: string) {
   if (conversa?.cliente_id) {
     const r = await db.Cliente.filter({ id: conversa.cliente_id, fornecedor_id: ownerId }, '-created_date', 1);
     if (r?.[0]) return r[0];
