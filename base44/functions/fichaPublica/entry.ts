@@ -8,7 +8,7 @@ import { LOJAS_COM_FICHA, fichaParaCliente, midiasDe } from '../../shared/fichaP
 // O Base44 atende a função assim que ela é gravada, antes de publicar o app.
 // Enquanto false, só admin recebe a ficha. Passar para true somente com o "publica" do Sr. Leo.
 const ABERTA_AO_PUBLICO = false;
-const VALIDADE = 6 * 3600; // segundos; cobre quem deixa a página aberta
+const VALIDADE = 3600; // segundos; máximo aceito pelo Base44. A página renova ao voltar para a aba.
 
 const chaveDe = async (uri: string) => {
   const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(uri));
@@ -58,7 +58,7 @@ export default async function (req) {
       await Promise.all([...new Set(midiasDe(f.publicada).map((m) => m.uri))].map(async (uri) => {
         chaves[uri] = await chaveDe(uri);
         urls[chaves[uri]] = await svc.integrations.Core.CreateFileSignedUrl({ file_uri: uri, expires_in: VALIDADE })
-          .then((r) => r.signed_url).catch(() => null);
+          .then((r) => r.signed_url).catch((e) => { console.error('fichaPublica, link:', e?.message); return null; });
       }));
       saida.push({ cod: t.cod, conteudo: fichaParaCliente(f.publicada, chaves), urls });
     }

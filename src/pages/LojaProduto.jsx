@@ -45,14 +45,21 @@ export default function LojaProduto() {
   // Item 034: ficha completa liberada. É um extra: se falhar, a compra segue igual.
   const codSel = sel?.cod;
   useEffect(() => {
+    if (!codSel) return;
     let atual = true;
-    setFicha(null);
-    if (codSel) {
+    let buscadaEm = 0;
+    const buscar = () => {
+      buscadaEm = Date.now();
       fichaPublica({ slug, cod: codSel })
         .then((r) => { if (atual) setFicha((r.data || r).fichas?.[0] || null); })
         .catch(() => {});
-    }
-    return () => { atual = false; };
+    };
+    // Os links das fotos e do vídeo valem 1 hora: renova quando o cliente volta para a aba.
+    const aoVoltar = () => { if (!document.hidden && Date.now() - buscadaEm > 50 * 60000) buscar(); };
+    setFicha(null);
+    buscar();
+    document.addEventListener("visibilitychange", aoVoltar);
+    return () => { atual = false; document.removeEventListener("visibilitychange", aoVoltar); };
   }, [slug, codSel]);
 
   const addToCart = () => {
