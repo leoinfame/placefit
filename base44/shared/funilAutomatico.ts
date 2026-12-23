@@ -73,7 +73,15 @@ export async function respostaNossaPorId(entities: any, conversaId: string) {
  */
 export async function marcarAguardandoAutomatica(entities: any, conversa: any, info: { enviado?: boolean } = {}) {
   if (!info.enviado || !conversa?.id) return false;
-  const atual = String(conversa?.etapa || 'novo');
+  // A etapa gravada é a fonte da verdade: o vendedor pode ter movido a conversa (ex.: orçamento)
+  // depois que o webhook leu o registro. Só sai de "novo" — nunca puxa de volta uma etapa à frente.
+  let atual = String(conversa?.etapa || 'novo');
+  try {
+    const lida = await entities?.CRMConversa?.get?.(conversa.id);
+    if (lida?.etapa) atual = String(lida.etapa);
+  } catch (e) {
+    console.error('[FUNIL] não consegui reler a conversa para marcar aguardando resposta à automática', e);
+  }
   if (atual !== 'novo') return false;
   try {
     await entities.CRMConversa.update(conversa.id, { etapa: ETAPA_AGUARDANDO_AUTOMATICA });

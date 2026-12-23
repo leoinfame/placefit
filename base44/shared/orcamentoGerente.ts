@@ -20,6 +20,7 @@ import { carregarCatalogo, normalizar, palavrasDe, pesoPeloNome } from './catalo
 import { comporPedido } from './composicaoOrcamento.ts';
 import { consultarCnpj, consultarCep } from './cnpjPublico.ts';
 import { chaveTelefone } from './cadastroCliente.ts';
+import { formatarCep } from './documentoCliente.ts';
 import { sugerirFrete, resolverUF } from './freteCrm.js';
 import { invocarIA } from './iaComRetry.ts';
 import { moverLeadParaOrcamento } from './funilCrm.js';
@@ -338,7 +339,7 @@ async function resolverCliente(base44: any, tenantId: string, pedido: any, somen
     if (endereco) patch.endereco = endereco;
     if (cidade) patch.cidade = cidade;
     if (estado) patch.estado = estado;
-    if (cep) patch.cep = cep;
+    if (cep) patch.cep = formatarCep(cep) || cep;
     if (obsCnpj && !String(existente.observacoes || '').includes(obsCnpj)) {
       patch.observacoes = [String(existente.observacoes || '').trim(), `Consulta pública do CNPJ: ${obsCnpj}`].filter(Boolean).join('\n');
     }
@@ -357,7 +358,7 @@ async function resolverCliente(base44: any, tenantId: string, pedido: any, somen
   if (publico) {
     if (somenteLeitura) {
       return {
-        cliente: { id: '', nome: publico.razao_social || nome, cpf_cnpj: docBruto, email: pedido?.email || '', telefone: digitos(pedido?.telefone) || '', endereco: pedido?.endereco || publico.endereco || '', cidade: pedido?.cidade || publico.cidade || '', estado: pedido?.estado || publico.estado || '', cep: digitos(pedido?.cep || publico.cep || ''), fantasia: publico.nome_fantasia || '', situacao: 'novo' },
+        cliente: { id: '', nome: publico.razao_social || nome, cpf_cnpj: docBruto, email: pedido?.email || '', telefone: digitos(pedido?.telefone) || '', endereco: pedido?.endereco || publico.endereco || '', cidade: pedido?.cidade || publico.cidade || '', estado: pedido?.estado || publico.estado || '', cep: formatarCep(pedido?.cep || publico.cep || '') || digitos(pedido?.cep || publico.cep || ''), fantasia: publico.nome_fantasia || '', situacao: 'novo' },
         perguntas, ressalvas
       };
     }
@@ -371,7 +372,7 @@ async function resolverCliente(base44: any, tenantId: string, pedido: any, somen
       endereco: pedido?.endereco || publico.endereco,
       cidade: pedido?.cidade || publico.cidade,
       estado: pedido?.estado || publico.estado,
-      cep: digitos(pedido?.cep || publico.cep || ''),
+      cep: formatarCep(pedido?.cep || publico.cep || '') || digitos(pedido?.cep || publico.cep || ''),
       ativo: true,
       observacoes: `Cadastrado pelo WhatsApp (modo gerente) a partir da consulta pública do CNPJ.${obsCnpj ? ' ' + obsCnpj : ''}`
     });
@@ -407,7 +408,7 @@ async function resolverCliente(base44: any, tenantId: string, pedido: any, somen
     const c = await db.Cliente.create({
       fornecedor_id: tenantId, nome: novo.nome, cpf_cnpj: novo.cpf_cnpj, email: novo.email || '',
       telefone: digitos(pedido?.telefone), endereco: novo.endereco || '',
-      cidade: novo.cidade || '', estado: novo.estado || '', cep: digitos(novo.cep || ''),
+      cidade: novo.cidade || '', estado: novo.estado || '', cep: formatarCep(novo.cep || '') || digitos(novo.cep || ''),
       ativo: true, observacoes: 'Cadastro iniciado a partir de dados informados no WhatsApp.'
     });
     novo.id = c.id;

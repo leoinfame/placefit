@@ -2,6 +2,7 @@
 // Fica em um módulo próprio para o quadro arrastável e a tela do CRM usarem
 // exatamente a mesma lista de etapas.
 export const STAGES = [
+  { value: "aguardando_automatica", label: "Aguardando resposta à automática", color: "bg-cyan-100 text-cyan-700", dot: "bg-cyan-500" },
   { value: "novo", label: "Novo contato", color: "bg-slate-100 text-slate-700", dot: "bg-slate-400" },
   { value: "atendimento", label: "Em atendimento", color: "bg-blue-100 text-blue-700", dot: "bg-blue-500" },
   { value: "orcamento", label: "Orçamento", color: "bg-amber-100 text-amber-700", dot: "bg-amber-500" },

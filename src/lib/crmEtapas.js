@@ -20,6 +20,7 @@ export const PALETA = {
 export const CORES = Object.entries(PALETA).map(([valor, item]) => ({ valor, label: item.label }));
 
 export const ETAPAS_PADRAO = [
+  { chave: "aguardando_automatica", nome: "Aguardando resposta à automática", cor: "cyan", sistema: true },
   { chave: "novo", nome: "Novo contato", cor: "slate", sistema: true },
   { chave: "atendimento", nome: "Atendimento", cor: "blue", sistema: true },
   { chave: "orcamento", nome: "Orçamento", cor: "amber", sistema: true },
@@ -55,11 +56,35 @@ export const semEtapasRepetidas = (rows = []) => {
 const lista = (resposta) => Array.isArray(resposta) ? resposta : (resposta?.items || []);
 const criacaoEmAndamento = {};
 
-// Carrega as etapas da conta e, só na primeira abertura de verdade, cria as sete padrão.
+// 22/12/2026: posição de uma etapa padrão que falta numa conta antiga — logo antes da próxima
+// etapa padrão que já existe (ou depois da anterior). Nunca mexe na ordem das etapas do usuário.
+function ordemDaEtapaPadrao(chave, ativas) {
+  const ordemDe = (k) => { const r = ativas.find((e) => e.chave === k); return r ? Number(r.ordem ?? 0) : null; };
+  const idx = ETAPAS_PADRAO.findIndex((e) => e.chave === chave);
+  const seguintes = ETAPAS_PADRAO.slice(idx + 1).map((e) => ordemDe(e.chave)).filter((v) => v !== null);
+  if (seguintes.length) return seguintes[0] - 0.5;
+  const anteriores = ETAPAS_PADRAO.slice(0, idx).reverse().map((e) => ordemDe(e.chave)).filter((v) => v !== null);
+  if (anteriores.length) return anteriores[0] + 0.5;
+  return ativas.length;
+}
+
+// Carrega as etapas da conta e, só na primeira abertura de verdade, cria as oito padrão.
+// Conta que já tem etapas recebe só as padrão que faltam (ex.: "Aguardando resposta à automática").
 // Falha na leitura NÃO cria nada (era isso que duplicava): o erro sobe e o painel mostra o padrão.
 export async function carregarEtapas(ownerId) {
   const rows = lista(await base44.entities.CRMEtapa.filter({ owner_id: ownerId }, "ordem", 500));
-  if (rows.length) return ordenarEtapas(semEtapasRepetidas(rows.filter((e) => e.ativo !== false)));
+  if (rows.length) {
+    const ativas = rows.filter((e) => e.ativo !== false);
+    // Conta com etapa padrão desativada pelo usuário NÃO a recebe de volta: só cria o que nunca existiu.
+    const vistas = new Set(rows.map((e) => e.chave || chaveDeEtapa(e.nome)));
+    const faltam = ETAPAS_PADRAO.filter((e) => !vistas.has(e.chave));
+    if (!faltam.length) return ordenarEtapas(semEtapasRepetidas(ativas));
+    await base44.entities.CRMEtapa.bulkCreate(
+      faltam.map((etapa) => ({ owner_id: ownerId, ...etapa, ordem: ordemDaEtapaPadrao(etapa.chave, ativas), ativo: true }))
+    );
+    const relidas = lista(await base44.entities.CRMEtapa.filter({ owner_id: ownerId, ativo: true }, "ordem", 500));
+    return ordenarEtapas(semEtapasRepetidas(relidas));
+  }
   // Duas aberturas ao mesmo tempo dividem a mesma criação
   if (!criacaoEmAndamento[ownerId]) {
     criacaoEmAndamento[ownerId] = base44.entities.CRMEtapa.bulkCreate(

@@ -3,6 +3,7 @@
 import { quandoUTC } from "./crmGamificacao.js";
 
 export const ETAPAS_GAMIFICACAO = [
+  { value: "aguardando_automatica", label: "Aguardando resposta à automática", color: "bg-cyan-100 text-cyan-700" },
   { value: "novo", label: "Novo contato", color: "bg-slate-100 text-slate-700" },
   { value: "atendimento", label: "Em atendimento", color: "bg-blue-100 text-blue-700" },
   { value: "orcamento", label: "Orçamento", color: "bg-amber-100 text-amber-700" },

@@ -7,7 +7,7 @@ import { base64 } from "../../shared/tabelaAtacado.ts";
 import { itensSuaTabela, htmlSuaTabela, imprimirPdf } from "../../shared/tabelaPdf.ts";
 import { linkDaTabela } from "../../shared/linkTabela.ts";
 import { atenderLead } from "../../shared/vendedorLead.ts";
-import { conteudoUtil, SILENCIO, soCortesia, querComprar, quandoMs } from "../../shared/gatilhoLead.ts";
+import { conteudoUtil, soCortesia, querComprar, quandoMs } from "../../shared/gatilhoLead.ts";
 import { invocarIA } from "../../shared/iaComRetry.ts";
 import { atendimentoManual } from "../../shared/botPausa.ts";
 import { notificar } from "../../shared/monitorCrm.ts";
@@ -361,8 +361,11 @@ Deno.serve(async (req) => {
 
     // Item 022e: resposta automática ao lead NOVO com a tabela de atacado (uma vez por contato).
     // Desliga com o segredo CRM_BOAS_VINDAS=off. Teto de 20 por hora por conta (proteção do número).
-    // 22/12/2026: a saudação só sai quando o vendedor não respondeu por um orçamento completo.
-    const vendedorResolveu = vendedorAvaliado && vendedorMotivo !== "boas_vindas" && vendedorMotivo !== "erro";
+    // 22/12/2026: a saudação só é dispensada quando o vendedor FALOU com o cliente (pergunta,
+    // pedido de dado ou orçamento pronto). Alerta ao dono, cortesia e silêncio não contam:
+    // o lead novo continua recebendo a tabela. Assim nunca saem duas mensagens pela mesma mensagem.
+    const VENDEDOR_FALOU = new Set(["pedir_dados", "pedir_lista", "cadastro_pergunta", "perguntou", "orcamento_pdf", "orcamento_texto", "orcamento_preparado"]);
+    const vendedorResolveu = vendedorAvaliado && VENDEDOR_FALOU.has(vendedorMotivo);
     if (leadNovo && baseUrlDe(owner) && !vendedorResolveu) {
       try {
         const ultimas = await db.CRMMensagem.filter({ owner_id: owner.id, origem: "sistema", direcao: "enviada" }, "-created_date", 25);

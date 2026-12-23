@@ -1,6 +1,8 @@
 // Rodar a partir da raiz do app:  deno test -A --no-check base44/shared/vendedorLead.test.ts
 // Item 023 fase 2: vendedor automático do lead. IA, motor, gravação e PDF simulados; regras reais.
-import { decidir, humanoAssumiu, legendaOrcamento, observacoesCliente, atenderLead, MSG_PEDIR_DADOS, MSG_PEDIR_LISTA, MSG_CONFERINDO } from './vendedorLead.ts';
+// 22/12/2026 (autoatendimento): sem "estou conferindo"; uma resposta por mensagem; retorno preparado
+// para aprovação manual (envio automático só com CRM_ORCAMENTO_ENVIO_AUTOMATICO=on).
+import { decidir, humanoAssumiu, legendaOrcamento, observacoesCliente, atenderLead, MSG_PEDIR_DADOS, MSG_PEDIR_LISTA } from './vendedorLead.ts';
 import { montarHtmlPedido } from './pedidoPdfHtml.js';
 
 function ok(c: boolean, m: string) { if (!c) throw new Error('falhou: ' + m); }
@@ -11,15 +13,16 @@ Deno.test('decidir: lista sem documento pede dados; documento sem lista pede lis
   ok(decidir({ itens: [item()], cliente: {} }, null).acao === 'pedir_dados', 'pede CNPJ');
   ok(decidir({ itens: [], cliente: { cpf_cnpj: '05594733000115' } }, null).acao === 'pedir_lista', 'pede lista');
   ok(decidir({ itens: [], cliente: {} }, null).acao === 'nada', 'só conversa');
-  ok(decidir({ itens: [], cliente: {}, pergunta: 'Vocês parcelam?' }, null).acao === 'escalar', 'pergunta vai pro dono');
+  ok(decidir({ itens: [], cliente: {}, pergunta: 'Vocês parcelam?' }, null).acao === 'humano', 'pergunta vai pro dono');
 });
 
 Deno.test('decidir: só envia sozinho quando está tudo claro', () => {
   const ped = { itens: [item()], cliente: { cpf_cnpj: '05594733000115' } };
   ok(decidir(ped, rOk()).acao === 'enviar', 'claro → envia');
-  ok(decidir(ped, { ...rOk(), nao_cotados: ['esteira'] }).acao === 'escalar', 'item fora do catálogo → dono');
-  ok(decidir(ped, { ...rOk(), frete: null, frete_origem: '', pronto: false, perguntas: ['Sem tabela de frete pra AM. Qual o valor do frete?'] }).acao === 'escalar', 'sem frete → dono');
-  ok(decidir(ped, { ...rOk(), perguntas: ['"anilha 25": usar "Anilha Vazada Pintado 25kg"?'], pronto: false }).acao === 'escalar', 'item ambíguo → dono');
+  ok(decidir(ped, { ...rOk(), nao_cotados: ['esteira'] }).acao === 'revisar', 'item fora do catálogo → dono');
+  ok(decidir(ped, { ...rOk(), frete: null, frete_origem: '', pronto: false, perguntas: ['Sem tabela de frete pra AM. Qual o valor do frete?'] }).acao === 'revisar', 'sem frete → dono');
+  ok(decidir(ped, { ...rOk(), perguntas: ['"anilha 25": usar "Anilha Vazada Pintado 25kg"?'], pronto: false }).acao === 'perguntar', 'item ambíguo → pergunta objetiva ao cliente');
+  ok(decidir(ped, { ...rOk(), revisar: ['"anilha 25" virou "Anilha Vazada Pintado 25kg" por suposição'], pronto: true }).acao === 'revisar', 'suposição nossa → dono');
   const pf = { itens: [item()], cliente: { cpf_cnpj: '12345678901' } };
   ok(decidir(pf, { ...rOk(), pronto: false, perguntas: ['Cliente novo, sem cadastro público. Me passa: cidade/UF ou CEP.'] }).acao === 'pedir_dados', 'pessoa física sem CEP → pede ao cliente');
 });
@@ -91,26 +94,51 @@ function cenario(textos: string[], pedidoLido: any, r: any) {
   return { ctx, out, t };
 }
 
-Deno.test('fluxo: lista + CNPJ claros → orçamento em PDF ao cliente, card para Orçamento, registro ao dono', async () => {
+Deno.test('fluxo: pedido completo → orçamento salvo 1x, PDF gerado e retorno preparado (aprovação manual, nada enviado)', async () => {
   const { ctx, out, t } = cenario(['10 anilhas vazadas pintadas de 25kg', '05594733000115'],
     { acao: 'orcamento', cliente: { cpf_cnpj: '05594733000115' }, itens: [item('anilha vazada pintada 25kg', 10)], pergunta: '', endereco: '' }, rOk());
   const res = await atenderLead(ctx);
-  ok(res.motivo === 'orcamento_pdf', 'mandou PDF: ' + res.motivo);
-  ok(out.pdfs.length === 1 && out.pdfs[0].nome === 'Orçamento ORC-9.pdf' && out.pdfs[0].leg.startsWith('Carlos, segue'), 'PDF com legenda');
+  ok(res.motivo === 'orcamento_preparado', 'retorno preparado: ' + res.motivo);
+  ok(out.gravou === 1 && out.pdfs.length === 0 && out.textos.length === 0, 'gravou 1x, nada foi enviado ao cliente');
+  ok(out.html.includes('ORÇAMENTO') && !out.html.includes('Telefone da Receita'), 'PDF nativo gerado, sem nota interna');
   ok(out.prompt.includes('10 anilhas vazadas') && out.prompt.includes('quero a tabela'), 'leu as mensagens do cliente, incluindo a 1ª');
-  ok(!out.html.includes('Telefone da Receita'), 'PDF sem observação interna do cadastro');
-  ok(t.CRMMensagem.some((m) => m.origem === 'sistema' && String(m.conteudo).startsWith('[PDF orçamento: ORC-9]')), 'registrado na conversa');
-  ok(out.avisos.length === 0 && t.CRMAlerta.some((a) => a.gravidade === 'info' && a.chave === 'orcamento_enviado:p1'), 'dono vê no painel, sem urgência');
+  const alerta = t.CRMAlerta.find((a) => a.chave === 'orcamento_preparado:p1');
+  ok(!!alerta && alerta.whatsapp_status === 'so_painel' && alerta.detalhe.includes('Nada foi enviado ao cliente') && alerta.detalhe.includes('ORC-9'), 'retorno preparado no painel');
+  ok(!alerta.detalhe.includes('05594733000115'), 'documento mascarado no alerta');
+  ok(out.avisos.length === 0, 'sem aviso urgente ao dono');
   ok(t.CRMConversa[0].cliente_id === 'cl1', 'conversa ligada ao cliente');
+  const rasc = JSON.parse(t.CRMConversa[0].rascunho_orcamento);
+  ok(rasc.gravado_id === 'p1' && rasc.lead === true, 'pedido ativo guardado na conversa');
 });
 
-Deno.test('fluxo: item fora do catálogo → nada de preço ao cliente; dono avisado na hora', async () => {
+Deno.test('fluxo: reentrega da mesma mensagem não prepara nem avisa de novo', async () => {
+  const { ctx, out, t } = cenario(['10 anilhas vazadas pintadas de 25kg', '05594733000115'],
+    { acao: 'orcamento', cliente: { cpf_cnpj: '05594733000115' }, itens: [item('anilha vazada pintada 25kg', 10)], pergunta: '', endereco: '' }, rOk());
+  await atenderLead(ctx);
+  ok(out.gravou === 1, 'primeira vez gravou');
+  // o orçamento ficou pendente no banco: é o pedido ativo da conversa
+  t.Pedido.push({ id: 'p1', fornecedor_id: 'u1', tipo: 'orcamento', status: 'pendente', total: 791, numero_pedido: 'ORC-9', cliente_id: 'cl1', created_date: new Date().toISOString() });
+  const antes = t.CRMAlerta.length;
+  const r2 = await atenderLead(ctx);
+  ok(r2.motivo === 'ja_preparado' && t.CRMAlerta.length === antes && out.textos.length === 0 && out.pdfs.length === 0, 'nada repetido: ' + r2.motivo);
+});
+
+Deno.test('fluxo: envio automático só com autorização expressa e pedido completo', async () => {
+  const { ctx, out } = cenario(['10 anilhas vazadas pintadas de 25kg', '05594733000115'],
+    { acao: 'orcamento', cliente: { cpf_cnpj: '05594733000115' }, itens: [item('anilha vazada pintada 25kg', 10)], pergunta: '', endereco: '' }, rOk());
+  ctx.envioAutomatico = true;
+  const res = await atenderLead(ctx);
+  ok(res.motivo === 'orcamento_pdf' && out.pdfs.length === 1 && out.pdfs[0].nome === 'Orçamento ORC-9.pdf' && out.pdfs[0].leg.startsWith('Carlos, segue'), 'enviou PDF com legenda');
+  ok(out.textos.length === 0, 'uma única mensagem');
+});
+
+Deno.test('fluxo: item fora do catálogo → nada de preço ao cliente, nada de "estou conferindo"; dono avisado na hora', async () => {
   const { ctx, out, t } = cenario(['quero 1 esteira e 2 anilhas 25kg', 'cnpj 05594733000115'],
     { acao: 'orcamento', cliente: { cpf_cnpj: '05594733000115' }, itens: [item('esteira', 1), item()], pergunta: '', endereco: '' }, { ...rOk(), nao_cotados: ['esteira'] });
   const res = await atenderLead(ctx);
   ok(res.motivo === 'escalou' && out.gravou === 0 && out.pdfs.length === 0, 'não gravou nem mandou orçamento');
+  ok(out.textos.length === 0, 'nada vai ao cliente (sem "recebi a lista" / "estou conferindo")');
   ok(out.avisos.length === 1 && out.avisos[0].gravidade === 'grave' && out.avisos[0].detalhe.includes('esteira'), 'dono avisado com o motivo');
-  ok(out.textos.length === 1 && out.textos[0] === MSG_CONFERINDO, 'cliente recebe só "estou conferindo"');
   ok(t.CRMAlerta.length === 1, 'um alerta');
 });
 
@@ -118,9 +146,9 @@ Deno.test('fluxo: lista sem CNPJ pede dados uma vez só; CNPJ sem lista pede a l
   const a = cenario(['10 anilhas 25kg'], { acao: 'orcamento', cliente: {}, itens: [item('anilha 25kg', 10)], pergunta: '', endereco: '' }, rOk());
   await atenderLead(a.ctx);
   ok(a.out.textos[0] === MSG_PEDIR_DADOS, 'pediu CNPJ ou dados de PF');
-  a.ctx.messageId = 'w1';
+  ok(!/recebi|conferindo|analisando/i.test(a.out.textos[0]), 'sem "recebi a lista / estou analisando"');
   await atenderLead(a.ctx);
-  ok(a.out.textos.length === 1, 'não repete o pedido');
+  ok(a.out.textos.length === 1, 'não repete o pedido para a mesma mensagem');
   const b = cenario(['05594733000115'], { acao: 'orcamento', cliente: { cpf_cnpj: '05594733000115' }, itens: [], pergunta: '', endereco: '' }, rOk());
   await atenderLead(b.ctx);
   ok(b.out.textos[0] === MSG_PEDIR_LISTA, 'pediu a lista');
@@ -139,5 +167,19 @@ Deno.test('travas: conversa pessoal, mensagem que não é a mais nova, humano no
   const e = cenario(['10 anilhas'], { acao: 'orcamento', cliente: {}, itens: [item()] }, rOk());
   e.ctx.conversa.etapa = 'negociacao';
   ok((await atenderLead(e.ctx)).motivo === 'etapa', 'já em negociação: humano conduz');
+  const g = cenario(['10 anilhas'], { acao: 'orcamento', cliente: {}, itens: [item()] }, rOk());
+  g.ctx.conversa.etapa = 'aguardando_automatica';
+  ok((await atenderLead(g.ctx)).motivo !== 'etapa', 'quem recebeu a automática e respondeu ainda é atendido pelo vendedor');
 });
 
+Deno.test('primeiro contato: pedido completo monta orçamento e dispensa a saudação; lista incompleta fica com a saudação', async () => {
+  const c = cenario(['10 anilhas vazadas pintadas de 25kg', '05594733000115'],
+    { acao: 'orcamento', cliente: { cpf_cnpj: '05594733000115' }, itens: [item('anilha vazada pintada 25kg', 10)], pergunta: '', endereco: '' }, rOk());
+  c.ctx.boasVindasPendente = true;
+  const r = await atenderLead(c.ctx);
+  ok(r.motivo === 'orcamento_preparado' && r.atuou, 'pedido completo no 1º contato: sem saudação');
+  const s = cenario(['oi, quanto custa?'], { acao: 'consulta', cliente: {}, itens: [], pergunta: 'quanto custa?' }, rOk());
+  s.ctx.boasVindasPendente = true;
+  const r2 = await atenderLead(s.ctx);
+  ok(r2.motivo === 'boas_vindas' && s.out.textos.length === 0, 'lista incompleta: a saudação é a única resposta');
+});

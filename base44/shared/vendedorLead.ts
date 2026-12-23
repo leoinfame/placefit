@@ -35,7 +35,6 @@ const H = 3600000;
 export const ESPERA_RAJADA_MS = 15000;
 const digitos = (s: string) => String(s || '').replace(/\D/g, '');
 export const brl = (v: number) => 'R$ ' + (Number(v) || 0).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-const AUTOMATICAS = ['sistema', 'respondedor_ia'];
 
 export const SCHEMA_LEAD = {
   ...SCHEMA_PEDIDO,
@@ -299,9 +298,11 @@ export async function atenderLead(ctx: Ctx): Promise<{ atuou: boolean; motivo: s
     const ultimaRecebida = msgs.find((m: any) => m.direcao === 'recebida');
     if (!ultimaRecebida || (ctx.messageId && ultimaRecebida.meta_message_id !== ctx.messageId)) return { atuou: false, motivo: 'mais_nova' };
 
-    // Uma resposta automática por mensagem nova: se já respondemos depois dela, não repete.
-    const ultimaAuto = msgs.find((m: any) => m.direcao === 'enviada' && AUTOMATICAS.includes(String(m.origem || '')) && m.status !== 'erro' && m.id !== bv?.id);
-    if (ultimaAuto && quandoMs(ultimaAuto) >= quandoMs(ultimaRecebida)) return { atuou: false, motivo: 'ja_respondido' };
+    // Uma resposta automática por mensagem nova: cada saída é uma só (todas as ramificações abaixo
+    // retornam depois de enviar) e o texto fixo não repete em 6 h (mandarUmaVez); a reentrega do
+    // mesmo evento para no webhook (dedup pelo id da mensagem) e o orçamento já preparado para em
+    // "ja_preparado". Resposta nossa a uma pergunta anterior não apaga a mensagem que chegou durante
+    // a montagem: o gatilho novo continua sendo tratado.
 
     const bvRef = bv || { id: '__bv__', created_date: ctx.conversa.created_date || new Date().toISOString() };
     if (humanoAssumiu(msgs, bvRef.created_date)) return { atuou: false, motivo: 'humano' };

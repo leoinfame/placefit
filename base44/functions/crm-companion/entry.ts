@@ -597,7 +597,7 @@ export default async function handler(req: Request): Promise<Response> {
         if (!/^[a-z0-9_-]{1,60}$/i.test(patch.etapa)) return jsonError("INVALID_STAGE", 400);
         const stages = await base44.asServiceRole.entities.CRMEtapa.filter({ owner_id: ownerId, ativo: true });
         const validKeys = (stages || []).map((s: any) => s.chave);
-        const standardKeys = ["novo", "atendimento", "orcamento", "aguardando_resposta", "negociacao", "ganho", "perdido"];
+        const standardKeys = ["aguardando_automatica", "novo", "atendimento", "orcamento", "aguardando_resposta", "negociacao", "ganho", "perdido"];
         if (validKeys.length && !validKeys.includes(patch.etapa) && !standardKeys.includes(patch.etapa)) {
           return jsonError("STAGE_NOT_FOUND", 400);
         }

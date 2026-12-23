@@ -1,6 +1,6 @@
 // deno test -A --no-check base44/shared/gatilhoLead.test.ts   (offline: nada é enviado)
 import { conteudoUtil, soCortesia, ehComercial, midiaHumana, mensagensNovas } from './gatilhoLead.ts';
-import { atenderLead, MSG_CONFERINDO, MSG_PEDIR_DADOS } from './vendedorLead.ts';
+import { atenderLead, MSG_PEDIR_DADOS } from './vendedorLead.ts';
 
 function ok(c: boolean, m: string) { if (!c) throw new Error('falhou: ' + m); }
 const T0 = Date.now() - 6 * 86400000;
@@ -10,6 +10,8 @@ type L = [number, 'c' | 's' | 'h', string];
 const DIA = 86400;
 const BV: L = [5, 's', '[PDF: Tabela.pdf]\nOlá! Aqui é o Léo da MuscularFit'];
 const ECO: L = [6, 'h', 'Olá! Aqui é o Léo da MuscularFit'];
+// Resposta anterior do sistema (sem ser boas-vindas nem pedido de dado)
+const ANTES: L = [30, 's', 'Segue a sua tabela de atacado.'];
 
 function cena(linhas: L[], lido: any, r: any = null, alertas: any[] = []) {
   const msgs = linhas.map(([s, q, conteudo], i) => ({
@@ -57,20 +59,20 @@ Deno.test('conteúdo útil', () => {
 
 Deno.test('os 8 eventos sem texto da lista: zero texto, zero alerta, zero IA', async () => {
   const casos: [string, L[]][] = [
-    ['4462', [[0, 'c', 'Eu preciso de ajuda'], BV, ECO, [30, 's', MSG_CONFERINDO], [4 * DIA, 'c', '[Mensagem não textual]']]],
-    ['5104 mídia sozinha', [[0, 'c', 'qual seria a proposta de vocês?'], BV, ECO, [30, 's', MSG_CONFERINDO], [5 * DIA, 'c', '[Mídia]']]],
+    ['4462', [[0, 'c', 'Eu preciso de ajuda'], BV, ECO, ANTES, [4 * DIA, 'c', '[Mensagem não textual]']]],
+    ['5104 mídia sozinha', [[0, 'c', 'qual seria a proposta de vocês?'], BV, ECO, ANTES, [5 * DIA, 'c', '[Mídia]']]],
     ['8766', [[0, 'c', 'https://www.instagram.com/p/x'], BV, ECO, [5 * DIA, 'c', '[Mídia]']]],
-    ['9294', [[0, 'c', 'Quero saber mais sobre a Churrasqueira Zafira.'], BV, ECO, [28, 's', MSG_CONFERINDO], [40, 'c', '[Mensagem não textual]']]],
-    ['8510', [[0, 'c', 'Quero saber mais sobre a Churrasqueira Zafira.'], BV, ECO, [28, 's', MSG_CONFERINDO], [640, 'c', '[Mensagem não textual]']]],
-    ['1971', [[0, 'c', 'Solicito orçamento dos materiais abaixo.'], BV, ECO, [28, 's', MSG_CONFERINDO], [40, 'c', '[Mídia]']]],
-    ['1826', [[0, 'c', 've se vc pode fazer alguma coisa por mim'], BV, ECO, [28, 's', MSG_CONFERINDO], [60, 'c', '[Mídia]']]],
-    ['Vitor', [[0, 'c', 'Vcs fabricam tijolinho?'], BV, ECO, [28, 's', MSG_CONFERINDO], [5 * 3600, 'c', '[Mídia]']]]
+    ['9294', [[0, 'c', 'Quero saber mais sobre a Churrasqueira Zafira.'], BV, ECO, ANTES, [40, 'c', '[Mensagem não textual]']]],
+    ['8510', [[0, 'c', 'Quero saber mais sobre a Churrasqueira Zafira.'], BV, ECO, ANTES, [640, 'c', '[Mensagem não textual]']]],
+    ['1971', [[0, 'c', 'Solicito orçamento dos materiais abaixo.'], BV, ECO, ANTES, [40, 'c', '[Mídia]']]],
+    ['1826', [[0, 'c', 've se vc pode fazer alguma coisa por mim'], BV, ECO, ANTES, [60, 'c', '[Mídia]']]],
+    ['Vitor', [[0, 'c', 'Vcs fabricam tijolinho?'], BV, ECO, ANTES, [5 * 3600, 'c', '[Mídia]']]]
   ];
   for (const [n, l] of casos) ok((await silencio(n, l, perg('qual o preço?'), 'sem_conteudo')).ia === 0, n + ': gastou IA');
 });
 
-Deno.test('cumprimento, cobrança e "no aguardo" não mandam "estou conferindo"', async () => {
-  const velha: L[] = [[0, 'c', 'Oi você conseguiu ver?'], BV, ECO, [140, 's', MSG_CONFERINDO]];
+Deno.test('cumprimento, cobrança e "no aguardo" não acionam ninguém', async () => {
+  const velha: L[] = [[0, 'c', 'Oi você conseguiu ver?'], BV, ECO, [140, 's', 'Segue a sua tabela de atacado.']];
   await silencio('Opa Leo', [...velha, [5 * DIA, 'c', 'Opa Leo']], perg('Oi você conseguiu ver?'), 'cortesia');
   await silencio('bom dia', [...velha, [DIA, 'c', 'Olá bom dia']], perg('x'), 'cortesia');
   await silencio('aguardo', [...velha, [DIA, 'c', 'Ok'], [DIA + 6, 'c', 'Estou no aguardo']], perg('x'), 'cortesia');
@@ -81,9 +83,9 @@ Deno.test('cumprimento, cobrança e "no aguardo" não mandam "estou conferindo"'
 });
 
 Deno.test('pergunta antiga não volta; lista antiga não é remontada', async () => {
-  const b: L[] = [[0, 'c', 'Qual o prazo de entrega?'], BV, ECO, [30, 's', MSG_CONFERINDO]];
+  const b: L[] = [[0, 'c', 'Qual o prazo de entrega?'], BV, ECO, ANTES];
   await silencio('antiga', [...b, [DIA, 'c', 'Meu nome é Carlos']], perg('Qual o prazo de entrega?'), 'nada');
-  const l: L[] = [[0, 'c', '10 anilhas 25kg'], BV, ECO, [30, 's', MSG_CONFERINDO]];
+  const l: L[] = [[0, 'c', '10 anilhas 25kg'], BV, ECO, ANTES];
   await silencio('lista', [...l, [DIA, 'c', 'fico esperando vocês']], { itens: [{ descricao: 'anilha 25kg', quantidade: 10 }], cliente: {}, pergunta: '' }, 'sem_novidade');
 });
 
@@ -94,10 +96,10 @@ Deno.test('ofertas e robôs de terceiros: sem texto', async () => {
   }
 });
 
-Deno.test('continua respondendo: pergunta de compra, lista, texto seguido de evento vazio', async () => {
+Deno.test('pergunta de compra: o dono é avisado e NADA vai ao cliente', async () => {
   for (const x of ['Vocês tem preço para atacado/revenda?', 'Vc tem anilhas bumpers?', 'Quero calcular a quantidade de piso para minha academia.', 'Quanto tá saindo seu kerobell de 30?']) {
     const { ctx, out } = cena([[0, 'c', 'Oi'], BV, ECO, [40, 'c', x]], perg(x));
-    ok((await atenderLead(ctx)).motivo === 'escalou' && out.textos[0] === MSG_CONFERINDO && out.avisos.length === 1, x);
+    ok((await atenderLead(ctx)).motivo === 'escalou' && out.textos.length === 0 && out.avisos.length === 1, x);
   }
   const lista = { itens: [{ descricao: 'anilha 25kg', quantidade: 10 }], cliente: {}, pergunta: '' };
   for (const fim of [[[41, 'c', '[Mensagem não textual]']], []] as L[][]) {
@@ -107,7 +109,7 @@ Deno.test('continua respondendo: pergunta de compra, lista, texto seguido de eve
 });
 
 Deno.test('lista chegou enquanto a resposta era montada: não se perde', async () => {
-  const { ctx, out } = cena([[0, 'c', 'Oi'], BV, ECO, [40, 'c', 'qual o preço da anilha?'], [58, 'c', 'serão 197 metros'], [62, 's', MSG_CONFERINDO]],
+  const { ctx, out } = cena([[0, 'c', 'Oi'], BV, ECO, [40, 'c', 'qual o preço da anilha?'], [58, 'c', 'serão 197 metros'], [62, 's', 'Segue a sua tabela de atacado.']],
     { itens: [{ descricao: 'piso 15mm', quantidade: 197 }], cliente: {}, pergunta: '' });
   ctx.deps.ler = async () => ({ itens: [{ descricao: 'metros', quantidade: 197 }], cliente: {}, pergunta: '' });
   ok((await atenderLead(ctx)).motivo === 'pedir_dados' && out.textos.length === 1, 'tratou a mensagem');

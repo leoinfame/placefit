@@ -79,5 +79,5 @@ Deno.test('decidir: com algo a conferir nunca envia sozinho', () => {
   const r = { pronto: true, perguntas: [], nao_cotados: [], revisar: [], frete: 1, frete_origem: 'tabela MG', ressalvas: [], total: 10, itens: [{}] };
   ok(decidir(ped, r).acao === 'enviar', 'limpo envia');
   const d = decidir(ped, { ...r, revisar: ['mais de uma linha atende'] });
-  ok(d.acao === 'escalar' && d.motivos[0] === 'mais de uma linha atende', 'trava');
+  ok(d.acao === 'revisar' && d.motivos[0] === 'mais de uma linha atende', 'trava');
 });
