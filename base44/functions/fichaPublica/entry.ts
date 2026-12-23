@@ -5,7 +5,7 @@ import { LOJAS_COM_FICHA, fichaParaCliente, midiasDe } from '../../shared/fichaP
 // Item 034, etapa 2 — ficha LIBERADA para o cliente da loja. Pública e só de leitura.
 // Com `cod`: a ficha daquele produto. Sem `cod`: todas as da loja (usado pelo gerador do site).
 // Rascunho nunca sai daqui: a resposta é montada apenas a partir de `publicada`.
-const VALIDADE = 6 * 3600;
+const VALIDADE = 6 * 3600; // segundos; cobre quem deixa a página aberta
 
 const chaveDe = async (uri: string) => {
   const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(uri));
