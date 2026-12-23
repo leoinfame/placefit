@@ -135,24 +135,6 @@ export default function FichaCompletaEditor({ produto, onAlterado }) {
 
   useEffect(() => { onAlterado?.(sujo); }, [sujo, onAlterado]);
 
-  // TESTE034-INICIO (temporario)
-  useEffect(() => {
-    if (!import.meta.env.DEV) return;
-    const h = async (e) => {
-      if (e.origin !== "https://app.base44.com" || !e.data?.teste034) return;
-      for (const { id, file } of e.data.teste034) {
-        const alvo = document.getElementById(id);
-        if (!alvo) continue;
-        const dt = new DataTransfer(); dt.items.add(file);
-        alvo.files = dt.files; alvo.dispatchEvent(new Event("change", { bubbles: true }));
-        await new Promise((r) => setTimeout(r, 15000));
-      }
-    };
-    window.addEventListener("message", h);
-    return () => window.removeEventListener("message", h);
-  }, []);
-  // TESTE034-FIM
-
   const mudar = (patch) => { setC((v) => ({ ...v, ...patch })); setSujo(true); };
   const naLista = (campo) => ({
     adicionar: (item) => { setC((v) => ({ ...v, [campo]: [...v[campo], item] })); setSujo(true); },
