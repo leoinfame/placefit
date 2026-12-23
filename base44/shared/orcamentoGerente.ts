@@ -821,9 +821,10 @@ export async function tratarOrcamentoGerente(base44: any, tenantId: string, conv
   pedido.itens = ficam;
 
   // Regra 5: a sanidade compara as quantidades com o que o dono realmente disse
-  // A conversa é a fonte autoritativa do telefone e do cadastro de contato.
-  pedido.cliente = { ...(pedido.cliente || {}), telefone: digitos(conversa?.telefone || pedido.cliente?.telefone || '') };
-  pedido.cliente.cliente_id_contato = conversa?.cliente_id || '';
+  // No modo gerente a conversa é a do CLIENTE: o telefone e o cadastro ligado a ela identificam o cliente.
+  // No fluxo do revendedor (confirmarGravacao) a conversa é do próprio revendedor: não identificam o cliente.
+  pedido.cliente = { ...(pedido.cliente || {}), telefone: opcoes.confirmarGravacao ? digitos(pedido.cliente?.telefone || '') : digitos(conversa?.telefone || pedido.cliente?.telefone || '') };
+  pedido.cliente.cliente_id_contato = opcoes.confirmarGravacao ? '' : (conversa?.cliente_id || '');
   const r: any = await montarRascunho(base44, tenantId, pedido, base, [texto, ...doDono].join(' '));
   if (conversa?.id && r.cliente?.id && conversa.cliente_id !== r.cliente.id) {
     await base44.asServiceRole.entities.CRMConversa.update(conversa.id, { cliente_id: r.cliente.id });

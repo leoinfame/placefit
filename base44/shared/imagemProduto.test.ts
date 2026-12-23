@@ -33,7 +33,9 @@ Deno.test('resolverImagem: item claro resolve; variante ambígua pergunta só o 
   ok(amb.opcoes.length === 2 && amb.pergunta.includes('1. Anilha') && amb.pergunta.includes('2. Anilha'), 'opções numeradas');
   const nada = resolverImagem(cat, 'esteira ergométrica', false);
   ok(nada.status === 'perguntar' && /Não achei "esteira ergométrica" no catálogo/.test(nada.pergunta), 'não achou');
-  ok(resolverImagem(cat, '', false).pergunta === 'De qual produto você quer a foto?', 'sem produto');
+  ok(resolverImagem(cat, 'esteira ergométrica', true).pergunta.startsWith('Não achei "esteira ergométrica" no catálogo. Qual foto você quer ver?'), 'não achou mantém o pedido de foto real');
+  ok(resolverImagem(cat, '', false).pergunta === 'De qual produto você quer a imagem?', 'sem produto');
+  ok(resolverImagem(cat, '', true).pergunta === 'De qual produto você quer a foto?', 'sem produto (foto real)');
 });
 
 Deno.test('pergunta pendente: resposta por número ou por nome completa a escolha; oferta só com "sim"', () => {
@@ -47,6 +49,19 @@ Deno.test('pergunta pendente: resposta por número ou por nome completa a escolh
   ok(!!oferta && oferta.tipo === 'oferta', 'detectou oferta');
   ok(respostaImagemPendente(oferta, 'pode gerar')?.ilustracao === true, '"pode gerar" aceita a ilustração');
   ok(respostaImagemPendente(oferta, 'não, obrigado') === null, '"não" não gera nada');
+});
+
+Deno.test('pendente "não achei" e "qual produto" guardam foto real x ilustração e aceitam a resposta', () => {
+  const naoAchou = perguntaImagemPendente([{ id: 'q3', direcao: 'enviada', origem: 'sistema', status: 'enviada', created_date: '2026-12-22T10:00:00Z', conteudo: 'Não achei "esteira ergométrica" no catálogo. Qual foto você quer ver? Me diz o nome ou o código do produto.' }]);
+  ok(!!naoAchou && naoAchou.tipo === 'sugestao' && naoAchou.fotoReal, 'não achei guarda o pedido de foto real');
+  const r3 = respostaImagemPendente(naoAchou, 'anilha vazada 10 kg');
+  ok(!!r3 && r3.fotoReal && !r3.ilustracao && r3.descricao === 'anilha vazada 10 kg', 'resposta ao não achei mantém foto real: ' + JSON.stringify(r3));
+  const sugestao = perguntaImagemPendente([{ id: 'q5', direcao: 'enviada', origem: 'sistema', status: 'enviada', created_date: '2026-12-22T10:00:00Z', conteudo: 'Não achei "esteira ergométrica" no catálogo. Qual imagem você quer ver? Você quis dizer:\n1. Anilha Sport Injetado 10kg (ANI-2)\n(ou me diz o nome do produto)' }]);
+  ok(!!sugestao && sugestao.tipo === 'sugestao' && !sugestao.fotoReal && sugestao.opcoes.length === 1, 'sugestão guarda ilustração');
+  const qual = perguntaImagemPendente([{ id: 'q4', direcao: 'enviada', origem: 'sistema', status: 'enviada', created_date: '2026-12-22T10:00:00Z', conteudo: 'De qual produto você quer a foto?' }]);
+  ok(!!qual && qual.tipo === 'sugestao' && qual.fotoReal && qual.opcoes.length === 0, 'qual produto guarda foto real');
+  const r4 = respostaImagemPendente(qual, 'anilha vazada 10 kg');
+  ok(!!r4 && r4.fotoReal && r4.descricao === 'anilha vazada 10 kg', 'resposta ao qual produto: ' + JSON.stringify(r4));
 });
 
 Deno.test('legendas, conteúdo registrado e reaproveitamento da imagem', () => {
@@ -103,7 +118,10 @@ const catalogo = () => ({
 function montarMsgs(sequencia: { de: 'cliente' | 'nos'; texto: string; origem?: string; status?: string }[]) {
   const base = Date.now() - 120000;
   const iso = (ms: number) => new Date(ms).toISOString().replace('Z', '');
-  const msgs: any[] = [{ id: 'm0', conversa_id: 'c1', direcao: 'recebida', origem: 'waha', conteudo: 'quero a tabela de atacado', meta_message_id: 'w0', created_date: iso(base) }];
+  const msgs: any[] = [
+    { id: 'm0', conversa_id: 'c1', direcao: 'recebida', origem: 'waha', conteudo: 'quero a tabela de atacado', meta_message_id: 'w0', created_date: iso(base) },
+    { id: 'bv', conversa_id: 'c1', direcao: 'enviada', origem: 'sistema', conteudo: '[PDF: Tabela.pdf]\nOlá!', status: 'enviada', created_date: iso(base + 2000) }
+  ];
   let i = 0;
   for (const s of sequencia) {
     i++;
@@ -150,7 +168,7 @@ Deno.test('foto real: item claro com foto verificada → uma mídia com legenda,
   ok(!!reg && reg.status === 'enviada' && String(reg.conteudo).startsWith(PREFIXO_FOTO), 'linha registrada');
   // reentrega do mesmo evento: não envia de novo
   const r2 = await atenderLead(c.ctx);
-  ok(r2.motivo === 'sem_conteudo' && c.out.imagens.length === 1, 'evento repetido não duplica: ' + r2.motivo);
+  ok(!r2.atuou && c.out.imagens.length === 1, 'evento repetido não duplica: ' + r2.motivo);
 });
 
 Deno.test('variante ambígua: pergunta numerada sem imagem; resposta do cliente escolhe e então envia', async () => {
@@ -162,7 +180,6 @@ Deno.test('variante ambígua: pergunta numerada sem imagem; resposta do cliente 
   // cliente responde "2" (a vazada, que tem foto) na mensagem seguinte
   const msgs2 = montarMsgs([{ de: 'cliente', texto: 'me manda foto da anilha de 10 kg' }, { de: 'nos', texto: c.out.textos[0] }, { de: 'cliente', texto: '2' }]);
   const c2 = cenario(msgs2);
-  c2.ctx.messageId = 'w2';
   const r2 = await atenderLead(c2.ctx);
   ok(r2.motivo === 'imagem_enviada' && c2.out.imagens.length === 1, 'escolha por número enviou a foto: ' + r2.motivo);
   ok(c2.out.imagens[0].legenda.includes('Anilha Vazada Injetado Olímpica 10kg'), 'foto da variante escolhida');
@@ -175,7 +192,6 @@ Deno.test('foto real sem foto confirmada: diz que não há e OFERECE ilustraçã
   ok(c.out.textos[0] === 'Não tenho foto confirmada de "Anilha Sport Injetado 10kg". Quer que eu gere uma ilustração dele?', 'oferta: ' + c.out.textos[0]);
   // cliente aceita: gerador desligado por padrão → informa a limitação e avisa o dono no painel (sem crédito)
   const c2 = cenario(montarMsgs([{ de: 'cliente', texto: 'tem foto real da anilha sport injetado 10kg?' }, { de: 'nos', texto: c.out.textos[0] }, { de: 'cliente', texto: 'pode gerar' }]));
-  c2.ctx.messageId = 'w2';
   const r2 = await atenderLead(c2.ctx);
   ok(r2.motivo === 'imagem_limite' && c2.out.imagens.length === 0 && c2.out.gerou === 0, 'gerador desligado não gera: ' + r2.motivo);
   ok(c2.out.textos[0] === MSG_IMAGEM_INDISPONIVEL, 'informa a limitação');
@@ -204,8 +220,8 @@ Deno.test('falha no envio: definitiva reaproveita a imagem criada; incerta não 
   ok(c.t.CRMMensagem.find((m: any) => m.tipo === 'imagem').status === 'erro', 'linha com erro');
   // segunda tentativa (nova mensagem do cliente): mesmo gerador, imagem reaproveitada
   const msgs2 = montarMsgs([{ de: 'cliente', texto: 'me manda uma imagem do kettlebell emborrachado 16kg' }, { de: 'nos', texto: '[Imagem IA: https://img/ilustracao.png]\nIlustração gerada por IA de Kettlebell Emborrachado 16kg. Não é foto real.', status: 'erro' }, { de: 'cliente', texto: 'me manda a imagem do kettlebell emborrachado 16kg' }]);
+  msgs2[3].tipo = 'imagem';
   const c2 = cenario(msgs2, { ctx: { geradorIa: true } });
-  c2.ctx.messageId = 'w2';
   const r2 = await atenderLead(c2.ctx);
   ok(r2.motivo === 'imagem_enviada' && c2.out.gerou === 0 && c2.out.imagens.length === 1, 'reaproveitou sem gerar de novo: ' + r2.motivo);
 
@@ -216,10 +232,23 @@ Deno.test('falha no envio: definitiva reaproveita a imagem criada; incerta não 
   const r3 = await atenderLead(c3.ctx);
   ok(r3.motivo === 'imagem_falhou' && c3.t.CRMMensagem.find((m: any) => m.tipo === 'imagem').status === 'pendente', 'incerto fica pendente');
   const msgs4 = montarMsgs([{ de: 'cliente', texto: 'me manda uma imagem do kettlebell emborrachado 16kg' }, { de: 'nos', texto: '[Imagem IA: https://img/ilustracao.png]\nIlustração gerada por IA de Kettlebell Emborrachado 16kg. Não é foto real.', status: 'pendente' }, { de: 'cliente', texto: 'me manda a imagem do kettlebell emborrachado 16kg' }]);
+  msgs4[3].tipo = 'imagem';
   const c4 = cenario(msgs4, { ctx: { geradorIa: true } });
-  c4.ctx.messageId = 'w2';
   const r4 = await atenderLead(c4.ctx);
   ok(r4.motivo === 'imagem_incerta' && c4.out.imagens.length === 0 && c4.out.gerou === 0, 'não reenvia às cegas: ' + r4.motivo);
+});
+
+Deno.test('"não achei" + cliente responde com o nome: mantém o pedido de foto real e manda a foto (não ilustração)', async () => {
+  const q = 'Não achei "esteira ergometrica" no catálogo. Qual foto você quer ver? Me diz o nome ou o código do produto.';
+  const c = cenario(montarMsgs([{ de: 'cliente', texto: 'tem foto real da esteira ergométrica?' }]));
+  const r = await atenderLead(c.ctx);
+  ok(r.motivo === 'imagem_perguntou' && c.out.textos[0] === q, 'perguntou: ' + (c.out.textos[0] || r.motivo));
+  const msgs2 = montarMsgs([{ de: 'cliente', texto: 'tem foto real da esteira ergométrica?' }, { de: 'nos', texto: q }, { de: 'cliente', texto: 'anilha vazada injetado olimpica 10 kg' }]);
+  const c2 = cenario(msgs2);
+  const r2 = await atenderLead(c2.ctx);
+  ok(r2.motivo === 'imagem_enviada' && c2.out.imagens.length === 1, 'enviou a foto real: ' + r2.motivo);
+  ok(c2.out.imagens[0].legenda === 'Anilha Vazada Injetado Olímpica 10kg — foto do catálogo', 'legenda: ' + c2.out.imagens[0].legenda);
+  ok(c2.out.gerou === 0, 'não gerou ilustração');
 });
 
 Deno.test('preço, saudação e lista não geram imagem; catálogo de outra empresa não aparece', async () => {

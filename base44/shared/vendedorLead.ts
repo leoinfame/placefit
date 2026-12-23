@@ -350,10 +350,13 @@ async function imagemIndisponivel(ctx: Ctx, msgs: any[], chave: string, texto: s
  */
 async function atenderImagem(ctx: Ctx, msgs: any[], textoNovo: string): Promise<{ atuou: boolean; motivo: string } | null> {
   if (!imagemProdutoHabilitada()) return null;
-  const pedido = pedidoDeImagem(textoNovo);
-  const pendente = pedido.pediu ? null : perguntaImagemPendente(msgs);
-  const resposta = pendente ? respostaImagemPendente(pendente, textoNovo) : null;
-  const alvo = pedido.pediu ? pedido : resposta;
+  // Resposta à nossa pergunta de imagem vale pela ÚLTIMA linha da rajada (a mensagem nova):
+  // as linhas anteriores são o pedido que já virou pergunta.
+  const pendente = perguntaImagemPendente(msgs);
+  const ultimaLinha = String(textoNovo || '').trim().split(/\n+/).pop() || '';
+  const resposta = pendente ? respostaImagemPendente(pendente, ultimaLinha) : null;
+  const pedido = resposta ? null : pedidoDeImagem(textoNovo);
+  const alvo = resposta || (pedido?.pediu ? pedido : null);
   if (!alvo) return null;
   if (await atendimentoManual(ctx.base44, ctx.conversa.id)) return { atuou: false, motivo: 'humano' };
 
@@ -363,6 +366,10 @@ async function atenderImagem(ctx: Ctx, msgs: any[], textoNovo: string): Promise<
 
   const item = res.item;
   const dados = await dadosDoItemParaImagem(ctx, item);
+  // Reentrega do mesmo evento: a mesma imagem já saiu em resposta a esta mensagem → não repete.
+  const ultimaRecebida = msgs.find((m: any) => m.direcao === 'recebida');
+  const jaEnviadaParaEsta = (a: { status: string; em: number } | null) =>
+    Boolean(a && a.status === 'enviada' && ultimaRecebida && a.em > quandoMs(ultimaRecebida));
 
   if (alvo.fotoReal) {
     // Foto real: só a foto verificada do catálogo. Sem ela, oferece a ilustração (nunca troca sozinho).
@@ -370,6 +377,7 @@ async function atenderImagem(ctx: Ctx, msgs: any[], textoNovo: string): Promise<
     const legenda = legendaFoto(dados.nome);
     const anterior = imagemAnterior(msgs, PREFIXO_FOTO, legenda);
     if (anterior?.status === 'pendente') return { atuou: false, motivo: 'imagem_incerta' };
+    if (jaEnviadaParaEsta(anterior)) return { atuou: false, motivo: 'imagem_ja_enviada' };
     const bytes = await (ctx.deps?.baixarImagem || baixarImagem)(dados.foto);
     if (!bytes?.length) {
       return { atuou: await imagemIndisponivel(ctx, msgs, `falhou:${item.product_id}`, MSG_IMAGEM_FALHOU, `Não consegui baixar a foto do catálogo de "${dados.nome}".`), motivo: 'imagem_falhou' };
@@ -382,6 +390,7 @@ async function atenderImagem(ctx: Ctx, msgs: any[], textoNovo: string): Promise<
   const legenda = legendaIlustracao(dados.nome);
   const anterior = imagemAnterior(msgs, PREFIXO_IA, legenda);
   if (anterior?.status === 'pendente') return { atuou: false, motivo: 'imagem_incerta' };
+  if (jaEnviadaParaEsta(anterior)) return { atuou: false, motivo: 'imagem_ja_enviada' };
   const ligado = typeof ctx.geradorIa === 'boolean' ? ctx.geradorIa : geradorIaHabilitado();
   if (!ligado) {
     return { atuou: await imagemIndisponivel(ctx, msgs, `ia_desligada:${item.product_id}`, MSG_IMAGEM_INDISPONIVEL, `Cliente pediu ilustração de "${dados.nome}" e o gerador por IA está desligado (CRM_IMAGEM_IA).`), motivo: 'imagem_limite' };

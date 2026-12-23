@@ -43,28 +43,34 @@ export function pedidoDeImagem(texto: unknown): PedidoImagem {
   const bruto = String(texto ?? '').trim();
   const vazio: PedidoImagem = { pediu: false, fotoReal: false, ilustracao: false, descricao: '' };
   if (!bruto || !conteudoUtil(bruto)) return vazio;
-  const t = normalizar(bruto);
+  // Rajada de mensagens: o pedido é lido só na(s) linha(s) que pede(m) foto/imagem; as mensagens
+  // anteriores (saudação, lista, pergunta) são contexto e não entram na descrição do produto.
+  const linhas = bruto.split(/\n+/).map((l) => l.trim()).filter(Boolean);
+  const comPedido = linhas.filter((l) => PALAVRA_IMAGEM.test(normalizar(l)));
+  const foco = comPedido.length ? comPedido.join('\n') : bruto;
+  const t = normalizar(foco);
   if (!PALAVRA_IMAGEM.test(t)) return vazio;
   if (PRECO.test(t)) return vazio;
-  const pede = PEDIDO.test(t) || COMECA_COM_IMAGEM.test(t) || /\?\s*$/.test(bruto);
+  const pede = PEDIDO.test(t) || COMECA_COM_IMAGEM.test(t) || /\?\s*$/.test(foco);
   if (!pede) return vazio;
   const fotoReal = /\b(foto|fotos)\b/.test(t);
   const ilustracao = !fotoReal && /\b(imagem|imagens|ilustracao|ilustracoes|ilustrativa|figura|figuras|desenho|desenhos)\b/.test(t);
-  return { pediu: true, fotoReal, ilustracao, descricao: descricaoDoPedido(bruto) };
+  return { pediu: true, fotoReal, ilustracao, descricao: descricaoDoPedido(foco) };
 }
 
 // ── Pergunta objetiva (só o que falta) e resposta do cliente ─────────────────
 
 const MAX_OPCOES = 4;
 const RE_ESCOLHA = /^"([^"]{2,140})" tem mais de uma opção\. Qual (foto|imagem) você quer ver\?/;
-const RE_SUGESTAO = /^Não achei "([^"]{1,140})" no catálogo\. Você quis dizer:/;
+const RE_SUGESTAO = /^Não achei "([^"]{1,140})" no catálogo\. Qual (foto|imagem) você quer ver\?/;
+const RE_QUAL_PRODUTO = /^De qual produto você quer a (foto|imagem)\?/;
 const RE_OFERTA = /^Não tenho foto confirmada de "([^"]{2,140})"\. Quer que eu gere uma ilustração dele\?/;
 const AFIRMATIVO = /^\s*(sim|pode|pode gerar|quero|quero sim|sim pode|gera|gerar|manda|manda sim|ok|okay|claro|beleza|isso|por favor|por gentileza|vai|pode ser)\b/i;
 
 const linhasDeOpcoes = (opcoes: ItemCatalogo[]) =>
   opcoes.slice(0, MAX_OPCOES).map((o, i) => `${i + 1}. ${o.nome}${o.cod ? ` (${o.cod})` : ''}`);
 
-export const perguntaQualProduto = () => 'De qual produto você quer a foto?';
+export const perguntaQualProduto = (fotoReal = false) => `De qual produto você quer a ${fotoReal ? 'foto' : 'imagem'}?`;
 
 export function perguntaEscolha(descricao: string, opcoes: ItemCatalogo[], fotoReal: boolean): string {
   const lista = opcoes.slice(0, MAX_OPCOES);
@@ -74,9 +80,11 @@ export function perguntaEscolha(descricao: string, opcoes: ItemCatalogo[], fotoR
     (resto > 0 ? `\n... e mais ${resto}. Me diz o nome ou o código.` : '\n(ou me diz o nome ou o código)');
 }
 
-export function perguntaNaoAchou(descricao: string, sugestoes: ItemCatalogo[]): string {
-  if (!sugestoes.length) return `Não achei "${descricao}" no catálogo. Qual produto você quer ver?`;
-  return `Não achei "${descricao}" no catálogo. Você quis dizer:\n` +
+export function perguntaNaoAchou(descricao: string, sugestoes: ItemCatalogo[], fotoReal = false): string {
+  // "Qual foto/imagem você quer ver?" guarda o que o cliente pediu (foto real x ilustração) para a resposta.
+  const cab = `Não achei "${descricao}" no catálogo. Qual ${fotoReal ? 'foto' : 'imagem'} você quer ver?`;
+  if (!sugestoes.length) return `${cab} Me diz o nome ou o código do produto.`;
+  return `${cab} Você quis dizer:\n` +
     linhasDeOpcoes(sugestoes).join('\n') + '\n(ou me diz o nome do produto)';
 }
 
@@ -98,7 +106,9 @@ export function perguntaImagemPendente(msgs: any[]): PendenteImagem | null {
   const e = c.match(RE_ESCOLHA);
   if (e) return { tipo: 'escolha', descricao: e[1], fotoReal: e[2] === 'foto', opcoes };
   const s = c.match(RE_SUGESTAO);
-  if (s) return { tipo: 'sugestao', descricao: s[1], fotoReal: false, opcoes };
+  if (s) return { tipo: 'sugestao', descricao: s[1], fotoReal: s[2] === 'foto', opcoes };
+  const q = c.match(RE_QUAL_PRODUTO);
+  if (q) return { tipo: 'sugestao', descricao: '', fotoReal: q[1] === 'foto', opcoes: [] };
   const o = c.match(RE_OFERTA);
   if (o) return { tipo: 'oferta', descricao: o[1], fotoReal: false, opcoes: [] };
   return null;
@@ -119,6 +129,8 @@ export function respostaImagemPendente(pend: PendenteImagem | null, textoNovo: s
   }
   const resposta = descricaoDoPedido(texto);
   if (!resposta) return null;
+  // Pedido novo de imagem ("me manda a foto do kettlebell") não é resposta à pergunta: segue como pedido.
+  if (pedidoDeImagem(texto).pediu) return null;
   const descricao = pend.tipo === 'escolha' ? `${pend.descricao} ${resposta}` : resposta;
   return { pediu: true, fotoReal: pend.fotoReal, ilustracao: !pend.fotoReal, descricao };
 }
@@ -150,7 +162,7 @@ function candidatosExatos(catalogo: ItemCatalogo[], descricao: string): ItemCata
  */
 export function resolverImagem(catalogo: ItemCatalogo[], descricao: string, fotoReal = false): ResolucaoImagem {
   const desc = String(descricao || '').trim();
-  if (!desc || !palavrasDe(desc).length) return { status: 'perguntar', pergunta: perguntaQualProduto(), opcoes: [] };
+  if (!desc || !palavrasDe(desc).length) return { status: 'perguntar', pergunta: perguntaQualProduto(fotoReal), opcoes: [] };
   const r = resolverItem(catalogo || [], desc);
   if (r.status === 'ok' && !r.suposicao) return { status: 'ok', item: r.item };
   if (r.status === 'ok') {
@@ -162,8 +174,8 @@ export function resolverImagem(catalogo: ItemCatalogo[], descricao: string, foto
     const opcoes = [...r.opcoes].sort((a, b) => extrasDoItem(a, desc) - extrasDoItem(b, desc) || a.preco - b.preco);
     return { status: 'perguntar', pergunta: perguntaEscolha(desc, opcoes, fotoReal), opcoes };
   }
-  if (r.sugestoes.length) return { status: 'perguntar', pergunta: perguntaNaoAchou(desc, r.sugestoes), opcoes: r.sugestoes };
-  return { status: 'perguntar', pergunta: perguntaNaoAchou(desc, []), opcoes: [] };
+  if (r.sugestoes.length) return { status: 'perguntar', pergunta: perguntaNaoAchou(desc, r.sugestoes, fotoReal), opcoes: r.sugestoes };
+  return { status: 'perguntar', pergunta: perguntaNaoAchou(desc, [], fotoReal), opcoes: [] };
 }
 
 // ── Interruptores, legendas e prompt ─────────────────────────────────────────
@@ -212,13 +224,13 @@ export function urlDoConteudo(conteudo: string, prefixo: string): string {
 }
 
 /** Imagem de sistema já tentada nesta conversa com a mesma legenda (para reaproveitar / não reenviar). */
-export function imagemAnterior(msgs: any[], prefixo: string, legenda: string): { url: string; status: string } | null {
+export function imagemAnterior(msgs: any[], prefixo: string, legenda: string): { url: string; status: string; em: number } | null {
   for (const m of msgs || []) {
     if (m?.direcao !== 'enviada' || m?.origem !== 'sistema' || m?.tipo !== 'imagem') continue;
     const c = String(m.conteudo || '');
     if (!c.startsWith(prefixo) || !c.includes('\n' + legenda)) continue;
     const url = urlDoConteudo(c, prefixo);
-    if (url) return { url, status: String(m.status || '') };
+    if (url) return { url, status: String(m.status || ''), em: quandoMs(m) };
   }
   return null;
 }
