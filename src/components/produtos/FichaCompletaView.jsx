@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 
 // Item 034 — visual aprovado da ficha completa. Só texto puro (sem HTML) e seções vazias são omitidas.
 // As colunas seguem a largura do próprio bloco, então serve igual em celular, computador e modal.
@@ -18,7 +18,19 @@ function Foto({ src, alt, legenda }) {
 
 function Video({ video, urls }) {
   const [falhou, setFalhou] = useState(false);
+  const [emPe, setEmPe] = useState(false);
   const src = urls[video.uri];
+  const capa = urls[video.capa_uri];
+
+  // O vídeo só carrega no play, então a capa indica antes se ele foi gravado em pé.
+  useEffect(() => {
+    if (!capa) return;
+    const img = new Image();
+    img.onload = () => setEmPe(img.naturalHeight > img.naturalWidth);
+    img.src = capa;
+    return () => { img.onload = null; };
+  }, [capa]);
+
   const celular = video.uri_celular && urls[video.uri_celular];
   return (
     <section>
@@ -29,9 +41,10 @@ function Video({ video, urls }) {
           controls
           playsInline
           preload="none"
-          poster={urls[video.capa_uri] || undefined}
+          poster={capa || undefined}
+          onLoadedMetadata={(e) => setEmPe(e.currentTarget.videoHeight > e.currentTarget.videoWidth)}
           aria-label={video.titulo || "Vídeo do produto"}
-          className="w-full aspect-video max-h-[70vh] rounded-2xl bg-[#171a15] object-contain"
+          className={`w-full rounded-2xl bg-[#171a15] object-contain ${emPe ? "aspect-[9/16] max-w-[360px] mx-auto" : "aspect-video max-h-[70vh]"}`}
         >
           {celular && <source src={celular} type="video/mp4" media="(max-width: 640px)" />}
           <source src={src} type="video/mp4" onError={() => setFalhou(true)} />
