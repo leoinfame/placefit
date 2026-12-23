@@ -1,5 +1,5 @@
 // Rodar a partir da raiz do app:  deno test -A --no-check base44/shared/fichaProduto.test.ts
-import { tipoPorBytes, erroDeMidia, uriPrivada, normalizarConteudo, midiasDe, pendenciasParaLiberar } from './fichaProduto.ts';
+import { tipoPorBytes, erroDeMidia, uriPrivada, normalizarConteudo, midiasDe, pendenciasParaLiberar, fichaParaCliente } from './fichaProduto.ts';
 
 function ok(c: boolean, m: string) { if (!c) throw new Error('falhou: ' + m); }
 const bytes = (s: string) => Uint8Array.from(s.padEnd(16, '\0'), (c) => c.charCodeAt(0));
@@ -48,4 +48,16 @@ Deno.test('mídias e pendências', () => {
   ok(midiasDe(c).map((m) => m.uso).join() === 'imagem,video,imagem', 'usos');
   ok(pendenciasParaLiberar(c).length === 2, 'alt e título');
   ok(pendenciasParaLiberar({}).length === 1, 'vazia');
+});
+
+Deno.test('ficha do cliente não leva caminho interno nem campo desconhecido', () => {
+  const p = {
+    titulo: 'T', interno: 'segredo', blocos: [{ titulo: 'a', texto: 'b', autor: 'segredo' }],
+    fotos: [{ uri: URI, alt: 'x', legenda: 'y' }], videos: [{ uri: `private/${APP}/v.mp4`, uri_celular: '', capa_uri: URI, titulo: 'v' }],
+  };
+  const s = fichaParaCliente(p, { [URI]: 'k1', [`private/${APP}/v.mp4`]: 'k2' });
+  const j = JSON.stringify(s);
+  ok(!j.includes('private/') && !j.includes('segredo'), 'vazou dado interno');
+  ok(s.fotos[0].uri === 'k1' && s.videos[0].uri === 'k2' && s.videos[0].capa_uri === 'k1' && s.videos[0].uri_celular === '', 'chaves');
+  ok(fichaParaCliente(null, {}).fotos.length === 0, 'vazia');
 });

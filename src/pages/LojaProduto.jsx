@@ -2,6 +2,8 @@ import React, { useState, useEffect } from "react";
 import { useParams, Link } from "react-router-dom";
 import { ShoppingCart, Store, Loader2, ArrowLeft, Package, Check } from "lucide-react";
 import { getStoreData } from "@/functions/getStoreData";
+import { fichaPublica } from "@/functions/fichaPublica";
+import FichaCompletaView from "@/components/produtos/FichaCompletaView";
 import { getStoredCart, setStoredCart } from "@/lib/lojaCart";
 
 const fmt = (v) => Number(v).toLocaleString("pt-BR", { minimumFractionDigits: 2 });
@@ -14,6 +16,7 @@ export default function LojaProduto() {
   const [error, setError] = useState("");
   const [selIdx, setSelIdx] = useState(0);
   const [added, setAdded] = useState(false);
+  const [ficha, setFicha] = useState(null);
 
   useEffect(() => { load(); }, [slug, cod]);
 
@@ -38,6 +41,19 @@ export default function LojaProduto() {
 
   const primary = config?.cor_primaria || "#1e40af";
   const sel = group?.variacoes[selIdx];
+
+  // Item 034: ficha completa liberada. É um extra: se falhar, a compra segue igual.
+  const codSel = sel?.cod;
+  useEffect(() => {
+    let atual = true;
+    setFicha(null);
+    if (codSel) {
+      fichaPublica({ slug, cod: codSel })
+        .then((r) => { if (atual) setFicha((r.data || r).fichas?.[0] || null); })
+        .catch(() => {});
+    }
+    return () => { atual = false; };
+  }, [slug, codSel]);
 
   const addToCart = () => {
     if (!sel) return;
@@ -128,6 +144,12 @@ export default function LojaProduto() {
             )}
           </div>
         </div>
+
+        {ficha && (
+          <div className="mt-8">
+            <FichaCompletaView produto={{ nome: sel.nome, categoria: group.categoria, cod: ficha.cod }} conteudo={ficha.conteudo} urls={ficha.urls} />
+          </div>
+        )}
       </main>
     </div>
   );

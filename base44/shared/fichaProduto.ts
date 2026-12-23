@@ -120,3 +120,24 @@ export function pendenciasParaLiberar(c: any): string[] {
   });
   return p;
 }
+
+// Etapa 2: lojas que mostram a ficha ao cliente. Incluir outra só com decisão do Sr. Leo.
+export const LOJAS_COM_FICHA = ['muscularfitcombr'];
+
+// Só campos conhecidos, e o caminho interno do arquivo trocado por uma chave sem significado.
+export function fichaParaCliente(p: any, chaves: Record<string, string>) {
+  const k = (uri: string) => (uri && chaves[uri]) || '';
+  return {
+    titulo: p?.titulo || '',
+    blocos: (p?.blocos || []).map((b: any) => ({ titulo: b.titulo || '', texto: b.texto || '' })),
+    titulo_especificacoes: p?.titulo_especificacoes || '',
+    especificacoes: (p?.especificacoes || []).map((s: any) => ({
+      nome: s.nome || '', valor: s.valor || '', unidade: s.unidade || '', fonte: s.fonte || '', fonte_url: s.fonte_url || '',
+    })),
+    nota_especificacoes: p?.nota_especificacoes || '',
+    fotos: (p?.fotos || []).map((f: any) => ({ uri: k(f.uri), alt: f.alt || '', legenda: f.legenda || '' })),
+    videos: (p?.videos || []).map((v: any) => ({
+      uri: k(v.uri), uri_celular: k(v.uri_celular), capa_uri: k(v.capa_uri), titulo: v.titulo || '', legenda: v.legenda || '',
+    })),
+  };
+}
