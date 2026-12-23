@@ -24,6 +24,7 @@ export default async function (req) {
     const conferir = async (uri: string, uso: string): Promise<string | null> => {
       if (!uriPrivada(uri, appId)) return 'Arquivo inválido.';
       const r = await fetch(await assinar(uri, 120), { headers: { Range: 'bytes=0-15' }, signal: AbortSignal.timeout(15000) });
+      if (r.status === 415) return 'O conteúdo do arquivo não corresponde ao tipo dele. Use JPG, PNG, WebP ou MP4.';
       if (!r.ok || !r.body) return 'Não foi possível ler o arquivo enviado.';
       const total = r.headers.get('content-range')?.split('/')[1] || (r.status === 200 ? r.headers.get('content-length') : null);
       const leitor = r.body.getReader();
@@ -47,9 +48,12 @@ export default async function (req) {
     if (typeof product_id !== 'string' || !/^[a-f0-9]{24}$/.test(product_id)) return erro(400, 'Produto inválido.');
     const [produto] = await svc.entities.ProductTemplate.filter({ id: product_id });
     if (!produto) return erro(404, 'Produto não encontrado.');
-    const [ficha] = await svc.entities.FichaProduto.filter({ product_id }, 'created_date', 1);
+    const ler = async () => (await svc.entities.FichaProduto.filter({ product_id }, 'created_date', 1))[0];
+    const ficha = await ler();
 
-    const responder = async (f) => {
+    // Sempre relê: a data devolvida pela gravação tem outro formato e quebraria a checagem de versão.
+    const responder = async () => {
+      const f = await ler();
       const uris = [...new Set(midiasDe(f?.rascunho).map((m) => m.uri))];
       const urls = {};
       await Promise.all(uris.map(async (u) => { urls[u] = await assinar(u, 3600).catch(() => null); }));
@@ -62,7 +66,7 @@ export default async function (req) {
       });
     };
 
-    if (acao === 'obter') return await responder(ficha);
+    if (acao === 'obter') return await responder();
 
     // Evita que uma aba antiga apague o que outra pessoa salvou.
     if ((ficha?.updated_date || null) !== (body.versao || null)) {
@@ -76,10 +80,9 @@ export default async function (req) {
       const novas = midiasDe(conteudo).filter((m) => !conhecidas.has(m.uso + m.uri));
       const problemas = (await Promise.all(novas.map((m) => conferir(m.uri, m.uso)))).filter(Boolean);
       if (problemas.length) return erro(400, problemas[0]);
-      const salva = ficha
-        ? await svc.entities.FichaProduto.update(ficha.id, { rascunho: conteudo })
-        : await svc.entities.FichaProduto.create({ product_id, status: 'rascunho', rascunho: conteudo });
-      return await responder(salva);
+      if (ficha) await svc.entities.FichaProduto.update(ficha.id, { rascunho: conteudo });
+      else await svc.entities.FichaProduto.create({ product_id, status: 'rascunho', rascunho: conteudo });
+      return await responder();
     }
 
     if (!ficha) return erro(404, 'Salve o rascunho primeiro.');
@@ -87,15 +90,17 @@ export default async function (req) {
     if (acao === 'liberar') {
       const pend = pendenciasParaLiberar(ficha.rascunho);
       if (pend.length) return erro(400, pend[0], { erros: pend });
-      return await responder(await svc.entities.FichaProduto.update(ficha.id, {
+      await svc.entities.FichaProduto.update(ficha.id, {
         publicada: ficha.rascunho, status: 'publicada', publicada_em: new Date().toISOString(), publicada_por: user.id,
-      }));
+      });
+      return await responder();
     }
 
     if (acao === 'retirar') {
-      return await responder(await svc.entities.FichaProduto.update(ficha.id, {
+      await svc.entities.FichaProduto.update(ficha.id, {
         publicada: null, status: 'rascunho', publicada_em: null, publicada_por: null,
-      }));
+      });
+      return await responder();
     }
 
     return erro(400, 'Ação inválida.');
