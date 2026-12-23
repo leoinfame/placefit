@@ -6,8 +6,8 @@ import { LOJAS_COM_FICHA, fichaParaCliente, midiasDe } from '../../shared/fichaP
 // Com `cod`: a ficha daquele produto. Sem `cod`: todas as da loja (usado pelo gerador do site).
 // Rascunho nunca sai daqui: a resposta é montada apenas a partir de `publicada`.
 // O Base44 atende a função assim que ela é gravada, antes de publicar o app.
-// Enquanto false, só admin recebe a ficha. Passar para true somente com o "publica" do Sr. Leo.
-const ABERTA_AO_PUBLICO = false;
+// Aberta em 23/12/2026 com o "publica" do Sr. Leo. false fecha na hora: só admin recebe a ficha.
+const ABERTA_AO_PUBLICO = true;
 const VALIDADE = 3600; // segundos; máximo aceito pelo Base44. A página renova ao voltar para a aba.
 
 const chaveDe = async (uri: string) => {
