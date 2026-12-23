@@ -1,0 +1,15 @@
+Restore point manual — imagens de produto e orçamento do revendedor no WhatsApp (CRM 7206).
+Criado em 2026-12-22 23:28 (America/Sao_Paulo).
+Para desfazer: copie cada arquivo de volta para o mesmo caminho dentro do app e apague os arquivos novos listados em DESFAZER.md.
+
+Arquivos (sha256 curto):
+  7bed41b8c430562f  base44/functions/crm-whatsapp-webhook/entry.ts
+  ef6c30c738e61ac4  base44/shared/vendedorLead.ts
+  c387f9963bc89423  base44/shared/orcamentoGerente.ts
+  474335291994f210  base44/shared/cardProduto.ts
+  bd215ede1f62afac  base44/shared/catalogoRespondedor.ts
+  a2574bb39f9832e6  base44/shared/gatilhoLead.ts
+  8bbfdb898bb351fb  base44/shared/pdfGerente.ts
+  ba04190356a47d4b  base44/shared/gerenteRespondedor.ts
+  3daa29a3fbb40a38  base44/shared/respondedorLeo.ts
+  3ca06111e7dcfac7  base44/shared/protecaoReentrega.ts

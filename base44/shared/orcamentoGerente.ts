@@ -720,7 +720,7 @@ export async function gravar(base44: any, tenantId: string, r: any, opcoes: { ob
  * Trata a mensagem do dono se ela for sobre CRIAR/AJUSTAR orçamento.
  * Devolve { tratou: false } para cair no fluxo normal de consulta do gerente.
  */
-export async function tratarOrcamentoGerente(base44: any, tenantId: string, conversa: any, texto: string, conversaTexto: string, opcoes: { regrasOrcamento?: string | null } = {}): Promise<{ tratou: boolean; resposta: string; gravou?: string; pdf?: string }> {
+export async function tratarOrcamentoGerente(base44: any, tenantId: string, conversa: any, texto: string, conversaTexto: string, opcoes: { regrasOrcamento?: string | null; confirmarGravacao?: boolean } = {}): Promise<{ tratou: boolean; resposta: string; gravou?: string; pdf?: string }> {
   const t = normalizar(texto).replace(/\./g, ' ').trim();
   const lido = lerRascunho(conversa);
   const atual = lido && !lido.vencido ? lido.r : null;
@@ -757,8 +757,32 @@ export async function tratarOrcamentoGerente(base44: any, tenantId: string, conv
     await salvarRascunho(base44, conversa, null);
     return { tratou: true, resposta: 'Rascunho descartado. Nada foi gravado.' };
   }
-  // "grava" virou desnecessário: responde o estado sem gravar de novo
+  // Grava (ou atualiza o já gravado) e confere o registro salvo: é o que o PDF do painel imprime.
+  const gravarPronto = async (r: any) => {
+    const ajuste = Boolean(r.gravado_id);
+    const { pedido: p, divergencias } = await gravar(base44, tenantId, r);
+    r.gravado_id = p.id;
+    r.gravado_numero = p.numero_pedido;
+    r.aguardando_confirmacao = false;
+    if (conversa?.id && p.cliente_id && conversa.cliente_id !== p.cliente_id) {
+      await base44.asServiceRole.entities.CRMConversa.update(conversa.id, { cliente_id: p.cliente_id });
+    }
+    // Item 022c: o lead do cliente vai para "Orçamento" no funil do CRM (só avança, nunca volta)
+    if (!ajuste && p.cliente_id) {
+      const cli = (await base44.asServiceRole.entities.Cliente.filter({ id: p.cliente_id }, '-created_date', 1))?.[0];
+      if (cli) await moverLeadParaOrcamento(base44.asServiceRole.entities, tenantId, cli);
+    }
+    await salvarRascunho(base44, conversa, r);
+    let cab = `Orçamento ${p.numero_pedido} ${ajuste ? 'atualizado' : 'gravado'} (pendente). Nada enviado ao cliente.`;
+    if (divergencias.length) cab += `\n⚠️ Conferência do salvo falhou (${divergencias.join('; ')}). Confere no painel antes de usar.`;
+    // PDF sozinho só quando não há nada a conferir e o salvo bateu com o mostrado
+    return { tratou: true, gravou: p.id, resposta: textoResposta(r, cab), ...(r.revisar.length || divergencias.length ? {} : { pdf: p.id }) };
+  };
+
+  // "grava" virou desnecessário: responde o estado sem gravar de novo. Com confirmarGravacao
+  // (fluxo do revendedor no CRM), é o "grava" que salva o orçamento pronto que aguarda confirmação.
   if (CONFIRMA.test(t) && t.length <= 40) {
+    if (opcoes.confirmarGravacao && atual?.aguardando_confirmacao && atual.pronto) return await gravarPronto(atual);
     if (atual?.gravado_id) return { tratou: true, resposta: `O ${atual.gravado_numero} já está gravado (pendente). Nada foi enviado ao cliente. PDF: ${painelUrl()}/Orcamentos?abrir=${atual.gravado_id}` };
     if (atual) return { tratou: true, resposta: textoResposta(atual, '*Ainda não dá pra gravar.*') };
     return { tratou: true, resposta: 'Não tem orçamento em andamento. Me manda o pedido (cliente + itens) que eu monto e gravo.' };
@@ -814,21 +838,15 @@ export async function tratarOrcamentoGerente(base44: any, tenantId: string, conv
     return { tratou: true, resposta: textoResposta(r, cab) };
   }
 
-  const ajuste = Boolean(r.gravado_id);
-  const { pedido: p, divergencias } = await gravar(base44, tenantId, r);
-  r.gravado_id = p.id;
-  r.gravado_numero = p.numero_pedido;
-  if (conversa?.id && p.cliente_id && conversa.cliente_id !== p.cliente_id) {
-    await base44.asServiceRole.entities.CRMConversa.update(conversa.id, { cliente_id: p.cliente_id });
+  // Fluxo do revendedor (confirmarGravacao): mostra a versão revisada e só grava com o "grava".
+  if (opcoes.confirmarGravacao) {
+    r.aguardando_confirmacao = true;
+    await salvarRascunho(base44, conversa, r);
+    const cab = r.gravado_id
+      ? `*Versão revisada do ${r.gravado_numero} — ainda não gravada.* Responda "grava" para atualizar o orçamento. Nada foi enviado ao cliente.`
+      : '*Confira o orçamento antes de gravar.* Responda "grava" para salvar. Nada foi enviado ao cliente.';
+    return { tratou: true, resposta: textoResposta(r, cab) };
   }
-  // Item 022c: o lead do cliente vai para "Orçamento" no funil do CRM (só avança, nunca volta)
-  if (!ajuste && p.cliente_id) {
-    const cli = (await base44.asServiceRole.entities.Cliente.filter({ id: p.cliente_id }, '-created_date', 1))?.[0];
-    if (cli) await moverLeadParaOrcamento(base44.asServiceRole.entities, tenantId, cli);
-  }
-  await salvarRascunho(base44, conversa, r);
-  let cab = `Orçamento ${p.numero_pedido} ${ajuste ? 'atualizado' : 'gravado'} (pendente). Nada enviado ao cliente.`;
-  if (divergencias.length) cab += `\n⚠️ Conferência do salvo falhou (${divergencias.join('; ')}). Confere no painel antes de usar.`;
-  // PDF sozinho só quando não há nada a conferir e o salvo bateu com o mostrado
-  return { tratou: true, gravou: p.id, resposta: textoResposta(r, cab), ...(r.revisar.length || divergencias.length ? {} : { pdf: p.id }) };
+
+  return await gravarPronto(r);
 }

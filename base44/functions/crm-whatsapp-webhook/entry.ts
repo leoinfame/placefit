@@ -12,6 +12,7 @@ import { invocarIA } from "../../shared/iaComRetry.ts";
 import { atendimentoManual } from "../../shared/botPausa.ts";
 import { notificar } from "../../shared/monitorCrm.ts";
 import { timestampDaMensagem, ehHistorico, idDoPayload, decideBoasVindas, respostaDeErro, MINUTOS_REENTREGA, idDoEnvioWaha, idsParaDedup } from "../../shared/protecaoReentrega.ts";
+import { empresaDoRevendedor, conversaDoAssistente, atenderAssistenteRevendedor, MSG_REVENDEDOR_HUMANO, MSG_REVENDEDOR_TEXTO } from "../../shared/assistenteRevendedor.ts";
 
 // ─── Webhook do CRM WhatsApp (WAHA) ───────────────────────────────────────────
 // Recebe os eventos do servidor WAHA. Assina apenas "message.any", que entrega
@@ -92,6 +93,37 @@ async function sendText(owner: any, chatId: string, text: string) {
     ok: response.ok,
     id: idDoEnvioWaha(data),
     error: response.ok ? "" : (data?.message || data?.error || "Falha no envio automático")
+  };
+}
+
+/** 22/12/2026: mídia (foto do catálogo ou ilustração) com legenda. incerto = sem resposta do WAHA (não reenviar às cegas). */
+async function sendImage(owner: any, chatId: string, bytes: Uint8Array, filename: string, caption: string) {
+  const apiKey = env("WAHA_API_KEY");
+  const headers: Record<string, string> = { "Content-Type": "application/json" };
+  if (apiKey) headers["X-Api-Key"] = apiKey;
+  const mimetype = bytes[0] === 0x89 && bytes[1] === 0x50 ? "image/png"
+    : bytes[0] === 0x52 && bytes[1] === 0x49 ? "image/webp" : "image/jpeg";
+  let response: Response;
+  try {
+    response = await fetch(baseUrlDe(owner) + "/api/sendFile", {
+      method: "POST",
+      headers,
+      body: JSON.stringify({
+        session: sessionDe(owner),
+        chatId,
+        file: { mimetype, filename, data: base64(bytes) },
+        caption
+      })
+    });
+  } catch (e) {
+    return { ok: false, id: "", error: String((e as any)?.message || e), incerto: true };
+  }
+  const data = await response.json().catch(() => null);
+  return {
+    ok: response.ok,
+    id: idDoEnvioWaha(data),
+    error: response.ok ? "" : String(data?.message || data?.error || ("HTTP " + response.status)),
+    incerto: false
   };
 }
 
@@ -222,6 +254,99 @@ Deno.serve(async (req) => {
     // boas-vindas, vendedor automático nem mudança de etapa do funil.
     const minutosHistorico = Number(env("CRM_HISTORICO_MINUTOS")) > 0 ? Number(env("CRM_HISTORICO_MINUTOS")) : MINUTOS_REENTREGA;
     const historico = ehHistorico(enviadaEm, recebidoEm, minutosHistorico);
+    // Chave gravada na mensagem: telefone real, ou o LID quando o contato não foi identificado
+    const phone = ident.telefone || ident.lid;
+    const messageText = String(payload?.body || "") || (payload?.hasMedia ? "[Mídia]" : "[Mensagem não textual]");
+    const now = new Date().toISOString();
+
+    // ── Revendedor verificado no WhatsApp do CRM (22/12/2026) ────────────────
+    // Quem tem vínculo VERIFICADO (o mesmo do modo gerente do 8509) recebe o assistente da
+    // PRÓPRIA empresa — nunca pelos dados digitados na conversa (CNPJ, nome, encaminhada).
+    // A conversa fica na conta da empresa (isolamento), fora do funil; a resposta sai pelo
+    // mesmo número/sessão. Vínculo ambíguo ou sem empresa de revenda → atendimento humano.
+    if (!fromMe && ident.telefone && baseUrlDe(owner)) {
+      const empresaRev = await empresaDoRevendedor(base44, ident.telefone).catch((e) => {
+        console.error("[CRM_WEBHOOK] vínculo do revendedor falhou", e);
+        return null;
+      });
+      if (empresaRev && empresaRev.motivo !== "sem_vinculo") {
+        const destinoRev = `${ident.telefone}@c.us`;
+        if (!empresaRev.ok) {
+          const conv = await conversaDoContato(db, owner.id, ident, false, messageText, now, async () => "");
+          if (messageId) {
+            const ja = await db.CRMMensagem.filter({ owner_id: owner.id, meta_message_id: { $in: idsParaDedup(messageId) } }, "-created_date", 1);
+            if (ja?.length) return new Response("ok");
+          }
+          await db.CRMMensagem.create({
+            owner_id: owner.id, conversa_id: conv.id, telefone: ident.telefone, direcao: "recebida",
+            tipo: payload?.hasMedia ? "imagem" : "texto", conteudo: messageText, status: "recebida",
+            meta_message_id: messageId, origem: historico ? "history" : "waha"
+          });
+          await db.CRMAlerta.create({
+            owner_id: owner.id, tipo: "duvida", gravidade: "grave", status: "aberto", whatsapp_status: "", conversa_id: conv.id,
+            chave: `revendedor_ambiguo:${ident.telefone}`.slice(0, 180),
+            titulo: `Revendedor pedindo acesso: ${ident.nome || ident.telefone}`.slice(0, 200),
+            detalhe: empresaRev.motivo === "ambigua"
+              ? `Vínculo verificado com mais de uma empresa: ${(empresaRev.opcoes || []).map((o: any) => o.nome).join(" / ")}. Nada foi aberto.`
+              : "Vínculo verificado, mas sem empresa de revenda confirmada. Nada foi aberto."
+          });
+          if (!historico) {
+            const envio = await sendText(owner, destinoRev, MSG_REVENDEDOR_HUMANO);
+            await db.CRMMensagem.create({
+              owner_id: owner.id, conversa_id: conv.id, telefone: ident.telefone, direcao: "enviada", tipo: "texto",
+              conteudo: MSG_REVENDEDOR_HUMANO, status: envio.ok ? "enviada" : "erro", meta_message_id: envio.id || "",
+              erro: envio.error || "", origem: "sistema"
+            });
+          }
+          return new Response("ok");
+        }
+        const tenant = empresaRev.tenant;
+        const conversaRev = await conversaDoAssistente(db, tenant, ident.telefone, ident.nome || empresaRev.conta?.full_name || "", now);
+        if (messageId) {
+          const ja = await db.CRMMensagem.filter({ owner_id: tenant, meta_message_id: { $in: idsParaDedup(messageId) } }, "-created_date", 1);
+          if (ja?.length) {
+            console.log("[CRM_WEBHOOK] evento do revendedor já processado, ignorado", messageId);
+            return new Response("ok");
+          }
+        }
+        const gravadaRev = await db.CRMMensagem.create({
+          owner_id: tenant, conversa_id: conversaRev.id, telefone: ident.telefone, direcao: "recebida",
+          tipo: payload?.hasMedia ? "imagem" : "texto", conteudo: messageText, status: "recebida",
+          meta_message_id: messageId, origem: historico ? "history" : "waha",
+          ...(enviadaEm ? { enviada_em: new Date(enviadaEm).toISOString() } : {})
+        });
+        if (messageId) {
+          const iguaisRev = (await db.CRMMensagem.filter({ owner_id: tenant, conversa_id: conversaRev.id, meta_message_id: messageId }, "created_date", 5)) || [];
+          if (iguaisRev.length > 1 && iguaisRev[0].id !== gravadaRev.id) {
+            await db.CRMMensagem.delete(gravadaRev.id);
+            console.log("[CRM_WEBHOOK] entrega simultânea do revendedor evitada", messageId);
+            return new Response("ok");
+          }
+        }
+        if (historico) return new Response("ok");
+        if (!conteudoUtil(messageText)) {
+          // Áudio/mídia sem transcrição disponível: pede texto, uma vez (sem repetir o mesmo aviso).
+          const ultimas = (await db.CRMMensagem.filter({ owner_id: tenant, conversa_id: conversaRev.id, origem: "sistema", direcao: "enviada" }, "-created_date", 10)) || [];
+          if (!ultimas.some((m: any) => m.conteudo === MSG_REVENDEDOR_TEXTO)) {
+            const envio = await sendText(owner, destinoRev, MSG_REVENDEDOR_TEXTO);
+            await db.CRMMensagem.create({
+              owner_id: tenant, conversa_id: conversaRev.id, telefone: ident.telefone, direcao: "enviada", tipo: "texto",
+              conteudo: MSG_REVENDEDOR_TEXTO, status: envio.ok ? "enviada" : "erro", meta_message_id: envio.id || "",
+              erro: envio.error || "", origem: "sistema"
+            });
+          }
+          return new Response("ok");
+        }
+        const res = await atenderAssistenteRevendedor({
+          db, base44, tenant, empresa: empresaRev.empresa, conversa: conversaRev, telefone: ident.telefone, texto: messageText,
+          enviarTexto: (texto: string) => sendText(owner, destinoRev, texto),
+          enviarPdf: (bytes: Uint8Array, nome: string, legenda: string) => sendPdf(owner, destinoRev, bytes, nome, legenda),
+          pdfCfg: { url: env("PDF_SERVICE_URL"), user: env("PDF_SERVICE_USER"), pass: env("PDF_SERVICE_PASS") }
+        });
+        console.log("[CRM_WEBHOOK] assistente do revendedor", res.motivo, tenant);
+        return new Response("ok");
+      }
+    }
 
     // Item 030: o WAHA reentrega em caso de falha e repete eventos na reconexão.
     // O mesmo id do payload nunca é processado duas vezes: não grava e não envia.
@@ -236,11 +361,6 @@ Deno.serve(async (req) => {
         return new Response("ok");
       }
     }
-
-    // Chave gravada na mensagem: telefone real, ou o LID quando o contato não foi identificado
-    const phone = ident.telefone || ident.lid;
-    const messageText = String(payload?.body || "") || (payload?.hasMedia ? "[Mídia]" : "[Mensagem não textual]");
-    const now = new Date().toISOString();
 
     // 16/12/2026: sem nome, procura o nome salvo na agenda do celular conectado (WAHA, só leitura)
     const buscarNomeAgenda = async () =>
@@ -340,6 +460,7 @@ Deno.serve(async (req) => {
         boasVindasPendente: leadNovo,
         enviarTexto: (texto: string) => sendText(owner, destinoLead, texto),
         enviarPdf: (bytes: Uint8Array, nome: string, legenda: string) => sendPdf(owner, destinoLead, bytes, nome, legenda),
+        enviarImagem: (bytes: Uint8Array, nome: string, legenda: string) => sendImage(owner, destinoLead, bytes, nome, legenda),
         pdfCfg: { url: env("PDF_SERVICE_URL"), user: env("PDF_SERVICE_USER"), pass: env("PDF_SERVICE_PASS") },
         avisarDono: async (alertas: any[]) => {
           try {
@@ -364,7 +485,8 @@ Deno.serve(async (req) => {
     // 22/12/2026: a saudação só é dispensada quando o vendedor FALOU com o cliente (pergunta,
     // pedido de dado ou orçamento pronto). Alerta ao dono, cortesia e silêncio não contam:
     // o lead novo continua recebendo a tabela. Assim nunca saem duas mensagens pela mesma mensagem.
-    const VENDEDOR_FALOU = new Set(["pedir_dados", "pedir_lista", "cadastro_pergunta", "perguntou", "orcamento_pdf", "orcamento_texto", "orcamento_preparado"]);
+    // 22/12/2026: o vendedor também "falou" quando respondeu ao pedido de imagem (foto/ilustração ou pergunta).
+    const VENDEDOR_FALOU = new Set(["pedir_dados", "pedir_lista", "cadastro_pergunta", "perguntou", "orcamento_pdf", "orcamento_texto", "orcamento_preparado", "imagem_enviada", "imagem_perguntou", "imagem_sem_foto", "imagem_limite"]);
     const vendedorResolveu = vendedorAvaliado && VENDEDOR_FALOU.has(vendedorMotivo);
     if (leadNovo && baseUrlDe(owner) && !vendedorResolveu) {
       try {

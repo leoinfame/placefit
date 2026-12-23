@@ -30,6 +30,15 @@ import { montarHtmlPedido } from './pedidoPdfHtml.js';
 import { scriptCores, imprimirPdf, logoComoDataUrl } from './tabelaPdf.ts';
 import { atualizarCadastroDoContato } from './cadastroWhatsapp.ts';
 import { mascararDocumentosNoTexto } from './documentoCliente.ts';
+import { carregarCatalogo, type ItemCatalogo } from './catalogoRespondedor.ts';
+import { carregarDadosCard } from './cardProduto.ts';
+import { atendimentoManual } from './botPausa.ts';
+import {
+  pedidoDeImagem, perguntaImagemPendente, respostaImagemPendente, resolverImagem,
+  imagemProdutoHabilitada, geradorIaHabilitado, legendaIlustracao, legendaFoto, ofertaIlustracao,
+  detalhesDoProduto, promptIlustracao, conteudoImagem, imagemAnterior,
+  PREFIXO_IA, PREFIXO_FOTO, MSG_IMAGEM_INDISPONIVEL, MSG_IMAGEM_FALHOU
+} from './imagemProduto.ts';
 
 const H = 3600000;
 export const ESPERA_RAJADA_MS = 15000;
@@ -144,6 +153,8 @@ export type Ctx = {
   db: any; base44: any; owner: any; conversa: any; messageId: string;
   enviarTexto: (texto: string) => Promise<{ ok: boolean; id: string; error: string }>;
   enviarPdf: (bytes: Uint8Array, nome: string, legenda: string) => Promise<{ ok: boolean; id: string; error: string }>;
+  /** Mídia (foto do catálogo ou ilustração) com legenda. incerto=true quando o envio não confirmou nem falhou. */
+  enviarImagem?: (bytes: Uint8Array, nome: string, legenda: string) => Promise<{ ok: boolean; id: string; error: string; incerto?: boolean }>;
   pdfCfg: { url: string; user: string; pass: string };
   avisarDono: (alertas: any[]) => Promise<void>;
   esperar?: (ms: number) => Promise<void>;
@@ -151,6 +162,8 @@ export type Ctx = {
   boasVindasPendente?: boolean;
   /** Teste/força: envio automático do orçamento. Padrão = segredo CRM_ORCAMENTO_ENVIO_AUTOMATICO === "on". */
   envioAutomatico?: boolean;
+  /** Teste/força: gerador de ilustração por IA. Padrão = segredo CRM_IMAGEM_IA === "on". */
+  geradorIa?: boolean;
   deps?: Partial<{
     ler: (prompt: string) => Promise<any>;
     montar: (pedido: any, anterior: any) => Promise<any>;
@@ -158,6 +171,8 @@ export type Ctx = {
     pdf: (html: string) => Promise<Uint8Array>;
     consultarCnpj: (d: string) => Promise<any>;
     consultarCep: (c: string) => Promise<any>;
+    gerarImagem: (args: { prompt: string; referencia?: string }) => Promise<{ url: string }>;
+    baixarImagem: (url: string) => Promise<Uint8Array | null>;
   }>;
 };
 
@@ -276,6 +291,123 @@ function resumoDoOrcamento(r: any, p: any, legenda: string) {
   return `${legenda.split('\n')[0]}\n\n${linhas}\nFrete: ${brl(r.frete)}\n*Total: ${brl(p.total)}*\n\nVálido por 30 dias. Se quiser ajustar algo, é só me falar por aqui.`;
 }
 
+// ── Imagem/foto pedida pelo cliente (22/12/2026) ──────────────────────────────
+// Só quando o cliente pede foto ou imagem de um produto: identifica item e variante pelo
+// catálogo da empresa da conversa; manda a foto verificada (foto real) ou a ilustração por IA
+// (desligada por padrão) com legenda; sem foto confirmada, oferece a ilustração sem trocar.
+const MAX_IMAGEM_BYTES = 6 * 1024 * 1024;
+
+async function baixarImagem(url: string): Promise<Uint8Array | null> {
+  try {
+    const r = await fetch(url, { signal: AbortSignal.timeout(15000) });
+    if (!r.ok) return null;
+    const bytes = new Uint8Array(await r.arrayBuffer());
+    return bytes.length && bytes.length <= MAX_IMAGEM_BYTES ? bytes : null;
+  } catch { return null; }
+}
+
+/** Dados verificados do item: mesma camada de dados da opção "Gerar imagem" de Meus Produtos (cardProduto), sem gravar nada. */
+async function dadosDoItemParaImagem(ctx: Ctx, item: ItemCatalogo) {
+  let card: any = null;
+  try {
+    const sp = (await ctx.db.SupplierProduct.filter({ supplier_id: ctx.owner.id, product_id: item.product_id }, '-created_date', 1))?.[0];
+    if (sp?.id) card = await carregarDadosCard(ctx.base44, ctx.owner, sp.id);
+  } catch (e) { console.error('[VENDEDOR] camada de dados do card falhou; uso o catálogo', e); }
+  const tmpl = (await ctx.db.ProductTemplate.filter({ id: item.product_id }, '-created_date', 1))?.[0] || {};
+  const nome = String(card?.nome || tmpl.nome || item.nome || '').trim();
+  const foto = String(card?.foto || tmpl.foto || '').trim();
+  const slug = nome.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50) || 'produto';
+  return { nome, foto, detalhes: detalhesDoProduto(tmpl), slug };
+}
+
+/** Envia a mídia com legenda e registra: linha "pendente" ANTES; erro definitivo vira "erro"; incerto fica "pendente". */
+async function enviarImagemRegistrada(ctx: Ctx, bytes: Uint8Array, nomeArquivo: string, legenda: string, conteudo: string) {
+  const pendente = await ctx.db.CRMMensagem.create({
+    owner_id: ctx.owner.id, conversa_id: ctx.conversa.id, telefone: ctx.conversa.telefone || '',
+    direcao: 'enviada', tipo: 'imagem', conteudo, status: 'pendente', meta_message_id: '', erro: '', origem: 'sistema'
+  });
+  let env: any = { ok: false, id: '', error: 'envio de imagem indisponível', incerto: false };
+  if (ctx.enviarImagem) {
+    try { env = await ctx.enviarImagem(bytes, nomeArquivo, legenda); } catch (e) { env = { ok: false, id: '', error: String((e as any)?.message || e), incerto: true }; }
+  }
+  await ctx.db.CRMMensagem.update(pendente.id, {
+    status: env.ok ? 'enviada' : env.incerto ? 'pendente' : 'erro', meta_message_id: env.id || '', erro: env.error || ''
+  });
+  if (env.ok) await ctx.db.CRMConversa.update(ctx.conversa.id, { ultima_mensagem: legenda.slice(0, 200), ultima_interacao: new Date().toISOString() });
+  return env;
+}
+
+/** Avisa o dono no painel (uma vez) e responde a limitação uma vez ao cliente. */
+async function imagemIndisponivel(ctx: Ctx, msgs: any[], chave: string, texto: string, motivo: string) {
+  await registrarAlerta(ctx, `imagem:${ctx.conversa.id}:${chave}`.slice(0, 180), motivo, 'info',
+    `Imagem pedida por ${ctx.conversa.nome_contato || 'contato'}`);
+  return mandarUmaVez(ctx, msgs, texto);
+}
+
+/**
+ * Trata pedido de foto/imagem do cliente. Devolve null quando a mensagem não é pedido de imagem
+ * (segue o fluxo normal do vendedor). Uma resposta por mensagem: mídia com legenda OU pergunta.
+ */
+async function atenderImagem(ctx: Ctx, msgs: any[], textoNovo: string): Promise<{ atuou: boolean; motivo: string } | null> {
+  if (!imagemProdutoHabilitada()) return null;
+  const pedido = pedidoDeImagem(textoNovo);
+  const pendente = pedido.pediu ? null : perguntaImagemPendente(msgs);
+  const resposta = pendente ? respostaImagemPendente(pendente, textoNovo) : null;
+  const alvo = pedido.pediu ? pedido : resposta;
+  if (!alvo) return null;
+  if (await atendimentoManual(ctx.base44, ctx.conversa.id)) return { atuou: false, motivo: 'humano' };
+
+  const catalogo = await carregarCatalogo(ctx.base44, ctx.owner.id);
+  const res = resolverImagem(catalogo, alvo.descricao, alvo.fotoReal);
+  if (res.status !== 'ok') return { atuou: await mandarUmaVez(ctx, msgs, res.pergunta), motivo: 'imagem_perguntou' };
+
+  const item = res.item;
+  const dados = await dadosDoItemParaImagem(ctx, item);
+
+  if (alvo.fotoReal) {
+    // Foto real: só a foto verificada do catálogo. Sem ela, oferece a ilustração (nunca troca sozinho).
+    if (!dados.foto) return { atuou: await mandarUmaVez(ctx, msgs, ofertaIlustracao(dados.nome)), motivo: 'imagem_sem_foto' };
+    const legenda = legendaFoto(dados.nome);
+    const anterior = imagemAnterior(msgs, PREFIXO_FOTO, legenda);
+    if (anterior?.status === 'pendente') return { atuou: false, motivo: 'imagem_incerta' };
+    const bytes = await (ctx.deps?.baixarImagem || baixarImagem)(dados.foto);
+    if (!bytes?.length) {
+      return { atuou: await imagemIndisponivel(ctx, msgs, `falhou:${item.product_id}`, MSG_IMAGEM_FALHOU, `Não consegui baixar a foto do catálogo de "${dados.nome}".`), motivo: 'imagem_falhou' };
+    }
+    const env = await enviarImagemRegistrada(ctx, bytes, `${dados.slug}.jpg`, legenda, conteudoImagem(PREFIXO_FOTO, dados.foto, legenda));
+    return { atuou: env.ok, motivo: env.ok ? 'imagem_enviada' : 'imagem_falhou' };
+  }
+
+  // Ilustração por IA: DESLIGADA por padrão (consome créditos) — só com CRM_IMAGEM_IA=on.
+  const legenda = legendaIlustracao(dados.nome);
+  const anterior = imagemAnterior(msgs, PREFIXO_IA, legenda);
+  if (anterior?.status === 'pendente') return { atuou: false, motivo: 'imagem_incerta' };
+  const ligado = typeof ctx.geradorIa === 'boolean' ? ctx.geradorIa : geradorIaHabilitado();
+  if (!ligado) {
+    return { atuou: await imagemIndisponivel(ctx, msgs, `ia_desligada:${item.product_id}`, MSG_IMAGEM_INDISPONIVEL, `Cliente pediu ilustração de "${dados.nome}" e o gerador por IA está desligado (CRM_IMAGEM_IA).`), motivo: 'imagem_limite' };
+  }
+  let url = anterior?.url || '';
+  if (!url) {
+    const gerar = ctx.deps?.gerarImagem || (async (a: any) => {
+      const r: any = await ctx.base44.asServiceRole.integrations.Core.GenerateImage({
+        prompt: a.prompt, ...(a.referencia ? { existing_image_urls: [a.referencia] } : {}), aspect_ratio: '1:1'
+      });
+      return { url: String(r?.url || '') };
+    });
+    try {
+      const r = await gerar({ prompt: promptIlustracao(dados.nome, dados.detalhes), referencia: dados.foto || undefined });
+      url = String(r?.url || '').trim();
+    } catch (e) { console.error('[VENDEDOR] geração de imagem falhou', e); url = ''; }
+    if (!url) return { atuou: await imagemIndisponivel(ctx, msgs, `ia_falhou:${item.product_id}`, MSG_IMAGEM_FALHOU, `A geração de ilustração de "${dados.nome}" falhou.`), motivo: 'imagem_falhou' };
+  }
+  const bytes = await (ctx.deps?.baixarImagem || baixarImagem)(url);
+  if (!bytes?.length) {
+    return { atuou: await imagemIndisponivel(ctx, msgs, `download:${item.product_id}`, MSG_IMAGEM_FALHOU, `A ilustração de "${dados.nome}" foi gerada, mas não consegui baixá-la.`), motivo: 'imagem_falhou' };
+  }
+  const env = await enviarImagemRegistrada(ctx, bytes, `${dados.slug}-ilustracao.png`, legenda, conteudoImagem(PREFIXO_IA, url, legenda));
+  return { atuou: env.ok, motivo: env.ok ? 'imagem_enviada' : 'imagem_falhou' };
+}
+
 /**
  * Atende a mensagem `messageId` de um lead. Nunca lança.
  * Devolve { atuou, motivo } — atuou = mandou algo ao cliente, preparou o orçamento ou avisou o dono.
@@ -310,8 +442,14 @@ export async function atenderLead(ctx: Ctx): Promise<{ atuou: boolean; motivo: s
     // Etapa 1: só age com conteúdo NOVO do cliente; mensagem antiga é contexto, nunca pedido de novo
     const novas = mensagensNovas(msgs, bvRef, ultimaRecebida);
     if (!novas.length) return { atuou: false, motivo: 'sem_conteudo' };
-    if (novas.every((m: any) => soCortesia(m.conteudo))) return { atuou: false, motivo: 'cortesia' };
     const textoNovo = novas.map((m: any) => String(m.conteudo)).join('\n');
+    // Imagem/foto pedida pelo cliente (22/12/2026): só com pedido explícito (nunca por saudação,
+    // preço ou lista) e antes de qualquer leitura de orçamento: uma resposta por mensagem.
+    {
+      const img = await atenderImagem(ctx, msgs, textoNovo);
+      if (img) return img;
+    }
+    if (novas.every((m: any) => soCortesia(m.conteudo))) return { atuou: false, motivo: 'cortesia' };
     const ultimaNossa = msgs.find((m: any) => m.origem === 'sistema' && m.direcao === 'enviada');
     const pedimosDados = PEDIDOS_DE_DADO.includes(String(ultimaNossa?.conteudo || '')) || /^(Para eu montar|Me manda o CEP|Me manda o nome)/.test(String(ultimaNossa?.conteudo || ''));
 
