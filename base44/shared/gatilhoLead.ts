@@ -48,6 +48,17 @@ const COMERCIAL = /\b(precos?\b|valor|quant|orcament|cota[cr]|frete|prazo|entreg
 /** Pergunta de compra (a única que recebe "estou conferindo"). */
 export const ehComercial = (pergunta: string) => COMERCIAL.test(normalizar(pergunta));
 
+const COMPRA = /\b(precos?\b|orcament|cota[cr]|frete|tabela|catalog|atacad|revend|compr(ar|o|a)\b|quero (pedir|fazer (um )?pedido)|anilha|halter|dumb|kettle|querobel|kerobel|puxador|tijolinh|tatame|caneleira|colchonete)/;
+const POS_VENDA = /\b(meu pedido|minha compra|minha encomenda|rastre|nota fiscal|boleto|comprovante|chegou|garantia)/;
+/**
+ * 22/12/2026: intenção de compra, mais estrita que ehComercial. Decide se o robô fala com quem JÁ é cliente
+ * cadastrado e se a IA reserva responde. Pix, prazo, entrega e pós-venda ficam para uma pessoa.
+ */
+export const querComprar = (texto: unknown) => {
+  const t = normalizar(String(texto ?? ''));
+  return conteudoUtil(texto) && COMPRA.test(t) && !POS_VENDA.test(t);
+};
+
 /** [Mídia] enviada pelo dono no celular. O eco do PDF do sistema (sem legenda) não conta. */
 export function midiaHumana(m: any, msgs: any[]): boolean {
   if (m?.direcao !== 'enviada' || m?.origem !== 'waha' || !/^\[m[ií]dia\]/i.test(String(m.conteudo || ''))) return false;

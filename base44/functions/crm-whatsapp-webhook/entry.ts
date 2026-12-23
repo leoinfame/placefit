@@ -7,7 +7,9 @@ import { base64 } from "../../shared/tabelaAtacado.ts";
 import { itensSuaTabela, htmlSuaTabela, imprimirPdf } from "../../shared/tabelaPdf.ts";
 import { linkDaTabela } from "../../shared/linkTabela.ts";
 import { atenderLead } from "../../shared/vendedorLead.ts";
-import { conteudoUtil, SILENCIO, soCortesia } from "../../shared/gatilhoLead.ts";
+import { conteudoUtil, SILENCIO, soCortesia, querComprar, quandoMs } from "../../shared/gatilhoLead.ts";
+import { invocarIA } from "../../shared/iaComRetry.ts";
+import { atendimentoManual } from "../../shared/botPausa.ts";
 import { notificar } from "../../shared/monitorCrm.ts";
 import { timestampDaMensagem, ehHistorico, idDoPayload, decideBoasVindas, respostaDeErro, MINUTOS_REENTREGA, idDoEnvioWaha, idsParaDedup } from "../../shared/protecaoReentrega.ts";
 
@@ -275,7 +277,7 @@ Deno.serve(async (req) => {
     // contato que já tem conversa e qualquer boas-vindas de sistema anterior.
     const boasVindas = await decideBoasVindas({
       db, ownerId: owner.id, conversa: conversation, fromMe,
-      chave: env("CRM_BOAS_VINDAS"), telefone: phone, messageId, recebidoEm, historico
+      chave: env("CRM_BOAS_VINDAS"), telefone: phone, messageId, recebidoEm, historico, texto: messageText
     });
     const leadNovo = boasVindas.ok;
     if (!leadNovo && (conversation as any)?._nova && !historico) {
@@ -413,7 +415,8 @@ Deno.serve(async (req) => {
         }
       });
       if (vend.motivo !== "nao_lead" && vend.motivo !== "etapa") console.log("[CRM_WEBHOOK] vendedor", vend.motivo, conversation.id);
-      if (vend.atuou || SILENCIO.has(vend.motivo)) return new Response("ok");
+      // Negociação em diante é com uma pessoa: a IA reserva também não fala
+      if (vend.atuou || vend.motivo === "etapa" || SILENCIO.has(vend.motivo)) return new Response("ok");
     }
 
     // ── Atendente automático ─────────────────────────────────────────────────
@@ -425,7 +428,13 @@ Deno.serve(async (req) => {
     //  3. silêncio se um humano respondeu há pouco: quem assumiu, assumiu.
     //  4. Item 030: mensagem de histórico (backlog/importada) nunca é respondida.
     //  5. Etapa 1 (24/11): sem conteúdo legível (vazio, sticker, reação, mídia), nada é respondido.
-    if (fromMe || historico || !conteudoUtil(messageText)) return new Response("ok");
+    //  6. 22/12/2026: só responde intenção de compra (nunca conversa pessoal), respeita o "assumir" do
+    //     painel e não fala na abertura da conversa, que é da boas-vindas.
+    if (fromMe || historico || !conteudoUtil(messageText) || !querComprar(messageText)) return new Response("ok");
+    const abertaEm = quandoMs(conversation);
+    if (!["novo", "atendimento", "orcamento"].includes(String((conversation as any)?.etapa || "novo"))) return new Response("ok");
+    if ((conversation as any)?._nova || Date.now() - abertaEm < 120000) return new Response("ok");
+    if (await atendimentoManual(base44, conversation.id)) return new Response("ok");
 
     const atendenteLigado =
       Boolean(owner.whatsapp_atendente_ativo) && Boolean(owner.whatsapp_atendente_confirmado);
@@ -451,12 +460,12 @@ Deno.serve(async (req) => {
       const prompt =
         "Você é o atendente comercial da empresa " +
         (owner.empresa || owner.full_name || "PlaceFit") +
-        ". Responda em português do Brasil, de forma curta, cordial e útil. Não invente preços ou prazos. " +
+        ". Responda em português do Brasil, de forma curta, cordial e útil. Não invente preços ou prazos. Não confirme pedido, pagamento ou desconto. " +
         "Se faltar informação, peça os dados necessários. Instruções adicionais: " +
         (config?.regras || owner.instrucoes_agente_ia || "") +
         "\n\nMensagem do cliente: " +
         messageText;
-      const ai = await base44.integrations.Core.InvokeLLM({ prompt });
+      const ai = await invocarIA(base44, { prompt });
       const reply = String(ai || "").trim();
       if (reply) {
         const sent = await sendText(owner, counterpartChatId, reply);

@@ -12,6 +12,11 @@
 //
 // Testes offline (sem rede, sem WAHA, nada é enviado): protecaoReentrega.test.ts
 
+import { querComprar, quandoMs } from "./gatilhoLead.ts";
+
+/** Mensagens que chegam junto da que abriu a conversa (duas entregas no mesmo instante). */
+const JANELA_SIMULTANEA_MS = 60000;
+
 /** Tolerância entre a data da mensagem e o recebimento antes de tratar como histórico. */
 export const MINUTOS_REENTREGA = 5;
 /** Janela em que uma conversa conta como aberta agora (lead novo de verdade). */
@@ -99,9 +104,12 @@ export async function jaTeveBoasVindas(db: any, ownerId: string, conversaId: str
 }
 
 /** A conversa já tinha mensagem antes desta? Então o contato não é lead novo. */
-export async function contatoJaConhecido(db: any, ownerId: string, conversaId: string, messageId: string): Promise<boolean> {
+export async function contatoJaConhecido(db: any, ownerId: string, conversaId: string, messageId: string, abertaEm = NaN): Promise<boolean> {
   const anteriores = (await db.CRMMensagem.filter({ owner_id: ownerId, conversa_id: conversaId }, "-created_date", 10)) || [];
-  return anteriores.some((m: any) => String(m?.meta_message_id || "") !== String(messageId || ""));
+  // 22/12/2026: mensagem do cliente gravada junto da abertura da conversa não é histórico (caso Bruno Guedes)
+  const simultanea = (m: any) => m?.direcao === "recebida" && m?.origem !== "history" &&
+    Math.abs(quandoMs(m) - abertaEm) <= JANELA_SIMULTANEA_MS;
+  return anteriores.some((m: any) => String(m?.meta_message_id || "") !== String(messageId || "") && !simultanea(m));
 }
 
 export type DecisaoBoasVindas = { ok: boolean; motivo: string };
@@ -123,18 +131,27 @@ export async function decideBoasVindas(ctx: {
   recebidoEm: number;
   historico: boolean;
   minutosConversaNova?: number;
+  /** Texto da mensagem: cliente já cadastrado só recebe quando quer comprar. */
+  texto?: string;
+  esperar?: (ms: number) => Promise<void>;
 }): Promise<DecisaoBoasVindas> {
   const { db, ownerId, conversa, fromMe, chave, telefone, messageId, recebidoEm, historico } = ctx;
   if (historico) return { ok: false, motivo: "historico" };
   if (fromMe) return { ok: false, motivo: "from_me" };
   if (String(chave || "").trim().toLowerCase() === "off") return { ok: false, motivo: "desligado" };
   if (!conversa?.id) return { ok: false, motivo: "sem_conversa" };
-  if (conversa?.cliente_id) return { ok: false, motivo: "cliente_existente" };
   if (!conversaRecemCriada(conversa, recebidoEm, ctx.minutosConversaNova)) {
     return { ok: false, motivo: "conversa_existente" };
   }
+  // 22/12/2026: cadastro (ex.: conta aberta na loja) não bloqueia mais quem abre conversa querendo comprar
+  if (conversa?.cliente_id && !querComprar(ctx.texto)) {
+    // O pedido pode ter vindo numa segunda mensagem do mesmo instante: espera e confere
+    await (ctx.esperar || ((ms: number) => new Promise<void>((r) => setTimeout(r, ms))))(1500);
+    const juntas = (await db.CRMMensagem.filter({ owner_id: ownerId, conversa_id: conversa.id, direcao: "recebida" }, "-created_date", 10)) || [];
+    if (!juntas.some((m: any) => m?.origem !== "history" && querComprar(m?.conteudo))) return { ok: false, motivo: "cliente_existente" };
+  }
   if (await jaTeveBoasVindas(db, ownerId, conversa.id, telefone)) return { ok: false, motivo: "ja_enviada" };
-  if (await contatoJaConhecido(db, ownerId, conversa.id, messageId)) return { ok: false, motivo: "contato_conhecido" };
+  if (await contatoJaConhecido(db, ownerId, conversa.id, messageId, quandoMs(conversa))) return { ok: false, motivo: "contato_conhecido" };
   return { ok: true, motivo: "" };
 }
 

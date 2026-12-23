@@ -97,7 +97,7 @@ Deno.test('(b) contato que já tem conversa/histórico não recebe boas-vindas',
 
   // cliente já cadastrado / mensagem do dono / chave desligada (travas antigas)
   const base: any = { db: fakeDb(), ownerId: 'u1', fromMe: false, chave: '', telefone: '553799999999', messageId: 'N', recebidoEm: AGORA, historico: false };
-  eq(await decideBoasVindas({ ...base, conversa: conversaNova({ cliente_id: 'c1' }) }), { ok: false, motivo: 'cliente_existente' }, 'cliente cadastrado não recebe');
+  eq(await decideBoasVindas({ ...base, esperar: async () => {}, texto: 'oi, tudo bem?', conversa: conversaNova({ cliente_id: 'c1' }) }), { ok: false, motivo: 'cliente_existente' }, 'cliente cadastrado não recebe');
   eq(await decideBoasVindas({ ...base, conversa: conversaNova(), fromMe: true }), { ok: false, motivo: 'from_me' }, 'mensagem do dono não dispara');
   eq(await decideBoasVindas({ ...base, conversa: conversaNova(), chave: 'off' }), { ok: false, motivo: 'desligado' }, 'chave CRM_BOAS_VINDAS=off desliga');
 });
@@ -169,4 +169,25 @@ Deno.test('boas-vindas com status erro não conta como enviada', async () => {
     { id: 'm0', owner_id: 'u1', conversa_id: 'conv-1', telefone: '5537977776666', origem: 'sistema', direcao: 'enviada', status: 'erro', meta_message_id: '' }
   ]);
   ok(!(await jaTeveBoasVindas(db, 'u1', 'conv-1', '5537977776666')), 'linha de erro não bloqueia o reenvio');
+});
+
+// ─── 22/12/2026: cadastrado que quer comprar e mensagens simultâneas ────────
+Deno.test('cliente cadastrado: recebe quando quer comprar; pessoal e pós-venda não', async () => {
+  const base: any = { ownerId: 'u1', fromMe: false, chave: '', telefone: '553184520000', messageId: 'N', recebidoEm: AGORA, historico: false, esperar: async () => {} };
+  const decide = (texto: string, seed: any[] = []) => decideBoasVindas({ ...base, db: fakeDb(seed), texto, conversa: conversaNova({ cliente_id: 'c1' }) });
+  ok((await decide('Olá! Quero pedir: Kettlebell Pintado 40kg (cód. KP40). Quantidade: ___.')).ok, 'pedido do site');
+  for (const t of ['Feliz natal!', 'me manda o pix', 'churrasco hoje?', 'cadê meu pedido de anilha?', '[Mídia]']) {
+    eq(await decide(t), { ok: false, motivo: 'cliente_existente' }, t);
+  }
+  ok((await decide('[Mensagem não textual]', [{ id: 'b', owner_id: 'u1', conversa_id: 'conv-1', direcao: 'recebida', origem: 'waha',
+    conteudo: 'quero comprar anilha', meta_message_id: 'B', created_date: new Date(AGORA).toISOString() }])).ok, 'pedido na mensagem gêmea');
+});
+
+Deno.test('duas mensagens no mesmo instante: a que abriu a conversa recebe, a outra não', async () => {
+  const outra = { id: 'b', owner_id: 'u1', conversa_id: 'conv-1', direcao: 'recebida', origem: 'waha', conteudo: 'quero anilha',
+    meta_message_id: 'B', created_date: new Date(AGORA).toISOString() };
+  const base: any = { ownerId: 'u1', fromMe: false, chave: '', telefone: '5519990000000', recebidoEm: AGORA, historico: false };
+  ok((await decideBoasVindas({ ...base, db: fakeDb([outra]), messageId: 'A', conversa: conversaNova() })).ok, 'vencedora recebe');
+  ok(!(await decideBoasVindas({ ...base, db: fakeDb([outra]), messageId: 'B', conversa: conversaNova({ _nova: false }) })).ok, 'perdedora não');
+  eq((await decideBoasVindas({ ...base, db: fakeDb([{ ...outra, direcao: 'enviada' }]), messageId: 'A', conversa: conversaNova() })).motivo, 'contato_conhecido', 'se o dono já escreveu, não');
 });
