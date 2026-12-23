@@ -1,0 +1,73 @@
+{
+  "name": "FichaProduto",
+  "type": "object",
+  "description": "Ficha completa opcional de um produto (item 034). Uma por ProductTemplate. Leitura s\u00f3 de admin: o rascunho \u00e9 privado e nunca deve ir para ProductTemplate, que tem leitura p\u00fablica. Gravar sempre pela fun\u00e7\u00e3o fichaProduto, que valida textos e arquivos.",
+  "properties": {
+    "product_id": {
+      "type": "string",
+      "description": "ID do ProductTemplate"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "rascunho",
+        "publicada"
+      ],
+      "enumColors": [
+        "gray",
+        "green"
+      ],
+      "default": "rascunho",
+      "description": "Se existe vers\u00e3o liberada. Liberar conte\u00fado n\u00e3o ativa oferta."
+    },
+    "rascunho": {
+      "type": "object",
+      "additionalProperties": true,
+      "description": "Conte\u00fado em edi\u00e7\u00e3o (titulo, blocos, especificacoes, fotos, videos). Formato em base44/shared/fichaProduto.ts"
+    },
+    "publicada": {
+      "type": "object",
+      "additionalProperties": true,
+      "description": "C\u00f3pia do conte\u00fado liberado. \u00danica parte que poder\u00e1 ser entregue ao p\u00fablico."
+    },
+    "publicada_em": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "publicada_por": {
+      "type": "string",
+      "description": "ID do usu\u00e1rio que liberou"
+    }
+  },
+  "required": [
+    "product_id"
+  ],
+  "x-security": {
+    "read": "admin",
+    "create": "admin",
+    "update": "admin",
+    "delete": "admin"
+  },
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}
