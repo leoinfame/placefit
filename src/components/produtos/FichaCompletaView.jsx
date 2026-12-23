@@ -60,7 +60,7 @@ export default function FichaCompletaView({ produto, conteudo, urls = {} }) {
       <h2 className="mt-2 text-4xl font-extrabold tracking-tight break-words">{c.titulo || produto?.nome}</h2>
 
       {fotos.length > 0 && (
-        <div className="mt-5 grid gap-3" style={{ gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 140px), 1fr))" }}>
+        <div className="mt-5 grid gap-3" style={{ gridTemplateColumns: "repeat(auto-fill, minmax(max(100px, 30%), 1fr))" }}>
           {fotos.map((f, i) => (
             <Foto key={(f.uri || f.capa) + i + (urls[f.uri] || "")} src={f.capa || urls[f.uri]} alt={f.alt} legenda={f.legenda} />
           ))}
