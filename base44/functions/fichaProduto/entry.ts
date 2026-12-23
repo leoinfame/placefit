@@ -23,7 +23,7 @@ export default async function (req) {
     // Lê só o começo do arquivo para conferir tipo real e tamanho.
     const conferir = async (uri: string, uso: string): Promise<string | null> => {
       if (!uriPrivada(uri, appId)) return 'Arquivo inválido.';
-      const r = await fetch(await assinar(uri, 120), { headers: { Range: 'bytes=0-63' }, signal: AbortSignal.timeout(15000) });
+      const r = await fetch(await assinar(uri, 120), { headers: { Range: 'bytes=0-15' }, signal: AbortSignal.timeout(15000) });
       if (!r.ok || !r.body) return 'Não foi possível ler o arquivo enviado.';
       const total = r.headers.get('content-range')?.split('/')[1] || (r.status === 200 ? r.headers.get('content-length') : null);
       const leitor = r.body.getReader();
