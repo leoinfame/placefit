@@ -26,6 +26,8 @@ const CATEGORIAS = [
   "Barras",
   "Puxadores",
   "Suportes",
+  "Acessórios",
+  "Estruturas",
   "Outros",
 ];
 
