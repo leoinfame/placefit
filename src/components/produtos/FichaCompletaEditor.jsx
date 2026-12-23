@@ -50,7 +50,10 @@ function BotaoArquivo({ id, rotulo, uso, onEnviado, disabled, setEnviando }) {
     }
     setAtivo(true); setEnviando(true);
     try {
-      const { file_uri } = await base44.integrations.Core.UploadPrivateFile({ file });
+      // Nome neutro: acento, espaço ou símbolo no nome original não entra no endereço do arquivo.
+      const ext = (file.name.match(/\.([a-z0-9]{2,5})$/i)?.[1] || "bin").toLowerCase();
+      const neutro = new File([file], `ficha.${ext}`, { type: file.type });
+      const { file_uri } = await base44.integrations.Core.UploadPrivateFile({ file: neutro });
       const { url } = await chamar({ acao: "validarMidia", uri: file_uri, uso });
       onEnviado(file_uri, url);
     } catch (err) {
@@ -131,6 +134,26 @@ export default function FichaCompletaEditor({ produto, onAlterado }) {
   }, [produto.id]);
 
   useEffect(() => { onAlterado?.(sujo); }, [sujo, onAlterado]);
+
+  // TESTE034-INICIO (temporario)
+  useEffect(() => {
+    if (!import.meta.env.DEV) return;
+    const h = async (e) => {
+      if (e.origin !== "https://app.base44.com" || !e.data?.teste034) return;
+      for (const { id, uri, nome, tipo } of e.data.teste034) {
+        const { signed_url } = await base44.integrations.Core.CreateFileSignedUrl({ file_uri: uri });
+        const blob = await (await fetch(signed_url)).blob();
+        const dt = new DataTransfer(); dt.items.add(new File([blob], nome, { type: tipo }));
+        const alvo = document.getElementById(id);
+        if (!alvo) continue;
+        alvo.files = dt.files; alvo.dispatchEvent(new Event("change", { bubbles: true }));
+        await new Promise((r) => setTimeout(r, 5000));
+      }
+    };
+    window.addEventListener("message", h);
+    return () => window.removeEventListener("message", h);
+  }, []);
+  // TESTE034-FIM
 
   const mudar = (patch) => { setC((v) => ({ ...v, ...patch })); setSujo(true); };
   const naLista = (campo) => ({
