@@ -2,7 +2,7 @@ import React, { useState, useEffect, useMemo, useCallback } from "react";
 import { base44 } from "@/api/base44Client";
 import {
   Search, Plus, Pencil, Trash2, Loader2, Package, PackageSearch,
-  DollarSign, AlertTriangle, ShieldCheck, Layers, Power, PowerOff, Check, Upload, GitMerge,
+  DollarSign, AlertTriangle, ShieldCheck, Layers, Power, PowerOff, Check, Upload, GitMerge, FileText,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -18,6 +18,7 @@ import { useToast } from "@/components/ui/use-toast";
 import TemplateForm from "@/components/admin/TemplateForm";
 import ImportarTemplatesCsv from "@/components/produtos/ImportarTemplatesCsv";
 import FotoUploadModal from "@/components/produtos/FotoUploadModal";
+import FichaCompletaEditor from "@/components/produtos/FichaCompletaEditor";
 import AdminCatalogoGrouped from "@/components/produtos/AdminCatalogoGrouped";
 import MergeTemplatesDialog from "@/components/admin/MergeTemplatesDialog";
 
@@ -39,6 +40,8 @@ export default function AdminProdutos() {
   const [editingTpl, setEditingTpl] = useState(null);
   const [confirmDeleteTpl, setConfirmDeleteTpl] = useState(null);
   const [fotoModalTpl, setFotoModalTpl] = useState(null);
+  const [fichaTpl, setFichaTpl] = useState(null);
+  const [fichaSuja, setFichaSuja] = useState(false);
   const [selectedTpls, setSelectedTpls] = useState(new Set());
   const [bulkTplAction, setBulkTplAction] = useState(null); // null | 'delete' | 'activate' | 'deactivate'
   const [importOpen, setImportOpen] = useState(false);
@@ -480,12 +483,35 @@ export default function AdminProdutos() {
               {editingTpl ? "Editar Produto do Catálogo" : "Adicionar Produto ao Catálogo"}
             </DialogTitle>
           </DialogHeader>
+          {editingTpl && (
+            <div className="flex items-center justify-between gap-3 flex-wrap rounded-lg border bg-gray-50 px-3 py-2">
+              <span className="text-sm text-gray-600">Textos, medidas, fotos e vídeos extras (opcional)</span>
+              <Button type="button" size="sm" variant="outline" onClick={() => setFichaTpl(editingTpl)}>
+                <FileText className="w-4 h-4 mr-2" /> Ficha completa
+              </Button>
+            </div>
+          )}
           <TemplateForm
             open={formOpen}
             editingTemplate={editingTpl}
             onSave={handleSaveTemplate}
             onClose={() => { setFormOpen(false); setEditingTpl(null); }}
           />
+        </DialogContent>
+      </Dialog>
+
+      {/* === MODAL: FICHA COMPLETA (item 034) === */}
+      <Dialog open={!!fichaTpl} onOpenChange={(o) => {
+        if (o || (fichaSuja && !window.confirm("Há alterações não salvas na ficha. Fechar mesmo assim?"))) return;
+        setFichaTpl(null); setFichaSuja(false);
+      }}>
+        <DialogContent className="max-w-4xl max-h-[92vh] overflow-y-auto pb-0">
+          <DialogHeader>
+            <DialogTitle className="flex items-center gap-2 pr-6">
+              <FileText className="w-5 h-5 text-blue-600" /> Ficha completa: {fichaTpl?.nome}
+            </DialogTitle>
+          </DialogHeader>
+          {fichaTpl && <FichaCompletaEditor key={fichaTpl.id} produto={fichaTpl} onAlterado={setFichaSuja} />}
         </DialogContent>
       </Dialog>
 
