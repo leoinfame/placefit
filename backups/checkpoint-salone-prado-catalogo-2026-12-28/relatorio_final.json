@@ -1,12 +1,11 @@
 {
-  "gerado_em": "2026-12-28T02:58:19.598Z",
+  "gerado_em": "2026-12-28T02:58:44.576Z",
   "checkpoint": "/app/backups/checkpoint-salone-prado-catalogo-2026-12-28",
   "counts": {
-    "targetTemplates": 1039,
     "activeSp": 895,
-    "activeTpls": 875,
-    "activeGroups": 160,
-    "noPhoto": 3,
+    "activeTpls": 870,
+    "activeGroups": 157,
+    "noPhoto": 4,
     "noDesc": 0,
     "missingSpecs": 0,
     "newDrafts": 7,
@@ -16,13 +15,15 @@
     "woodWithCode": 17,
     "hmcKitsActive": 2,
     "hmcAvulsoActive": 0,
-    "revSalomeActive": 242
+    "revSalomeActive": 241,
+    "revMismatch": 1,
+    "basePriceChanged": 0
   },
   "lists": {
     "noPhoto": [
       {
-        "cod": "ANI-N066-20",
-        "nome": "Anilha Bumper 20kg",
+        "cod": "ANI-N066-05",
+        "nome": "Anilha Bumper 5kg",
         "cat": "Anilhas"
       },
       {
@@ -33,6 +34,11 @@
       {
         "cod": "ANI-N066-10",
         "nome": "Anilha Bumper 10kg",
+        "cat": "Anilhas"
+      },
+      {
+        "cod": "ANI-N066-20",
+        "nome": "Anilha Bumper 20kg",
         "cat": "Anilhas"
       }
     ],
@@ -52,22 +58,22 @@
         "cod_origem": "1803"
       },
       {
-        "cod": "WOOD-DUMBBELL-16",
-        "ativo": false,
-        "foto": true,
-        "cod_origem": "1815-26"
-      },
-      {
-        "cod": "WOOD-HALTER-04",
-        "ativo": false,
-        "foto": true,
-        "cod_origem": "1806"
-      },
-      {
         "cod": "WOOD-DUMBBELL-20",
         "ativo": false,
         "foto": true,
         "cod_origem": "1817-26"
+      },
+      {
+        "cod": "WOOD-HALTER-03",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1805"
+      },
+      {
+        "cod": "WOOD-SUP-HALTER",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1251"
       },
       {
         "cod": "WOOD-HALTER-09",
@@ -76,10 +82,16 @@
         "cod_origem": "1811"
       },
       {
-        "cod": "WOOD-HALTER-03",
+        "cod": "WOOD-DUMBBELL-16",
         "ativo": false,
         "foto": true,
-        "cod_origem": "1805"
+        "cod_origem": "1815-26"
+      },
+      {
+        "cod": "WOOD-SUP-DUMBBELL",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1757"
       },
       {
         "cod": "WOOD-DUMBBELL-18",
@@ -94,16 +106,10 @@
         "cod_origem": "1810"
       },
       {
-        "cod": "WOOD-HALTER-07",
+        "cod": "WOOD-HALTER-04",
         "ativo": false,
         "foto": true,
-        "cod_origem": "1809"
-      },
-      {
-        "cod": "WOOD-HALTER-06",
-        "ativo": false,
-        "foto": true,
-        "cod_origem": "1808"
+        "cod_origem": "1806"
       },
       {
         "cod": "WOOD-DUMBBELL-14",
@@ -112,28 +118,28 @@
         "cod_origem": "1814-26"
       },
       {
-        "cod": "WOOD-SUP-DUMBBELL",
-        "ativo": false,
-        "foto": true,
-        "cod_origem": "1757"
-      },
-      {
         "cod": "WOOD-DUMBBELL-12",
         "ativo": false,
         "foto": true,
         "cod_origem": "1813-26"
       },
       {
-        "cod": "WOOD-SUP-HALTER",
+        "cod": "WOOD-HALTER-07",
         "ativo": false,
         "foto": true,
-        "cod_origem": "1251"
+        "cod_origem": "1809"
       },
       {
         "cod": "WOOD-HALTER-10",
         "ativo": false,
         "foto": true,
         "cod_origem": "1812"
+      },
+      {
+        "cod": "WOOD-HALTER-06",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1808"
       },
       {
         "cod": "WOOD-HALTER-05",
@@ -166,12 +172,12 @@
     ],
     "newDrafts": [
       {
-        "cod": "SUP-N031",
-        "nome": "Suporte para Dumbbell Especial Maior - 6 pares",
+        "cod": "SUP-N032",
+        "nome": "Suporte para Dumbbell Especial Maior - 8 pares",
         "ativo": false,
         "foto": true,
         "grupo": "Suporte para Dumbbell Especial Maior",
-        "vr": "6 pares",
+        "vr": "8 pares",
         "preco": 0,
         "disp": false
       },
@@ -186,32 +192,32 @@
         "disp": false
       },
       {
+        "cod": "SUP-N031",
+        "nome": "Suporte para Dumbbell Especial Maior - 6 pares",
+        "ativo": false,
+        "foto": true,
+        "grupo": "Suporte para Dumbbell Especial Maior",
+        "vr": "6 pares",
+        "preco": 0,
+        "disp": false
+      },
+      {
+        "cod": "PUX-N021",
+        "nome": "Puxador Inox Especial",
+        "ativo": false,
+        "foto": false,
+        "grupo": "Puxador Inox",
+        "vr": "Especial",
+        "preco": 0,
+        "disp": false
+      },
+      {
         "cod": "PUX-N019",
         "nome": "Puxador U",
         "ativo": false,
         "foto": false,
         "grupo": "Puxador U",
         "vr": "Único",
-        "preco": 0,
-        "disp": false
-      },
-      {
-        "cod": "TIJ-N023",
-        "nome": "Tijolinho BC Pintado 5kg",
-        "ativo": false,
-        "foto": true,
-        "grupo": "Tijolinho BC Pintado",
-        "vr": "5 kg",
-        "preco": 0,
-        "disp": false
-      },
-      {
-        "cod": "SUP-N032",
-        "nome": "Suporte para Dumbbell Especial Maior - 8 pares",
-        "ativo": false,
-        "foto": true,
-        "grupo": "Suporte para Dumbbell Especial Maior",
-        "vr": "8 pares",
         "preco": 0,
         "disp": false
       },
@@ -226,159 +232,16 @@
         "disp": false
       },
       {
-        "cod": "PUX-N021",
-        "nome": "Puxador Inox Especial",
+        "cod": "TIJ-N023",
+        "nome": "Tijolinho BC Pintado 5kg",
         "ativo": false,
-        "foto": false,
-        "grupo": "Puxador Inox",
-        "vr": "Especial",
+        "foto": true,
+        "grupo": "Tijolinho BC Pintado",
+        "vr": "5 kg",
         "preco": 0,
         "disp": false
       }
     ],
-    "revMismatch": [
-      {
-        "cod": "AVI3",
-        "nome": "Anilha Vazada Injetado 3kg",
-        "rev": 25.5,
-        "base": 32.94,
-        "diff": -7.44
-      },
-      {
-        "cod": "AVI1",
-        "nome": "Anilha Vazada Injetado 1kg",
-        "rev": 8.5,
-        "base": 10.98,
-        "diff": -2.48
-      },
-      {
-        "cod": "AVI4",
-        "nome": "Anilha Vazada Injetado 4kg",
-        "rev": 34,
-        "base": 43.92,
-        "diff": -9.92
-      },
-      {
-        "cod": "AVI2",
-        "nome": "Anilha Vazada Injetado 2kg",
-        "rev": 17,
-        "base": 21.96,
-        "diff": -4.96
-      },
-      {
-        "cod": "AVI5",
-        "nome": "Anilha Vazada Injetado 5kg",
-        "rev": 42.5,
-        "base": 54.9,
-        "diff": -12.4
-      },
-      {
-        "cod": "AVI10",
-        "nome": "Anilha Vazada Injetado 10kg",
-        "rev": 85,
-        "base": 109.8,
-        "diff": -24.8
-      },
-      {
-        "cod": "AVI15",
-        "nome": "Anilha Vazada Injetado 15kg",
-        "rev": 127.5,
-        "base": 164.7,
-        "diff": -37.2
-      },
-      {
-        "cod": "AVI20",
-        "nome": "Anilha Vazada Injetado 20kg",
-        "rev": 170,
-        "base": 219.6,
-        "diff": -49.6
-      },
-      {
-        "cod": "KE12",
-        "nome": "Kettlebell Emborrachado 12kg",
-        "rev": 120.48,
-        "base": 131.76,
-        "diff": -11.28
-      },
-      {
-        "cod": "KE8",
-        "nome": "Kettlebell Emborrachado 8kg",
-        "rev": 80.32,
-        "base": 87.84,
-        "diff": -7.52
-      },
-      {
-        "cod": "KE30",
-        "nome": "Kettlebell Emborrachado 30kg",
-        "rev": 301.2,
-        "base": 329.4,
-        "diff": -28.2
-      },
-      {
-        "cod": "KE20",
-        "nome": "Kettlebell Emborrachado 20kg",
-        "rev": 200.8,
-        "base": 219.6,
-        "diff": -18.8
-      },
-      {
-        "cod": "KE28",
-        "nome": "Kettlebell Emborrachado 28kg",
-        "rev": 281.12,
-        "base": 307.44,
-        "diff": -26.32
-      },
-      {
-        "cod": "KE4",
-        "nome": "Kettlebell Emborrachado 4kg",
-        "rev": 40.16,
-        "base": 43.92,
-        "diff": -3.76
-      },
-      {
-        "cod": "KE26",
-        "nome": "Kettlebell Emborrachado 26kg",
-        "rev": 261.04,
-        "base": 285.48,
-        "diff": -24.44
-      },
-      {
-        "cod": "KE16",
-        "nome": "Kettlebell Emborrachado 16kg",
-        "rev": 160.64,
-        "base": 175.68,
-        "diff": -15.04
-      },
-      {
-        "cod": "KE38",
-        "nome": "Kettlebell Emborrachado 38kg",
-        "rev": 381.52,
-        "base": 417.24,
-        "diff": -35.72
-      },
-      {
-        "cod": "KE18",
-        "nome": "Kettlebell Emborrachado 18kg",
-        "rev": 180.72,
-        "base": 197.64,
-        "diff": -16.92
-      },
-      {
-        "cod": "KE40",
-        "nome": "Kettlebell Emborrachado 40kg",
-        "rev": 401.6,
-        "base": 439.2,
-        "diff": -37.6
-      },
-      {
-        "cod": "KE10",
-        "nome": "Kettlebell Emborrachado 10kg",
-        "rev": 100.4,
-        "base": 109.8,
-        "diff": -9.4
-      }
-    ],
-    "revMismatchCount": 201,
     "fabricante": {
       "telefone": "(37) 99907-9950 / (37) 3381-1944",
       "email": "contato@anilhasdeferro.com.br",
@@ -388,25 +251,24 @@
   },
   "store": {
     "totalGroups": 335,
-    "mfVar": 238,
+    "mfVar": 240,
     "mfGroups": 52,
-    "noPhotoField": 238,
+    "priceBad": 35,
     "examples": [
       {
         "cod": "ANI-N064-05",
         "nome": "Anilha Evo Niquel - Cromada - Anel Inox 5kg",
-        "preco": 250.99,
-        "grupo": "Anilha Evo Níquel - Cromada - Anel Inox"
+        "preco": 250.99
       },
       {
         "cod": "AVIO1",
         "nome": "Anilha Vazada Injetado Olímpica 1kg",
-        "preco": 9.27,
-        "grupo": "Anilha Vazada Injetada"
+        "preco": 10.98
       },
       {
-        "cod": "KIT-N012",
-        "missing": true
+        "cod": "AVI3",
+        "nome": "Anilha Vazada Injetado 3kg",
+        "preco": 32.94
       },
       {
         "cod": "AF-030",

@@ -19,6 +19,8 @@ async function fetchAll(filterFn, pageSize = 500) {
 
 // Normaliza medidas e pesos que aparecem no nome para reunir SKUs da mesma família.
 // O grupo_variacao cadastrado na PlaceFit sempre tem prioridade.
+// Normaliza medidas e pesos que aparecem no nome para reunir SKUs da mesma família.
+// O grupo_variacao cadastrado na PlaceFit sempre tem prioridade.
 const familyName = (name) => (name || "")
   .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
   .toLowerCase()
@@ -37,8 +39,8 @@ const variationLabel = (t) => {
 };
 
 const groupKey = (t) => t.grupo_variacao
-  ? \`gv|\${t.grupo_variacao}\`
-  : \`family|\${t.categoria || ""}|\${familyName(t.nome)}\`;
+  ? "gv|" + t.grupo_variacao
+  : "family|" + (t.categoria || "") + "|" + familyName(t.nome);
 
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") {
