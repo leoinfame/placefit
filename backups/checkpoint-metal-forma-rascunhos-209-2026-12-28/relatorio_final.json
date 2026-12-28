@@ -1,0 +1,229 @@
+{
+  "gerado_em": "2026-12-28T02:42:09.192Z",
+  "counts": {
+    "tplsTotal": 3605,
+    "fabSpsTotal": 567,
+    "revMFTotal": 543,
+    "newTpls": 285,
+    "newActive": 277,
+    "newDraft": 8,
+    "newFab": 285,
+    "newRev": 277,
+    "activeMF": 543,
+    "activeMFGroups": 137,
+    "newActiveGroups": 34,
+    "existingMFActive": 191,
+    "existingMFInactive": 16
+  },
+  "checks": {
+    "missingRev": 0,
+    "missingPhoto": 0,
+    "draftProblems": [],
+    "priceIssues": [],
+    "priceIssueCount": 0,
+    "dupNamesNew": [],
+    "dupCodes": [],
+    "dupFab": [],
+    "dupRev": [],
+    "dupRevAll": [],
+    "changedOldTpl": [],
+    "changedOldTplCount": 0,
+    "changedOldSp": [],
+    "changedOldSpCount": 0
+  },
+  "store": {
+    "status": 200,
+    "totalGroups": 335,
+    "mfVar": 543,
+    "mfGroups": 158,
+    "mism": [],
+    "mismCount": 0,
+    "examples": [
+      {
+        "cod": "MF-RASC-336",
+        "nome": "Barra Montada Reta Sextavada Texturizada n6",
+        "preco": 250.43
+      },
+      {
+        "cod": "MF-RASC-311",
+        "nome": "Dumbbell Montado Injetado Cromado 8kg",
+        "preco": 149.35
+      },
+      {
+        "cod": "MF-RASC-422",
+        "nome": "Eixo Barra Montada Reta Cromado n18",
+        "preco": 199.18
+      },
+      {
+        "cod": "MF-RASC-212",
+        "nome": "Puxador Anatômico n1",
+        "preco": 81.67
+      },
+      {
+        "cod": "MF-RASC-230",
+        "nome": "Anilha Injetada 2kg",
+        "preco": 22.07
+      },
+      {
+        "cod": "MF-RASC-208",
+        "nome": "Barra Maciça Recartilhada Reta 1,2m KTL E-COAT com Presilha Espiral",
+        "preco": 198.28
+      }
+    ]
+  },
+  "cat": {
+    "count": 543,
+    "newCount": 277,
+    "examples": [
+      {
+        "cod": "MF-RASC-336",
+        "nome": "Barra Montada Reta Sextavada Texturizada n6",
+        "preco": 201.96
+      },
+      {
+        "cod": "MF-RASC-311",
+        "nome": "Dumbbell Montado Injetado Cromado 8kg",
+        "preco": 120.44
+      },
+      {
+        "cod": "MF-RASC-422",
+        "nome": "Eixo Barra Montada Reta Cromado n18",
+        "preco": 160.63
+      },
+      {
+        "cod": "MF-RASC-212",
+        "nome": "Puxador Anatômico n1",
+        "preco": 65.86
+      }
+    ]
+  },
+  "byFam": {
+    "barras KTL/pump/oca": {
+      "total": 4,
+      "active": 4,
+      "draft": 0
+    },
+    "puxadores anatômicos": {
+      "total": 8,
+      "active": 8,
+      "draft": 0
+    },
+    "suportes/bancos": {
+      "total": 8,
+      "active": 6,
+      "draft": 2
+    },
+    "acessórios": {
+      "total": 2,
+      "active": 1,
+      "draft": 1
+    },
+    "anilhas injetadas standard/olímpica": {
+      "total": 11,
+      "active": 11,
+      "draft": 0
+    },
+    "halteres sextavados texturizados": {
+      "total": 11,
+      "active": 11,
+      "draft": 0
+    },
+    "dumbbells sextavados texturizados": {
+      "total": 24,
+      "active": 24,
+      "draft": 0
+    },
+    "halteres sextavados pintados": {
+      "total": 11,
+      "active": 11,
+      "draft": 0
+    },
+    "dumbbells sextavados pintados": {
+      "total": 24,
+      "active": 24,
+      "draft": 0
+    },
+    "dumbbells montados injetados cromados": {
+      "total": 25,
+      "active": 25,
+      "draft": 0
+    },
+    "barras montadas reta sextavada": {
+      "total": 20,
+      "active": 20,
+      "draft": 0
+    },
+    "barras montadas W sextavada": {
+      "total": 20,
+      "active": 20,
+      "draft": 0
+    },
+    "barras montadas cromada reta": {
+      "total": 23,
+      "active": 23,
+      "draft": 0
+    },
+    "barras montadas cromada W": {
+      "total": 23,
+      "active": 23,
+      "draft": 0
+    },
+    "eixos": {
+      "total": 41,
+      "active": 41,
+      "draft": 0
+    },
+    "dumbbells montados todo injetados": {
+      "total": 25,
+      "active": 25,
+      "draft": 0
+    },
+    "reparos/tubos": {
+      "total": 5,
+      "active": 0,
+      "draft": 5
+    }
+  },
+  "remainingDrafts": [
+    {
+      "cod": "MF-RASC-225",
+      "nome": "Suporte Apoio Bíceps Agachamento Supino",
+      "grupo": "Suporte Apoio Bíceps Agachamento Supino"
+    },
+    {
+      "cod": "MF-RASC-226",
+      "nome": "Sissy Squat",
+      "grupo": "Sissy Squat"
+    },
+    {
+      "cod": "MF-RASC-229",
+      "nome": "Luva HandGrip",
+      "grupo": "Luva HandGrip"
+    },
+    {
+      "cod": "MF-RASC-488",
+      "nome": "Kit Reparos Olímpica Rolamento SCH-1816",
+      "grupo": "Kit Reparos Olímpica Rolamento"
+    },
+    {
+      "cod": "MF-RASC-489",
+      "nome": "Kit Reparos Olímpica Rolamento SCH-1612",
+      "grupo": "Kit Reparos Olímpica Rolamento"
+    },
+    {
+      "cod": "MF-RASC-490",
+      "nome": "Borrachas Reposição Expositor Halter",
+      "grupo": "Borrachas Reposição Expositor Halter"
+    },
+    {
+      "cod": "MF-RASC-491",
+      "nome": "Tubo Papelão 2300x76x4 M",
+      "grupo": "Tubo Papelão"
+    },
+    {
+      "cod": "MF-RASC-492",
+      "nome": "Tubo Papelão 2070x76x4 F",
+      "grupo": "Tubo Papelão"
+    }
+  ]
+}
