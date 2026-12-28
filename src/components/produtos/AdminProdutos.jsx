@@ -21,6 +21,7 @@ import FotoUploadModal from "@/components/produtos/FotoUploadModal";
 import FichaCompletaEditor from "@/components/produtos/FichaCompletaEditor";
 import AdminCatalogoGrouped from "@/components/produtos/AdminCatalogoGrouped";
 import MergeTemplatesDialog from "@/components/admin/MergeTemplatesDialog";
+import { withReusableProductPhoto } from "@/utils/productImageReuse";
 
 const CATEGORIAS = [
   "Anilhas", "Halteres", "Dumbbells", "Barras Montadas",
@@ -116,8 +117,9 @@ export default function AdminProdutos() {
         await base44.entities.ProductTemplate.update(editingTpl.id, data);
         toast({ title: "Template atualizado!" });
       } else {
-        await base44.entities.ProductTemplate.create(data);
-        toast({ title: "Produto criado!" });
+        const dataWithPhoto = withReusableProductPhoto(data, templates);
+        await base44.entities.ProductTemplate.create(dataWithPhoto);
+        toast({ title: "Produto criado!", description: dataWithPhoto.foto_reutilizada ? "Imagem equivalente reaproveitada do catálogo compartilhado." : undefined });
       }
       setFormOpen(false);
       setEditingTpl(null);
