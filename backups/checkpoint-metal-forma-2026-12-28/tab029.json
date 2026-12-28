@@ -1,0 +1,1955 @@
+[
+ {
+  "code": "141000",
+  "name": "Barra Maciça Reta 30cm Espiral",
+  "praticada": 56.02,
+  "lojista": 57.76,
+  "especial": 63.66
+ },
+ {
+  "code": "141001",
+  "name": "40cm",
+  "praticada": 67.72,
+  "lojista": 69.81,
+  "especial": 76.95
+ },
+ {
+  "code": "141002",
+  "name": "1,2m",
+  "praticada": 162.81,
+  "lojista": 167.84,
+  "especial": 185.01
+ },
+ {
+  "code": "141003",
+  "name": "1,5m",
+  "praticada": 195.38,
+  "lojista": 201.42,
+  "especial": 222.02
+ },
+ {
+  "code": "141004",
+  "name": "1,6m",
+  "praticada": 205.61,
+  "lojista": 211.97,
+  "especial": 233.65
+ },
+ {
+  "code": "141005",
+  "name": "1,8m",
+  "praticada": 224.06,
+  "lojista": 230.99,
+  "especial": 254.61
+ },
+ {
+  "code": "141006",
+  "name": "2m",
+  "praticada": 246.39,
+  "lojista": 254.01,
+  "especial": 279.98
+ },
+ {
+  "code": "141008",
+  "name": "2,2m",
+  "praticada": 272.75,
+  "lojista": 281.18,
+  "especial": 309.94
+ },
+ {
+  "code": "141009",
+  "name": "W1,2m Espiral",
+  "praticada": 164.36,
+  "lojista": 169.45,
+  "especial": 186.78
+ },
+ {
+  "code": "141010",
+  "name": "H Espiral",
+  "praticada": 217.09,
+  "lojista": 223.8,
+  "especial": 246.69
+ },
+ {
+  "code": "142000",
+  "name": "Hexagonal Maciça Preta Pegada Cromada",
+  "praticada": 649.7,
+  "lojista": 669.79,
+  "especial": 738.29
+ },
+ {
+  "code": "142003",
+  "name": "Hexagonal Tubular",
+  "praticada": 317.87,
+  "lojista": 327.7,
+  "especial": 361.22
+ },
+ {
+  "code": "146754",
+  "name": "Reta30 LockPressMini",
+  "praticada": 68.89,
+  "lojista": 71.02,
+  "especial": 78.28
+ },
+ {
+  "code": "146755",
+  "name": "40",
+  "praticada": 80.58,
+  "lojista": 83.08,
+  "especial": 91.57
+ },
+ {
+  "code": "146756",
+  "name": "1,2",
+  "praticada": 182.34,
+  "lojista": 187.98,
+  "especial": 207.2
+ },
+ {
+  "code": "146757",
+  "name": "1,5",
+  "praticada": 210.88,
+  "lojista": 217.4,
+  "especial": 239.63
+ },
+ {
+  "code": "146758",
+  "name": "1,6",
+  "praticada": 221.11,
+  "lojista": 227.95,
+  "especial": 251.26
+ },
+ {
+  "code": "146759",
+  "name": "1,8",
+  "praticada": 240.82,
+  "lojista": 248.27,
+  "especial": 273.66
+ },
+ {
+  "code": "146760",
+  "name": "2m",
+  "praticada": 261.89,
+  "lojista": 269.99,
+  "especial": 297.61
+ },
+ {
+  "code": "146761",
+  "name": "2,2",
+  "praticada": 288.26,
+  "lojista": 297.17,
+  "especial": 327.57
+ },
+ {
+  "code": "146762",
+  "name": "W1,2 Lock",
+  "praticada": 179.87,
+  "lojista": 185.43,
+  "especial": 204.4
+ },
+ {
+  "code": "146763",
+  "name": "H Lock",
+  "praticada": 232.58,
+  "lojista": 239.78,
+  "especial": 264.3
+ },
+ {
+  "code": "141021",
+  "name": "Reta30 Rosca",
+  "praticada": 97.08,
+  "lojista": 100.08,
+  "especial": 110.31
+ },
+ {
+  "code": "141022",
+  "name": "40 Rosca",
+  "praticada": 108.77,
+  "lojista": 112.14,
+  "especial": 123.6
+ },
+ {
+  "code": "141023",
+  "name": "1,2 Rosca",
+  "praticada": 208.55,
+  "lojista": 215.0,
+  "especial": 236.99
+ },
+ {
+  "code": "141029",
+  "name": "W1,2 Rosca",
+  "praticada": 212.43,
+  "lojista": 219.0,
+  "especial": 241.4
+ },
+ {
+  "code": "141500",
+  "name": "Oca30 Cromada Espiral",
+  "praticada": 31.46,
+  "lojista": 32.44,
+  "especial": 35.75
+ },
+ {
+  "code": "141501",
+  "name": "Oca40",
+  "praticada": 34.97,
+  "lojista": 36.05,
+  "especial": 39.74
+ },
+ {
+  "code": "141502",
+  "name": "Oca1,2",
+  "praticada": 71.32,
+  "lojista": 73.53,
+  "especial": 81.05
+ },
+ {
+  "code": "141503",
+  "name": "Oca1,5",
+  "praticada": 83.73,
+  "lojista": 86.32,
+  "especial": 95.15
+ },
+ {
+  "code": "146769",
+  "name": "Oca Kit Pump1,3 Preta LockMiniPump",
+  "praticada": 80.97,
+  "lojista": 83.48,
+  "especial": 92.02
+ },
+ {
+  "code": "143000",
+  "name": "Olímpica20kg2,2 Cromada Agulha",
+  "praticada": 851.27,
+  "lojista": 877.6,
+  "especial": 967.36
+ },
+ {
+  "code": "143315",
+  "name": "Cromada Bronze",
+  "praticada": 851.27,
+  "lojista": 877.6,
+  "especial": 967.36
+ },
+ {
+  "code": "143001",
+  "name": "ZincoExtra Agulha",
+  "praticada": 851.27,
+  "lojista": 877.6,
+  "especial": 967.36
+ },
+ {
+  "code": "143304",
+  "name": "Zinco Bronze",
+  "praticada": 851.27,
+  "lojista": 877.6,
+  "especial": 967.36
+ },
+ {
+  "code": "147083",
+  "name": "KTL Agulha",
+  "praticada": 851.28,
+  "lojista": 877.61,
+  "especial": 967.36
+ },
+ {
+  "code": "146809",
+  "name": "Olímpica15kg2,0 Cromada Agulha",
+  "praticada": 736.53,
+  "lojista": 759.31,
+  "especial": 836.96
+ },
+ {
+  "code": "143301",
+  "name": "Bronze, ZincoAgulha, ZincoBronze",
+  "praticada": 736.53,
+  "lojista": 759.31,
+  "especial": 836.96
+ },
+ {
+  "code": "143010",
+  "name": "Bronze, ZincoAgulha, ZincoBronze",
+  "praticada": 736.53,
+  "lojista": 759.31,
+  "especial": 836.96
+ },
+ {
+  "code": "143291",
+  "name": "Bronze, ZincoAgulha, ZincoBronze",
+  "praticada": 736.53,
+  "lojista": 759.31,
+  "especial": 836.96
+ },
+ {
+  "code": "147084",
+  "name": "KTL",
+  "praticada": 736.52,
+  "lojista": 759.3,
+  "especial": 836.96
+ },
+ {
+  "code": "143020",
+  "name": "Olímpica10kg1,62 Cromada Agulha",
+  "praticada": 573.72,
+  "lojista": 591.46,
+  "especial": 651.95
+ },
+ {
+  "code": "143255",
+  "name": "Bronze, ZincoAgulha, ZincoBronze",
+  "praticada": 573.72,
+  "lojista": 591.46,
+  "especial": 651.95
+ },
+ {
+  "code": "143340",
+  "name": "Bronze, ZincoAgulha, ZincoBronze",
+  "praticada": 573.72,
+  "lojista": 591.46,
+  "especial": 651.95
+ },
+ {
+  "code": "143183",
+  "name": "Bronze, ZincoAgulha, ZincoBronze",
+  "praticada": 573.72,
+  "lojista": 591.46,
+  "especial": 651.95
+ },
+ {
+  "code": "147085",
+  "name": "KTL",
+  "praticada": 573.72,
+  "lojista": 591.47,
+  "especial": 651.96
+ },
+ {
+  "code": "146840",
+  "name": "Olímpica40lbs2,2 Cromada Agulha",
+  "praticada": 649.7,
+  "lojista": 669.79,
+  "especial": 738.29
+ },
+ {
+  "code": "146849",
+  "name": "Bronze, ZincoAgulha, ZincoBronze",
+  "praticada": 649.7,
+  "lojista": 669.79,
+  "especial": 738.29
+ },
+ {
+  "code": "146841",
+  "name": "Bronze, ZincoAgulha, ZincoBronze",
+  "praticada": 649.7,
+  "lojista": 669.79,
+  "especial": 738.29
+ },
+ {
+  "code": "146850",
+  "name": "Bronze, ZincoAgulha, ZincoBronze",
+  "praticada": 649.7,
+  "lojista": 669.79,
+  "especial": 738.29
+ },
+ {
+  "code": "147086",
+  "name": "KTL",
+  "praticada": 649.7,
+  "lojista": 669.79,
+  "especial": 738.3
+ },
+ {
+  "code": "146843",
+  "name": "30lbs2,0 Cromada Agulha",
+  "praticada": 572.16,
+  "lojista": 589.86,
+  "especial": 650.19
+ },
+ {
+  "code": "146852",
+  "name": "Bronze, ZincoAgulha, ZincoBronze",
+  "praticada": 572.16,
+  "lojista": 589.86,
+  "especial": 650.19
+ },
+ {
+  "code": "146844",
+  "name": "Bronze, ZincoAgulha, ZincoBronze",
+  "praticada": 572.16,
+  "lojista": 589.86,
+  "especial": 650.19
+ },
+ {
+  "code": "146853",
+  "name": "Bronze, ZincoAgulha, ZincoBronze",
+  "praticada": 572.16,
+  "lojista": 589.86,
+  "especial": 650.19
+ },
+ {
+  "code": "147087",
+  "name": "KTL",
+  "praticada": 572.17,
+  "lojista": 589.86,
+  "especial": 650.19
+ },
+ {
+  "code": "146846",
+  "name": "20lbs1,62 Cromada Agulha",
+  "praticada": 479.13,
+  "lojista": 493.95,
+  "especial": 544.47
+ },
+ {
+  "code": "146855",
+  "name": "Bronze, ZincoAgulha, ZincoBronze, KTL",
+  "praticada": 479.13,
+  "lojista": 493.95,
+  "especial": 544.47
+ },
+ {
+  "code": "146847",
+  "name": "Bronze, ZincoAgulha, ZincoBronze, KTL",
+  "praticada": 479.13,
+  "lojista": 493.95,
+  "especial": 544.47
+ },
+ {
+  "code": "146856",
+  "name": "Bronze, ZincoAgulha, ZincoBronze, KTL",
+  "praticada": 479.13,
+  "lojista": 493.95,
+  "especial": 544.47
+ },
+ {
+  "code": "147088",
+  "name": "Bronze, ZincoAgulha, ZincoBronze, KTL",
+  "praticada": 479.13,
+  "lojista": 493.95,
+  "especial": 544.47
+ },
+ {
+  "code": "146776",
+  "name": "Hexagonal Maciça Olímpica",
+  "praticada": 1038.9,
+  "lojista": 1071.03,
+  "especial": 1180.57
+ },
+ {
+  "code": "142002",
+  "name": "Hexagonal Tubular Olímpica",
+  "praticada": 472.94,
+  "lojista": 487.56,
+  "especial": 537.43
+ },
+ {
+  "code": "143030",
+  "name": "Olímpica1,8 Cromada Agulha",
+  "praticada": 547.96,
+  "lojista": 564.91,
+  "especial": 622.68
+ },
+ {
+  "code": "143040",
+  "name": "1,5",
+  "praticada": 475.85,
+  "lojista": 490.57,
+  "especial": 540.74
+ },
+ {
+  "code": "143050",
+  "name": "1,2",
+  "praticada": 446.54,
+  "lojista": 460.35,
+  "especial": 507.44
+ },
+ {
+  "code": "143070",
+  "name": "W",
+  "praticada": 441.92,
+  "lojista": 455.59,
+  "especial": 502.18
+ },
+ {
+  "code": "143080",
+  "name": "H",
+  "praticada": 479.13,
+  "lojista": 493.95,
+  "especial": 544.47
+ },
+ {
+  "code": "144500",
+  "name": "Presilha Espiral2voltas1pol Oca",
+  "praticada": 8.2,
+  "lojista": 8.46,
+  "especial": 9.32
+ },
+ {
+  "code": "144501",
+  "name": "Espiral1.1/8 Standard",
+  "praticada": 8.2,
+  "lojista": 8.46,
+  "especial": 9.32
+ },
+ {
+  "code": "144502",
+  "name": "LockPressPump Oca",
+  "praticada": 17.9,
+  "lojista": 18.45,
+  "especial": 20.34
+ },
+ {
+  "code": "144503",
+  "name": "LockPressMini Standard",
+  "praticada": 17.9,
+  "lojista": 18.45,
+  "especial": 20.34
+ },
+ {
+  "code": "144504",
+  "name": "LockPressOne Olímpica",
+  "praticada": 35.9,
+  "lojista": 37.01,
+  "especial": 40.8
+ },
+ {
+  "code": "146837",
+  "name": "RomanoD giro",
+  "praticada": 122.81,
+  "lojista": 126.61,
+  "especial": 139.55
+ },
+ {
+  "code": "146858",
+  "name": "RomanoD",
+  "praticada": 114.43,
+  "lojista": 117.97,
+  "especial": 130.03
+ },
+ {
+  "code": "147072",
+  "name": "RomanoD Angulado38",
+  "praticada": 105.26,
+  "lojista": 108.52,
+  "especial": 119.62
+ },
+ {
+  "code": "146831",
+  "name": "EstriboAberto",
+  "praticada": 81.71,
+  "lojista": 84.24,
+  "especial": 92.86
+ },
+ {
+  "code": "146859",
+  "name": "EstriboFechado",
+  "praticada": 91.52,
+  "lojista": 94.35,
+  "especial": 104.0
+ },
+ {
+  "code": "146860",
+  "name": "PulleyCurvo1,2 giro",
+  "praticada": 116.51,
+  "lojista": 120.12,
+  "especial": 132.4
+ },
+ {
+  "code": "146822",
+  "name": "PulleyCurvo",
+  "praticada": 108.27,
+  "lojista": 111.61,
+  "especial": 123.03
+ },
+ {
+  "code": "146861",
+  "name": "PulleyReto giro",
+  "praticada": 114.19,
+  "lojista": 117.72,
+  "especial": 129.76
+ },
+ {
+  "code": "146832",
+  "name": "PulleyReto",
+  "praticada": 105.95,
+  "lojista": 109.23,
+  "especial": 120.4
+ },
+ {
+  "code": "146819",
+  "name": "TriânguloGrande",
+  "praticada": 73.56,
+  "lojista": 75.84,
+  "especial": 83.6
+ },
+ {
+  "code": "146864",
+  "name": "TriGrande giro",
+  "praticada": 86.67,
+  "lojista": 89.35,
+  "especial": 98.49
+ },
+ {
+  "code": "146865",
+  "name": "TriPequeno",
+  "praticada": 58.68,
+  "lojista": 60.5,
+  "especial": 66.69
+ },
+ {
+  "code": "146838",
+  "name": "TriPeq giro",
+  "praticada": 71.79,
+  "lojista": 74.01,
+  "especial": 81.58
+ },
+ {
+  "code": "145051",
+  "name": "BigodeMaciço giro",
+  "praticada": 99.96,
+  "lojista": 103.05,
+  "especial": 113.59
+ },
+ {
+  "code": "146866",
+  "name": "TrícepsCurvo0,5 giro",
+  "praticada": 93.93,
+  "lojista": 96.83,
+  "especial": 106.74
+ },
+ {
+  "code": "146820",
+  "name": "Curvo",
+  "praticada": 85.61,
+  "lojista": 88.26,
+  "especial": 97.28
+ },
+ {
+  "code": "146821",
+  "name": "Reto giro",
+  "praticada": 93.93,
+  "lojista": 96.83,
+  "especial": 106.74
+ },
+ {
+  "code": "146830",
+  "name": "Reto",
+  "praticada": 85.61,
+  "lojista": 88.26,
+  "especial": 97.28
+ },
+ {
+  "code": "146863",
+  "name": "V giro",
+  "praticada": 95.06,
+  "lojista": 98.0,
+  "especial": 108.03
+ },
+ {
+  "code": "146862",
+  "name": "V",
+  "praticada": 66.67,
+  "lojista": 68.73,
+  "especial": 75.76
+ },
+ {
+  "code": "147031",
+  "name": "KitAnatômicos7",
+  "praticada": 854.03,
+  "lojista": 880.45,
+  "especial": 970.49
+ },
+ {
+  "code": "147056",
+  "name": "Multipegada",
+  "praticada": 482.31,
+  "lojista": 497.22,
+  "especial": 548.07
+ },
+ {
+  "code": "145000",
+  "name": "Corda",
+  "praticada": 76.19,
+  "lojista": 78.54,
+  "especial": 86.57
+ },
+ {
+  "code": "145012",
+  "name": "RomanoD giro",
+  "praticada": 134.5,
+  "lojista": 138.66,
+  "especial": 152.84
+ },
+ {
+  "code": "145011",
+  "name": "RomanoD",
+  "praticada": 127.69,
+  "lojista": 131.64,
+  "especial": 145.1
+ },
+ {
+  "code": "147025",
+  "name": "Angulado38",
+  "praticada": 111.11,
+  "lojista": 114.55,
+  "especial": 126.26
+ },
+ {
+  "code": "145020",
+  "name": "EstriboAberto",
+  "praticada": 92.87,
+  "lojista": 95.74,
+  "especial": 105.53
+ },
+ {
+  "code": "145025",
+  "name": "EstriboFechado",
+  "praticada": 103.58,
+  "lojista": 106.78,
+  "especial": 117.7
+ },
+ {
+  "code": "147028",
+  "name": "EstriboCrossoverNylon",
+  "praticada": 27.63,
+  "lojista": 28.49,
+  "especial": 31.4
+ },
+ {
+  "code": "146933",
+  "name": "PoliaBaixaTornozeleira",
+  "praticada": 35.33,
+  "lojista": 36.42,
+  "especial": 40.14
+ },
+ {
+  "code": "145030",
+  "name": "PulleyCurvo giro",
+  "praticada": 132.39,
+  "lojista": 136.49,
+  "especial": 150.45
+ },
+ {
+  "code": "145031",
+  "name": "PulleyCurvo",
+  "praticada": 123.02,
+  "lojista": 126.83,
+  "especial": 139.8
+ },
+ {
+  "code": "145035",
+  "name": "PulleyReto giro",
+  "praticada": 129.76,
+  "lojista": 133.78,
+  "especial": 147.46
+ },
+ {
+  "code": "145036",
+  "name": "PulleyReto",
+  "praticada": 120.4,
+  "lojista": 124.12,
+  "especial": 136.81
+ },
+ {
+  "code": "145040",
+  "name": "TriGrande",
+  "praticada": 83.6,
+  "lojista": 86.18,
+  "especial": 94.99
+ },
+ {
+  "code": "145041",
+  "name": "TriGrande giro",
+  "praticada": 98.5,
+  "lojista": 101.55,
+  "especial": 111.93
+ },
+ {
+  "code": "145045",
+  "name": "TriPeq",
+  "praticada": 66.69,
+  "lojista": 68.75,
+  "especial": 75.78
+ },
+ {
+  "code": "145046",
+  "name": "TriPeq giro",
+  "praticada": 81.58,
+  "lojista": 84.11,
+  "especial": 92.71
+ },
+ {
+  "code": "146792",
+  "name": "Bigode giro",
+  "praticada": 99.95,
+  "lojista": 103.04,
+  "especial": 113.57
+ },
+ {
+  "code": "145055",
+  "name": "Curvo giro",
+  "praticada": 98.75,
+  "lojista": 101.81,
+  "especial": 112.22
+ },
+ {
+  "code": "145056",
+  "name": "Curvo",
+  "praticada": 86.27,
+  "lojista": 88.94,
+  "especial": 98.04
+ },
+ {
+  "code": "145060",
+  "name": "Reto giro",
+  "praticada": 96.1,
+  "lojista": 99.07,
+  "especial": 109.2
+ },
+ {
+  "code": "145061",
+  "name": "Reto",
+  "praticada": 81.44,
+  "lojista": 83.96,
+  "especial": 92.55
+ },
+ {
+  "code": "145065",
+  "name": "V giro",
+  "praticada": 108.02,
+  "lojista": 111.37,
+  "especial": 122.75
+ },
+ {
+  "code": "145066",
+  "name": "V",
+  "praticada": 75.76,
+  "lojista": 78.1,
+  "especial": 86.09
+ },
+ {
+  "code": "145500",
+  "name": "AnilhaGaiola500kg",
+  "praticada": 591.67,
+  "lojista": 609.97,
+  "especial": 672.35
+ },
+ {
+  "code": "145501",
+  "name": "Gaiola700",
+  "praticada": 789.65,
+  "lojista": 814.08,
+  "especial": 897.33
+ },
+ {
+  "code": "145506",
+  "name": "OlímpicaGaiola700",
+  "praticada": 845.23,
+  "lojista": 871.37,
+  "especial": 960.49
+ },
+ {
+  "code": "145502",
+  "name": "AnilhaT200",
+  "praticada": 253.09,
+  "lojista": 260.92,
+  "especial": 287.6
+ },
+ {
+  "code": "145503",
+  "name": "T+8barras",
+  "praticada": 292.53,
+  "lojista": 301.58,
+  "especial": 332.42
+ },
+ {
+  "code": "147058",
+  "name": "TOlímpico",
+  "praticada": 541.39,
+  "lojista": 558.13,
+  "especial": 615.21
+ },
+ {
+  "code": "147064",
+  "name": "TOlímpico+8Barras",
+  "praticada": 687.23,
+  "lojista": 708.48,
+  "especial": 780.94
+ },
+ {
+  "code": "145515",
+  "name": "OlímpicaHorizontal2rodízios",
+  "praticada": 327.7,
+  "lojista": 337.84,
+  "especial": 372.39
+ },
+ {
+  "code": "146839",
+  "name": "OlímpicaVertical4rodízios",
+  "praticada": 327.7,
+  "lojista": 337.84,
+  "especial": 372.39
+ },
+ {
+  "code": "146806",
+  "name": "OlímpicaVerticalFixo",
+  "praticada": 192.8,
+  "lojista": 198.76,
+  "especial": 219.09
+ },
+ {
+  "code": "145516",
+  "name": "Dumbbell12pares",
+  "praticada": 1153.8,
+  "lojista": 1189.48,
+  "especial": 1311.13
+ },
+ {
+  "code": "145504",
+  "name": "Dumbbell10pares",
+  "praticada": 1128.47,
+  "lojista": 1163.38,
+  "especial": 1282.36
+ },
+ {
+  "code": "145505",
+  "name": "8pares",
+  "praticada": 1105.56,
+  "lojista": 1139.76,
+  "especial": 1256.32
+ },
+ {
+  "code": "145517",
+  "name": "DumbbellSextavadoEstante",
+  "praticada": 791.28,
+  "lojista": 815.75,
+  "especial": 899.18
+ },
+ {
+  "code": "146804",
+  "name": "SextavadoTorre3pol",
+  "praticada": 511.53,
+  "lojista": 527.35,
+  "especial": 581.29
+ },
+ {
+  "code": "145512",
+  "name": "WallBall4div cap12",
+  "praticada": 671.39,
+  "lojista": 692.16,
+  "especial": 762.95
+ },
+ {
+  "code": "145513",
+  "name": "ExtensãoWallBall",
+  "praticada": 575.47,
+  "lojista": 593.27,
+  "especial": 653.95
+ },
+ {
+  "code": "145519",
+  "name": "Multiuso1m",
+  "praticada": 735.33,
+  "lojista": 758.08,
+  "especial": 835.61
+ },
+ {
+  "code": "145521",
+  "name": "ExtensãoMultiuso",
+  "praticada": 639.42,
+  "lojista": 659.19,
+  "especial": 726.61
+ },
+ {
+  "code": "145518",
+  "name": "Multiuso4prat",
+  "praticada": 863.22,
+  "lojista": 889.92,
+  "especial": 980.93
+ },
+ {
+  "code": "145522",
+  "name": "Extensão4prat",
+  "praticada": 767.3,
+  "lojista": 791.03,
+  "especial": 871.93
+ },
+ {
+  "code": "146817",
+  "name": "Halter20pares",
+  "praticada": 707.66,
+  "lojista": 729.55,
+  "especial": 804.16
+ },
+ {
+  "code": "145507",
+  "name": "ExpositorHalter10pares",
+  "praticada": 379.82,
+  "lojista": 391.56,
+  "especial": 431.61
+ },
+ {
+  "code": "146783",
+  "name": "Halter5pares",
+  "praticada": 186.77,
+  "lojista": 192.55,
+  "especial": 212.24
+ },
+ {
+  "code": "145508",
+  "name": "HalterTorre3pol10pares",
+  "praticada": 399.64,
+  "lojista": 412.0,
+  "especial": 454.13
+ },
+ {
+  "code": "145509",
+  "name": "HalterParede5pares",
+  "praticada": 151.87,
+  "lojista": 156.56,
+  "especial": 172.57
+ },
+ {
+  "code": "145511",
+  "name": "4em1",
+  "praticada": 530.87,
+  "lojista": 547.29,
+  "especial": 603.27
+ },
+ {
+  "code": "145510",
+  "name": "3em1 50x50 200kg",
+  "praticada": 466.55,
+  "lojista": 480.98,
+  "especial": 530.17
+ },
+ {
+  "code": "146824",
+  "name": "Fogueteiro10Barras28mm",
+  "praticada": 170.84,
+  "lojista": 176.13,
+  "especial": 194.14
+ },
+ {
+  "code": "146867",
+  "name": "Fogueteiro12Barras28mmBox",
+  "praticada": 281.81,
+  "lojista": 290.53,
+  "especial": 320.24
+ },
+ {
+  "code": "145514",
+  "name": "Parede6BarrasOlímpicas",
+  "praticada": 169.57,
+  "lojista": 174.81,
+  "especial": 192.69
+ },
+ {
+  "code": "146828",
+  "name": "Fogueteiro10Olímpica",
+  "praticada": 361.61,
+  "lojista": 372.79,
+  "especial": 410.92
+ },
+ {
+  "code": "146825",
+  "name": "Fogueteiro12OlímpicaBox",
+  "praticada": 409.84,
+  "lojista": 422.51,
+  "especial": 465.73
+ },
+ {
+  "code": "146873",
+  "name": "10BarrasMontadas",
+  "praticada": 532.83,
+  "lojista": 549.31,
+  "especial": 605.49
+ },
+ {
+  "code": "147101",
+  "name": "PuxadoresAnatômicosParede",
+  "praticada": 144.33,
+  "lojista": 148.8,
+  "especial": 164.02
+ },
+ {
+  "code": "147102",
+  "name": "AnatômicosTriângulo",
+  "praticada": 427.72,
+  "lojista": 440.95,
+  "especial": 486.05
+ },
+ {
+  "code": "147057",
+  "name": "Parede10Olímpicas",
+  "praticada": 203.2,
+  "lojista": 209.48,
+  "especial": 230.91
+ },
+ {
+  "code": "146807",
+  "name": "SuporteBarra",
+  "praticada": 264.06,
+  "lojista": 272.23,
+  "especial": 300.07
+ },
+ {
+  "code": "146794",
+  "name": "SuporteBarraRegulagem",
+  "praticada": 316.51,
+  "lojista": 326.3,
+  "especial": 359.67
+ },
+ {
+  "code": "147065",
+  "name": "RackAgachamentoSimples",
+  "praticada": 528.0,
+  "lojista": 544.33,
+  "especial": 600.0
+ },
+ {
+  "code": "147066",
+  "name": "SuporteFitaTRX",
+  "praticada": 62.58,
+  "lojista": 64.51,
+  "especial": 71.11
+ },
+ {
+  "code": "147067",
+  "name": "MinaTerrestreTrad360",
+  "praticada": 95.13,
+  "lojista": 98.08,
+  "especial": 108.11
+ },
+ {
+  "code": "147068",
+  "name": "MinaOlímpica360",
+  "praticada": 108.4,
+  "lojista": 111.75,
+  "especial": 123.18
+ },
+ {
+  "code": "147069",
+  "name": "FatBarOlímpicas",
+  "praticada": 204.98,
+  "lojista": 211.32,
+  "especial": 232.93
+ },
+ {
+  "code": "147122",
+  "name": "BarraPullUpFixa",
+  "praticada": 291.1,
+  "lojista": 300.1,
+  "especial": 330.8
+ },
+ {
+  "code": "146868",
+  "name": "BumperHiTemp5kg",
+  "praticada": 91.64,
+  "lojista": 94.47,
+  "especial": 104.14
+ },
+ {
+  "code": "146869",
+  "name": "10kg",
+  "praticada": 167.18,
+  "lojista": 172.35,
+  "especial": 189.98
+ },
+ {
+  "code": "146870",
+  "name": "15kg",
+  "praticada": 250.77,
+  "lojista": 258.53,
+  "especial": 284.97
+ },
+ {
+  "code": "146871",
+  "name": "20kg",
+  "praticada": 334.36,
+  "lojista": 344.7,
+  "especial": 379.95
+ },
+ {
+  "code": "147071",
+  "name": "Calibragem1kg",
+  "praticada": 11.02,
+  "lojista": 11.36,
+  "especial": 12.53
+ },
+ {
+  "code": "147070",
+  "name": "2kg",
+  "praticada": 22.05,
+  "lojista": 22.73,
+  "especial": 25.05
+ },
+ {
+  "code": "147103",
+  "name": "3kg",
+  "praticada": 33.07,
+  "lojista": 34.09,
+  "especial": 37.58
+ },
+ {
+  "code": "146877",
+  "name": "Caneleira1kg",
+  "praticada": 26.86,
+  "lojista": 27.69,
+  "especial": 30.52
+ },
+ {
+  "code": "146878",
+  "name": "2kg",
+  "praticada": 31.96,
+  "lojista": 32.95,
+  "especial": 36.32
+ },
+ {
+  "code": "146874",
+  "name": "3kg",
+  "praticada": 34.53,
+  "lojista": 35.6,
+  "especial": 39.24
+ },
+ {
+  "code": "146879",
+  "name": "4kg",
+  "praticada": 39.65,
+  "lojista": 40.87,
+  "especial": 45.05
+ },
+ {
+  "code": "146880",
+  "name": "5kg",
+  "praticada": 44.75,
+  "lojista": 46.14,
+  "especial": 50.86
+ },
+ {
+  "code": "146881",
+  "name": "6kg",
+  "praticada": 53.71,
+  "lojista": 55.37,
+  "especial": 61.03
+ },
+ {
+  "code": "146875",
+  "name": "7kg",
+  "praticada": 85.68,
+  "lojista": 88.33,
+  "especial": 97.37
+ },
+ {
+  "code": "146882",
+  "name": "8kg",
+  "praticada": 88.24,
+  "lojista": 90.96,
+  "especial": 100.27
+ },
+ {
+  "code": "146883",
+  "name": "9kg",
+  "praticada": 93.35,
+  "lojista": 96.24,
+  "especial": 106.08
+ },
+ {
+  "code": "146876",
+  "name": "10kg",
+  "praticada": 99.74,
+  "lojista": 102.83,
+  "especial": 113.34
+ },
+ {
+  "code": "146897",
+  "name": "WallBallCouro2kg",
+  "praticada": 112.53,
+  "lojista": 116.01,
+  "especial": 127.87
+ },
+ {
+  "code": "146898",
+  "name": "3kg",
+  "praticada": 112.53,
+  "lojista": 116.01,
+  "especial": 127.87
+ },
+ {
+  "code": "146899",
+  "name": "4kg",
+  "praticada": 140.67,
+  "lojista": 145.02,
+  "especial": 159.85
+ },
+ {
+  "code": "146900",
+  "name": "6kg, 8kg, 10kg, 12kg, 14kg",
+  "praticada": 140.67,
+  "lojista": 145.02,
+  "especial": 159.85
+ },
+ {
+  "code": "146901",
+  "name": "6kg, 8kg, 10kg, 12kg, 14kg",
+  "praticada": 140.67,
+  "lojista": 145.02,
+  "especial": 159.85
+ },
+ {
+  "code": "146902",
+  "name": "6kg, 8kg, 10kg, 12kg, 14kg",
+  "praticada": 140.67,
+  "lojista": 145.02,
+  "especial": 159.85
+ },
+ {
+  "code": "146903",
+  "name": "6kg, 8kg, 10kg, 12kg, 14kg",
+  "praticada": 140.67,
+  "lojista": 145.02,
+  "especial": 159.85
+ },
+ {
+  "code": "146904",
+  "name": "6kg, 8kg, 10kg, 12kg, 14kg",
+  "praticada": 140.67,
+  "lojista": 145.02,
+  "especial": 159.85
+ },
+ {
+  "code": "146905",
+  "name": "16kg",
+  "praticada": 153.45,
+  "lojista": 158.19,
+  "especial": 174.37
+ },
+ {
+  "code": "146988",
+  "name": "WallBall8lb",
+  "praticada": 136.22,
+  "lojista": 140.44,
+  "especial": 154.8
+ },
+ {
+  "code": "146989",
+  "name": "10lb, 12lb, 14lb, 16lb, 18lb, 20lb, 22lb, 24lb, 26lb, 28lb, 30lb",
+  "praticada": 136.22,
+  "lojista": 140.44,
+  "especial": 154.8
+ },
+ {
+  "code": "146990",
+  "name": "10lb, 12lb, 14lb, 16lb, 18lb, 20lb, 22lb, 24lb, 26lb, 28lb, 30lb",
+  "praticada": 136.22,
+  "lojista": 140.44,
+  "especial": 154.8
+ },
+ {
+  "code": "146991",
+  "name": "10lb, 12lb, 14lb, 16lb, 18lb, 20lb, 22lb, 24lb, 26lb, 28lb, 30lb",
+  "praticada": 136.22,
+  "lojista": 140.44,
+  "especial": 154.8
+ },
+ {
+  "code": "146992",
+  "name": "10lb, 12lb, 14lb, 16lb, 18lb, 20lb, 22lb, 24lb, 26lb, 28lb, 30lb",
+  "praticada": 136.22,
+  "lojista": 140.44,
+  "especial": 154.8
+ },
+ {
+  "code": "146993",
+  "name": "10lb, 12lb, 14lb, 16lb, 18lb, 20lb, 22lb, 24lb, 26lb, 28lb, 30lb",
+  "praticada": 136.22,
+  "lojista": 140.44,
+  "especial": 154.8
+ },
+ {
+  "code": "146994",
+  "name": "10lb, 12lb, 14lb, 16lb, 18lb, 20lb, 22lb, 24lb, 26lb, 28lb, 30lb",
+  "praticada": 136.22,
+  "lojista": 140.44,
+  "especial": 154.8
+ },
+ {
+  "code": "146995",
+  "name": "10lb, 12lb, 14lb, 16lb, 18lb, 20lb, 22lb, 24lb, 26lb, 28lb, 30lb",
+  "praticada": 136.22,
+  "lojista": 140.44,
+  "especial": 154.8
+ },
+ {
+  "code": "146996",
+  "name": "10lb, 12lb, 14lb, 16lb, 18lb, 20lb, 22lb, 24lb, 26lb, 28lb, 30lb",
+  "praticada": 136.22,
+  "lojista": 140.44,
+  "especial": 154.8
+ },
+ {
+  "code": "146997",
+  "name": "10lb, 12lb, 14lb, 16lb, 18lb, 20lb, 22lb, 24lb, 26lb, 28lb, 30lb",
+  "praticada": 136.22,
+  "lojista": 140.44,
+  "especial": 154.8
+ },
+ {
+  "code": "146998",
+  "name": "10lb, 12lb, 14lb, 16lb, 18lb, 20lb, 22lb, 24lb, 26lb, 28lb, 30lb",
+  "praticada": 136.22,
+  "lojista": 140.44,
+  "especial": 154.8
+ },
+ {
+  "code": "146999",
+  "name": "10lb, 12lb, 14lb, 16lb, 18lb, 20lb, 22lb, 24lb, 26lb, 28lb, 30lb",
+  "praticada": 136.22,
+  "lojista": 140.44,
+  "especial": 154.8
+ },
+ {
+  "code": "147000",
+  "name": "32lb",
+  "praticada": 148.61,
+  "lojista": 153.2,
+  "especial": 168.87
+ },
+ {
+  "code": "146912",
+  "name": "PowerBag5kg",
+  "praticada": 140.67,
+  "lojista": 145.02,
+  "especial": 159.85
+ },
+ {
+  "code": "146915",
+  "name": "10kg, 20kg",
+  "praticada": 140.67,
+  "lojista": 145.02,
+  "especial": 159.85
+ },
+ {
+  "code": "146916",
+  "name": "10kg, 20kg",
+  "praticada": 140.67,
+  "lojista": 145.02,
+  "especial": 159.85
+ },
+ {
+  "code": "146917",
+  "name": "25kg",
+  "praticada": 147.06,
+  "lojista": 151.61,
+  "especial": 167.11
+ },
+ {
+  "code": "146921",
+  "name": "30kg",
+  "praticada": 168.8,
+  "lojista": 174.02,
+  "especial": 191.82
+ },
+ {
+  "code": "146920",
+  "name": "Piso50x50Preto11mm m2",
+  "praticada": 68.42,
+  "lojista": 70.54,
+  "especial": 77.75
+ },
+ {
+  "code": "146922",
+  "name": "15mm",
+  "praticada": 73.16,
+  "lojista": 75.42,
+  "especial": 83.13
+ },
+ {
+  "code": "146923",
+  "name": "20mm",
+  "praticada": 81.84,
+  "lojista": 84.37,
+  "especial": 93.0
+ },
+ {
+  "code": "146925",
+  "name": "25mm",
+  "praticada": 89.8,
+  "lojista": 92.58,
+  "especial": 102.05
+ },
+ {
+  "code": "146926",
+  "name": "30mm",
+  "praticada": 118.29,
+  "lojista": 121.95,
+  "especial": 134.42
+ },
+ {
+  "code": "146927",
+  "name": "40mm",
+  "praticada": 146.45,
+  "lojista": 150.98,
+  "especial": 166.42
+ },
+ {
+  "code": "146918",
+  "name": "Piso100x10015mm",
+  "praticada": 77.24,
+  "lojista": 79.63,
+  "especial": 87.77
+ },
+ {
+  "code": "146928",
+  "name": "20mm",
+  "praticada": 86.45,
+  "lojista": 89.12,
+  "especial": 98.24
+ },
+ {
+  "code": "146929",
+  "name": "25mm",
+  "praticada": 94.47,
+  "lojista": 97.4,
+  "especial": 107.36
+ },
+ {
+  "code": "146909",
+  "name": "30mm",
+  "praticada": 120.59,
+  "lojista": 124.32,
+  "especial": 137.04
+ },
+ {
+  "code": "146930",
+  "name": "40mm",
+  "praticada": 150.0,
+  "lojista": 154.64,
+  "especial": 170.45
+ },
+ {
+  "code": "146931",
+  "name": "50mm",
+  "praticada": 185.79,
+  "lojista": 191.54,
+  "especial": 211.12
+ },
+ {
+  "code": "147143",
+  "name": "BoxJump75x50x60",
+  "praticada": 281.25,
+  "lojista": 289.95,
+  "especial": 319.6
+ },
+ {
+  "code": "147144",
+  "name": "60x35x25",
+  "praticada": 252.5,
+  "lojista": 260.31,
+  "especial": 286.93
+ },
+ {
+  "code": "147145",
+  "name": "45x40x35",
+  "praticada": 240.01,
+  "lojista": 247.44,
+  "especial": 272.74
+ },
+ {
+  "code": "147004",
+  "name": "Cone24Peq",
+  "praticada": 3.61,
+  "lojista": 3.72,
+  "especial": 4.1
+ },
+ {
+  "code": "147005",
+  "name": "Cone24Furado",
+  "praticada": 4.21,
+  "lojista": 4.34,
+  "especial": 4.78
+ },
+ {
+  "code": "147006",
+  "name": "Cone24Flexível",
+  "praticada": 4.51,
+  "lojista": 4.65,
+  "especial": 5.13
+ },
+ {
+  "code": "147017",
+  "name": "Cone50",
+  "praticada": 12.48,
+  "lojista": 12.87,
+  "especial": 14.18
+ },
+ {
+  "code": "147018",
+  "name": "Cone50Furado",
+  "praticada": 16.62,
+  "lojista": 17.13,
+  "especial": 18.88
+ },
+ {
+  "code": "147019",
+  "name": "KitCone50Barreira",
+  "praticada": 49.32,
+  "lojista": 50.85,
+  "especial": 56.05
+ },
+ {
+  "code": "147024",
+  "name": "KitCone24Numerados",
+  "praticada": 54.36,
+  "lojista": 56.04,
+  "especial": 61.77
+ },
+ {
+  "code": "147009",
+  "name": "KitAgilidadeBarreiras",
+  "praticada": 85.26,
+  "lojista": 87.9,
+  "especial": 96.89
+ },
+ {
+  "code": "147010",
+  "name": "KitArgolas12un",
+  "praticada": 91.13,
+  "lojista": 93.95,
+  "especial": 103.55
+ },
+ {
+  "code": "147011",
+  "name": "KitArgolas8un",
+  "praticada": 66.09,
+  "lojista": 68.13,
+  "especial": 75.1
+ },
+ {
+  "code": "147013",
+  "name": "KitObstáculos",
+  "praticada": 151.5,
+  "lojista": 156.19,
+  "especial": 172.16
+ },
+ {
+  "code": "146919",
+  "name": "EscadaAgilidadeNylon",
+  "praticada": 48.59,
+  "lojista": 50.09,
+  "especial": 55.21
+ },
+ {
+  "code": "147007",
+  "name": "Escada10QD4,5m",
+  "praticada": 63.16,
+  "lojista": 65.11,
+  "especial": 71.77
+ },
+ {
+  "code": "147008",
+  "name": "Escada20QDDupla",
+  "praticada": 126.32,
+  "lojista": 130.22,
+  "especial": 143.54
+ },
+ {
+  "code": "147012",
+  "name": "EstacaAgilidade1,60m",
+  "praticada": 30.3,
+  "lojista": 31.24,
+  "especial": 34.43
+ },
+ {
+  "code": "147134",
+  "name": "MiniBandXLight",
+  "praticada": 10.66,
+  "lojista": 10.99,
+  "especial": 12.12
+ },
+ {
+  "code": "147135",
+  "name": "Light",
+  "praticada": 13.34,
+  "lojista": 13.75,
+  "especial": 15.16
+ },
+ {
+  "code": "147136",
+  "name": "Medium",
+  "praticada": 18.66,
+  "lojista": 19.24,
+  "especial": 21.21
+ },
+ {
+  "code": "147137",
+  "name": "Heavy",
+  "praticada": 21.34,
+  "lojista": 22.0,
+  "especial": 24.25
+ },
+ {
+  "code": "147138",
+  "name": "XHeavy",
+  "praticada": 24.0,
+  "lojista": 24.74,
+  "especial": 27.27
+ },
+ {
+  "code": "147139",
+  "name": "SuperBandLight",
+  "praticada": 52.0,
+  "lojista": 53.61,
+  "especial": 59.09
+ },
+ {
+  "code": "147140",
+  "name": "Medium",
+  "praticada": 65.34,
+  "lojista": 67.36,
+  "especial": 74.25
+ },
+ {
+  "code": "147141",
+  "name": "Heavy",
+  "praticada": 78.66,
+  "lojista": 81.1,
+  "especial": 89.39
+ },
+ {
+  "code": "147142",
+  "name": "XHeavy",
+  "praticada": 102.66,
+  "lojista": 105.84,
+  "especial": 116.66
+ },
+ {
+  "code": "147027",
+  "name": "KitMiniBand3",
+  "praticada": 61.84,
+  "lojista": 63.75,
+  "especial": 70.28
+ },
+ {
+  "code": "147026",
+  "name": "ExtensorForte, Médio, Leve",
+  "praticada": 61.84,
+  "lojista": 63.75,
+  "especial": 70.28
+ },
+ {
+  "code": "147029",
+  "name": "ExtensorForte, Médio, Leve",
+  "praticada": 61.84,
+  "lojista": 63.75,
+  "especial": 70.28
+ },
+ {
+  "code": "147030",
+  "name": "ExtensorForte, Médio, Leve",
+  "praticada": 61.84,
+  "lojista": 63.75,
+  "especial": 70.28
+ },
+ {
+  "code": "146932",
+  "name": "FitaSuspensãoTRX",
+  "praticada": 111.41,
+  "lojista": 114.86,
+  "especial": 126.61
+ },
+ {
+  "code": "146913",
+  "name": "ProtetorBarra",
+  "praticada": 26.86,
+  "lojista": 27.69,
+  "especial": 30.52
+ },
+ {
+  "code": "146934",
+  "name": "ColetePeso5kg",
+  "praticada": 147.06,
+  "lojista": 151.61,
+  "especial": 167.11
+ },
+ {
+  "code": "147001",
+  "name": "Colete10kg",
+  "praticada": 147.06,
+  "lojista": 151.61,
+  "especial": 167.11
+ },
+ {
+  "code": "147055",
+  "name": "Colete15kg",
+  "praticada": 168.8,
+  "lojista": 174.02,
+  "especial": 191.82
+ },
+ {
+  "code": "146935",
+  "name": "ColchoneteAG80",
+  "praticada": 56.27,
+  "lojista": 58.01,
+  "especial": 63.94
+ },
+ {
+  "code": "146936",
+  "name": "BolsaMultiuso",
+  "praticada": 127.71,
+  "lojista": 131.66,
+  "especial": 145.13
+ },
+ {
+  "code": "146938",
+  "name": "AnacondaWorm3Bags36kg",
+  "praticada": 823.38,
+  "lojista": 848.84,
+  "especial": 935.65
+ },
+ {
+  "code": "146939",
+  "name": "CapaAnaconda",
+  "praticada": 241.85,
+  "lojista": 249.33,
+  "especial": 274.83
+ },
+ {
+  "code": "146908",
+  "name": "Abmat",
+  "praticada": 74.16,
+  "lojista": 76.46,
+  "especial": 84.28
+ },
+ {
+  "code": "147003",
+  "name": "DiscoPlásticoMarcação",
+  "praticada": 1.8,
+  "lojista": 1.86,
+  "especial": 2.05
+ },
+ {
+  "code": "147015",
+  "name": "SuporteDisco50pç",
+  "praticada": 2.71,
+  "lojista": 2.79,
+  "especial": 3.08
+ },
+ {
+  "code": "147016",
+  "name": "SuporteDisco30pç",
+  "praticada": 2.41,
+  "lojista": 2.48,
+  "especial": 2.73
+ },
+ {
+  "code": "147020",
+  "name": "DiscoDeslizamento",
+  "praticada": 18.8,
+  "lojista": 19.38,
+  "especial": 21.36
+ },
+ {
+  "code": "147021",
+  "name": "RoloMassagem",
+  "praticada": 39.55,
+  "lojista": 40.77,
+  "especial": 44.94
+ },
+ {
+  "code": "147023",
+  "name": "MiniRolo",
+  "praticada": 28.69,
+  "lojista": 29.58,
+  "especial": 32.6
+ },
+ {
+  "code": "147014",
+  "name": "RodaAbdominal",
+  "praticada": 35.94,
+  "lojista": 37.05,
+  "especial": 40.84
+ },
+ {
+  "code": "147022",
+  "name": "RodaDupla",
+  "praticada": 67.14,
+  "lojista": 69.22,
+  "especial": 76.3
+ },
+ {
+  "code": "146777",
+  "name": "Jump",
+  "praticada": 250.0,
+  "lojista": 257.73,
+  "especial": 284.09
+ },
+ {
+  "code": "146937",
+  "name": "AlmofadaAmortecimentoLPO",
+  "praticada": 555.71,
+  "lojista": 572.9,
+  "especial": 631.49
+ },
+ {
+  "code": "146894",
+  "name": "AnilhaInjetada1kg",
+  "praticada": 12.0,
+  "lojista": 12.37,
+  "especial": 13.64
+ },
+ {
+  "code": "147125",
+  "name": "3kg",
+  "praticada": 36.0,
+  "lojista": 37.11,
+  "especial": 40.91
+ },
+ {
+  "code": "146892",
+  "name": "5kg",
+  "praticada": 60.0,
+  "lojista": 61.86,
+  "especial": 68.18
+ },
+ {
+  "code": "147128",
+  "name": "KitReparosRolamentoSCH1816",
+  "praticada": 50.09,
+  "lojista": 51.64,
+  "especial": 56.92
+ },
+ {
+  "code": "147129",
+  "name": "SCH1612",
+  "praticada": 42.29,
+  "lojista": 43.6,
+  "especial": 48.06
+ },
+ {
+  "code": "147133",
+  "name": "BorrachasReposiçãoExpositorHalter",
+  "praticada": 42.35,
+  "lojista": 43.66,
+  "especial": 48.12
+ },
+ {
+  "code": "147130",
+  "name": "TuboPapelão2300x76x4M",
+  "praticada": 14.44,
+  "lojista": 14.88,
+  "especial": 16.41
+ },
+ {
+  "code": "147131",
+  "name": "2070F",
+  "praticada": 13.34,
+  "lojista": 13.75,
+  "especial": 15.16
+ },
+ {
+  "code": "147132",
+  "name": "1750J",
+  "praticada": 11.94,
+  "lojista": 12.31,
+  "especial": 13.57
+ }
+]
