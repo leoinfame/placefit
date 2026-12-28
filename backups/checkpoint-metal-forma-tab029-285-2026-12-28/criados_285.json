@@ -1,0 +1,1716 @@
+{
+  "templates": [
+    {
+      "id": "6b31cafb8e3a697fb6a8ef6a",
+      "cod": "MF-RASC-208",
+      "nome": "Barra Maciça Recartilhada Reta 1,2m KTL E-COAT com Presilha Espiral",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef6b",
+      "cod": "MF-RASC-209",
+      "nome": "Barra Maciça Recartilhada W 1,2m KTL E-COAT",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef6c",
+      "cod": "MF-RASC-210",
+      "nome": "Barra Maciça Recartilhada Reta 40cm KTL E-COAT com Lock Press Mini",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef6d",
+      "cod": "MF-RASC-211",
+      "nome": "Barra Oca 1,3m Preta com Lock Pump",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef6e",
+      "cod": "MF-RASC-212",
+      "nome": "Puxador Anatômico n1",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef6f",
+      "cod": "MF-RASC-213",
+      "nome": "Puxador Anatômico n2",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef70",
+      "cod": "MF-RASC-214",
+      "nome": "Puxador Anatômico n3",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef71",
+      "cod": "MF-RASC-215",
+      "nome": "Puxador Anatômico n4",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef72",
+      "cod": "MF-RASC-216",
+      "nome": "Puxador Anatômico n5",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef73",
+      "cod": "MF-RASC-217",
+      "nome": "Puxador Anatômico n6",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef74",
+      "cod": "MF-RASC-218",
+      "nome": "Puxador Anatômico n7",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef75",
+      "cod": "MF-RASC-219",
+      "nome": "Kit Puxadores Anatômicos 7 Peças Emborrachado",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef76",
+      "cod": "MF-RASC-220",
+      "nome": "Suporte Expositor Dumbbell 10 pares",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef77",
+      "cod": "MF-RASC-221",
+      "nome": "Suporte Expositor Dumbbell 6 Pares Vertical",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef78",
+      "cod": "MF-RASC-222",
+      "nome": "Banco de Musculação 90",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef79",
+      "cod": "MF-RASC-223",
+      "nome": "Banco de Musculação Reto",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef7a",
+      "cod": "MF-RASC-224",
+      "nome": "Banco de Musculação Supino Inclinável",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef7b",
+      "cod": "MF-RASC-225",
+      "nome": "Suporte Apoio Bíceps Agachamento Supino",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef7c",
+      "cod": "MF-RASC-226",
+      "nome": "Sissy Squat",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef7d",
+      "cod": "MF-RASC-227",
+      "nome": "Trenó Sled",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef7e",
+      "cod": "MF-RASC-228",
+      "nome": "Kit MiniBand 5",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef7f",
+      "cod": "MF-RASC-229",
+      "nome": "Luva HandGrip",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef80",
+      "cod": "MF-RASC-230",
+      "nome": "Anilha Injetada 2kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef81",
+      "cod": "MF-RASC-231",
+      "nome": "Anilha Injetada 4kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef82",
+      "cod": "MF-RASC-232",
+      "nome": "Anilha Injetada 10kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef83",
+      "cod": "MF-RASC-233",
+      "nome": "Anilha Injetada 15kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef84",
+      "cod": "MF-RASC-234",
+      "nome": "Anilha Injetada 20kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef85",
+      "cod": "MF-RASC-235",
+      "nome": "Anilha Injetada Olímpica 3kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef86",
+      "cod": "MF-RASC-236",
+      "nome": "Anilha Injetada Olímpica 4kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef87",
+      "cod": "MF-RASC-237",
+      "nome": "Anilha Injetada Olímpica 5kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef88",
+      "cod": "MF-RASC-238",
+      "nome": "Anilha Injetada Olímpica 10kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef89",
+      "cod": "MF-RASC-239",
+      "nome": "Anilha Injetada Olímpica 15kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef8a",
+      "cod": "MF-RASC-240",
+      "nome": "Anilha Injetada Olímpica 20kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef8b",
+      "cod": "MF-RASC-241",
+      "nome": "Kit Halter Sextavado Cromada Texturizado Par 1 a 10 kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef8c",
+      "cod": "MF-RASC-242",
+      "nome": "Halter Sextavado Cromada Texturizado 1kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef8d",
+      "cod": "MF-RASC-243",
+      "nome": "Halter Sextavado Cromada Texturizado 2kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef8e",
+      "cod": "MF-RASC-244",
+      "nome": "Halter Sextavado Cromada Texturizado 3kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef8f",
+      "cod": "MF-RASC-245",
+      "nome": "Halter Sextavado Cromada Texturizado 4kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef90",
+      "cod": "MF-RASC-246",
+      "nome": "Halter Sextavado Cromada Texturizado 5kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef91",
+      "cod": "MF-RASC-247",
+      "nome": "Halter Sextavado Cromada Texturizado 6kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef92",
+      "cod": "MF-RASC-248",
+      "nome": "Halter Sextavado Cromada Texturizado 7kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef93",
+      "cod": "MF-RASC-249",
+      "nome": "Halter Sextavado Cromada Texturizado 8kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef94",
+      "cod": "MF-RASC-250",
+      "nome": "Halter Sextavado Cromada Texturizado 9kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef95",
+      "cod": "MF-RASC-251",
+      "nome": "Halter Sextavado Cromada Texturizado 10kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef96",
+      "cod": "MF-RASC-252",
+      "nome": "Kit Dumbbell Sextavado Cromada Texturizado Par 12 a 30 kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef97",
+      "cod": "MF-RASC-253",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 12kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef98",
+      "cod": "MF-RASC-254",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 12,5kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef99",
+      "cod": "MF-RASC-255",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 14kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef9a",
+      "cod": "MF-RASC-256",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 15kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef9b",
+      "cod": "MF-RASC-257",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 16kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef9c",
+      "cod": "MF-RASC-258",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 17,5kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef9d",
+      "cod": "MF-RASC-259",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 18kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef9e",
+      "cod": "MF-RASC-260",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 20kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef9f",
+      "cod": "MF-RASC-261",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 22kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efa0",
+      "cod": "MF-RASC-262",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 22,5kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efa1",
+      "cod": "MF-RASC-263",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 24kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efa2",
+      "cod": "MF-RASC-264",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 25kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efa3",
+      "cod": "MF-RASC-265",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 26kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efa4",
+      "cod": "MF-RASC-266",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 28kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efa5",
+      "cod": "MF-RASC-267",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 30kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efa6",
+      "cod": "MF-RASC-268",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 32kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efa7",
+      "cod": "MF-RASC-269",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 34kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efa8",
+      "cod": "MF-RASC-270",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 35kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efa9",
+      "cod": "MF-RASC-271",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 36kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efaa",
+      "cod": "MF-RASC-272",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 38kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efab",
+      "cod": "MF-RASC-273",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 40kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efac",
+      "cod": "MF-RASC-274",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 45kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efad",
+      "cod": "MF-RASC-275",
+      "nome": "Dumbbell Sextavado Cromada Texturizado 50kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efae",
+      "cod": "MF-RASC-276",
+      "nome": "Kit Halter Sextavado Cromada Pintado Par 1 a 10 kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efaf",
+      "cod": "MF-RASC-277",
+      "nome": "Halter Sextavado Cromada Pintado 1kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efb0",
+      "cod": "MF-RASC-278",
+      "nome": "Halter Sextavado Cromada Pintado 2kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efb1",
+      "cod": "MF-RASC-279",
+      "nome": "Halter Sextavado Cromada Pintado 3kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efb2",
+      "cod": "MF-RASC-280",
+      "nome": "Halter Sextavado Cromada Pintado 4kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efb3",
+      "cod": "MF-RASC-281",
+      "nome": "Halter Sextavado Cromada Pintado 5kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efb4",
+      "cod": "MF-RASC-282",
+      "nome": "Halter Sextavado Cromada Pintado 6kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efb5",
+      "cod": "MF-RASC-283",
+      "nome": "Halter Sextavado Cromada Pintado 7kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efb6",
+      "cod": "MF-RASC-284",
+      "nome": "Halter Sextavado Cromada Pintado 8kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efb7",
+      "cod": "MF-RASC-285",
+      "nome": "Halter Sextavado Cromada Pintado 9kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efb8",
+      "cod": "MF-RASC-286",
+      "nome": "Halter Sextavado Cromada Pintado 10kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8efb9",
+      "cod": "MF-RASC-287",
+      "nome": "Kit Dumbbell Sextavado Cromada Pintado Par 12 a 30 kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562c5",
+      "cod": "MF-RASC-288",
+      "nome": "Dumbbell Sextavado Cromada Pintado 12kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562c6",
+      "cod": "MF-RASC-289",
+      "nome": "Dumbbell Sextavado Cromada Pintado 12,5kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562c7",
+      "cod": "MF-RASC-290",
+      "nome": "Dumbbell Sextavado Cromada Pintado 14kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562c8",
+      "cod": "MF-RASC-291",
+      "nome": "Dumbbell Sextavado Cromada Pintado 15kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562c9",
+      "cod": "MF-RASC-292",
+      "nome": "Dumbbell Sextavado Cromada Pintado 16kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562ca",
+      "cod": "MF-RASC-293",
+      "nome": "Dumbbell Sextavado Cromada Pintado 17,5kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562cb",
+      "cod": "MF-RASC-294",
+      "nome": "Dumbbell Sextavado Cromada Pintado 18kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562cc",
+      "cod": "MF-RASC-295",
+      "nome": "Dumbbell Sextavado Cromada Pintado 20kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562cd",
+      "cod": "MF-RASC-296",
+      "nome": "Dumbbell Sextavado Cromada Pintado 22kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562ce",
+      "cod": "MF-RASC-297",
+      "nome": "Dumbbell Sextavado Cromada Pintado 22,5kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562cf",
+      "cod": "MF-RASC-298",
+      "nome": "Dumbbell Sextavado Cromada Pintado 24kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562d0",
+      "cod": "MF-RASC-299",
+      "nome": "Dumbbell Sextavado Cromada Pintado 25kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562d1",
+      "cod": "MF-RASC-300",
+      "nome": "Dumbbell Sextavado Cromada Pintado 26kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562d2",
+      "cod": "MF-RASC-301",
+      "nome": "Dumbbell Sextavado Cromada Pintado 28kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562d3",
+      "cod": "MF-RASC-302",
+      "nome": "Dumbbell Sextavado Cromada Pintado 30kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562d4",
+      "cod": "MF-RASC-303",
+      "nome": "Dumbbell Sextavado Cromada Pintado 32kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562d5",
+      "cod": "MF-RASC-304",
+      "nome": "Dumbbell Sextavado Cromada Pintado 34kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562d6",
+      "cod": "MF-RASC-305",
+      "nome": "Dumbbell Sextavado Cromada Pintado 35kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562d7",
+      "cod": "MF-RASC-306",
+      "nome": "Dumbbell Sextavado Cromada Pintado 36kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562d8",
+      "cod": "MF-RASC-307",
+      "nome": "Dumbbell Sextavado Cromada Pintado 38kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562d9",
+      "cod": "MF-RASC-308",
+      "nome": "Dumbbell Sextavado Cromada Pintado 40kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562da",
+      "cod": "MF-RASC-309",
+      "nome": "Dumbbell Sextavado Cromada Pintado 45kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562db",
+      "cod": "MF-RASC-310",
+      "nome": "Dumbbell Sextavado Cromada Pintado 50kg",
+      "ativo": true
+    },
+    {
+      "id": "6b31cafbba67f9476c6562dc",
+      "cod": "MF-RASC-311",
+      "nome": "Dumbbell Montado Injetado Cromado 8kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562dd",
+      "cod": "MF-RASC-312",
+      "nome": "Dumbbell Montado Injetado Cromado 10kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562de",
+      "cod": "MF-RASC-313",
+      "nome": "Dumbbell Montado Injetado Cromado 12kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562df",
+      "cod": "MF-RASC-314",
+      "nome": "Dumbbell Montado Injetado Cromado 14kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562e0",
+      "cod": "MF-RASC-315",
+      "nome": "Dumbbell Montado Injetado Cromado 16kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562e1",
+      "cod": "MF-RASC-316",
+      "nome": "Dumbbell Montado Injetado Cromado 18kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562e2",
+      "cod": "MF-RASC-317",
+      "nome": "Dumbbell Montado Injetado Cromado 20kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562e3",
+      "cod": "MF-RASC-318",
+      "nome": "Dumbbell Montado Injetado Cromado 22kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562e4",
+      "cod": "MF-RASC-319",
+      "nome": "Dumbbell Montado Injetado Cromado 24kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562e5",
+      "cod": "MF-RASC-320",
+      "nome": "Dumbbell Montado Injetado Cromado 26kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562e6",
+      "cod": "MF-RASC-321",
+      "nome": "Dumbbell Montado Injetado Cromado 28kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562e7",
+      "cod": "MF-RASC-322",
+      "nome": "Dumbbell Montado Injetado Cromado 30kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562e8",
+      "cod": "MF-RASC-323",
+      "nome": "Dumbbell Montado Injetado Cromado 32kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562e9",
+      "cod": "MF-RASC-324",
+      "nome": "Dumbbell Montado Injetado Cromado 34kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562ea",
+      "cod": "MF-RASC-325",
+      "nome": "Dumbbell Montado Injetado Cromado 36kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562eb",
+      "cod": "MF-RASC-326",
+      "nome": "Dumbbell Montado Injetado Cromado 38kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562ec",
+      "cod": "MF-RASC-327",
+      "nome": "Dumbbell Montado Injetado Cromado 40kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562ed",
+      "cod": "MF-RASC-328",
+      "nome": "Dumbbell Montado Injetado Cromado 42kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562ee",
+      "cod": "MF-RASC-329",
+      "nome": "Dumbbell Montado Injetado Cromado 44kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562ef",
+      "cod": "MF-RASC-330",
+      "nome": "Dumbbell Montado Injetado Cromado 46kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562f0",
+      "cod": "MF-RASC-331",
+      "nome": "Dumbbell Montado Injetado Cromado 48kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562f1",
+      "cod": "MF-RASC-332",
+      "nome": "Dumbbell Montado Injetado Cromado 50kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562f2",
+      "cod": "MF-RASC-333",
+      "nome": "Dumbbell Montado Injetado Cromado 60kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562f3",
+      "cod": "MF-RASC-334",
+      "nome": "Kit Dumbbell Montado Injetado Cromado Par 12 a 30 kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562f4",
+      "cod": "MF-RASC-335",
+      "nome": "Kit Dumbbell Montado Injetado Cromado Par 12 a 40 kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562f5",
+      "cod": "MF-RASC-336",
+      "nome": "Barra Montada Reta Sextavada Texturizada n6",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562f6",
+      "cod": "MF-RASC-337",
+      "nome": "Barra Montada Reta Sextavada Texturizada n8",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562f7",
+      "cod": "MF-RASC-338",
+      "nome": "Barra Montada Reta Sextavada Texturizada n10",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562f8",
+      "cod": "MF-RASC-339",
+      "nome": "Barra Montada Reta Sextavada Texturizada n12",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562f9",
+      "cod": "MF-RASC-340",
+      "nome": "Barra Montada Reta Sextavada Texturizada n14",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562fa",
+      "cod": "MF-RASC-341",
+      "nome": "Barra Montada Reta Sextavada Texturizada n16",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562fb",
+      "cod": "MF-RASC-342",
+      "nome": "Barra Montada Reta Sextavada Texturizada n18",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562fc",
+      "cod": "MF-RASC-343",
+      "nome": "Barra Montada Reta Sextavada Texturizada n20",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562fd",
+      "cod": "MF-RASC-344",
+      "nome": "Barra Montada Reta Sextavada Texturizada n22",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562fe",
+      "cod": "MF-RASC-345",
+      "nome": "Barra Montada Reta Sextavada Texturizada n24",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c6562ff",
+      "cod": "MF-RASC-346",
+      "nome": "Barra Montada Reta Sextavada Texturizada n26",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c656300",
+      "cod": "MF-RASC-347",
+      "nome": "Barra Montada Reta Sextavada Texturizada n28",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c656301",
+      "cod": "MF-RASC-348",
+      "nome": "Barra Montada Reta Sextavada Texturizada n30",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c656302",
+      "cod": "MF-RASC-349",
+      "nome": "Barra Montada Reta Sextavada Texturizada n32",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c656303",
+      "cod": "MF-RASC-350",
+      "nome": "Barra Montada Reta Sextavada Texturizada n34",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c656304",
+      "cod": "MF-RASC-351",
+      "nome": "Barra Montada Reta Sextavada Texturizada n36",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c656305",
+      "cod": "MF-RASC-352",
+      "nome": "Barra Montada Reta Sextavada Texturizada n38",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c656306",
+      "cod": "MF-RASC-353",
+      "nome": "Barra Montada Reta Sextavada Texturizada n42",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c656307",
+      "cod": "MF-RASC-354",
+      "nome": "Barra Montada Reta Sextavada Texturizada n46",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c656308",
+      "cod": "MF-RASC-355",
+      "nome": "Barra Montada Reta Sextavada Texturizada n52",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c656309",
+      "cod": "MF-RASC-356",
+      "nome": "Barra Montada W Sextavada Texturizada n6",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c65630a",
+      "cod": "MF-RASC-357",
+      "nome": "Barra Montada W Sextavada Texturizada n8",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c65630b",
+      "cod": "MF-RASC-358",
+      "nome": "Barra Montada W Sextavada Texturizada n10",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c65630c",
+      "cod": "MF-RASC-359",
+      "nome": "Barra Montada W Sextavada Texturizada n12",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c65630d",
+      "cod": "MF-RASC-360",
+      "nome": "Barra Montada W Sextavada Texturizada n14",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c65630e",
+      "cod": "MF-RASC-361",
+      "nome": "Barra Montada W Sextavada Texturizada n16",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c65630f",
+      "cod": "MF-RASC-362",
+      "nome": "Barra Montada W Sextavada Texturizada n18",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c656310",
+      "cod": "MF-RASC-363",
+      "nome": "Barra Montada W Sextavada Texturizada n20",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c656311",
+      "cod": "MF-RASC-364",
+      "nome": "Barra Montada W Sextavada Texturizada n22",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c656312",
+      "cod": "MF-RASC-365",
+      "nome": "Barra Montada W Sextavada Texturizada n24",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c656313",
+      "cod": "MF-RASC-366",
+      "nome": "Barra Montada W Sextavada Texturizada n26",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbba67f9476c656314",
+      "cod": "MF-RASC-367",
+      "nome": "Barra Montada W Sextavada Texturizada n28",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015df",
+      "cod": "MF-RASC-368",
+      "nome": "Barra Montada W Sextavada Texturizada n30",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015e0",
+      "cod": "MF-RASC-369",
+      "nome": "Barra Montada W Sextavada Texturizada n32",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015e1",
+      "cod": "MF-RASC-370",
+      "nome": "Barra Montada W Sextavada Texturizada n34",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015e2",
+      "cod": "MF-RASC-371",
+      "nome": "Barra Montada W Sextavada Texturizada n36",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015e3",
+      "cod": "MF-RASC-372",
+      "nome": "Barra Montada W Sextavada Texturizada n38",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015e4",
+      "cod": "MF-RASC-373",
+      "nome": "Barra Montada W Sextavada Texturizada n42",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015e5",
+      "cod": "MF-RASC-374",
+      "nome": "Barra Montada W Sextavada Texturizada n46",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015e6",
+      "cod": "MF-RASC-375",
+      "nome": "Barra Montada W Sextavada Texturizada n52",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015e7",
+      "cod": "MF-RASC-376",
+      "nome": "Barra Montada Cromada Reta 10kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015e8",
+      "cod": "MF-RASC-377",
+      "nome": "Barra Montada Cromada Reta 12kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015e9",
+      "cod": "MF-RASC-378",
+      "nome": "Barra Montada Cromada Reta 14kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015ea",
+      "cod": "MF-RASC-379",
+      "nome": "Barra Montada Cromada Reta 16kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015eb",
+      "cod": "MF-RASC-380",
+      "nome": "Barra Montada Cromada Reta 18kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015ec",
+      "cod": "MF-RASC-381",
+      "nome": "Barra Montada Cromada Reta 20kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015ed",
+      "cod": "MF-RASC-382",
+      "nome": "Barra Montada Cromada Reta 22kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015ee",
+      "cod": "MF-RASC-383",
+      "nome": "Barra Montada Cromada Reta 24kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015ef",
+      "cod": "MF-RASC-384",
+      "nome": "Barra Montada Cromada Reta 26kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015f0",
+      "cod": "MF-RASC-385",
+      "nome": "Barra Montada Cromada Reta 28kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015f1",
+      "cod": "MF-RASC-386",
+      "nome": "Barra Montada Cromada Reta 30kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015f2",
+      "cod": "MF-RASC-387",
+      "nome": "Barra Montada Cromada Reta 32kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015f3",
+      "cod": "MF-RASC-388",
+      "nome": "Barra Montada Cromada Reta 34kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015f4",
+      "cod": "MF-RASC-389",
+      "nome": "Barra Montada Cromada Reta 36kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015f5",
+      "cod": "MF-RASC-390",
+      "nome": "Barra Montada Cromada Reta 38kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015f6",
+      "cod": "MF-RASC-391",
+      "nome": "Barra Montada Cromada Reta 40kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015f7",
+      "cod": "MF-RASC-392",
+      "nome": "Barra Montada Cromada Reta 42kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015f8",
+      "cod": "MF-RASC-393",
+      "nome": "Barra Montada Cromada Reta 44kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015f9",
+      "cod": "MF-RASC-394",
+      "nome": "Barra Montada Cromada Reta 46kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015fa",
+      "cod": "MF-RASC-395",
+      "nome": "Barra Montada Cromada Reta 48kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015fb",
+      "cod": "MF-RASC-396",
+      "nome": "Barra Montada Cromada Reta 50kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015fc",
+      "cod": "MF-RASC-397",
+      "nome": "Kit Barra Montada Cromada Reta Unidade 12 a 30 kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015fd",
+      "cod": "MF-RASC-398",
+      "nome": "Kit Barra Montada Cromada Reta Unidade 12 a 40 kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015fe",
+      "cod": "MF-RASC-399",
+      "nome": "Barra Montada Cromada W 10kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d337015ff",
+      "cod": "MF-RASC-400",
+      "nome": "Barra Montada Cromada W 12kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701600",
+      "cod": "MF-RASC-401",
+      "nome": "Barra Montada Cromada W 14kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701601",
+      "cod": "MF-RASC-402",
+      "nome": "Barra Montada Cromada W 16kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701602",
+      "cod": "MF-RASC-403",
+      "nome": "Barra Montada Cromada W 18kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701603",
+      "cod": "MF-RASC-404",
+      "nome": "Barra Montada Cromada W 20kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701604",
+      "cod": "MF-RASC-405",
+      "nome": "Barra Montada Cromada W 22kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701605",
+      "cod": "MF-RASC-406",
+      "nome": "Barra Montada Cromada W 24kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701606",
+      "cod": "MF-RASC-407",
+      "nome": "Barra Montada Cromada W 26kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701607",
+      "cod": "MF-RASC-408",
+      "nome": "Barra Montada Cromada W 28kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701608",
+      "cod": "MF-RASC-409",
+      "nome": "Barra Montada Cromada W 30kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701609",
+      "cod": "MF-RASC-410",
+      "nome": "Barra Montada Cromada W 32kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d3370160a",
+      "cod": "MF-RASC-411",
+      "nome": "Barra Montada Cromada W 34kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d3370160b",
+      "cod": "MF-RASC-412",
+      "nome": "Barra Montada Cromada W 36kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d3370160c",
+      "cod": "MF-RASC-413",
+      "nome": "Barra Montada Cromada W 38kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d3370160d",
+      "cod": "MF-RASC-414",
+      "nome": "Barra Montada Cromada W 40kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d3370160e",
+      "cod": "MF-RASC-415",
+      "nome": "Barra Montada Cromada W 42kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d3370160f",
+      "cod": "MF-RASC-416",
+      "nome": "Barra Montada Cromada W 44kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701610",
+      "cod": "MF-RASC-417",
+      "nome": "Barra Montada Cromada W 46kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701611",
+      "cod": "MF-RASC-418",
+      "nome": "Barra Montada Cromada W 48kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701612",
+      "cod": "MF-RASC-419",
+      "nome": "Barra Montada Cromada W 50kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701613",
+      "cod": "MF-RASC-420",
+      "nome": "Kit Barra Montada Cromada W Unidade 12 a 30 kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701614",
+      "cod": "MF-RASC-421",
+      "nome": "Kit Barra Montada Cromada W Unidade 12 a 40 kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701615",
+      "cod": "MF-RASC-422",
+      "nome": "Eixo Barra Montada Reta Cromado n18",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701616",
+      "cod": "MF-RASC-423",
+      "nome": "Eixo Barra Montada Reta Cromado n35",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701617",
+      "cod": "MF-RASC-424",
+      "nome": "Eixo Barra Montada Reta Cromado n40",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701618",
+      "cod": "MF-RASC-425",
+      "nome": "Eixo Barra Montada Reta Cromado n45",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701619",
+      "cod": "MF-RASC-426",
+      "nome": "Eixo Barra Montada Reta Cromado n65",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d3370161a",
+      "cod": "MF-RASC-427",
+      "nome": "Eixo Barra Montada Reta Cromado n75",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d3370161b",
+      "cod": "MF-RASC-428",
+      "nome": "Eixo Barra Montada Reta Cromado n90",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d3370161c",
+      "cod": "MF-RASC-429",
+      "nome": "Eixo Barra Montada Reta Cromado n110",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d3370161d",
+      "cod": "MF-RASC-430",
+      "nome": "Eixo Barra Montada Reta Cromado n120",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d3370161e",
+      "cod": "MF-RASC-431",
+      "nome": "Eixo Barra Montada Reta Cromado n130",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d3370161f",
+      "cod": "MF-RASC-432",
+      "nome": "Eixo Barra Montada W Cromado n18",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701620",
+      "cod": "MF-RASC-433",
+      "nome": "Eixo Barra Montada W Cromado n35",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701621",
+      "cod": "MF-RASC-434",
+      "nome": "Eixo Barra Montada W Cromado n40",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701622",
+      "cod": "MF-RASC-435",
+      "nome": "Eixo Barra Montada W Cromado n45",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701623",
+      "cod": "MF-RASC-436",
+      "nome": "Eixo Barra Montada W Cromado n65",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701624",
+      "cod": "MF-RASC-437",
+      "nome": "Eixo Barra Montada W Cromado n75",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701625",
+      "cod": "MF-RASC-438",
+      "nome": "Eixo Barra Montada W Cromado n90",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701626",
+      "cod": "MF-RASC-439",
+      "nome": "Eixo Barra Montada W Cromado n110",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701627",
+      "cod": "MF-RASC-440",
+      "nome": "Eixo Barra Montada W Cromado n120",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701628",
+      "cod": "MF-RASC-441",
+      "nome": "Eixo Barra Montada W Cromado n130",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d33701629",
+      "cod": "MF-RASC-442",
+      "nome": "Eixo Dumbbell Cromado n22",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d3370162a",
+      "cod": "MF-RASC-443",
+      "nome": "Eixo Dumbbell Cromado n28",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d3370162b",
+      "cod": "MF-RASC-444",
+      "nome": "Eixo Dumbbell Cromado n38",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d3370162c",
+      "cod": "MF-RASC-445",
+      "nome": "Eixo Dumbbell Cromado n45",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d3370162d",
+      "cod": "MF-RASC-446",
+      "nome": "Eixo Dumbbell Cromado n51",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafb38d2da5d3370162e",
+      "cod": "MF-RASC-447",
+      "nome": "Eixo Dumbbell Cromado n58",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738233",
+      "cod": "MF-RASC-448",
+      "nome": "Eixo Dumbbell Cromado n68",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738234",
+      "cod": "MF-RASC-449",
+      "nome": "Eixo Dumbbell Cromado n75",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738235",
+      "cod": "MF-RASC-450",
+      "nome": "Eixo Dumbbell Cromado n82",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738236",
+      "cod": "MF-RASC-451",
+      "nome": "Eixo Dumbbell Cromado n85",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738237",
+      "cod": "MF-RASC-452",
+      "nome": "Eixo Dumbbell Cromado n94",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738238",
+      "cod": "MF-RASC-453",
+      "nome": "Eixo Dumbbell Cromado n100",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738239",
+      "cod": "MF-RASC-454",
+      "nome": "Eixo Dumbbell Cromado n110",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f19273823a",
+      "cod": "MF-RASC-455",
+      "nome": "Eixo Dumbbell Cromado n115",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f19273823b",
+      "cod": "MF-RASC-456",
+      "nome": "Eixo Dumbbell Cromado n120",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f19273823c",
+      "cod": "MF-RASC-457",
+      "nome": "Eixo Dumbbell Cromado n124",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f19273823d",
+      "cod": "MF-RASC-458",
+      "nome": "Eixo Dumbbell Cromado n130",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f19273823e",
+      "cod": "MF-RASC-459",
+      "nome": "Eixo Dumbbell Cromado n141",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f19273823f",
+      "cod": "MF-RASC-460",
+      "nome": "Eixo Dumbbell Cromado n145",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738240",
+      "cod": "MF-RASC-461",
+      "nome": "Eixo Dumbbell Cromado n149",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738241",
+      "cod": "MF-RASC-462",
+      "nome": "Eixo Dumbbell Cromado n160",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738242",
+      "cod": "MF-RASC-463",
+      "nome": "Dumbbell Montado Todo Injetado 8kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738243",
+      "cod": "MF-RASC-464",
+      "nome": "Dumbbell Montado Todo Injetado 10kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738244",
+      "cod": "MF-RASC-465",
+      "nome": "Dumbbell Montado Todo Injetado 12kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738245",
+      "cod": "MF-RASC-466",
+      "nome": "Dumbbell Montado Todo Injetado 14kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738246",
+      "cod": "MF-RASC-467",
+      "nome": "Dumbbell Montado Todo Injetado 16kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738247",
+      "cod": "MF-RASC-468",
+      "nome": "Dumbbell Montado Todo Injetado 18kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738248",
+      "cod": "MF-RASC-469",
+      "nome": "Dumbbell Montado Todo Injetado 20kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738249",
+      "cod": "MF-RASC-470",
+      "nome": "Dumbbell Montado Todo Injetado 22kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f19273824a",
+      "cod": "MF-RASC-471",
+      "nome": "Dumbbell Montado Todo Injetado 24kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f19273824b",
+      "cod": "MF-RASC-472",
+      "nome": "Dumbbell Montado Todo Injetado 26kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f19273824c",
+      "cod": "MF-RASC-473",
+      "nome": "Dumbbell Montado Todo Injetado 28kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f19273824d",
+      "cod": "MF-RASC-474",
+      "nome": "Dumbbell Montado Todo Injetado 30kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f19273824e",
+      "cod": "MF-RASC-475",
+      "nome": "Dumbbell Montado Todo Injetado 32kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f19273824f",
+      "cod": "MF-RASC-476",
+      "nome": "Dumbbell Montado Todo Injetado 34kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738250",
+      "cod": "MF-RASC-477",
+      "nome": "Dumbbell Montado Todo Injetado 36kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738251",
+      "cod": "MF-RASC-478",
+      "nome": "Dumbbell Montado Todo Injetado 38kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738252",
+      "cod": "MF-RASC-479",
+      "nome": "Dumbbell Montado Todo Injetado 40kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738253",
+      "cod": "MF-RASC-480",
+      "nome": "Dumbbell Montado Todo Injetado 42kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738254",
+      "cod": "MF-RASC-481",
+      "nome": "Dumbbell Montado Todo Injetado 44kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738255",
+      "cod": "MF-RASC-482",
+      "nome": "Dumbbell Montado Todo Injetado 46kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738256",
+      "cod": "MF-RASC-483",
+      "nome": "Dumbbell Montado Todo Injetado 48kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738257",
+      "cod": "MF-RASC-484",
+      "nome": "Dumbbell Montado Todo Injetado 50kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738258",
+      "cod": "MF-RASC-485",
+      "nome": "Dumbbell Montado Todo Injetado 60kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f192738259",
+      "cod": "MF-RASC-486",
+      "nome": "Kit Dumbbell Montado Injetado Par 12 a 30 kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f19273825a",
+      "cod": "MF-RASC-487",
+      "nome": "Kit Dumbbell Montado Injetado Par 12 a 40 kg",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f19273825b",
+      "cod": "MF-RASC-488",
+      "nome": "Kit Reparos Olímpica Rolamento SCH-1816",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f19273825c",
+      "cod": "MF-RASC-489",
+      "nome": "Kit Reparos Olímpica Rolamento SCH-1612",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f19273825d",
+      "cod": "MF-RASC-490",
+      "nome": "Borrachas Reposição Expositor Halter",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f19273825e",
+      "cod": "MF-RASC-491",
+      "nome": "Tubo Papelão 2300x76x4 M",
+      "ativo": false
+    },
+    {
+      "id": "6b31cafbebefc0f19273825f",
+      "cod": "MF-RASC-492",
+      "nome": "Tubo Papelão 2070x76x4 F",
+      "ativo": false
+    }
+  ],
+  "fabCount": 285,
+  "revCount": 76
+}
