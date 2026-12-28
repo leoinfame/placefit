@@ -1,0 +1,3 @@
+Checkpoint antes da execução Invictus Fit/Planeta Vendas
+Data: 2026-12-28
+Entidades: Fabricante(16), AcordoFabricante(11), AcordoComissao(7), ProductTemplate(3612), SupplierProduct(8907), LojaConfig(9), User(41)
