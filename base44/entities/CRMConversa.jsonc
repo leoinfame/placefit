@@ -29,6 +29,62 @@
     "observacoes": {
       "type": "string"
     },
+    "perfil_negocio": {
+      "type": "string",
+      "enum": [
+        "fabricante_maquinas",
+        "revenda",
+        "distribuidor",
+        "academia_rede",
+        "montadora",
+        "outro"
+      ],
+      "description": "Perfil comercial identificado na prospec\u00e7\u00e3o."
+    },
+    "maquinas_fabricadas": {
+      "type": "string",
+      "description": "Tipos de m\u00e1quinas/equipamentos que a empresa fabrica ou comercializa."
+    },
+    "componentes_interesse": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Componentes que a empresa utiliza ou compra: tijolinhos, buchas, guias, puxadores e outros."
+    },
+    "componentes_outros": {
+      "type": "string",
+      "description": "Outros componentes mencionados pelo prospect."
+    },
+    "especificacoes_compra": {
+      "type": "string",
+      "description": "Medidas, materiais, pesos, desenhos, padr\u00f5es e demais especifica\u00e7\u00f5es informadas."
+    },
+    "modelo_fornecimento": {
+      "type": "string",
+      "enum": [
+        "compra_terceiros",
+        "fabricacao_propria",
+        "misto",
+        "nao_identificado"
+      ],
+      "description": "Como a empresa obt\u00e9m os componentes."
+    },
+    "volume_frequencia_compra": {
+      "type": "string",
+      "description": "Volume estimado, frequ\u00eancia e sazonalidade de compra."
+    },
+    "status_identificacao": {
+      "type": "string",
+      "enum": [
+        "nao_iniciado",
+        "em_identificacao",
+        "identificado",
+        "sem_fit"
+      ],
+      "default": "nao_iniciado",
+      "description": "Andamento da identifica\u00e7\u00e3o das necessidades do prospect."
+    },
     "origem": {
       "default": "whatsapp",
       "type": "string"
