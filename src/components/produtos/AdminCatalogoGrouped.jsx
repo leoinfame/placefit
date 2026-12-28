@@ -34,6 +34,7 @@ const SEARCH_FIELDS = [
 ];
 
 const getGroupKey = (tmpl) => {
+  if (tmpl.grupo_variacao) return 'gv|' + tmpl.grupo_variacao;
   if (tmpl.categoria === 'Suportes') {
     const n = (tmpl.nome || '').toLowerCase();
     if (n.includes('anilha') && !n.includes('halter')) {
@@ -243,7 +244,7 @@ export default function AdminCatalogoGrouped({
       if (!map.has(key)) {
         map.set(key, {
           key,
-          baseName: getBaseName(tmpl),
+          baseName: tmpl.grupo_variacao || getBaseName(tmpl),
           categoria: tmpl.categoria,
           subcategoria: tmpl.subcategoria,
           acabamento: tmpl.acabamento,

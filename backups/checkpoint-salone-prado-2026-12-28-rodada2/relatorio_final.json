@@ -1,0 +1,138 @@
+{
+ "gerado_em": "2026-12-28T01:01:24.424Z",
+ "checkpoint": "/app/backups/checkpoint-salone-prado-2026-12-28-rodada2",
+ "consolidacao_rodadas_anteriores": {
+  "templates_removidos_vinculos": 15,
+  "faixas_antigas_removidas": [
+   "ANI-N060",
+   "ANI-N061",
+   "ANI-N062",
+   "ANI-N063",
+   "ANI-N065",
+   "ANI-N066",
+   "KET-N003",
+   "AF-001",
+   "AF-002",
+   "AF-003",
+   "AF-004",
+   "AF-005"
+  ],
+  "duplicatas_removidas": [
+   "AF-007",
+   "AF-014",
+   "AF-015"
+  ],
+  "observacao": "templates antigos de faixa continuam ativos para outros fornecedores (2 a 4), por isso só os vínculos da Salomé e Prado foram removidos"
+ },
+ "totais": {
+  "sp_total": 841,
+  "sp_ativos": 822,
+  "sp_inativos": 19,
+  "grupos_produto_ativos": 160,
+  "grupos_produto_total": 165
+ },
+ "por_categoria": {
+  "Puxadores": {
+   "ativos": 20,
+   "ocultos": 0,
+   "semfoto": 0
+  },
+  "Barras": {
+   "ativos": 28,
+   "semfoto": 2
+  },
+  "Kits": {
+   "ativos": 35,
+   "semfoto": 35
+  },
+  "Tijolinhos": {
+   "ativos": 29,
+   "semfoto": 0
+  },
+  "Acessorios": {
+   "ativos": 20,
+   "semfoto": 7
+  },
+  "Dumbbells": {
+   "ativos": 343,
+   "ocultos": 5
+  },
+  "Anilhas": {
+   "ativos": 146,
+   "ocultos": 1,
+   "semfoto": 4
+  },
+  "Halteres": {
+   "ativos": 83,
+   "ocultos": 11
+  },
+  "Kettlebells": {
+   "ativos": 57
+  },
+  "Suportes": {
+   "ativos": 50,
+   "ocultos": 2,
+   "semfoto": 11
+  },
+  "Estruturas": {
+   "ativos": 1
+  },
+  "Outros": {
+   "ativos": 9
+  },
+  "Pisos": {
+   "ativos": 1
+  }
+ },
+ "sem_foto_ativos": 59,
+ "novos_templates": [
+  "SPD-TIJ-RT10",
+  "SPD-TIJ-PC10",
+  "SPD-TIJ-JP05",
+  "SPD-TIJ-JP10",
+  "SPD-PM-2KG",
+  "SPD-PUX-BIG-PRE",
+  "SPD-PUX-BIG-CRO",
+  "SPD-PUX-TRI-PRE",
+  "SPD-PUX-TRI-CRO",
+  "SPD-PUX-PCUR-PRE",
+  "SPD-PUX-PCUR-CRO",
+  "SPD-PUX-PROM-CRO"
+ ],
+ "vinculos_globais": 38,
+ "ajustes_modelagem": [
+  {
+   "cod": "TIJ-N018",
+   "antes": "R$7,65/kg (5 e 10 kg juntos)",
+   "depois": "5 kg R$38,25 + 10 kg R$76,50"
+  },
+  {
+   "cod": "AF-010",
+   "antes": "R$7,65/kg (5 e 10 kg juntos)",
+   "depois": "5 kg R$38,25 + 10 kg R$76,50"
+  },
+  {
+   "cod": "AF-008",
+   "antes": "R$10,98/kg",
+   "depois": "peça 6 kg R$65,88"
+  },
+  {
+   "cod": "AF-011",
+   "antes": "R$7,29/kg",
+   "depois": "peça 7 kg R$51,03"
+  },
+  {
+   "cod": "ACE-N098",
+   "antes": "R$9,54 (1 e 2 kg juntos)",
+   "depois": "1 kg R$9,54 + 2 kg R$19,08"
+  }
+ ],
+ "telefone": {
+  "fabricantes": "(37) 99907-9950 / (37) 3381-1944",
+  "user": "(37) 99907-9950 / (37) 3381-1944",
+  "link_whatsapp": "5537999079950"
+ },
+ "selo_lucro": "ComissaoConfig exibe Comissão: 7% via AcordoFabricante sem alterar cálculo",
+ "divergencias_preco": 0,
+ "bloqueios": "59 itens ativos sem foto (kits 35, suportes 11, acessórios 7, barras 2, anilhas 4) por ausência de ficha no site; nenhum item bloqueado de preço/dados"
+}

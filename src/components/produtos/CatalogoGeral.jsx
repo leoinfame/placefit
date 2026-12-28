@@ -33,7 +33,9 @@ const GROUP_FIELDS = [
   'pegada', 'peso_faixa'
 ];
 
-const getGroupKey = (tmpl) => getBaseName(tmpl) + '|' + GROUP_FIELDS.map(f => tmpl[f] ?? '').join('|');
+const getGroupKey = (tmpl) => tmpl.grupo_variacao
+  ? `gv|${tmpl.grupo_variacao}`
+  : getBaseName(tmpl) + '|' + GROUP_FIELDS.map(f => tmpl[f] ?? '').join('|');
 
 const getBaseName = (tmpl) => {
   return (tmpl.nome || '').replace(/\s+\d+([.,]\d+)?\s*kg$/i, '').trim();
@@ -143,7 +145,7 @@ export default function CatalogoGeral({ user }) {
       if (!map.has(key)) {
         map.set(key, {
           key,
-          baseName: getBaseName(tmpl),
+          baseName: tmpl.grupo_variacao || getBaseName(tmpl),
           categoria: tmpl.categoria,
           subcategoria: tmpl.subcategoria,
           acabamento: tmpl.acabamento,

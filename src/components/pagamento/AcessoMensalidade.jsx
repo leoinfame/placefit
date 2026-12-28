@@ -51,7 +51,7 @@ export default function AcessoMensalidade({ children }) {
         <p className="text-gray-600">{texto}</p>
         {info.link && <a className="block w-full rounded-lg bg-green-700 text-white py-3 font-semibold" href={info.link}>Pagar mensalidade</a>}
         {info.motivo === "pendente" && <a className="block w-full rounded-lg bg-green-700 text-white py-3 font-semibold" href="https://www.placefit.com.br/curso.html#lista">Fazer inscrição</a>}
-        <a className="inline-block text-green-700 underline" href="https://wa.me/5537999147206" target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
+        <a className="inline-block text-green-700 underline" href="https://wa.me/5537999079950" target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
         <button className="block mx-auto text-sm text-gray-500 underline" onClick={() => base44.auth.logout("/")}>Sair desta conta</button>
       </div>
     </div>

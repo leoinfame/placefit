@@ -16,6 +16,7 @@ export default function ComissaoConfig({ fabricanteNome, fabricanteId, revendedo
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
   const [record, setRecord] = useState(null);
+  const [acordoFab, setAcordoFab] = useState(null);
   const [pagaComissao, setPagaComissao] = useState(false);
   const [percentual, setPercentual] = useState(0);
 
@@ -36,6 +37,17 @@ export default function ComissaoConfig({ fabricanteNome, fabricanteId, revendedo
         setRecord(rec);
         setPagaComissao(rec?.paga_comissao || false);
         setPercentual(rec?.percentual_comissao || 0);
+        if (!rec) {
+          let acordosFab = [];
+          try {
+            acordosFab = fabricanteId
+              ? await base44.entities.AcordoFabricante.filter({ fabricante_id: fabricanteId })
+              : await base44.entities.AcordoFabricante.filter({ fabricante_nome: fabricanteNome });
+          } catch (e) {}
+          if (active) {
+            setAcordoFab((acordosFab || []).find(a => a.ativo !== false && a.tipo_remuneracao === "comissao") || null);
+          }
+        }
       } catch (e) {
         console.error("Erro ao carregar acordo de comissao:", e);
       } finally {
@@ -74,10 +86,13 @@ export default function ComissaoConfig({ fabricanteNome, fabricanteId, revendedo
     }
   };
 
+  const comissaoFab = !record?.paga_comissao && acordoFab ? acordoFab.percentual : null;
   const label = loading
     ? "Comissao..."
     : record?.paga_comissao
     ? `Comissao: ${record.percentual_comissao || 0}%`
+    : comissaoFab != null
+    ? `Comissão: ${comissaoFab}%`
     : "Lucro: markup";
 
   return (

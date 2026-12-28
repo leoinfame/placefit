@@ -62,6 +62,8 @@ export default function Export() {
         und: product.und || 'peça',
         peso: product.peso_kg ? `${product.peso_kg}kg` : '',
         peso_kg: product.peso_kg || null,
+        grupo_variacao: product.grupo_variacao || '',
+        variacao_rotulo: product.variacao_rotulo || '',
         foto: product.foto || '',
         preco: precoFinal,
         precoFormatado: `R$ ${precoFinal.toFixed(2)}`
@@ -84,6 +86,8 @@ export default function Export() {
         dimensoes: product.dimensoes || '',
         peso: product.peso_kg ? `${product.peso_kg}kg` : '',
         peso_kg: product.peso_kg || null,
+        grupo_variacao: product.grupo_variacao || '',
+        variacao_rotulo: product.variacao_rotulo || '',
         foto: product.foto || '',
         preco: parseFloat(preco),
         precoFormatado: preco ? `R$ ${parseFloat(preco).toFixed(2)}` : 'R$ 0,00'

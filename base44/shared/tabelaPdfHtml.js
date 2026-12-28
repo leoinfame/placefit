@@ -43,8 +43,82 @@ export const groupWeightProducts = (previewItems) => {
   const isColch = (it) => /colchonete/i.test(it.categoria || '') && /^colchonete\b/i.test(it.nome || '');
   const colchItems = previewItems.filter(isColch);
   previewItems = previewItems.filter(it => !isColch(it));
-  const withWeight = previewItems.filter(item => item.peso_kg || (item.categoria || '').toLowerCase() === 'kettlebells');
-  const withoutWeight = previewItems.filter(item => !item.peso_kg && (item.categoria || '').toLowerCase() !== 'kettlebells');
+  const WEIGHT_CATS = ['anilhas', 'halteres', 'dumbbells', 'kettlebells'];
+  const isWeightCat = (cat) => WEIGHT_CATS.includes((cat || '').toLowerCase());
+
+  // 1) Grupos explícitos por grupo_variacao (um produto com suas variações)
+  const gvGroups = {};
+  const rest = [];
+  for (const item of previewItems) {
+    if (item.grupo_variacao) {
+      const key = item.grupo_variacao;
+      if (!gvGroups[key]) gvGroups[key] = { items: [], categoria: item.categoria, und: item.und };
+      gvGroups[key].items.push(item);
+    } else {
+      rest.push(item);
+    }
+  }
+
+  const gvRows = [];
+  for (const [gv, group] of Object.entries(gvGroups)) {
+    const items = group.items;
+    const ref = items.find(i => i.peso_kg === 1) || items[0];
+    const foto = (items.find(i => i.foto) || {}).foto || '';
+    const isWeightGroup = isWeightCat(group.categoria) && items.some(i => i.peso_kg);
+    if (isWeightGroup) {
+      const pesos = [...new Set(items.map(i => i.peso_kg).filter(p => p != null))].sort((a, b) => a - b);
+      const isKettlebell = (group.categoria || '').toLowerCase() === 'kettlebells';
+      const pesosPadraoKB = [4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40];
+      const pesosOrdenados = isKettlebell && pesos.length === 0 ? pesosPadraoKB : pesos;
+      const precoPorKg = (ref.peso_kg && ref.peso_kg > 0) ? ref.preco / ref.peso_kg : ref.preco;
+      gvRows.push({
+        nome: gv,
+        cod: '',
+        categoria: group.categoria,
+        und: group.und || 'peça',
+        peso: '',
+        pesosDisponiveis: pesosOrdenados.map(p => `${p}kg`).join(', '),
+        foto,
+        preco: precoPorKg,
+        precoFormatado: `R$ ${precoPorKg.toFixed(2)}/kg`,
+        isWeightGrouped: true,
+      });
+    } else {
+      const labels = items.map(i => i.variacao_rotulo || (i.peso_kg ? `${i.peso_kg}kg` : i.nome)).filter(Boolean);
+      const precoMin = Math.min(...items.map(i => Number(i.preco) || 0));
+      if (items.length === 1) {
+        const only = items[0];
+        gvRows.push({
+          nome: only.nome,
+          cod: only.cod || '',
+          categoria: only.categoria,
+          und: only.und || 'peça',
+          peso: only.peso || '',
+          foto: only.foto || '',
+          preco: only.preco,
+          precoFormatado: only.precoFormatado,
+          isWeightGrouped: false,
+        });
+      } else {
+        gvRows.push({
+          nome: gv,
+          cod: '',
+          categoria: group.categoria,
+          und: group.und || 'peça',
+          peso: '',
+          dimsDisponiveis: labels.join(', '),
+          foto,
+          preco: precoMin,
+          precoFormatado: `R$ ${precoMin.toFixed(2)}`,
+          isDimGrouped: true,
+        });
+      }
+    }
+  }
+
+  // 2) Itens sem grupo_variacao: regra antiga (agrupa por peso quando houver)
+  const withWeight = rest.filter(item => item.peso_kg || (item.categoria || '').toLowerCase() === 'kettlebells');
+  const withoutWeight = rest.filter(item => !item.peso_kg && (item.categoria || '').toLowerCase() !== 'kettlebells');
 
   const groups = {};
   withWeight.forEach(item => {
@@ -92,7 +166,7 @@ export const groupWeightProducts = (previewItems) => {
     };
   });
 
-  return [...withoutWeight, ...groupedItems, ...groupColchonetes(colchItems)];
+  return [...withoutWeight, ...groupedItems, ...gvRows, ...groupColchonetes(colchItems)];
 };
 
 
@@ -330,4 +404,3 @@ ${categoriasBlocos}
 </body>
 </html>`;
 };
-
