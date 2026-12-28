@@ -25,6 +25,7 @@ import { ANTIGOS, DIAS_NOVO, ehAntigo, quandoUTC } from "@/components/crm/funil/
 import { carregarEtapas, chaveDeEtapa, ordenarEtapas, visualDaEtapa } from "@/lib/crmEtapas";
 import CorrigirLeo from "@/components/crm/CorrigirLeo";
 import ClienteDaConversa from "@/components/crm/ClienteDaConversa";
+import IdentificacaoCompra from "@/components/crm/IdentificacaoCompra";
 import {
   ArrowUpRight, Check, CheckCheck, CircleAlert, Copy,
   FileText, LayoutGrid, Loader2, MessageCircle, MessageSquare, Plus, RefreshCw,
@@ -719,6 +720,7 @@ export default function CRMWhatsApp() {
                     </div>
                   </div>
                   <ClienteDaConversa conversa={selected} ownerId={ownerId} clientes={customers} onVincular={vincularCliente} />
+                  <IdentificacaoCompra conversa={selected} onSaved={(id, dados) => { setConversations((items) => items.map((item) => item.id === id ? { ...item, ...dados } : item)); toast({ title: "Identificação de compra salva" }); }} />
                   <ListasDaConversa conversa={selected} listas={listas} onToggle={toggleLista} onCriar={criarLista} />
                   {/* Item 024: placar com motivo, semáforo da etapa e controle do bot nesta conversa. */}
                   <div className="flex flex-wrap items-center gap-2">
