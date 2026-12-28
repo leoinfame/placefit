@@ -1,0 +1,499 @@
+{
+  "gerado_em": "2026-12-28T02:57:48.267Z",
+  "counts": {
+    "templatesTotal": 3612,
+    "targetTpls": 1055,
+    "activeSp": 895,
+    "activeTpls": 891,
+    "activeGroups": 160,
+    "noPhoto": 5,
+    "noDesc": 3,
+    "missingSpecs": 36,
+    "newDrafts": 7,
+    "wood": 17,
+    "woodActive": 0,
+    "woodWithPhoto": 17,
+    "woodWithCode": 17
+  },
+  "lists": {
+    "noPhoto": [
+      {
+        "cod": "AF-032",
+        "nome": "Suporte para Anilhas - Reto - carga máx. 300 Kg",
+        "cat": "Suportes"
+      },
+      {
+        "cod": "ANI-N066-05",
+        "nome": "Anilha Bumper 5kg",
+        "cat": "Anilhas"
+      },
+      {
+        "cod": "ANI-N066-15",
+        "nome": "Anilha Bumper 15kg",
+        "cat": "Anilhas"
+      },
+      {
+        "cod": "ANI-N066-10",
+        "nome": "Anilha Bumper 10kg",
+        "cat": "Anilhas"
+      },
+      {
+        "cod": "ANI-N066-20",
+        "nome": "Anilha Bumper 20kg",
+        "cat": "Anilhas"
+      }
+    ],
+    "noDesc": [
+      "AF-032",
+      "AF-043",
+      "AF-051"
+    ],
+    "missingSpecs": [
+      {
+        "cod": "AF-032",
+        "nome": "Suporte para Anilhas - Reto - carga máx. 300 Kg",
+        "cat": "Suportes"
+      },
+      {
+        "cod": "AF-043",
+        "nome": "Suporte PAREDE para Barras Montadas / Barra avulsas- 6 Barras",
+        "cat": "Suportes"
+      },
+      {
+        "cod": "AF-051",
+        "nome": "Suporte DESMONTÁVEL para Dumbbells Monobloco - 8 Pares",
+        "cat": "Suportes"
+      },
+      {
+        "cod": "HBE2",
+        "nome": "Halter Bola Emborrachado 2kg",
+        "cat": "Halteres"
+      },
+      {
+        "cod": "HBP8",
+        "nome": "Halter Bola Pintado 8kg",
+        "cat": "Halteres"
+      },
+      {
+        "cod": "HBE1",
+        "nome": "Halter Bola Emborrachado 1kg",
+        "cat": "Halteres"
+      },
+      {
+        "cod": "HBP4",
+        "nome": "Halter Bola Pintado 4kg",
+        "cat": "Halteres"
+      },
+      {
+        "cod": "HBP2",
+        "nome": "Halter Bola Pintado 2kg",
+        "cat": "Halteres"
+      },
+      {
+        "cod": "HBP10",
+        "nome": "Halter Bola Pintado 10kg",
+        "cat": "Halteres"
+      },
+      {
+        "cod": "HBP5",
+        "nome": "Halter Bola Pintado 5kg",
+        "cat": "Halteres"
+      },
+      {
+        "cod": "HBE3",
+        "nome": "Halter Bola Emborrachado 3kg",
+        "cat": "Halteres"
+      },
+      {
+        "cod": "HBP9",
+        "nome": "Halter Bola Pintado 9kg",
+        "cat": "Halteres"
+      },
+      {
+        "cod": "HBP3",
+        "nome": "Halter Bola Pintado 3kg",
+        "cat": "Halteres"
+      },
+      {
+        "cod": "HBP7",
+        "nome": "Halter Bola Pintado 7kg",
+        "cat": "Halteres"
+      },
+      {
+        "cod": "HBP1",
+        "nome": "Halter Bola Pintado 1kg",
+        "cat": "Halteres"
+      },
+      {
+        "cod": "HBP6",
+        "nome": "Halter Bola Pintado 6kg",
+        "cat": "Halteres"
+      },
+      {
+        "cod": "HBI10",
+        "nome": "Halter Bola Injetado 10kg",
+        "cat": "Halteres"
+      },
+      {
+        "cod": "HBE6",
+        "nome": "Halter Bola Emborrachado 6kg",
+        "cat": "Halteres"
+      },
+      {
+        "cod": "HBI4",
+        "nome": "Halter Bola Injetado 4kg",
+        "cat": "Halteres"
+      },
+      {
+        "cod": "HBI6",
+        "nome": "Halter Bola Injetado 6kg",
+        "cat": "Halteres"
+      }
+    ],
+    "priceChanged": [],
+    "otherChanged": [
+      {
+        "id": "6a7b12dc0628997484b815ec",
+        "cod": "ACE-N012",
+        "k": "foto"
+      },
+      {
+        "id": "6a7b12dc0628997484b815f2",
+        "cod": "ACE-N018",
+        "k": "foto"
+      },
+      {
+        "id": "6a7b12dc0628997484b815f1",
+        "cod": "ACE-N017",
+        "k": "foto"
+      },
+      {
+        "id": "6a7b12dc0628997484b815fc",
+        "cod": "ACE-N028",
+        "k": "foto"
+      },
+      {
+        "id": "6a7b12dc0628997484b815fb",
+        "cod": "ACE-N027",
+        "k": "foto"
+      },
+      {
+        "id": "6a7b12dc0628997484b815fd",
+        "cod": "ACE-N029",
+        "k": "foto"
+      },
+      {
+        "id": "6a7b141aa9c5d531620db94c",
+        "cod": "PIS-N001",
+        "k": "foto"
+      },
+      {
+        "id": "6b31b2d06e5f9daa5c8ab971",
+        "missing": true
+      },
+      {
+        "id": "6b31b2d06e5f9daa5c8ab970",
+        "missing": true
+      },
+      {
+        "id": "6b31b2d06e5f9daa5c8ab983",
+        "missing": true
+      }
+    ],
+    "otherSpChanged": [
+      {
+        "id": "6a57d3060e7870d7861ee8a3",
+        "missing": true
+      },
+      {
+        "id": "6a57d3060e7870d7861ee8a2",
+        "missing": true
+      },
+      {
+        "id": "6ad95bd6d26f4ec2410476b1",
+        "missing": true
+      },
+      {
+        "id": "6ad95bd6d26f4ec2410476b1",
+        "missing": true
+      },
+      {
+        "id": "6b06230d063bc53f57a78046",
+        "missing": true
+      },
+      {
+        "id": "6b06230d063bc53f57a7804a",
+        "missing": true
+      },
+      {
+        "id": "6b06230d063bc53f57a78038",
+        "missing": true
+      },
+      {
+        "id": "6b06230d063bc53f57a78042",
+        "missing": true
+      },
+      {
+        "id": "6b06230d063bc53f57a7804b",
+        "missing": true
+      },
+      {
+        "id": "6b06230d063bc53f57a78047",
+        "missing": true
+      }
+    ],
+    "wood": [
+      {
+        "cod": "WOOD-HALTER-02",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1804",
+        "desc": "Halter Wood 2kg. Linha Wood (acabamento em madeira) — 2 kg. Fabrico próprio em Cláudio/MG; garantia "
+      },
+      {
+        "cod": "WOOD-HALTER-01",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1803",
+        "desc": "Halter Wood 1kg. Linha Wood (acabamento em madeira) — 1 kg. Fabrico próprio em Cláudio/MG; garantia "
+      },
+      {
+        "cod": "WOOD-DUMBBELL-16",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1815-26",
+        "desc": "Dumbbell Wood 16kg. Linha Wood (acabamento em madeira) — 16 kg. Fabrico próprio em Cláudio/MG; garan"
+      },
+      {
+        "cod": "WOOD-HALTER-04",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1806",
+        "desc": "Halter Wood 4kg. Linha Wood (acabamento em madeira) — 4 kg. Fabrico próprio em Cláudio/MG; garantia "
+      },
+      {
+        "cod": "WOOD-DUMBBELL-20",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1817-26",
+        "desc": "Dumbbell Wood 20kg. Linha Wood (acabamento em madeira) — 20 kg. Fabrico próprio em Cláudio/MG; garan"
+      },
+      {
+        "cod": "WOOD-HALTER-09",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1811",
+        "desc": "Halter Wood 9kg. Linha Wood (acabamento em madeira) — 9 kg. Fabrico próprio em Cláudio/MG; garantia "
+      },
+      {
+        "cod": "WOOD-HALTER-03",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1805",
+        "desc": "Halter Wood 3kg. Linha Wood (acabamento em madeira) — 3 kg. Fabrico próprio em Cláudio/MG; garantia "
+      },
+      {
+        "cod": "WOOD-DUMBBELL-18",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1816-26",
+        "desc": "Dumbbell Wood 18kg. Linha Wood (acabamento em madeira) — 18 kg. Fabrico próprio em Cláudio/MG; garan"
+      },
+      {
+        "cod": "WOOD-HALTER-08",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1810",
+        "desc": "Halter Wood 8kg. Linha Wood (acabamento em madeira) — 8 kg. Fabrico próprio em Cláudio/MG; garantia "
+      },
+      {
+        "cod": "WOOD-HALTER-07",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1809",
+        "desc": "Halter Wood 7kg. Linha Wood (acabamento em madeira) — 7 kg. Fabrico próprio em Cláudio/MG; garantia "
+      },
+      {
+        "cod": "WOOD-HALTER-06",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1808",
+        "desc": "Halter Wood 6kg. Linha Wood (acabamento em madeira) — 6 kg. Fabrico próprio em Cláudio/MG; garantia "
+      },
+      {
+        "cod": "WOOD-DUMBBELL-14",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1814-26",
+        "desc": "Dumbbell Wood 14kg. Linha Wood (acabamento em madeira) — 14 kg. Fabrico próprio em Cláudio/MG; garan"
+      },
+      {
+        "cod": "WOOD-SUP-DUMBBELL",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1757",
+        "desc": "Suporte para Dumbbell de Madeira. Suporte horizontal em madeira para dumbbells; peso 10 kg. Fabrico "
+      },
+      {
+        "cod": "WOOD-DUMBBELL-12",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1813-26",
+        "desc": "Dumbbell Wood 12kg. Linha Wood (acabamento em madeira) — 12 kg. Fabrico próprio em Cláudio/MG; garan"
+      },
+      {
+        "cod": "WOOD-SUP-HALTER",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1251",
+        "desc": "Suporte para Halter de Madeira. Suporte vertical em madeira para halteres 1 a 10 kg; peso 21,8 kg; m"
+      },
+      {
+        "cod": "WOOD-HALTER-10",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1812",
+        "desc": "Halter Wood 10kg. Linha Wood (acabamento em madeira) — 10 kg. Fabrico próprio em Cláudio/MG; garanti"
+      },
+      {
+        "cod": "WOOD-HALTER-05",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1807",
+        "desc": "Halter Wood 5kg. Linha Wood (acabamento em madeira) — 5 kg. Fabrico próprio em Cláudio/MG; garantia "
+      }
+    ],
+    "hmc": [
+      {
+        "cod": "KIT-N012",
+        "ativo": true,
+        "foto": true,
+        "preco": 5400,
+        "cod_origem": "1667"
+      },
+      {
+        "cod": "KIT-N013",
+        "ativo": true,
+        "foto": true,
+        "preco": 4500,
+        "cod_origem": "1667"
+      },
+      {
+        "cod": "HMC-AVULSO",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "HMC-AVULSO"
+      }
+    ],
+    "newDrafts": [
+      {
+        "cod": "SUP-N031",
+        "nome": "Suporte para Dumbbell Especial Maior - 6 pares",
+        "ativo": false,
+        "foto": true,
+        "grupo": "Suporte para Dumbbell Especial Maior",
+        "vr": "6 pares",
+        "preco": 0,
+        "disp": false
+      },
+      {
+        "cod": "PUX-N020",
+        "nome": "Puxador Inox Padrão",
+        "ativo": false,
+        "foto": false,
+        "grupo": "Puxador Inox",
+        "vr": "Padrão",
+        "preco": 0,
+        "disp": false
+      },
+      {
+        "cod": "PUX-N019",
+        "nome": "Puxador U",
+        "ativo": false,
+        "foto": false,
+        "grupo": "Puxador U",
+        "vr": "Único",
+        "preco": 0,
+        "disp": false
+      },
+      {
+        "cod": "TIJ-N023",
+        "nome": "Tijolinho BC Pintado 5kg",
+        "ativo": false,
+        "foto": true,
+        "grupo": "Tijolinho BC Pintado",
+        "vr": "5 kg",
+        "preco": 0,
+        "disp": false
+      },
+      {
+        "cod": "SUP-N032",
+        "nome": "Suporte para Dumbbell Especial Maior - 8 pares",
+        "ativo": false,
+        "foto": true,
+        "grupo": "Suporte para Dumbbell Especial Maior",
+        "vr": "8 pares",
+        "preco": 0,
+        "disp": false
+      },
+      {
+        "cod": "SUP-N030",
+        "nome": "Suporte para Dumbbell Especial Maior - 5 pares",
+        "ativo": false,
+        "foto": true,
+        "grupo": "Suporte para Dumbbell Especial Maior",
+        "vr": "5 pares",
+        "preco": 0,
+        "disp": false
+      },
+      {
+        "cod": "PUX-N021",
+        "nome": "Puxador Inox Especial",
+        "ativo": false,
+        "foto": false,
+        "grupo": "Puxador Inox",
+        "vr": "Especial",
+        "preco": 0,
+        "disp": false
+      }
+    ],
+    "fabricante": {
+      "telefone": "(37) 99907-9950 / (37) 3381-1944",
+      "email": "contato@anilhasdeferro.com.br",
+      "endereco": "Rua Alcendino Resende, no 298 - Parque Industrial Paulino Prado - Cep. 35.530-000 - CAIXA POSTAL 145 Cláudio -MG - Brasil",
+      "nota_contatos": true
+    }
+  },
+  "store": {
+    "status": 200,
+    "totalGroups": 335,
+    "mfVar": 240,
+    "mfGroups": 52,
+    "mfNoPhoto": 240,
+    "examples": [
+      {
+        "cod": "ANI-N064-05",
+        "nome": "Anilha Evo Niquel - Cromada - Anel Inox 5kg",
+        "preco": 250.99,
+        "foto": false
+      },
+      {
+        "cod": "KIT-N012",
+        "missing": true
+      },
+      {
+        "cod": "SUP-N030",
+        "missing": true
+      },
+      {
+        "cod": "TIJ-N023",
+        "missing": true
+      }
+    ]
+  },
+  "cat": {
+    "count": 895,
+    "wood": 0,
+    "newDrafts": 0
+  }
+}
