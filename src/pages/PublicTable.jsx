@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from "react";
 import { getTabelaPublica } from "@/functions/getTabelaPublica";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
+import { agruparItensTabelaPublica } from "@/utils/tabelaPublicaAgrupada";
 import { AlertCircle, Dumbbell, Printer, Search, MessageCircle, Globe } from "lucide-react";
 
 // Item 022e (02/11/2026): tabela de atacado PÚBLICA da revenda (abre sem login).
@@ -31,17 +32,22 @@ export default function PublicTable() {
       .catch(() => setErro("Não foi possível carregar a tabela agora. Tente de novo em instantes."));
   }, []);
 
+  const produtos = useMemo(() => agruparItensTabelaPublica(dados?.itens || []), [dados]);
+
   const grupos = useMemo(() => {
     const termo = busca.trim().toLowerCase();
-    const itens = (dados?.itens || []).filter((i) =>
-      !termo || `${i.nome} ${i.cod} ${i.categoria}`.toLowerCase().includes(termo));
+    const filtrados = produtos.filter((p) => {
+      if (!termo) return true;
+      const texto = [p.nome, p.categoria, ...p.variacoes.flatMap((v) => [v.nome, v.cod, v.rotulo])].join(" ").toLowerCase();
+      return texto.includes(termo);
+    });
     const mapa = new Map();
-    for (const i of itens) {
-      if (!mapa.has(i.categoria)) mapa.set(i.categoria, []);
-      mapa.get(i.categoria).push(i);
+    for (const p of filtrados) {
+      if (!mapa.has(p.categoria)) mapa.set(p.categoria, []);
+      mapa.get(p.categoria).push(p);
     }
     return [...mapa.entries()];
-  }, [dados, busca]);
+  }, [produtos, busca]);
 
   if (erro) {
     return (
@@ -68,7 +74,8 @@ export default function PublicTable() {
   const r = dados.revenda || {};
   const wpp = soDigitos(r.whatsapp);
   const linkWpp = wpp ? `https://wa.me/${wpp.startsWith("55") ? wpp : "55" + wpp}?text=${encodeURIComponent("Olá! Vi a tabela de atacado e quero um orçamento.")}` : "";
-  const total = (dados.itens || []).length;
+  const totalProdutos = produtos.length;
+  const totalVariacoes = (dados.itens || []).length;
 
   return (
     <div className="min-h-screen bg-slate-50">
@@ -83,7 +90,7 @@ export default function PublicTable() {
           <div className="min-w-0 flex-1">
             <h1 className="text-xl font-bold text-slate-900 truncate">{r.empresa}</h1>
             <p className="text-sm text-slate-500">
-              Tabela de atacado · atualizada em {new Date(dados.atualizado_em).toLocaleDateString("pt-BR")} · {total} produtos
+              Tabela de atacado · atualizada em {new Date(dados.atualizado_em).toLocaleDateString("pt-BR")} · {totalProdutos} produtos · {totalVariacoes} variações
             </p>
           </div>
         </div>
@@ -115,16 +122,39 @@ export default function PublicTable() {
           <section key={categoria} className="bg-white rounded-xl border overflow-hidden">
             <h2 className="px-4 py-3 bg-slate-100 font-semibold text-slate-800">{categoria} <span className="text-slate-500 font-normal">({itens.length})</span></h2>
             <ul className="divide-y">
-              {itens.map((i) => (
-                <li key={i.cod + i.nome} className="px-4 py-3 flex items-center gap-3">
-                  {i.foto ? <img src={i.foto} alt="" loading="lazy" className="w-12 h-12 object-contain rounded bg-white shrink-0 no-print" /> : null}
-                  <div className="min-w-0 flex-1">
-                    <p className="text-sm font-medium text-slate-900">{i.nome}</p>
-                    <p className="text-xs text-slate-500">{[i.cod, i.und, pesoTxt(i.peso_kg)].filter(Boolean).join(" · ")}</p>
-                  </div>
-                  <p className="text-sm font-bold text-emerald-700 whitespace-nowrap">{brl(i.preco)}</p>
-                </li>
-              ))}
+              {itens.map((p) => {
+                const v = p.variacoes[0];
+                const mostrarLista = p.isGrouped && p.variacoes.length > 1;
+                return (
+                  <li key={p.key} className="px-4 py-3 flex items-start gap-3">
+                    {p.foto ? <img src={p.foto} alt="" loading="lazy" className="w-12 h-12 object-contain rounded bg-white shrink-0 no-print" /> : null}
+                    <div className="min-w-0 flex-1">
+                      <p className="text-sm font-medium text-slate-900">{p.nome}</p>
+                      {mostrarLista ? (
+                        <>
+                          <p className="text-xs text-slate-500">{p.variacoes.length} variações</p>
+                          <div className="mt-2 grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-1">
+                            {p.variacoes.map((variacao) => (
+                              <div key={variacao.cod + variacao.rotulo} className="flex items-baseline justify-between gap-2 text-xs">
+                                <span className="text-slate-700">
+                                  {variacao.rotulo || variacao.nome}
+                                  {variacao.cod ? <span className="text-slate-400"> · {variacao.cod}</span> : null}
+                                </span>
+                                <span className="font-semibold text-emerald-700 whitespace-nowrap">{brl(variacao.preco)}</span>
+                              </div>
+                            ))}
+                          </div>
+                        </>
+                      ) : (
+                        <p className="text-xs text-slate-500">
+                          {[p.isGrouped ? v?.rotulo : "", v?.cod, v?.und, p.isGrouped ? "" : pesoTxt(v?.peso_kg)].filter(Boolean).join(" · ")}
+                        </p>
+                      )}
+                    </div>
+                    {!mostrarLista && <p className="text-sm font-bold text-emerald-700 whitespace-nowrap">{brl(v?.preco)}</p>}
+                  </li>
+                );
+              })}
             </ul>
           </section>
         ))}

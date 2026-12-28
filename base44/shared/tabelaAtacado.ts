@@ -54,6 +54,8 @@ export async function carregarTabela(db: any, supplierId: string) {
       und: t.und || "peça",
       peso_kg: t.peso_kg ?? null,
       foto: t.foto || "",
+      grupo_variacao: String(t.grupo_variacao || "").trim(),
+      variacao_rotulo: String(t.variacao_rotulo || "").trim(),
       preco: Math.round(preco * 100) / 100
     };
   }).filter(Boolean)
