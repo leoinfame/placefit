@@ -30,6 +30,13 @@ const familyName = (name) => (name || "")
   .replace(/\b\d+\s*\/\s*\d+\s*["”]/g, " ")
   .replace(/\s+/g, " ").replace(/[·,;–—-]+$/g, "").trim();
 
+const familyTitle = (name) => (name || "")
+  .replace(/ø\s*/gi, " ")
+  .replace(/\b\d+(?:[.,]\d+)?\s*(?:kg|kgs|g|gr|lbs?|mm|cm|mts?|metros?|pol|polegadas?)\b/gi, " ")
+  .replace(/\b\d+(?:[.,]\d+)?\s*[x×]\s*\d+(?:[.,]\d+)?(?:\s*[x×]\s*\d+(?:[.,]\d+)?)?(?:\s*(?:mm|cm|mts?|m))?\b/gi, " ")
+  .replace(/\b\d+\s*\/\s*\d+\s*["”]/g, " ")
+  .replace(/\s+/g, " ").replace(/[·,;–—-]+$/g, "").trim();
+
 const variationLabel = (t) => {
   if (t.variacao_rotulo) return t.variacao_rotulo;
   if (Number(t.peso_kg) > 0) return String(t.peso_kg) + " kg";
@@ -91,7 +98,7 @@ Deno.serve(async (req) => {
       if (!groups.has(key)) {
         groups.set(key, {
           id: key,
-          nome: gv || familyName(t.nome) || t.nome,
+          nome: gv || familyTitle(t.nome) || t.nome,
           categoria: t.categoria || "Outros",
           subcategoria: t.subcategoria || "",
           foto: (gv && photosByGroup[gv]) || t.foto || "",
