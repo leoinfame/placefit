@@ -170,6 +170,68 @@ export const groupWeightProducts = (previewItems) => {
 };
 
 
+// Agrupamento do PDF: mesma regra da tabela pública (grupo_variacao explícito).
+// Sem grupo_variacao, o item continua sendo uma linha própria.
+const chaveGrupoPdf = (item) => {
+  const gv = String(item?.grupo_variacao || '').trim();
+  if (!gv) return `single|${item?.cod || ''}|${item?.nome || ''}`;
+  return `gv|${gv.toLowerCase()}|${item?.categoria || ''}`;
+};
+
+const rotuloVariacaoPdf = (item) => {
+  const rotulo = String(item?.variacao_rotulo || '').trim();
+  if (rotulo) return rotulo;
+  if (item?.peso_kg != null && item.peso_kg !== '') return `${String(item.peso_kg).replace('.', ',')} kg`;
+  return item?.nome || '';
+};
+
+const naturalPdf = (a, b) => String(a || '').localeCompare(String(b || ''), 'pt-BR', { numeric: true });
+
+/** Uma linha por produto, com as variações dentro (mesmo grupo_variacao, mesmos preços). */
+export function groupItensPdf(itens = []) {
+  const base = (itens || []).filter(Boolean);
+  if (!base.length) return [];
+  if (base.every((item) => Array.isArray(item.variacoes))) return base;
+  const mapa = new Map();
+  for (const item of base) {
+    const key = chaveGrupoPdf(item);
+    const gv = String(item?.grupo_variacao || '').trim();
+    if (!mapa.has(key)) {
+      const preco = Number(item?.preco) || 0;
+      mapa.set(key, {
+        key,
+        nome: gv || item?.nome || '',
+        cod: gv ? '' : (item?.cod || ''),
+        categoria: item?.categoria || 'Outros',
+        und: item?.und || 'peça',
+        peso: gv ? '' : (item?.peso || (item?.peso_kg ? `${item.peso_kg}kg` : '')),
+        peso_kg: item?.peso_kg ?? null,
+        foto: '',
+        preco,
+        precoFormatado: item?.precoFormatado || `R$ ${preco.toFixed(2)}`,
+        isGrouped: Boolean(gv),
+        variacoes: []
+      });
+    }
+    const grupo = mapa.get(key);
+    if (!grupo.foto && item?.foto) grupo.foto = item.foto;
+    const preco = Number(item?.preco) || 0;
+    grupo.variacoes.push({
+      cod: item?.cod || '',
+      nome: item?.nome || '',
+      rotulo: rotuloVariacaoPdf(item),
+      peso_kg: item?.peso_kg ?? null,
+      und: item?.und || 'peça',
+      preco,
+      precoFormatado: item?.precoFormatado || `R$ ${preco.toFixed(2)}`
+    });
+  }
+  return [...mapa.values()].map((grupo) => ({
+    ...grupo,
+    variacoes: grupo.variacoes.sort((a, b) => naturalPdf(a.rotulo || a.nome, b.rotulo || b.nome))
+  }));
+}
+
 // Mesma regra de generatePreview (revenda): preço promocional, senão preço × (1 + margem).
 export function itensDaRevenda(productsData, supplierProductsData) {
   const availableProducts = supplierProductsData.filter(sp => sp.preco > 0);
@@ -184,12 +246,14 @@ export function itensDaRevenda(productsData, supplierProductsData) {
       und: product.und || 'peça',
       peso: product.peso_kg ? `${product.peso_kg}kg` : '',
       peso_kg: product.peso_kg || null,
+      grupo_variacao: product.grupo_variacao || '',
+      variacao_rotulo: product.variacao_rotulo || '',
       foto: product.foto || '',
       preco: precoFinal,
       precoFormatado: `R$ ${precoFinal.toFixed(2)}`
     };
   }).filter(Boolean);
-  return groupWeightProducts(preview);
+  return groupItensPdf(preview);
 }
 
 export const buildPDFHTML = ({ user, colors, imageMap = {}, items = [], extraHead = '' }) => {
@@ -201,9 +265,11 @@ export const buildPDFHTML = ({ user, colors, imageMap = {}, items = [], extraHea
     light: '#eff6ff', lightBorder: '#bfdbfe', textOnPrimary: '#ffffff', textAccent: '#1e40af'
   };
 
+  const produtosPdf = groupItensPdf(items);
+
   // Agrupar por categoria
   const categorias = {};
-  items.forEach(item => {
+  produtosPdf.forEach(item => {
     const cat = item.categoria || 'Outros';
     if (!categorias[cat]) categorias[cat] = [];
     categorias[cat].push(item);
@@ -233,31 +299,22 @@ export const buildPDFHTML = ({ user, colors, imageMap = {}, items = [], extraHea
     const itens = categorias[cat];
     const icon = categoryIcons[cat] || '📦';
     const cards = itens.map(item => {
-      const espec = item.isWeightGrouped ? (item.pesosDisponiveis || '—') : item.isDimGrouped ? (item.dimsDisponiveis || '—') : (item.peso || item.dimensoes || '');
-      const und = item.isWeightGrouped ? '/kg' : (item.und || 'peça');
-      const precoLabel = item.isWeightGrouped ? 'Preço por kg' : item.isDimGrouped ? 'A partir de' : 'Preço';
+      const variacoes = Array.isArray(item.variacoes) ? item.variacoes : [];
+      const mostrarLista = Boolean(item.isGrouped && variacoes.length > 1);
+      const v0 = variacoes[0] || null;
+      const nome = item.nome || '';
+      const cod = mostrarLista ? '' : (item.cod || v0?.cod || '');
+      const espec = mostrarLista ? '' : (item.isGrouped ? (v0?.rotulo || '') : (item.peso || item.dimensoes || ''));
+      const und = mostrarLista ? (item.und || v0?.und || 'peça') : (item.isGrouped ? (v0?.und || item.und || 'peça') : (item.und || 'peça'));
+      const precoFormatado = item.isGrouped && v0 ? v0.precoFormatado : item.precoFormatado;
       const fotoUrl = getImg(item.foto);
       const fotoHtml = fotoUrl
-        ? `<img src="${fotoUrl}" alt="${item.nome}" style="width:30px;height:30px;object-fit:contain;background:#fff;border-radius:4px;border:1px solid #e2e8f0;flex-shrink:0;">`
-        : `<div style="width:30px;height:30px;border-radius:4px;border:1px solid #e2e8f0;background:#f8fafc;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0;">📦</div>`;
-      return `
-        <div style="border:1px solid #e2e8f0;border-radius:6px;padding:8px;background:#ffffff;break-inside:avoid;display:flex;gap:6px;min-height:78px;">
-          ${fotoHtml}
-          <div style="flex:1;display:flex;flex-direction:column;justify-content:space-between;min-width:0;">
-            <div>
-              ${item.cod ? `<span style="display:inline-block;font-size:7px;font-family:monospace;color:#64748b;background:#f1f5f9;padding:1px 4px;border-radius:3px;margin-bottom:3px;">${item.cod}</span>` : ''}
-              <div style="font-size:9px;font-weight:600;color:#1e293b;line-height:1.25;">${item.nome}</div>
-            </div>
-            <div style="display:flex;align-items:center;flex-wrap:wrap;gap:4px;margin:4px 0;">
-              ${espec && espec !== '—' ? `<span style="font-size:7px;color:#475569;background:#eff6ff;border:1px solid #dbeafe;padding:1px 5px;border-radius:8px;line-height:1.35;">${espec}</span>` : ''}
-              <span style="font-size:7px;color:#94a3b8;text-transform:uppercase;letter-spacing:0.3px;">${und}</span>
-            </div>
-            <div style="display:flex;align-items:flex-end;justify-content:space-between;border-top:1px solid #f1f5f9;padding-top:3px;">
-              <span style="font-size:7px;color:#94a3b8;text-transform:uppercase;letter-spacing:0.3px;">${precoLabel}</span>
-              <span style="font-size:11px;font-weight:700;color:#16a34a;">${item.precoFormatado}</span>
-            </div>
-          </div>
-        </div>`;
+        ? `<img src="${fotoUrl}" alt="${nome}" class="pdf-foto">`
+        : `<div class="pdf-foto pdf-foto-ph">📦</div>`;
+      const variacoesHtml = mostrarLista
+        ? `<div class="pdf-vars">${variacoes.map(v => `<div class="pdf-var"><span class="pdf-var-nome">${v.rotulo || v.nome}${v.cod ? ` · ${v.cod}` : ''}${v.und && v.und !== und ? ` · ${v.und}` : ''}</span><span class="pdf-var-preco">${v.precoFormatado}</span></div>`).join('')}</div>`
+        : '';
+      return `<div class="pdf-card">${fotoHtml}<div class="pdf-body"><div>${cod ? `<span class="pdf-cod">${cod}</span>` : ''}<div class="pdf-nome">${nome}</div>${mostrarLista ? `<div class="pdf-var-titulo">${variacoes.length} variações · ${und}</div>${variacoesHtml}` : ''}</div>${mostrarLista ? '' : `<div class="pdf-meta">${espec && espec !== '—' ? `<span class="pdf-espec">${espec}</span>` : ''}<span class="pdf-und">${und}</span></div><div class="pdf-preco"><span class="pdf-preco-label">Preço</span><span class="pdf-preco-valor">${precoFormatado}</span></div>`}</div></div>`;
     }).join('');
 
     return `
@@ -271,7 +328,7 @@ export const buildPDFHTML = ({ user, colors, imageMap = {}, items = [], extraHea
       </div>`;
   }).join('');
 
-  const totalProdutos = items.length;
+  const totalProdutos = produtosPdf.length;
   const totalCategorias = Object.keys(categorias).length;
 
   return `<!DOCTYPE html>
@@ -307,6 +364,23 @@ export const buildPDFHTML = ({ user, colors, imageMap = {}, items = [], extraHea
 
   /* CONTENT */
   .section-divider { border: none; border-top: 1px solid #e2e8f0; margin: 8px 0; }
+  .pdf-card { border: 1px solid #e2e8f0; border-radius: 6px; padding: 8px; background: #ffffff; break-inside: avoid; display: flex; gap: 6px; min-height: 78px; }
+  .pdf-foto { width: 30px; height: 30px; object-fit: contain; background: #fff; border-radius: 4px; border: 1px solid #e2e8f0; flex-shrink: 0; }
+  .pdf-foto-ph { border-radius: 4px; border: 1px solid #e2e8f0; background: #f8fafc; display: flex; align-items: center; justify-content: center; font-size: 14px; }
+  .pdf-body { flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-width: 0; }
+  .pdf-cod { display: inline-block; font-size: 7px; font-family: monospace; color: #64748b; background: #f1f5f9; padding: 1px 4px; border-radius: 3px; margin-bottom: 3px; }
+  .pdf-nome { font-size: 9px; font-weight: 600; color: #1e293b; line-height: 1.25; }
+  .pdf-var-titulo { font-size: 7px; color: #64748b; margin-top: 2px; }
+  .pdf-vars { display: flex; flex-direction: column; gap: 1px; margin-top: 2px; }
+  .pdf-var { display: flex; align-items: baseline; justify-content: space-between; gap: 4px; font-size: 7px; line-height: 1.35; border-bottom: 1px dotted #e2e8f0; padding: 1px 0; }
+  .pdf-var-nome { color: #475569; min-width: 0; overflow-wrap: anywhere; }
+  .pdf-var-preco { font-weight: 700; color: #16a34a; white-space: nowrap; }
+  .pdf-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 4px; margin: 4px 0; }
+  .pdf-espec { font-size: 7px; color: #475569; background: #eff6ff; border: 1px solid #dbeafe; padding: 1px 5px; border-radius: 8px; line-height: 1.35; }
+  .pdf-und { font-size: 7px; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.3px; }
+  .pdf-preco { display: flex; align-items: flex-end; justify-content: space-between; border-top: 1px solid #f1f5f9; padding-top: 3px; }
+  .pdf-preco-label { font-size: 7px; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.3px; }
+  .pdf-preco-valor { font-size: 11px; font-weight: 700; color: #16a34a; }
 
   /* FOOTER */
   .footer { margin-top: 12px; border-top: 1px solid #e2e8f0; padding-top: 8px; }

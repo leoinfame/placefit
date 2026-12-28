@@ -1,0 +1,8 @@
+{
+  "base": "1707 itens da tabela publica (dados_antes.json)",
+  "antes_html_bruto": { "cards": 1707, "bytes": 2684435 },
+  "antes_caminho_itensDaRevenda": { "cards": 768, "bytes": 1208729, "html_linhas": 13335 },
+  "depois_grupo_variacao": { "produtos": 529, "variacoes": 1707, "cards": 529, "bytes_html_sem_logo": 450188, "html_linhas": 296 },
+  "conteudo_preservado": "1707 codigos e precos identicos",
+  "pdf_real": "servico de PDF nao respondeu em 90s e /health tambem expirou em 15s; renderizacao ponta a ponta nao confirmada"
+}

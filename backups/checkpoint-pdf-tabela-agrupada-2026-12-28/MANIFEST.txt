@@ -1,0 +1,2 @@
+Checkpoint antes de agrupar o PDF da tabela de atacado por grupo_variacao (mesma regra da tabela publica).
+Arquivos: tabelaPdfHtml.js, tabelaPdf.ts, boasVindas022e.test.ts, Export.jsx e dados_antes.json.

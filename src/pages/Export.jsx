@@ -32,7 +32,7 @@ import { Label } from "@/components/ui/label";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription, DialogFooter } from "@/components/ui/dialog";
 import { Checkbox } from "@/components/ui/checkbox";
 import PreviewGrid from "@/components/export/PreviewGrid";
-import { PDF_CATEGORY_ORDER, groupWeightProducts, buildPDFHTML as buildPDFHTMLShared } from "../../base44/shared/tabelaPdfHtml.js";
+import { PDF_CATEGORY_ORDER, groupWeightProducts, groupItensPdf, buildPDFHTML as buildPDFHTMLShared } from "../../base44/shared/tabelaPdfHtml.js";
 
 
 export default function Export() {
@@ -42,6 +42,7 @@ export default function Export() {
   const [loading, setLoading] = useState(true);
   const [exporting, setExporting] = useState(false);
   const [previewData, setPreviewData] = useState([]);
+  const [pdfSourceItems, setPdfSourceItems] = useState([]);
   const [pdfCatsOpen, setPdfCatsOpen] = useState(false);
   const [selectedCats, setSelectedCats] = useState(null);
   const { toast } = useToast();
@@ -70,6 +71,7 @@ export default function Export() {
       };
     }).filter(Boolean);
 
+    setPdfSourceItems(preview);
     setPreviewData(groupWeightProducts(preview));
   };
 
@@ -94,6 +96,7 @@ export default function Export() {
       };
     });
 
+    setPdfSourceItems(preview);
     setPreviewData(groupWeightProducts(preview));
   };
 
@@ -229,9 +232,11 @@ export default function Export() {
   const buildPDFHTML = (imageMap = {}, items = previewData) => buildPDFHTMLShared({ user, colors, imageMap, items });
 
   const generatePDF = async (selectedCategories = null) => {
-    const items = selectedCategories && selectedCategories.size > 0
-      ? previewData.filter(item => selectedCategories.has(item.categoria || 'Outros'))
-      : previewData;
+    const sourceItems = pdfSourceItems.length > 0 ? pdfSourceItems : previewData;
+    const filtered = selectedCategories && selectedCategories.size > 0
+      ? sourceItems.filter(item => selectedCategories.has(item.categoria || 'Outros'))
+      : sourceItems;
+    const items = groupItensPdf(filtered);
 
     if (items.length === 0) {
       toast({

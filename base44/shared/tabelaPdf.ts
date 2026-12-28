@@ -25,7 +25,8 @@ export async function itensSuaTabela(db: any, ownerId: string) {
   }
   const produtos = templates.map((t: any) => ({
     id: t.id, nome: t.nome, cod: t.cod, categoria: t.categoria, und: t.und,
-    peso_kg: t.peso_kg, foto: t.foto, dimensoes: t.dimensoes
+    peso_kg: t.peso_kg, foto: t.foto, dimensoes: t.dimensoes,
+    grupo_variacao: t.grupo_variacao, variacao_rotulo: t.variacao_rotulo
   }));
   return itensDaRevenda(produtos, sps);
 }
