@@ -1,0 +1,82 @@
+{
+ "gerado_em": "2026-12-28T01:34:28.843Z",
+ "checkpoint": "/app/backups/checkpoint-consolidacao-salome-2026-12-28",
+ "sem_publicacao": true,
+ "sem_mensagens_ou_pedidos": true,
+ "precos_alterados": false,
+ "sobrevivente": {
+  "id": "6a7a66b1a9a831fb2cbce629",
+  "motivo": "Cadastro aprovado=true e ativo=true, razão social Salomé e Prado Ind.& Com. Ltda-ME, user_id 6a4e33d4165db6abf459b282 (mesmo supplier_id dos 919 vínculos atuais e das 264 chaves de SKU map). Após migrar os vínculos do duplicado, todos os links convergem para ele.",
+  "nome_fantasia": "Anilhas de Ferro",
+  "razao_social": "Salomé e Prado Ind.& Com. Ltda-ME",
+  "cnpj": "48.008.451/0001-00",
+  "whatsapp": "(37) 99907-9950 / (37) 3381-1944",
+  "telefone": "(37) 99907-9950 / (37) 3381-1944",
+  "email": "contato@anilhasdeferro.com.br",
+  "user_id": "6a4e33d4165db6abf459b282",
+  "aprovado": true,
+  "ativo": true,
+  "dados_mesclados": [
+   "nome_fantasia Anilhas de Ferro",
+   "cidade Cláudio",
+   "estado MG",
+   "historia_empresa",
+   "prazo_entrega",
+   "instrucoes_agente_ia",
+   "observacoes_admin com histórico dos dois cadastros e nota de consolidação"
+  ]
+ },
+ "migrados": {
+  "supplierProducts": 1198,
+  "supplierProductsAtivos": 1174,
+  "supplierProductsInativos": 24,
+  "detalheSps": "919 vínculos da conta Salomé (895 ativos + 24 inativos) + 279 vínculos antigos do cadastro Anilhas de Ferro (todos ativos; 152 produtos já existiam na tabela Salomé e 127 são templates antigos de Dumbbells sem grupo, sem duplicidade de nome/grupo).",
+  "acordoFabricante": 1,
+  "acordoDetalhe": "id 6a7a70a2fcbf95b7bdad6486; comissao 7%; desconto tabela 10%; ativo=true; fabricante_id migrado para o sobrevivente.",
+  "supplierSkuMap": 264,
+  "skuDetalhe": "chaves fabricante:6a7a4fcfa3e5992c5a5cc2c5:* migradas para fabricante:6a7a66b1a9a831fb2cbce629:*; 232 chaves únicas (repetições pré-existentes preservadas).",
+  "precosEOutrosCamposPreservados": true
+ },
+ "duplicado": {
+  "id": "6a7a4fcfa3e5992c5a5cc2c5",
+  "destino": "arquivado/inativado (ativo=false, aprovado=false), sem apagar histórico; user_id Lucas 6939b4af8b0d991779e4727e preservado",
+  "motivoNaoApagar": "Possui histórico e referências no User Lucas: 3 PedidoCompra, 3 AIKnowledge e 69 Notification; não estava comprovadamente vazio sem vínculo/histórico."
+ },
+ "referenciasMapeadas": {
+  "AcordoFabricante": 1,
+  "SupplierProduct": 1198,
+  "SupplierSkuMap": 264,
+  "FabricantePerfilPublico": 0,
+  "Product": 0,
+  "AcordoComissao": 0,
+  "Pickup": 0,
+  "Notification_userLucas": 69,
+  "PedidoCompra_userLucas": 3,
+  "AIKnowledge_userLucas": 3,
+  "vínculosPorNome": "Há SupplierProducts de outros fornecedores/revendas com fabricante_nome Salomé/Anilhas de Ferro e fabricante_id vazio; não apontam para o ID duplicado e não foram alterados para não mudar preços ou comportamento."
+ },
+ "contagens": {
+  "antesCombinado": {
+   "sps": 1198,
+   "spsAtivos": 1174,
+   "spsInativos": 24,
+   "acordos": 1,
+   "skus": 264,
+   "produtosUnicos": 1046
+  },
+  "depois": {
+   "sps": 1198,
+   "spsAtivos": 1174,
+   "spsInativos": 24,
+   "acordos": 1,
+   "skus": 264,
+   "produtosUnicos": 1046
+  },
+  "fabricantesAprovadosAtivos": 14,
+  "cadastrosSalomeAprovadosAtivos": 1,
+  "seloFabricantes": "Anilhas de Ferro / Salomé e Prado — comissao_percentual=7",
+  "catalogoFabricanteProdutos": 1022,
+  "vitrineMuscularFit": 211,
+  "observacaoCatalogo": "O catálogo do fabricante passa a listar 1.022 produtos porque os 127 templates antigos de Dumbbells que estavam no cadastro Anilhas de Ferro agora ficam visíveis no sobrevivente; nenhum preço foi alterado e nenhum template foi duplicado ou apagado."
+ }
+}
