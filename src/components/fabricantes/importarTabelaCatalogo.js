@@ -3,6 +3,7 @@
 // para aparecer automaticamente no Catalogo Geral, no Ver Catalogo da revenda, no Baixar Tabela,
 // em Meus Produtos e no orcamento. NAO grava mais na entidade antiga Product.
 import { base44 } from "@/api/base44Client";
+import { findReusableProductPhoto } from "@/utils/productImageReuse";
 
 export const CATEGORIAS_CATALOGO = ["Anilhas", "Halteres", "Dumbbells", "Tijolinhos", "Pisos", "Colchonetes", "Kettlebells", "Kits", "Barras", "Puxadores", "Suportes", "Acessórios", "Estruturas", "Outros"];
 
@@ -153,6 +154,7 @@ export async function importarItensNoCatalogo({ fabricante, itens, onProgress })
         };
         if (item.peso != null) dados.peso_kg = item.peso;
         if (item.foto) dados.foto = item.foto;
+        else Object.assign(dados, findReusableProductPhoto(dados, templates) || {});
         if (item.dimensoes) dados.descricao_padrao = `${item.nome} — ${item.dimensoes}`;
         tmpl = await base44.entities.ProductTemplate.create(dados);
         codigosUsados.add(cod);
