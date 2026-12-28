@@ -1,15 +1,16 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.41';
 import { computeStorePrice, fotosPorGrupo, medidaDoRotulo } from "../../shared/loja.ts";
 
-const fetchAll = async (fn, sort = '-created_date', pageSize = 500) => {
-  let all = []; let skip = 0;
+const fetchAll = async (fn, sort = 'id', pageSize = 500) => {
+  const byId = new Map();
+  let skip = 0;
   while (true) {
-    const batch = await fn(sort, pageSize, skip);
-    all = all.concat(batch);
+    const batch = await fn('id', pageSize, skip);
+    for (const item of batch) byId.set(item.id, item);
     if (batch.length < pageSize) break;
     skip += pageSize;
   }
-  return all;
+  return [...byId.values()];
 };
 
 export default async function(req) {

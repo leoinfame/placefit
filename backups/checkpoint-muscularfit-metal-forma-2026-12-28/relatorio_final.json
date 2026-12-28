@@ -1,0 +1,41 @@
+{
+ "data": "2026-12-28",
+ "causa": "A vitrine getStoreData le SupplierProduct.filter({supplier_id: LojaConfig.revendedor_id}). Os 191 itens novos estavam apenas como fabricante_id Metal Forma; nao existiam vinculos supplier_id da MuscularFit.",
+ "acao": {
+  "vinculos_criados": 191,
+  "supplier_id": "697aeaf8e4420021ed5caeb1",
+  "fabricante_nome": "Metal Forma",
+  "preco": "custo TAB029 x 1,24 arredondado 2 casas",
+  "margem": 0,
+  "disponivel": true,
+  "inativos_excluidos": 16
+ },
+ "correcao_codigo": "getStoreData.fetchAll passou a paginar por id com deduplicacao, evitando perda/duplicidade por created_date empatado.",
+ "antes": {
+  "rev_sp_total": 1021,
+  "rev_sp_disponiveis": 968,
+  "vitrine_grupos": 211
+ },
+ "depois": {
+  "rev_sp_total": 1212,
+  "rev_sp_disponiveis": 1159,
+  "unicos": 1159,
+  "duplicados": 0,
+  "vitrine_grupos": 306,
+  "vitrine_variacoes": 1154
+ },
+ "exemplos": {
+  "Wall Ball em Couro 2kg": {
+   "cod": "MF-RASC-129",
+   "custo": 134.36,
+   "preco_final": 166.61,
+   "grupo_variacoes": 22
+  },
+  "Caneleira Tornozeleira 1kg": {
+   "cod": "MF-RASC-031",
+   "custo": 31.75,
+   "preco_final": 39.37,
+   "grupo_variacoes": 10
+  }
+ }
+}
