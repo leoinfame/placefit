@@ -467,21 +467,26 @@ RESPONDA EM PORTUGUÊS BRASILEIRO DE FORMA PROFISSIONAL E COMERCIAL.
 
       const groupsMap = new Map();
       for (const tmpl of matchingTemplates) {
-        const key = tblKey(tmpl);
+        const gv = (tmpl.grupo_variacao || "").trim();
+        const key = gv ? `gv|${gv.toLowerCase()}|${tmpl.categoria || ""}` : tblKey(tmpl);
         if (!groupsMap.has(key)) {
           groupsMap.set(key, {
             key,
-            baseName: tblBase(tmpl),
+            baseName: gv || tblBase(tmpl),
             categoria: tmpl.categoria,
             dims: [],
             fotos: [],
             weights: [],
             sizes: new Set(),
+            labels: [],
           });
         }
         const g = groupsMap.get(key);
         if (tmpl.foto && !tmpl.foto.includes("placefit.com.br/produtos") && !g.fotos.includes(tmpl.foto)) {
           g.fotos.push(tmpl.foto);
+        }
+        if (gv && tmpl.variacao_rotulo && !g.labels.includes(tmpl.variacao_rotulo)) {
+          g.labels.push(tmpl.variacao_rotulo);
         }
         const dm = tblDims(tmpl);
         if (dm && !g.dims.includes(dm)) g.dims.push(dm);
@@ -496,6 +501,7 @@ RESPONDA EM PORTUGUÊS BRASILEIRO DE FORMA PROFISSIONAL E COMERCIAL.
       for (const g of groupsMap.values()) {
         g.weights.sort((a, b) => a - b);
         g.sizes = [...g.sizes].sort((a, b) => SIZE_ORDER.indexOf(a) - SIZE_ORDER.indexOf(b));
+        g.labels.sort((a, b) => String(a).localeCompare(String(b), "pt-BR", { numeric: true }));
       }
 
       setCatalogoProducts([...groupsMap.values()]);
@@ -844,23 +850,31 @@ RESPONDA EM PORTUGUÊS BRASILEIRO DE FORMA PROFISSIONAL E COMERCIAL.
                           <div className="flex-1 min-w-0">
                             <h5 className="font-bold text-sm line-clamp-2">{group.baseName}</h5>
                             {group.categoria && <p className="text-xs text-gray-500 mb-1">{group.categoria}</p>}
-                            {(group.dims.length > 0 || group.weights.length > 0 || group.sizes.length > 0) && (
+                            {(group.labels.length > 0 || group.dims.length > 0 || group.weights.length > 0 || group.sizes.length > 0) && (
                               <div className="flex flex-wrap gap-1">
-                                {group.dims.map(d => (
-                                  <span key={d} className="inline-flex items-center px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 text-xs font-medium">
-                                    {d}
+                                {group.labels.length > 0 ? group.labels.map(l => (
+                                  <span key={l} className="inline-flex items-center px-2 py-0.5 rounded-full bg-blue-100 text-blue-700 text-xs font-medium">
+                                    {l}
                                   </span>
-                                ))}
-                                {group.weights.map(w => (
-                                  <span key={w} className="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 text-xs font-medium">
-                                    {w} kg
-                                  </span>
-                                ))}
-                                {group.sizes.map(s => (
-                                  <span key={s} className="inline-flex items-center px-2 py-0.5 rounded-full bg-blue-100 text-blue-700 text-xs font-medium">
-                                    {s}
-                                  </span>
-                                ))}
+                                )) : (
+                                  <>
+                                    {group.dims.map(d => (
+                                      <span key={d} className="inline-flex items-center px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 text-xs font-medium">
+                                        {d}
+                                      </span>
+                                    ))}
+                                    {group.weights.map(w => (
+                                      <span key={w} className="inline-flex items-center px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 text-xs font-medium">
+                                        {w} kg
+                                      </span>
+                                    ))}
+                                    {group.sizes.map(s => (
+                                      <span key={s} className="inline-flex items-center px-2 py-0.5 rounded-full bg-blue-100 text-blue-700 text-xs font-medium">
+                                        {s}
+                                      </span>
+                                    ))}
+                                  </>
+                                )}
                               </div>
                             )}
                           </div>
