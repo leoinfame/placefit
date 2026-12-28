@@ -1,0 +1,1547 @@
+{
+  "summary": {
+    "fabricante": "Invictus Fit LTDA / Invictus Fit / Planeta Vendas",
+    "cnpj": "52.185.150/0001-10",
+    "comissao": 8,
+    "planSps": 636,
+    "planTemplates": 636,
+    "activePlanSps": 590,
+    "inactivePlanSps": 46,
+    "dups": 0,
+    "groups": 42,
+    "groupedTemplates": 577,
+    "ungroupedTemplates": 59,
+    "noFoto": 138,
+    "noDesc": 0,
+    "newTpls": 60,
+    "newActive": 14,
+    "newDraft": 46,
+    "reusedTemplates": 29,
+    "newPlanetaLinks": 89,
+    "musTotal": 1503,
+    "musDup": 0,
+    "newMusLinks": 14,
+    "newActiveInStore": 14,
+    "newDraftInStore": 0,
+    "storeProducts": 348,
+    "storeVariations": 1445
+  },
+  "divergences": [
+    {
+      "product_id": "6a3e9f1164a9e1e30880a27d",
+      "template_nome": "Halter Bola Pintado 1kg",
+      "kept": {
+        "id": "6a3ea8a15490ebe6697f3834",
+        "preco": 5.8,
+        "cod_origem": "HBP1",
+        "created_date": "2026-06-26T16:28:17.232000"
+      },
+      "others": [
+        {
+          "id": "6a3ea8a15490ebe6697f3848",
+          "preco": 5.9,
+          "cod_origem": "HSP1",
+          "created_date": "2026-06-26T16:28:17.232000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3e9f1164a9e1e30880a27e",
+      "template_nome": "Halter Bola Pintado 2kg",
+      "kept": {
+        "id": "6a3ea8a15490ebe6697f3835",
+        "preco": 11.6,
+        "cod_origem": "HBP2",
+        "created_date": "2026-06-26T16:28:17.232000"
+      },
+      "others": [
+        {
+          "id": "6a3ea8a15490ebe6697f3849",
+          "preco": 11.8,
+          "cod_origem": "HSP2",
+          "created_date": "2026-06-26T16:28:17.232000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3e9f1164a9e1e30880a27f",
+      "template_nome": "Halter Bola Pintado 3kg",
+      "kept": {
+        "id": "6a3ea8a15490ebe6697f3836",
+        "preco": 17.4,
+        "cod_origem": "HBP3",
+        "created_date": "2026-06-26T16:28:17.232000"
+      },
+      "others": [
+        {
+          "id": "6a3ea8a15490ebe6697f384a",
+          "preco": 17.7,
+          "cod_origem": "HSP3",
+          "created_date": "2026-06-26T16:28:17.232000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3e9f1164a9e1e30880a280",
+      "template_nome": "Halter Bola Pintado 4kg",
+      "kept": {
+        "id": "6a3ea8a15490ebe6697f3837",
+        "preco": 23.2,
+        "cod_origem": "HBP4",
+        "created_date": "2026-06-26T16:28:17.232000"
+      },
+      "others": [
+        {
+          "id": "6a3ea8a15490ebe6697f384b",
+          "preco": 23.6,
+          "cod_origem": "HSP4",
+          "created_date": "2026-06-26T16:28:17.232000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3e9f1164a9e1e30880a281",
+      "template_nome": "Halter Bola Pintado 5kg",
+      "kept": {
+        "id": "6a3ea8a15490ebe6697f3838",
+        "preco": 29,
+        "cod_origem": "HBP5",
+        "created_date": "2026-06-26T16:28:17.232000"
+      },
+      "others": [
+        {
+          "id": "6a3ea8a15490ebe6697f384c",
+          "preco": 29.5,
+          "cod_origem": "HSP5",
+          "created_date": "2026-06-26T16:28:17.232000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3e9f1164a9e1e30880a282",
+      "template_nome": "Halter Bola Pintado 6kg",
+      "kept": {
+        "id": "6a3ea8a15490ebe6697f3839",
+        "preco": 34.8,
+        "cod_origem": "HBP6",
+        "created_date": "2026-06-26T16:28:17.232000"
+      },
+      "others": [
+        {
+          "id": "6a3ea8a15490ebe6697f384d",
+          "preco": 35.4,
+          "cod_origem": "HSP6",
+          "created_date": "2026-06-26T16:28:17.232000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3e9f1164a9e1e30880a283",
+      "template_nome": "Halter Bola Pintado 7kg",
+      "kept": {
+        "id": "6a3ea8a15490ebe6697f383a",
+        "preco": 40.6,
+        "cod_origem": "HBP7",
+        "created_date": "2026-06-26T16:28:17.232000"
+      },
+      "others": [
+        {
+          "id": "6a3ea8a15490ebe6697f384e",
+          "preco": 41.3,
+          "cod_origem": "HSP7",
+          "created_date": "2026-06-26T16:28:17.232000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3e9f1164a9e1e30880a284",
+      "template_nome": "Halter Bola Pintado 8kg",
+      "kept": {
+        "id": "6a3ea8a15490ebe6697f383b",
+        "preco": 46.4,
+        "cod_origem": "HBP8",
+        "created_date": "2026-06-26T16:28:17.232000"
+      },
+      "others": [
+        {
+          "id": "6a3ea8a15490ebe6697f384f",
+          "preco": 47.2,
+          "cod_origem": "HSP8",
+          "created_date": "2026-06-26T16:28:17.232000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3e9f1164a9e1e30880a285",
+      "template_nome": "Halter Bola Pintado 9kg",
+      "kept": {
+        "id": "6a3ea8a15490ebe6697f383c",
+        "preco": 52.2,
+        "cod_origem": "HBP9",
+        "created_date": "2026-06-26T16:28:17.232000"
+      },
+      "others": [
+        {
+          "id": "6a3ea8a15490ebe6697f3850",
+          "preco": 53.1,
+          "cod_origem": "HSP9",
+          "created_date": "2026-06-26T16:28:17.232000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3e9f1164a9e1e30880a286",
+      "template_nome": "Halter Bola Pintado 10kg",
+      "kept": {
+        "id": "6a3ea8a15490ebe6697f383d",
+        "preco": 58,
+        "cod_origem": "HBP10",
+        "created_date": "2026-06-26T16:28:17.232000"
+      },
+      "others": [
+        {
+          "id": "6a3ea8a15490ebe6697f3851",
+          "preco": 59,
+          "cod_origem": "HSP10",
+          "created_date": "2026-06-26T16:28:17.232000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3e9f1164a9e1e30880a287",
+      "template_nome": "Halter Bola Emborrachado 1kg",
+      "kept": {
+        "id": "6a3ea8a15490ebe6697f383e",
+        "preco": 7.6,
+        "cod_origem": "HBE1",
+        "created_date": "2026-06-26T16:28:17.232000"
+      },
+      "others": [
+        {
+          "id": "6a3ea8a15490ebe6697f3852",
+          "preco": 7.7,
+          "cod_origem": "HSE1",
+          "created_date": "2026-06-26T16:28:17.232000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3e9f1164a9e1e30880a288",
+      "template_nome": "Halter Bola Emborrachado 2kg",
+      "kept": {
+        "id": "6a3ea8a15490ebe6697f383f",
+        "preco": 15.2,
+        "cod_origem": "HBE2",
+        "created_date": "2026-06-26T16:28:17.232000"
+      },
+      "others": [
+        {
+          "id": "6a3ea8a15490ebe6697f3853",
+          "preco": 15.4,
+          "cod_origem": "HSE2",
+          "created_date": "2026-06-26T16:28:17.232000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3e9f1164a9e1e30880a289",
+      "template_nome": "Halter Bola Emborrachado 3kg",
+      "kept": {
+        "id": "6a3ea8a15490ebe6697f3840",
+        "preco": 22.8,
+        "cod_origem": "HBE3",
+        "created_date": "2026-06-26T16:28:17.232000"
+      },
+      "others": [
+        {
+          "id": "6a3ea8a15490ebe6697f3854",
+          "preco": 23.1,
+          "cod_origem": "HSE3",
+          "created_date": "2026-06-26T16:28:17.232000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3e9f1164a9e1e30880a28a",
+      "template_nome": "Halter Bola Emborrachado 4kg",
+      "kept": {
+        "id": "6a3ea8a15490ebe6697f3841",
+        "preco": 30.4,
+        "cod_origem": "HBE4",
+        "created_date": "2026-06-26T16:28:17.232000"
+      },
+      "others": [
+        {
+          "id": "6a3ea8a15490ebe6697f3855",
+          "preco": 30.8,
+          "cod_origem": "HSE4",
+          "created_date": "2026-06-26T16:28:17.232000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3e9f1164a9e1e30880a28b",
+      "template_nome": "Halter Bola Emborrachado 5kg",
+      "kept": {
+        "id": "6a3ea8a15490ebe6697f3842",
+        "preco": 38,
+        "cod_origem": "HBE5",
+        "created_date": "2026-06-26T16:28:17.232000"
+      },
+      "others": [
+        {
+          "id": "6a3ea8a15490ebe6697f3856",
+          "preco": 38.5,
+          "cod_origem": "HSE5",
+          "created_date": "2026-06-26T16:28:17.232000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3e9f1164a9e1e30880a28c",
+      "template_nome": "Halter Bola Emborrachado 6kg",
+      "kept": {
+        "id": "6a3ea8a15490ebe6697f3843",
+        "preco": 45.6,
+        "cod_origem": "HBE6",
+        "created_date": "2026-06-26T16:28:17.232000"
+      },
+      "others": [
+        {
+          "id": "6a3ea8a15490ebe6697f3857",
+          "preco": 46.2,
+          "cod_origem": "HSE6",
+          "created_date": "2026-06-26T16:28:17.232000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3e9f1164a9e1e30880a28d",
+      "template_nome": "Halter Bola Emborrachado 7kg",
+      "kept": {
+        "id": "6a3ea8a15490ebe6697f3844",
+        "preco": 53.2,
+        "cod_origem": "HBE7",
+        "created_date": "2026-06-26T16:28:17.232000"
+      },
+      "others": [
+        {
+          "id": "6a3ea8a15490ebe6697f3858",
+          "preco": 53.9,
+          "cod_origem": "HSE7",
+          "created_date": "2026-06-26T16:28:17.232000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3e9f1164a9e1e30880a28e",
+      "template_nome": "Halter Bola Emborrachado 8kg",
+      "kept": {
+        "id": "6a3ea8a15490ebe6697f3845",
+        "preco": 60.8,
+        "cod_origem": "HBE8",
+        "created_date": "2026-06-26T16:28:17.232000"
+      },
+      "others": [
+        {
+          "id": "6a3ea8a15490ebe6697f3859",
+          "preco": 61.6,
+          "cod_origem": "HSE8",
+          "created_date": "2026-06-26T16:28:17.232000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3e9f1164a9e1e30880a28f",
+      "template_nome": "Halter Bola Emborrachado 9kg",
+      "kept": {
+        "id": "6a3ea8a15490ebe6697f3846",
+        "preco": 68.4,
+        "cod_origem": "HBE9",
+        "created_date": "2026-06-26T16:28:17.232000"
+      },
+      "others": [
+        {
+          "id": "6a3ea8a15490ebe6697f385a",
+          "preco": 69.3,
+          "cod_origem": "HSE9",
+          "created_date": "2026-06-26T16:28:17.232000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3e9f1164a9e1e30880a290",
+      "template_nome": "Halter Bola Emborrachado 10kg",
+      "kept": {
+        "id": "6a3ea8a15490ebe6697f3847",
+        "preco": 76,
+        "cod_origem": "HBE10",
+        "created_date": "2026-06-26T16:28:17.232000"
+      },
+      "others": [
+        {
+          "id": "6a3ea8a15490ebe6697f385b",
+          "preco": 77,
+          "cod_origem": "HSE10",
+          "created_date": "2026-06-26T16:28:17.232000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19440",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 12kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8319",
+        "preco": 145.97,
+        "cod_origem": "daipe12",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83e5",
+          "preco": 372,
+          "cod_origem": "dsipc12",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19441",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 14kg",
+      "kept": {
+        "id": "6a400539feda14ca239e831a",
+        "preco": 170.3,
+        "cod_origem": "daipe14",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83e6",
+          "preco": 434,
+          "cod_origem": "dsipc14",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19442",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 16kg",
+      "kept": {
+        "id": "6a400539feda14ca239e831b",
+        "preco": 194.63,
+        "cod_origem": "daipe16",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83d3",
+          "preco": 433.9,
+          "cod_origem": "dsepc16",
+          "created_date": "2026-06-27T17:15:37.836000"
+        },
+        {
+          "id": "6a400539feda14ca239e83e7",
+          "preco": 496,
+          "cod_origem": "dsipc16",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19443",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 18kg",
+      "kept": {
+        "id": "6a400539feda14ca239e831c",
+        "preco": 218.96,
+        "cod_origem": "daipe18",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83d4",
+          "preco": 488.14,
+          "cod_origem": "dsepc18",
+          "created_date": "2026-06-27T17:15:37.836000"
+        },
+        {
+          "id": "6a400539feda14ca239e83e8",
+          "preco": 558,
+          "cod_origem": "dsipc18",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19444",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 20kg",
+      "kept": {
+        "id": "6a400539feda14ca239e831d",
+        "preco": 243.29,
+        "cod_origem": "daipe20",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83d5",
+          "preco": 542.38,
+          "cod_origem": "dsepc20",
+          "created_date": "2026-06-27T17:15:37.836000"
+        },
+        {
+          "id": "6a400539feda14ca239e83e9",
+          "preco": 620,
+          "cod_origem": "dsipc20",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19445",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 22kg",
+      "kept": {
+        "id": "6a400539feda14ca239e831e",
+        "preco": 267.62,
+        "cod_origem": "daipe22",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83d6",
+          "preco": 596.61,
+          "cod_origem": "dsepc22",
+          "created_date": "2026-06-27T17:15:37.836000"
+        },
+        {
+          "id": "6a400539feda14ca239e83ea",
+          "preco": 682,
+          "cod_origem": "dsipc22",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19446",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 24kg",
+      "kept": {
+        "id": "6a400539feda14ca239e831f",
+        "preco": 291.95,
+        "cod_origem": "daipe24",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83d7",
+          "preco": 650.85,
+          "cod_origem": "dsepc24",
+          "created_date": "2026-06-27T17:15:37.836000"
+        },
+        {
+          "id": "6a400539feda14ca239e83eb",
+          "preco": 744,
+          "cod_origem": "dsipc24",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19447",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 26kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8320",
+        "preco": 316.27,
+        "cod_origem": "daipe26",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83d8",
+          "preco": 705.09,
+          "cod_origem": "dsepc26",
+          "created_date": "2026-06-27T17:15:37.836000"
+        },
+        {
+          "id": "6a400539feda14ca239e83ec",
+          "preco": 806,
+          "cod_origem": "dsipc26",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19448",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 28kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8321",
+        "preco": 340.6,
+        "cod_origem": "daipe28",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83d9",
+          "preco": 759.33,
+          "cod_origem": "dsepc28",
+          "created_date": "2026-06-27T17:15:37.836000"
+        },
+        {
+          "id": "6a400539feda14ca239e83ed",
+          "preco": 868,
+          "cod_origem": "dsipc28",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19449",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 30kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8322",
+        "preco": 364.93,
+        "cod_origem": "daipe30",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83da",
+          "preco": 813.56,
+          "cod_origem": "dsepc30",
+          "created_date": "2026-06-27T17:15:37.836000"
+        },
+        {
+          "id": "6a400539feda14ca239e83ee",
+          "preco": 930,
+          "cod_origem": "dsipc30",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f1944a",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 32kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8323",
+        "preco": 389.26,
+        "cod_origem": "daipe32",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83db",
+          "preco": 867.8,
+          "cod_origem": "dsepc32",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f1944b",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 34kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8324",
+        "preco": 413.59,
+        "cod_origem": "daipe34",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83dc",
+          "preco": 922.04,
+          "cod_origem": "dsepc34",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaac4a5d2ebad1e9494b",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 36kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8325",
+        "preco": 437.92,
+        "cod_origem": "daipe36",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83dd",
+          "preco": 976.28,
+          "cod_origem": "dsepc36",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaac4a5d2ebad1e9494c",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 38kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8326",
+        "preco": 462.25,
+        "cod_origem": "daipe38",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83de",
+          "preco": 1030.51,
+          "cod_origem": "dsepc38",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaac4a5d2ebad1e9494d",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 40kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8327",
+        "preco": 486.58,
+        "cod_origem": "daipe40",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83df",
+          "preco": 1084.75,
+          "cod_origem": "dsepc40",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaac4a5d2ebad1e9494e",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 42kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8328",
+        "preco": 510.9,
+        "cod_origem": "daipe42",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83e0",
+          "preco": 1138.99,
+          "cod_origem": "dsepc42",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaac4a5d2ebad1e9494f",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 44kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8329",
+        "preco": 535.23,
+        "cod_origem": "daipe44",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83e1",
+          "preco": 1193.23,
+          "cod_origem": "dsepc44",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaac4a5d2ebad1e94950",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 46kg",
+      "kept": {
+        "id": "6a400539feda14ca239e832a",
+        "preco": 559.56,
+        "cod_origem": "daipe46",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83e2",
+          "preco": 1247.46,
+          "cod_origem": "dsepc46",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaac4a5d2ebad1e94951",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 48kg",
+      "kept": {
+        "id": "6a400539feda14ca239e832b",
+        "preco": 583.89,
+        "cod_origem": "daipe48",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83e3",
+          "preco": 1301.7,
+          "cod_origem": "dsepc48",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaac4a5d2ebad1e94952",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 50kg",
+      "kept": {
+        "id": "6a400539feda14ca239e832c",
+        "preco": 608.22,
+        "cod_origem": "daipe50",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83e4",
+          "preco": 1355.94,
+          "cod_origem": "dsepc50",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19416",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 12kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8343",
+        "preco": 126.48,
+        "cod_origem": "dappe12",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83ef",
+          "preco": 186,
+          "cod_origem": "dsppc12",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19417",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 14kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8344",
+        "preco": 147.56,
+        "cod_origem": "dappe14",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83f0",
+          "preco": 217,
+          "cod_origem": "dsppc14",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19418",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 16kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8345",
+        "preco": 168.64,
+        "cod_origem": "dappe16",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83f1",
+          "preco": 248,
+          "cod_origem": "dsppc16",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19419",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 18kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8346",
+        "preco": 189.72,
+        "cod_origem": "dappe18",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83f2",
+          "preco": 279,
+          "cod_origem": "dsppc18",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f1941a",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 20kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8347",
+        "preco": 210.8,
+        "cod_origem": "dappe20",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83f3",
+          "preco": 310,
+          "cod_origem": "dsppc20",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f1941b",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 22kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8348",
+        "preco": 231.88,
+        "cod_origem": "dappe22",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83f4",
+          "preco": 341,
+          "cod_origem": "dsppc22",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f1941c",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 24kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8349",
+        "preco": 252.96,
+        "cod_origem": "dappe24",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83f5",
+          "preco": 372,
+          "cod_origem": "dsppc24",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f1941d",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 26kg",
+      "kept": {
+        "id": "6a400539feda14ca239e834a",
+        "preco": 274.04,
+        "cod_origem": "dappe26",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83f6",
+          "preco": 403,
+          "cod_origem": "dsppc26",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f1941e",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 28kg",
+      "kept": {
+        "id": "6a400539feda14ca239e834b",
+        "preco": 295.12,
+        "cod_origem": "dappe28",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83f7",
+          "preco": 434,
+          "cod_origem": "dsppc28",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f1941f",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 30kg",
+      "kept": {
+        "id": "6a400539feda14ca239e834c",
+        "preco": 316.2,
+        "cod_origem": "dappe30",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83f8",
+          "preco": 465,
+          "cod_origem": "dsppc30",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19420",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 32kg",
+      "kept": {
+        "id": "6a400539feda14ca239e834d",
+        "preco": 337.28,
+        "cod_origem": "dappe32",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83f9",
+          "preco": 496,
+          "cod_origem": "dsppc32",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19421",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 34kg",
+      "kept": {
+        "id": "6a400539feda14ca239e834e",
+        "preco": 358.36,
+        "cod_origem": "dappe34",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83fa",
+          "preco": 527,
+          "cod_origem": "dsppc34",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19422",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 36kg",
+      "kept": {
+        "id": "6a400539feda14ca239e834f",
+        "preco": 379.44,
+        "cod_origem": "dappe36",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83fb",
+          "preco": 558,
+          "cod_origem": "dsppc36",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19423",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 38kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8350",
+        "preco": 400.52,
+        "cod_origem": "dappe38",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83fc",
+          "preco": 589,
+          "cod_origem": "dsppc38",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19424",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 40kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8351",
+        "preco": 421.6,
+        "cod_origem": "dappe40",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83fd",
+          "preco": 620,
+          "cod_origem": "dsppc40",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19425",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 42kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8352",
+        "preco": 442.68,
+        "cod_origem": "dappe42",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83fe",
+          "preco": 651,
+          "cod_origem": "dsppc42",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19426",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 44kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8353",
+        "preco": 463.76,
+        "cod_origem": "dappe44",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83ff",
+          "preco": 682,
+          "cod_origem": "dsppc44",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19427",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 46kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8354",
+        "preco": 484.84,
+        "cod_origem": "dappe46",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e8400",
+          "preco": 713,
+          "cod_origem": "dsppc46",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19428",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 48kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8355",
+        "preco": 505.92,
+        "cod_origem": "dappe48",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e8401",
+          "preco": 684.48,
+          "cod_origem": "dsppc48",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaacbbf27f5ae7f19429",
+      "template_nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 50kg",
+      "kept": {
+        "id": "6a400539feda14ca239e8356",
+        "preco": 527,
+        "cod_origem": "dappe50",
+        "created_date": "2026-06-27T17:15:37.834000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e8402",
+          "preco": 713,
+          "cod_origem": "dsppc50",
+          "created_date": "2026-06-27T17:15:37.836000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaaa0cc7ebc213990c05",
+      "template_nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Recartilhada 10kg",
+      "kept": {
+        "id": "6a400539feda14ca239e836c",
+        "preco": 125.24,
+        "cod_origem": "dasepr10",
+        "created_date": "2026-06-27T17:15:37.835000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e8380",
+          "preco": 50.1,
+          "cod_origem": "dasepr04",
+          "created_date": "2026-06-27T17:15:37.835000"
+        },
+        {
+          "id": "6a400539feda14ca239e8382",
+          "preco": 75.14,
+          "cod_origem": "dasepr06",
+          "created_date": "2026-06-27T17:15:37.835000"
+        },
+        {
+          "id": "6a400539feda14ca239e8383",
+          "preco": 100.2,
+          "cod_origem": "dasepr08",
+          "created_date": "2026-06-27T17:15:37.835000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaaa0cc7ebc213990c24",
+      "template_nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Pintada 30kg",
+      "kept": {
+        "id": "6a400539feda14ca239e838e",
+        "preco": 303.92,
+        "cod_origem": "dasppe30",
+        "created_date": "2026-06-27T17:15:37.835000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e8398",
+          "preco": 40.52,
+          "cod_origem": "dasppe04",
+          "created_date": "2026-06-27T17:15:37.835000"
+        },
+        {
+          "id": "6a400539feda14ca239e839a",
+          "preco": 60.78,
+          "cod_origem": "dasppe06",
+          "created_date": "2026-06-27T17:15:37.835000"
+        }
+      ]
+    },
+    {
+      "product_id": "6a3feaaa0cc7ebc213990b5d",
+      "template_nome": "Dumbbell Montado Anilha Sport Pintado Pegada Recartilhada 10kg",
+      "kept": {
+        "id": "6a400539feda14ca239e839c",
+        "preco": 85.06,
+        "cod_origem": "dasppr10",
+        "created_date": "2026-06-27T17:15:37.835000"
+      },
+      "others": [
+        {
+          "id": "6a400539feda14ca239e83b0",
+          "preco": 34.03,
+          "cod_origem": "dasppr04",
+          "created_date": "2026-06-27T17:15:37.835000"
+        },
+        {
+          "id": "6a400539feda14ca239e83b2",
+          "preco": 51.04,
+          "cod_origem": "dasppr06",
+          "created_date": "2026-06-27T17:15:37.835000"
+        },
+        {
+          "id": "6a400539feda14ca239e83b3",
+          "preco": 68.05,
+          "cod_origem": "dasppr08",
+          "created_date": "2026-06-27T17:15:37.835000"
+        }
+      ]
+    }
+  ],
+  "newActive": [
+    {
+      "nome": "Suporte Barras Montadas Capacidade 05 Unidades",
+      "cod": "INV-SUP-27",
+      "preco": 550
+    },
+    {
+      "nome": "Kit 7 Puxadores Anatômicos",
+      "cod": "INV-PUX-01",
+      "preco": 1930
+    },
+    {
+      "nome": "Piso Placa 1x1 15mm",
+      "cod": "INV-PIS-01",
+      "preco": 92
+    },
+    {
+      "nome": "Piso Placa 50x50 15mm",
+      "cod": "INV-PIS-02",
+      "preco": 23.75
+    },
+    {
+      "nome": "Kit de 5 Barras com Anilhas Injetadas",
+      "cod": "INV-KBR-01",
+      "preco": 3400
+    },
+    {
+      "nome": "Kit de 10 Barras Montadas com Anilhas Injetadas",
+      "cod": "INV-KBR-02",
+      "preco": 6630
+    },
+    {
+      "nome": "Kit de Barras Montadas Monobloco Texturizado",
+      "cod": "INV-KBR-03",
+      "preco": 6210
+    },
+    {
+      "nome": "Kit 1 a 10 kg Halter Bola Pintado Emborrachado",
+      "cod": "INV-KIT-01",
+      "preco": 1955
+    },
+    {
+      "nome": "Halter Sextavados Pintados Pegada Cromada de 1 a 10 kg + Suporte",
+      "cod": "INV-KIT-02",
+      "preco": 1999
+    },
+    {
+      "nome": "Halter Sextavados Texturizado Pegada Cromada de 1 a 10 kg + Suporte",
+      "cod": "INV-KIT-03",
+      "preco": 2299
+    },
+    {
+      "nome": "Halter Sextavado Texturizado Pegada Cromada de 1 a 10 kg + Suporte Inclinado",
+      "cod": "INV-KIT-04",
+      "preco": 2540
+    },
+    {
+      "nome": "Bateria De Peso 80kg Pintada Completa",
+      "cod": "INV-KIT-05",
+      "preco": 1272
+    },
+    {
+      "nome": "Kit Kettlebells Injetado de 2kg a 24kg + Suporte",
+      "cod": "INV-KIT-06",
+      "preco": 3146
+    },
+    {
+      "nome": "Kit Dumbbell Anilha Injetado Pegada Recartilhada 12 a 20kg + Suporte",
+      "cod": "INV-KIT-07",
+      "preco": 3110
+    }
+  ],
+  "newDraft": [
+    {
+      "nome": "Suporte Para Halteres 10 Pares",
+      "cod": "INV-SUP-01",
+      "preco": 950
+    },
+    {
+      "nome": "Suporte Para Anilhas 500 Kg",
+      "cod": "INV-SUP-02",
+      "preco": 650
+    },
+    {
+      "nome": "Suporte Para Anilhas 6 Hastes 200 Kg",
+      "cod": "INV-SUP-03",
+      "preco": 450
+    },
+    {
+      "nome": "Suporte Dumbell Capacidade 4 Pares Com Apoio Meia Lua",
+      "cod": "INV-SUP-04",
+      "preco": 650
+    },
+    {
+      "nome": "Suporte Dumbell 4 Pares Sem Apoio",
+      "cod": "INV-SUP-05",
+      "preco": 550
+    },
+    {
+      "nome": "Suporte Para Dumbell 10 Pares Meia Lua",
+      "cod": "INV-SUP-06",
+      "preco": 850
+    },
+    {
+      "nome": "Suporte Para Colchonetes",
+      "cod": "INV-SUP-07",
+      "preco": 550
+    },
+    {
+      "nome": "Suporte Kettlebells",
+      "cod": "INV-SUP-08",
+      "preco": 750
+    },
+    {
+      "nome": "Suporte Kettlebells E Bola",
+      "cod": "INV-SUP-09",
+      "preco": 950
+    },
+    {
+      "nome": "Suporte Para Anilhas Em T",
+      "cod": "INV-SUP-10",
+      "preco": 450
+    },
+    {
+      "nome": "Suporte Caneleiras",
+      "cod": "INV-SUP-11",
+      "preco": 650
+    },
+    {
+      "nome": "Suporte Para 15 Barras Olímpicas",
+      "cod": "INV-SUP-12",
+      "preco": 600
+    },
+    {
+      "nome": "Suporte Para 10 Barras Olímpicas",
+      "cod": "INV-SUP-13",
+      "preco": 550
+    },
+    {
+      "nome": "Suporte Para 06 Barras Olímpicas",
+      "cod": "INV-SUP-14",
+      "preco": 500
+    },
+    {
+      "nome": "Suporte Halteres 01 À 10 Kg",
+      "cod": "INV-SUP-15",
+      "preco": 550
+    },
+    {
+      "nome": "Suporte Para Barras Montada Capacidade 06 Unidades",
+      "cod": "INV-SUP-16",
+      "preco": 550
+    },
+    {
+      "nome": "Suporte Para Bolas Capacidade 15 Unidades",
+      "cod": "INV-SUP-17",
+      "preco": 550
+    },
+    {
+      "nome": "Suporte Para Dumbbells Sextavados 3 Andares Chapa",
+      "cod": "INV-SUP-18",
+      "preco": 950
+    },
+    {
+      "nome": "Suporte Para Dumbbells Sextavados 3 Andares Cantoneiras",
+      "cod": "INV-SUP-19",
+      "preco": 850
+    },
+    {
+      "nome": "Suporte Para Dumbbell 12 Pares Sem Apoio",
+      "cod": "INV-SUP-20",
+      "preco": 950
+    },
+    {
+      "nome": "Suporte Para Dumbbell 12 Pares Meia Lua",
+      "cod": "INV-SUP-21",
+      "preco": 1000
+    },
+    {
+      "nome": "Suporte Para Dumbbell 10 Pares Sem Apoio",
+      "cod": "INV-SUP-22",
+      "preco": 750
+    },
+    {
+      "nome": "Suporte Para Dumbbell 05 Pares Sem Apoio",
+      "cod": "INV-SUP-23",
+      "preco": 550
+    },
+    {
+      "nome": "Suporte Dumbbell 05 Pares Meia Lua",
+      "cod": "INV-SUP-24",
+      "preco": 650
+    },
+    {
+      "nome": "Suporte Para Barras Montadas Capacidade 10 Unidades",
+      "cod": "INV-SUP-25",
+      "preco": 750
+    },
+    {
+      "nome": "Suporte Para Dumbbell 9 Pares",
+      "cod": "INV-SUP-26",
+      "preco": 850
+    },
+    {
+      "nome": "Tijolinho Injetado 5 kg",
+      "cod": "INV-TIJ-01",
+      "preco": 0
+    },
+    {
+      "nome": "Tijolinho",
+      "cod": "INV-TIJ-02",
+      "preco": 0
+    },
+    {
+      "nome": "Guia Jau",
+      "cod": "INV-TIJ-03",
+      "preco": 0
+    },
+    {
+      "nome": "Colchonete",
+      "cod": "INV-OUT-01",
+      "preco": 99.9
+    },
+    {
+      "nome": "Mini Jump Com Aro De Reforço 32 Molas",
+      "cod": "INV-OUT-02",
+      "preco": 300
+    },
+    {
+      "nome": "Espaldar De Aço",
+      "cod": "INV-OUT-03",
+      "preco": 900
+    },
+    {
+      "nome": "Wall Ball",
+      "cod": "INV-OUT-04",
+      "preco": 0
+    },
+    {
+      "nome": "Gaiola Funcional",
+      "cod": "INV-OUT-05",
+      "preco": 0
+    },
+    {
+      "nome": "Bebedouro 50 Litros Em Aço Inox",
+      "cod": "INV-OUT-06",
+      "preco": 2265.4
+    },
+    {
+      "nome": "Bebedouro 100 Litros Em Aço Inox",
+      "cod": "INV-OUT-07",
+      "preco": 2672
+    },
+    {
+      "nome": "Bebedouro 200 Litros Em Aço Inox",
+      "cod": "INV-OUT-08",
+      "preco": 3263
+    },
+    {
+      "nome": "Kettlebell Texturizado",
+      "cod": "INV-OUT-09",
+      "preco": 0
+    },
+    {
+      "nome": "Dumbbell Monobloco Injetado",
+      "cod": "INV-OUT-10",
+      "preco": 0
+    },
+    {
+      "nome": "Barra Masculina Olímpica 40lbs 2,2m Cromada",
+      "cod": "INV-BAR-01",
+      "preco": 0
+    },
+    {
+      "nome": "Kettlebell Injetado",
+      "cod": "INV-KTI-01",
+      "preco": 0
+    },
+    {
+      "nome": "Halter Monobloco Texturizado",
+      "cod": "INV-HMT-01",
+      "preco": 0
+    },
+    {
+      "nome": "Dumbbell Sextavado Texturizado",
+      "cod": "INV-DUM-01",
+      "preco": 0
+    },
+    {
+      "nome": "Dumbbell Monobloco Texturizado",
+      "cod": "INV-DUM-02",
+      "preco": 0
+    },
+    {
+      "nome": "Dumbbell Pintado Pegada Revestida",
+      "cod": "INV-DUM-03",
+      "preco": 0
+    },
+    {
+      "nome": "Dumbbell Emborrachado Pegada Revestida",
+      "cod": "INV-DUM-04",
+      "preco": 0
+    }
+  ]
+}
