@@ -1,22 +1,22 @@
 {
-  "gerado_em": "2026-12-28T02:58:44.576Z",
+  "gerado_em": "2026-12-28T03:00:34.350Z",
   "checkpoint": "/app/backups/checkpoint-salone-prado-catalogo-2026-12-28",
   "counts": {
     "activeSp": 895,
-    "activeTpls": 870,
-    "activeGroups": 157,
+    "activeTpls": 895,
+    "activeGroups": 160,
     "noPhoto": 4,
     "noDesc": 0,
     "missingSpecs": 0,
     "newDrafts": 7,
     "wood": 17,
     "woodActive": 0,
-    "woodWithPhoto": 17,
-    "woodWithCode": 17,
     "hmcKitsActive": 2,
     "hmcAvulsoActive": 0,
-    "revSalomeActive": 241,
-    "revMismatch": 1,
+    "revSalomeActive": 45,
+    "revSalomeBad": 0,
+    "revOtherActive": 196,
+    "revOtherChanged": 0,
     "basePriceChanged": 0
   },
   "lists": {
@@ -27,13 +27,13 @@
         "cat": "Anilhas"
       },
       {
-        "cod": "ANI-N066-15",
-        "nome": "Anilha Bumper 15kg",
+        "cod": "ANI-N066-10",
+        "nome": "Anilha Bumper 10kg",
         "cat": "Anilhas"
       },
       {
-        "cod": "ANI-N066-10",
-        "nome": "Anilha Bumper 10kg",
+        "cod": "ANI-N066-15",
+        "nome": "Anilha Bumper 15kg",
         "cat": "Anilhas"
       },
       {
@@ -46,22 +46,16 @@
     "missingSpecs": [],
     "wood": [
       {
-        "cod": "WOOD-HALTER-02",
-        "ativo": false,
-        "foto": true,
-        "cod_origem": "1804"
-      },
-      {
         "cod": "WOOD-HALTER-01",
         "ativo": false,
         "foto": true,
         "cod_origem": "1803"
       },
       {
-        "cod": "WOOD-DUMBBELL-20",
+        "cod": "WOOD-HALTER-02",
         "ativo": false,
         "foto": true,
-        "cod_origem": "1817-26"
+        "cod_origem": "1804"
       },
       {
         "cod": "WOOD-HALTER-03",
@@ -70,70 +64,16 @@
         "cod_origem": "1805"
       },
       {
-        "cod": "WOOD-SUP-HALTER",
-        "ativo": false,
-        "foto": true,
-        "cod_origem": "1251"
-      },
-      {
-        "cod": "WOOD-HALTER-09",
-        "ativo": false,
-        "foto": true,
-        "cod_origem": "1811"
-      },
-      {
-        "cod": "WOOD-DUMBBELL-16",
-        "ativo": false,
-        "foto": true,
-        "cod_origem": "1815-26"
-      },
-      {
-        "cod": "WOOD-SUP-DUMBBELL",
-        "ativo": false,
-        "foto": true,
-        "cod_origem": "1757"
-      },
-      {
-        "cod": "WOOD-DUMBBELL-18",
-        "ativo": false,
-        "foto": true,
-        "cod_origem": "1816-26"
-      },
-      {
-        "cod": "WOOD-HALTER-08",
-        "ativo": false,
-        "foto": true,
-        "cod_origem": "1810"
-      },
-      {
         "cod": "WOOD-HALTER-04",
         "ativo": false,
         "foto": true,
         "cod_origem": "1806"
       },
       {
-        "cod": "WOOD-DUMBBELL-14",
+        "cod": "WOOD-HALTER-05",
         "ativo": false,
         "foto": true,
-        "cod_origem": "1814-26"
-      },
-      {
-        "cod": "WOOD-DUMBBELL-12",
-        "ativo": false,
-        "foto": true,
-        "cod_origem": "1813-26"
-      },
-      {
-        "cod": "WOOD-HALTER-07",
-        "ativo": false,
-        "foto": true,
-        "cod_origem": "1809"
-      },
-      {
-        "cod": "WOOD-HALTER-10",
-        "ativo": false,
-        "foto": true,
-        "cod_origem": "1812"
+        "cod_origem": "1807"
       },
       {
         "cod": "WOOD-HALTER-06",
@@ -142,10 +82,70 @@
         "cod_origem": "1808"
       },
       {
-        "cod": "WOOD-HALTER-05",
+        "cod": "WOOD-HALTER-07",
         "ativo": false,
         "foto": true,
-        "cod_origem": "1807"
+        "cod_origem": "1809"
+      },
+      {
+        "cod": "WOOD-HALTER-08",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1810"
+      },
+      {
+        "cod": "WOOD-HALTER-09",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1811"
+      },
+      {
+        "cod": "WOOD-HALTER-10",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1812"
+      },
+      {
+        "cod": "WOOD-DUMBBELL-12",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1813-26"
+      },
+      {
+        "cod": "WOOD-DUMBBELL-14",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1814-26"
+      },
+      {
+        "cod": "WOOD-DUMBBELL-16",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1815-26"
+      },
+      {
+        "cod": "WOOD-DUMBBELL-18",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1816-26"
+      },
+      {
+        "cod": "WOOD-DUMBBELL-20",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1817-26"
+      },
+      {
+        "cod": "WOOD-SUP-HALTER",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1251"
+      },
+      {
+        "cod": "WOOD-SUP-DUMBBELL",
+        "ativo": false,
+        "foto": true,
+        "cod_origem": "1757"
       }
     ],
     "hmc": [
@@ -172,22 +172,12 @@
     ],
     "newDrafts": [
       {
-        "cod": "SUP-N032",
-        "nome": "Suporte para Dumbbell Especial Maior - 8 pares",
+        "cod": "SUP-N030",
+        "nome": "Suporte para Dumbbell Especial Maior - 5 pares",
         "ativo": false,
         "foto": true,
         "grupo": "Suporte para Dumbbell Especial Maior",
-        "vr": "8 pares",
-        "preco": 0,
-        "disp": false
-      },
-      {
-        "cod": "PUX-N020",
-        "nome": "Puxador Inox Padrão",
-        "ativo": false,
-        "foto": false,
-        "grupo": "Puxador Inox",
-        "vr": "Padrão",
+        "vr": "5 pares",
         "preco": 0,
         "disp": false
       },
@@ -202,12 +192,22 @@
         "disp": false
       },
       {
-        "cod": "PUX-N021",
-        "nome": "Puxador Inox Especial",
+        "cod": "SUP-N032",
+        "nome": "Suporte para Dumbbell Especial Maior - 8 pares",
         "ativo": false,
-        "foto": false,
-        "grupo": "Puxador Inox",
-        "vr": "Especial",
+        "foto": true,
+        "grupo": "Suporte para Dumbbell Especial Maior",
+        "vr": "8 pares",
+        "preco": 0,
+        "disp": false
+      },
+      {
+        "cod": "TIJ-N023",
+        "nome": "Tijolinho BC Pintado 5kg",
+        "ativo": false,
+        "foto": true,
+        "grupo": "Tijolinho BC Pintado",
+        "vr": "5 kg",
         "preco": 0,
         "disp": false
       },
@@ -222,26 +222,29 @@
         "disp": false
       },
       {
-        "cod": "SUP-N030",
-        "nome": "Suporte para Dumbbell Especial Maior - 5 pares",
+        "cod": "PUX-N020",
+        "nome": "Puxador Inox Padrão",
         "ativo": false,
-        "foto": true,
-        "grupo": "Suporte para Dumbbell Especial Maior",
-        "vr": "5 pares",
+        "foto": false,
+        "grupo": "Puxador Inox",
+        "vr": "Padrão",
         "preco": 0,
         "disp": false
       },
       {
-        "cod": "TIJ-N023",
-        "nome": "Tijolinho BC Pintado 5kg",
+        "cod": "PUX-N021",
+        "nome": "Puxador Inox Especial",
         "ativo": false,
-        "foto": true,
-        "grupo": "Tijolinho BC Pintado",
-        "vr": "5 kg",
+        "foto": false,
+        "grupo": "Puxador Inox",
+        "vr": "Especial",
         "preco": 0,
         "disp": false
       }
     ],
+    "revSalomeBad": [],
+    "revOtherChanged": [],
+    "basePriceChanged": [],
     "fabricante": {
       "telefone": "(37) 99907-9950 / (37) 3381-1944",
       "email": "contato@anilhasdeferro.com.br",
@@ -251,30 +254,26 @@
   },
   "store": {
     "totalGroups": 335,
-    "mfVar": 240,
+    "mfVar": 241,
     "mfGroups": 52,
-    "priceBad": 35,
-    "examples": [
-      {
-        "cod": "ANI-N064-05",
+    "examples": {
+      "ANI-N064-05": {
         "nome": "Anilha Evo Niquel - Cromada - Anel Inox 5kg",
-        "preco": 250.99
+        "preco": 224.1
       },
-      {
-        "cod": "AVIO1",
-        "nome": "Anilha Vazada Injetado Olímpica 1kg",
-        "preco": 10.98
-      },
-      {
-        "cod": "AVI3",
+      "AVI3": {
         "nome": "Anilha Vazada Injetado 3kg",
-        "preco": 32.94
+        "preco": 25.5
       },
-      {
-        "cod": "AF-030",
-        "missing": true
+      "AF-146": {
+        "nome": "Tijolinho Evolution Injetado 5kg",
+        "preco": 58.5
+      },
+      "BAR-009": {
+        "nome": "Barra Maciça Cromada Recartilhada \"W\" 1,2m c/ Presilha Espiral",
+        "preco": 216.88
       }
-    ]
+    }
   },
   "cat": {
     "count": 895,
