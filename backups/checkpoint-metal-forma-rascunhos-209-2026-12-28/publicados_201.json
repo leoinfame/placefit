@@ -1,0 +1,1864 @@
+{
+  "published": [
+    {
+      "cod": "MF-RASC-211",
+      "nome": "Barra Oca 1,3m Preta com Lock Pump",
+      "grupo": "Barra Oca c/ Lock Pump",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1703010191-BARRA_RETA_0CA.jpg",
+      "origem": "Site oficial Metal Forma — barra oca (imagem de família)",
+      "cost": 80.97,
+      "sale": 100.4
+    },
+    {
+      "cod": "MF-RASC-212",
+      "nome": "Puxador Anatômico n1",
+      "grupo": "Puxador Anatômico",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718115355-kit_puxadores_anatomicos1_2_3_4_5_6_7.jpg",
+      "origem": "Site oficial Metal Forma — Kit Puxadores Anatômicos 7 peças",
+      "cost": 65.86,
+      "sale": 81.67
+    },
+    {
+      "cod": "MF-RASC-213",
+      "nome": "Puxador Anatômico n2",
+      "grupo": "Puxador Anatômico",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718115355-kit_puxadores_anatomicos1_2_3_4_5_6_7.jpg",
+      "origem": "Site oficial Metal Forma — Kit Puxadores Anatômicos 7 peças",
+      "cost": 71.5,
+      "sale": 88.66
+    },
+    {
+      "cod": "MF-RASC-214",
+      "nome": "Puxador Anatômico n3",
+      "grupo": "Puxador Anatômico",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718115355-kit_puxadores_anatomicos1_2_3_4_5_6_7.jpg",
+      "origem": "Site oficial Metal Forma — Kit Puxadores Anatômicos 7 peças",
+      "cost": 73.26,
+      "sale": 90.84
+    },
+    {
+      "cod": "MF-RASC-215",
+      "nome": "Puxador Anatômico n4",
+      "grupo": "Puxador Anatômico",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718115355-kit_puxadores_anatomicos1_2_3_4_5_6_7.jpg",
+      "origem": "Site oficial Metal Forma — Kit Puxadores Anatômicos 7 peças",
+      "cost": 92.21,
+      "sale": 114.34
+    },
+    {
+      "cod": "MF-RASC-216",
+      "nome": "Puxador Anatômico n5",
+      "grupo": "Puxador Anatômico",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718115355-kit_puxadores_anatomicos1_2_3_4_5_6_7.jpg",
+      "origem": "Site oficial Metal Forma — Kit Puxadores Anatômicos 7 peças",
+      "cost": 95.86,
+      "sale": 118.87
+    },
+    {
+      "cod": "MF-RASC-217",
+      "nome": "Puxador Anatômico n6",
+      "grupo": "Puxador Anatômico",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718115355-kit_puxadores_anatomicos1_2_3_4_5_6_7.jpg",
+      "origem": "Site oficial Metal Forma — Kit Puxadores Anatômicos 7 peças",
+      "cost": 98.97,
+      "sale": 122.72
+    },
+    {
+      "cod": "MF-RASC-218",
+      "nome": "Puxador Anatômico n7",
+      "grupo": "Puxador Anatômico",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718115355-kit_puxadores_anatomicos1_2_3_4_5_6_7.jpg",
+      "origem": "Site oficial Metal Forma — Kit Puxadores Anatômicos 7 peças",
+      "cost": 146.56,
+      "sale": 181.73
+    },
+    {
+      "cod": "MF-RASC-219",
+      "nome": "Kit Puxadores Anatômicos 7 Peças Emborrachado",
+      "grupo": "Kit Puxadores Anatômicos",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718115355-kit_puxadores_anatomicos1_2_3_4_5_6_7.jpg",
+      "origem": "Site oficial Metal Forma — Kit Puxadores Anatômicos 7 peças",
+      "cost": 794.21,
+      "sale": 984.82
+    },
+    {
+      "cod": "MF-RASC-221",
+      "nome": "Suporte Expositor Dumbbell 6 Pares Vertical",
+      "grupo": "Suporte Expositor Dumbbell Vertical",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698333129-espositor_halter_5_pares_(4).jpg",
+      "origem": "Site oficial Metal Forma — Suporte Expositor Halter vertical 5 pares",
+      "cost": 530,
+      "sale": 657.2
+    },
+    {
+      "cod": "MF-RASC-222",
+      "nome": "Banco de Musculação 90",
+      "grupo": "Banco de Musculação",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1713805655-banco_regulavel_(2).jpg",
+      "origem": "Site oficial Metal Forma — Banco Academia Regulável",
+      "cost": 367.19,
+      "sale": 455.32
+    },
+    {
+      "cod": "MF-RASC-223",
+      "nome": "Banco de Musculação Reto",
+      "grupo": "Banco de Musculação",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1713805655-banco_regulavel_(2).jpg",
+      "origem": "Site oficial Metal Forma — Banco Academia Regulável",
+      "cost": 419.59,
+      "sale": 520.29
+    },
+    {
+      "cod": "MF-RASC-224",
+      "nome": "Banco de Musculação Supino Inclinável",
+      "grupo": "Banco de Musculação",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1713805655-banco_regulavel_(2).jpg",
+      "origem": "Site oficial Metal Forma — Banco Academia Regulável",
+      "cost": 528.92,
+      "sale": 655.86
+    },
+    {
+      "cod": "MF-RASC-227",
+      "nome": "Trenó Sled",
+      "grupo": "Trenó Sled",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/f0ce353ecc44bcccc9e98f30860356fc_treno-hyrox-catalogo.jpg",
+      "origem": "PlaceFit — Treno Hyrox (Metal Forma)",
+      "cost": 466,
+      "sale": 577.84
+    },
+    {
+      "cod": "MF-RASC-235",
+      "nome": "Anilha Injetada Olímpica 3kg",
+      "grupo": "Anilha Injetada Olímpica",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/933e511fc_anilha-injetada-furo-olimpico.jpg",
+      "origem": "PlaceFit — Anilha Vazada Injetado Olímpica",
+      "cost": 26.7,
+      "sale": 33.11
+    },
+    {
+      "cod": "MF-RASC-236",
+      "nome": "Anilha Injetada Olímpica 4kg",
+      "grupo": "Anilha Injetada Olímpica",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/933e511fc_anilha-injetada-furo-olimpico.jpg",
+      "origem": "PlaceFit — Anilha Vazada Injetado Olímpica",
+      "cost": 35.6,
+      "sale": 44.14
+    },
+    {
+      "cod": "MF-RASC-237",
+      "nome": "Anilha Injetada Olímpica 5kg",
+      "grupo": "Anilha Injetada Olímpica",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/933e511fc_anilha-injetada-furo-olimpico.jpg",
+      "origem": "PlaceFit — Anilha Vazada Injetado Olímpica",
+      "cost": 44.5,
+      "sale": 55.18
+    },
+    {
+      "cod": "MF-RASC-238",
+      "nome": "Anilha Injetada Olímpica 10kg",
+      "grupo": "Anilha Injetada Olímpica",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/933e511fc_anilha-injetada-furo-olimpico.jpg",
+      "origem": "PlaceFit — Anilha Vazada Injetado Olímpica",
+      "cost": 89,
+      "sale": 110.36
+    },
+    {
+      "cod": "MF-RASC-239",
+      "nome": "Anilha Injetada Olímpica 15kg",
+      "grupo": "Anilha Injetada Olímpica",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/933e511fc_anilha-injetada-furo-olimpico.jpg",
+      "origem": "PlaceFit — Anilha Vazada Injetado Olímpica",
+      "cost": 133.5,
+      "sale": 165.54
+    },
+    {
+      "cod": "MF-RASC-240",
+      "nome": "Anilha Injetada Olímpica 20kg",
+      "grupo": "Anilha Injetada Olímpica",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/933e511fc_anilha-injetada-furo-olimpico.jpg",
+      "origem": "PlaceFit — Anilha Vazada Injetado Olímpica",
+      "cost": 178,
+      "sale": 220.72
+    },
+    {
+      "cod": "MF-RASC-241",
+      "nome": "Kit Halter Sextavado Cromada Texturizado Par 1 a 10 kg",
+      "grupo": "Kit Halter Sextavado Cromada Texturizado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/4f6ea592c_dumbbell-sextavado-texturizado-pegada-cromada-halter-hexagonal-academia1.jpg",
+      "origem": "PlaceFit — Halter Sextavado Texturizado (família)",
+      "cost": 1705,
+      "sale": 2114.2
+    },
+    {
+      "cod": "MF-RASC-252",
+      "nome": "Kit Dumbbell Sextavado Cromada Texturizado Par 12 a 30 kg",
+      "grupo": "Kit Dumbbell Sextavado Cromada Texturizado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/4f6ea592c_dumbbell-sextavado-texturizado-pegada-cromada-halter-hexagonal-academia1.jpg",
+      "origem": "PlaceFit — Dumbbell Sextavado Texturizado (família)",
+      "cost": 5880,
+      "sale": 7291.2
+    },
+    {
+      "cod": "MF-RASC-276",
+      "nome": "Kit Halter Sextavado Cromada Pintado Par 1 a 10 kg",
+      "grupo": "Kit Halter Sextavado Cromada Pintado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/de61bde2f_dumbbell-sextavado-pintado-pegada-cromada-halter-hexagonal-cromado.jpg",
+      "origem": "PlaceFit — Halter Sextavado Pintado (família)",
+      "cost": 1485,
+      "sale": 1841.4
+    },
+    {
+      "cod": "MF-RASC-287",
+      "nome": "Kit Dumbbell Sextavado Cromada Pintado Par 12 a 30 kg",
+      "grupo": "Kit Dumbbell Sextavado Cromada Pintado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/de61bde2f_dumbbell-sextavado-pintado-pegada-cromada-halter-hexagonal-cromado.jpg",
+      "origem": "PlaceFit — Dumbbell Sextavado Pintado (família)",
+      "cost": 4830,
+      "sale": 5989.2
+    },
+    {
+      "cod": "MF-RASC-311",
+      "nome": "Dumbbell Montado Injetado Cromado 8kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 120.44,
+      "sale": 149.35
+    },
+    {
+      "cod": "MF-RASC-312",
+      "nome": "Dumbbell Montado Injetado Cromado 10kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 138.39,
+      "sale": 171.6
+    },
+    {
+      "cod": "MF-RASC-313",
+      "nome": "Dumbbell Montado Injetado Cromado 12kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 156.33,
+      "sale": 193.85
+    },
+    {
+      "cod": "MF-RASC-314",
+      "nome": "Dumbbell Montado Injetado Cromado 14kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 179.19,
+      "sale": 222.2
+    },
+    {
+      "cod": "MF-RASC-315",
+      "nome": "Dumbbell Montado Injetado Cromado 16kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 198.34,
+      "sale": 245.94
+    },
+    {
+      "cod": "MF-RASC-316",
+      "nome": "Dumbbell Montado Injetado Cromado 18kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 216.3,
+      "sale": 268.21
+    },
+    {
+      "cod": "MF-RASC-317",
+      "nome": "Dumbbell Montado Injetado Cromado 20kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 234.26,
+      "sale": 290.48
+    },
+    {
+      "cod": "MF-RASC-318",
+      "nome": "Dumbbell Montado Injetado Cromado 22kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 252.22,
+      "sale": 312.75
+    },
+    {
+      "cod": "MF-RASC-319",
+      "nome": "Dumbbell Montado Injetado Cromado 24kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 274.79,
+      "sale": 340.74
+    },
+    {
+      "cod": "MF-RASC-320",
+      "nome": "Dumbbell Montado Injetado Cromado 26kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 293.96,
+      "sale": 364.51
+    },
+    {
+      "cod": "MF-RASC-321",
+      "nome": "Dumbbell Montado Injetado Cromado 28kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 311.93,
+      "sale": 386.79
+    },
+    {
+      "cod": "MF-RASC-322",
+      "nome": "Dumbbell Montado Injetado Cromado 30kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 332.41,
+      "sale": 412.19
+    },
+    {
+      "cod": "MF-RASC-323",
+      "nome": "Dumbbell Montado Injetado Cromado 32kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 350.39,
+      "sale": 434.48
+    },
+    {
+      "cod": "MF-RASC-324",
+      "nome": "Dumbbell Montado Injetado Cromado 34kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 371.88,
+      "sale": 461.13
+    },
+    {
+      "cod": "MF-RASC-325",
+      "nome": "Dumbbell Montado Injetado Cromado 36kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 390.76,
+      "sale": 484.54
+    },
+    {
+      "cod": "MF-RASC-326",
+      "nome": "Dumbbell Montado Injetado Cromado 38kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 408.75,
+      "sale": 506.85
+    },
+    {
+      "cod": "MF-RASC-327",
+      "nome": "Dumbbell Montado Injetado Cromado 40kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 426.75,
+      "sale": 529.17
+    },
+    {
+      "cod": "MF-RASC-328",
+      "nome": "Dumbbell Montado Injetado Cromado 42kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 444.74,
+      "sale": 551.48
+    },
+    {
+      "cod": "MF-RASC-329",
+      "nome": "Dumbbell Montado Injetado Cromado 44kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 471.46,
+      "sale": 584.61
+    },
+    {
+      "cod": "MF-RASC-330",
+      "nome": "Dumbbell Montado Injetado Cromado 46kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 489.47,
+      "sale": 606.94
+    },
+    {
+      "cod": "MF-RASC-331",
+      "nome": "Dumbbell Montado Injetado Cromado 48kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 511.88,
+      "sale": 634.73
+    },
+    {
+      "cod": "MF-RASC-332",
+      "nome": "Dumbbell Montado Injetado Cromado 50kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 529.9,
+      "sale": 657.08
+    },
+    {
+      "cod": "MF-RASC-333",
+      "nome": "Dumbbell Montado Injetado Cromado 60kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 624.32,
+      "sale": 774.16
+    },
+    {
+      "cod": "MF-RASC-334",
+      "nome": "Kit Dumbbell Montado Injetado Cromado Par 12 a 30 kg",
+      "grupo": "Kit Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 4803.9,
+      "sale": 5956.84
+    },
+    {
+      "cod": "MF-RASC-335",
+      "nome": "Kit Dumbbell Montado Injetado Cromado Par 12 a 40 kg",
+      "grupo": "Kit Dumbbell Montado Injetado Cromado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado Injetado Cromado (família)",
+      "cost": 8688.55,
+      "sale": 10773.8
+    },
+    {
+      "cod": "MF-RASC-336",
+      "nome": "Barra Montada Reta Sextavada Texturizada n6",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+      "origem": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)",
+      "cost": 201.96,
+      "sale": 250.43
+    },
+    {
+      "cod": "MF-RASC-337",
+      "nome": "Barra Montada Reta Sextavada Texturizada n8",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+      "origem": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)",
+      "cost": 220.7,
+      "sale": 273.67
+    },
+    {
+      "cod": "MF-RASC-338",
+      "nome": "Barra Montada Reta Sextavada Texturizada n10",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+      "origem": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)",
+      "cost": 240.12,
+      "sale": 297.75
+    },
+    {
+      "cod": "MF-RASC-339",
+      "nome": "Barra Montada Reta Sextavada Texturizada n12",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+      "origem": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)",
+      "cost": 259.66,
+      "sale": 321.98
+    },
+    {
+      "cod": "MF-RASC-340",
+      "nome": "Barra Montada Reta Sextavada Texturizada n14",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+      "origem": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)",
+      "cost": 279.21,
+      "sale": 346.22
+    },
+    {
+      "cod": "MF-RASC-341",
+      "nome": "Barra Montada Reta Sextavada Texturizada n16",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+      "origem": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)",
+      "cost": 298.45,
+      "sale": 370.08
+    },
+    {
+      "cod": "MF-RASC-342",
+      "nome": "Barra Montada Reta Sextavada Texturizada n18",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+      "origem": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)",
+      "cost": 313.05,
+      "sale": 388.18
+    },
+    {
+      "cod": "MF-RASC-343",
+      "nome": "Barra Montada Reta Sextavada Texturizada n20",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+      "origem": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)",
+      "cost": 333.74,
+      "sale": 413.84
+    },
+    {
+      "cod": "MF-RASC-344",
+      "nome": "Barra Montada Reta Sextavada Texturizada n22",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+      "origem": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)",
+      "cost": 353.28,
+      "sale": 438.07
+    },
+    {
+      "cod": "MF-RASC-345",
+      "nome": "Barra Montada Reta Sextavada Texturizada n24",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+      "origem": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)",
+      "cost": 372.71,
+      "sale": 462.16
+    },
+    {
+      "cod": "MF-RASC-346",
+      "nome": "Barra Montada Reta Sextavada Texturizada n26",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+      "origem": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)",
+      "cost": 392.15,
+      "sale": 486.27
+    },
+    {
+      "cod": "MF-RASC-347",
+      "nome": "Barra Montada Reta Sextavada Texturizada n28",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+      "origem": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)",
+      "cost": 411.69,
+      "sale": 510.5
+    },
+    {
+      "cod": "MF-RASC-348",
+      "nome": "Barra Montada Reta Sextavada Texturizada n30",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+      "origem": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)",
+      "cost": 431.24,
+      "sale": 534.74
+    },
+    {
+      "cod": "MF-RASC-349",
+      "nome": "Barra Montada Reta Sextavada Texturizada n32",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+      "origem": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)",
+      "cost": 450.78,
+      "sale": 558.97
+    },
+    {
+      "cod": "MF-RASC-350",
+      "nome": "Barra Montada Reta Sextavada Texturizada n34",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+      "origem": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)",
+      "cost": 470.21,
+      "sale": 583.06
+    },
+    {
+      "cod": "MF-RASC-351",
+      "nome": "Barra Montada Reta Sextavada Texturizada n36",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+      "origem": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)",
+      "cost": 489.65,
+      "sale": 607.17
+    },
+    {
+      "cod": "MF-RASC-352",
+      "nome": "Barra Montada Reta Sextavada Texturizada n38",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+      "origem": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)",
+      "cost": 518.74,
+      "sale": 643.24
+    },
+    {
+      "cod": "MF-RASC-353",
+      "nome": "Barra Montada Reta Sextavada Texturizada n42",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+      "origem": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)",
+      "cost": 569.42,
+      "sale": 706.08
+    },
+    {
+      "cod": "MF-RASC-354",
+      "nome": "Barra Montada Reta Sextavada Texturizada n46",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+      "origem": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)",
+      "cost": 617.83,
+      "sale": 766.11
+    },
+    {
+      "cod": "MF-RASC-355",
+      "nome": "Barra Montada Reta Sextavada Texturizada n52",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+      "origem": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)",
+      "cost": 666.24,
+      "sale": 826.14
+    },
+    {
+      "cod": "MF-RASC-356",
+      "nome": "Barra Montada W Sextavada Texturizada n6",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 234.35,
+      "sale": 290.59
+    },
+    {
+      "cod": "MF-RASC-357",
+      "nome": "Barra Montada W Sextavada Texturizada n8",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 253.09,
+      "sale": 313.83
+    },
+    {
+      "cod": "MF-RASC-358",
+      "nome": "Barra Montada W Sextavada Texturizada n10",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 272.5,
+      "sale": 337.9
+    },
+    {
+      "cod": "MF-RASC-359",
+      "nome": "Barra Montada W Sextavada Texturizada n12",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 292.05,
+      "sale": 362.14
+    },
+    {
+      "cod": "MF-RASC-360",
+      "nome": "Barra Montada W Sextavada Texturizada n14",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 316.12,
+      "sale": 391.99
+    },
+    {
+      "cod": "MF-RASC-361",
+      "nome": "Barra Montada W Sextavada Texturizada n16",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 335.67,
+      "sale": 416.23
+    },
+    {
+      "cod": "MF-RASC-362",
+      "nome": "Barra Montada W Sextavada Texturizada n18",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 345.44,
+      "sale": 428.35
+    },
+    {
+      "cod": "MF-RASC-363",
+      "nome": "Barra Montada W Sextavada Texturizada n20",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 370.95,
+      "sale": 459.98
+    },
+    {
+      "cod": "MF-RASC-364",
+      "nome": "Barra Montada W Sextavada Texturizada n22",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 395.33,
+      "sale": 490.21
+    },
+    {
+      "cod": "MF-RASC-365",
+      "nome": "Barra Montada W Sextavada Texturizada n24",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 414.76,
+      "sale": 514.3
+    },
+    {
+      "cod": "MF-RASC-366",
+      "nome": "Barra Montada W Sextavada Texturizada n26",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 419.7,
+      "sale": 520.43
+    },
+    {
+      "cod": "MF-RASC-367",
+      "nome": "Barra Montada W Sextavada Texturizada n28",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 444.08,
+      "sale": 550.66
+    },
+    {
+      "cod": "MF-RASC-368",
+      "nome": "Barra Montada W Sextavada Texturizada n30",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 468.45,
+      "sale": 580.88
+    },
+    {
+      "cod": "MF-RASC-369",
+      "nome": "Barra Montada W Sextavada Texturizada n32",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 492.83,
+      "sale": 611.11
+    },
+    {
+      "cod": "MF-RASC-370",
+      "nome": "Barra Montada W Sextavada Texturizada n34",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 512.26,
+      "sale": 635.2
+    },
+    {
+      "cod": "MF-RASC-371",
+      "nome": "Barra Montada W Sextavada Texturizada n36",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 541.35,
+      "sale": 671.27
+    },
+    {
+      "cod": "MF-RASC-372",
+      "nome": "Barra Montada W Sextavada Texturizada n38",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 592.03,
+      "sale": 734.12
+    },
+    {
+      "cod": "MF-RASC-373",
+      "nome": "Barra Montada W Sextavada Texturizada n42",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 640.44,
+      "sale": 794.15
+    },
+    {
+      "cod": "MF-RASC-374",
+      "nome": "Barra Montada W Sextavada Texturizada n46",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 688.85,
+      "sale": 854.17
+    },
+    {
+      "cod": "MF-RASC-375",
+      "nome": "Barra Montada W Sextavada Texturizada n52",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 772.85,
+      "sale": 958.33
+    },
+    {
+      "cod": "MF-RASC-376",
+      "nome": "Barra Montada Cromada Reta 10kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 217.48,
+      "sale": 269.68
+    },
+    {
+      "cod": "MF-RASC-377",
+      "nome": "Barra Montada Cromada Reta 12kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 235.52,
+      "sale": 292.04
+    },
+    {
+      "cod": "MF-RASC-378",
+      "nome": "Barra Montada Cromada Reta 14kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 253.57,
+      "sale": 314.43
+    },
+    {
+      "cod": "MF-RASC-379",
+      "nome": "Barra Montada Cromada Reta 16kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 271.63,
+      "sale": 336.82
+    },
+    {
+      "cod": "MF-RASC-380",
+      "nome": "Barra Montada Cromada Reta 18kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 309.13,
+      "sale": 383.32
+    },
+    {
+      "cod": "MF-RASC-381",
+      "nome": "Barra Montada Cromada Reta 20kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 327.2,
+      "sale": 405.73
+    },
+    {
+      "cod": "MF-RASC-382",
+      "nome": "Barra Montada Cromada Reta 22kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 345.27,
+      "sale": 428.13
+    },
+    {
+      "cod": "MF-RASC-383",
+      "nome": "Barra Montada Cromada Reta 24kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 363.34,
+      "sale": 450.54
+    },
+    {
+      "cod": "MF-RASC-384",
+      "nome": "Barra Montada Cromada Reta 26kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 385.59,
+      "sale": 478.13
+    },
+    {
+      "cod": "MF-RASC-385",
+      "nome": "Barra Montada Cromada Reta 28kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 406.46,
+      "sale": 504.01
+    },
+    {
+      "cod": "MF-RASC-386",
+      "nome": "Barra Montada Cromada Reta 30kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 431.5,
+      "sale": 535.06
+    },
+    {
+      "cod": "MF-RASC-387",
+      "nome": "Barra Montada Cromada Reta 32kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 449.6,
+      "sale": 557.5
+    },
+    {
+      "cod": "MF-RASC-388",
+      "nome": "Barra Montada Cromada Reta 34kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 467.7,
+      "sale": 579.95
+    },
+    {
+      "cod": "MF-RASC-389",
+      "nome": "Barra Montada Cromada Reta 36kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 485.81,
+      "sale": 602.4
+    },
+    {
+      "cod": "MF-RASC-390",
+      "nome": "Barra Montada Cromada Reta 38kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 510.87,
+      "sale": 633.48
+    },
+    {
+      "cod": "MF-RASC-391",
+      "nome": "Barra Montada Cromada Reta 40kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 529,
+      "sale": 655.96
+    },
+    {
+      "cod": "MF-RASC-392",
+      "nome": "Barra Montada Cromada Reta 42kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 547.13,
+      "sale": 678.44
+    },
+    {
+      "cod": "MF-RASC-393",
+      "nome": "Barra Montada Cromada Reta 44kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 565.27,
+      "sale": 700.93
+    },
+    {
+      "cod": "MF-RASC-394",
+      "nome": "Barra Montada Cromada Reta 46kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 587.58,
+      "sale": 728.6
+    },
+    {
+      "cod": "MF-RASC-395",
+      "nome": "Barra Montada Cromada Reta 48kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 605.74,
+      "sale": 751.12
+    },
+    {
+      "cod": "MF-RASC-396",
+      "nome": "Barra Montada Cromada Reta 50kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 623.89,
+      "sale": 773.62
+    },
+    {
+      "cod": "MF-RASC-397",
+      "nome": "Kit Barra Montada Cromada Reta Unidade 12 a 30 kg",
+      "grupo": "Kit Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 3300.29,
+      "sale": 4092.36
+    },
+    {
+      "cod": "MF-RASC-398",
+      "nome": "Kit Barra Montada Cromada Reta Unidade 12 a 40 kg",
+      "grupo": "Kit Barra Montada Cromada Reta",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+      "origem": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada",
+      "cost": 5704.62,
+      "sale": 7073.73
+    },
+    {
+      "cod": "MF-RASC-399",
+      "nome": "Barra Montada Cromada W 10kg",
+      "grupo": "Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 231.31,
+      "sale": 286.82
+    },
+    {
+      "cod": "MF-RASC-400",
+      "nome": "Barra Montada Cromada W 12kg",
+      "grupo": "Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 249.37,
+      "sale": 309.22
+    },
+    {
+      "cod": "MF-RASC-401",
+      "nome": "Barra Montada Cromada W 14kg",
+      "grupo": "Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 267.44,
+      "sale": 331.63
+    },
+    {
+      "cod": "MF-RASC-402",
+      "nome": "Barra Montada Cromada W 16kg",
+      "grupo": "Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 285.52,
+      "sale": 354.04
+    },
+    {
+      "cod": "MF-RASC-403",
+      "nome": "Barra Montada Cromada W 18kg",
+      "grupo": "Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 323.04,
+      "sale": 400.57
+    },
+    {
+      "cod": "MF-RASC-404",
+      "nome": "Barra Montada Cromada W 20kg",
+      "grupo": "Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 341.13,
+      "sale": 423
+    },
+    {
+      "cod": "MF-RASC-405",
+      "nome": "Barra Montada Cromada W 22kg",
+      "grupo": "Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 359.22,
+      "sale": 445.43
+    },
+    {
+      "cod": "MF-RASC-406",
+      "nome": "Barra Montada Cromada W 24kg",
+      "grupo": "Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 377.32,
+      "sale": 467.88
+    },
+    {
+      "cod": "MF-RASC-407",
+      "nome": "Barra Montada Cromada W 26kg",
+      "grupo": "Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 399.6,
+      "sale": 495.5
+    },
+    {
+      "cod": "MF-RASC-408",
+      "nome": "Barra Montada Cromada W 28kg",
+      "grupo": "Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 420.49,
+      "sale": 521.41
+    },
+    {
+      "cod": "MF-RASC-409",
+      "nome": "Barra Montada Cromada W 30kg",
+      "grupo": "Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 445.55,
+      "sale": 552.48
+    },
+    {
+      "cod": "MF-RASC-410",
+      "nome": "Barra Montada Cromada W 32kg",
+      "grupo": "Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 463.67,
+      "sale": 574.95
+    },
+    {
+      "cod": "MF-RASC-411",
+      "nome": "Barra Montada Cromada W 34kg",
+      "grupo": "Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 481.8,
+      "sale": 597.43
+    },
+    {
+      "cod": "MF-RASC-412",
+      "nome": "Barra Montada Cromada W 36kg",
+      "grupo": "Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 499.94,
+      "sale": 619.93
+    },
+    {
+      "cod": "MF-RASC-413",
+      "nome": "Barra Montada Cromada W 38kg",
+      "grupo": "Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 525.03,
+      "sale": 651.04
+    },
+    {
+      "cod": "MF-RASC-414",
+      "nome": "Barra Montada Cromada W 40kg",
+      "grupo": "Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 543.18,
+      "sale": 673.54
+    },
+    {
+      "cod": "MF-RASC-415",
+      "nome": "Barra Montada Cromada W 42kg",
+      "grupo": "Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 561.34,
+      "sale": 696.06
+    },
+    {
+      "cod": "MF-RASC-416",
+      "nome": "Barra Montada Cromada W 44kg",
+      "grupo": "Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 579.51,
+      "sale": 718.59
+    },
+    {
+      "cod": "MF-RASC-417",
+      "nome": "Barra Montada Cromada W 46kg",
+      "grupo": "Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 601.85,
+      "sale": 746.29
+    },
+    {
+      "cod": "MF-RASC-418",
+      "nome": "Barra Montada Cromada W 48kg",
+      "grupo": "Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 620.03,
+      "sale": 768.84
+    },
+    {
+      "cod": "MF-RASC-419",
+      "nome": "Barra Montada Cromada W 50kg",
+      "grupo": "Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 638.22,
+      "sale": 791.39
+    },
+    {
+      "cod": "MF-RASC-420",
+      "nome": "Kit Barra Montada Cromada W Unidade 12 a 30 kg",
+      "grupo": "Kit Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 3424,
+      "sale": 4245.76
+    },
+    {
+      "cod": "MF-RASC-421",
+      "nome": "Kit Barra Montada Cromada W Unidade 12 a 40 kg",
+      "grupo": "Kit Barra Montada Cromada W",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+      "origem": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)",
+      "cost": 5908.14,
+      "sale": 7326.09
+    },
+    {
+      "cod": "MF-RASC-422",
+      "nome": "Eixo Barra Montada Reta Cromado n18",
+      "grupo": "Eixo Barra Montada Reta Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505271-Barra_Recartilhada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 1,2m",
+      "cost": 160.63,
+      "sale": 199.18
+    },
+    {
+      "cod": "MF-RASC-423",
+      "nome": "Eixo Barra Montada Reta Cromado n35",
+      "grupo": "Eixo Barra Montada Reta Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505271-Barra_Recartilhada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 1,2m",
+      "cost": 161.9,
+      "sale": 200.76
+    },
+    {
+      "cod": "MF-RASC-424",
+      "nome": "Eixo Barra Montada Reta Cromado n40",
+      "grupo": "Eixo Barra Montada Reta Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505271-Barra_Recartilhada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 1,2m",
+      "cost": 166.41,
+      "sale": 206.35
+    },
+    {
+      "cod": "MF-RASC-425",
+      "nome": "Eixo Barra Montada Reta Cromado n45",
+      "grupo": "Eixo Barra Montada Reta Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505271-Barra_Recartilhada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 1,2m",
+      "cost": 168.16,
+      "sale": 208.52
+    },
+    {
+      "cod": "MF-RASC-426",
+      "nome": "Eixo Barra Montada Reta Cromado n65",
+      "grupo": "Eixo Barra Montada Reta Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505271-Barra_Recartilhada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 1,2m",
+      "cost": 170.03,
+      "sale": 210.84
+    },
+    {
+      "cod": "MF-RASC-427",
+      "nome": "Eixo Barra Montada Reta Cromado n75",
+      "grupo": "Eixo Barra Montada Reta Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505271-Barra_Recartilhada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 1,2m",
+      "cost": 170.87,
+      "sale": 211.88
+    },
+    {
+      "cod": "MF-RASC-428",
+      "nome": "Eixo Barra Montada Reta Cromado n90",
+      "grupo": "Eixo Barra Montada Reta Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505271-Barra_Recartilhada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 1,2m",
+      "cost": 174.7,
+      "sale": 216.63
+    },
+    {
+      "cod": "MF-RASC-429",
+      "nome": "Eixo Barra Montada Reta Cromado n110",
+      "grupo": "Eixo Barra Montada Reta Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505271-Barra_Recartilhada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 1,2m",
+      "cost": 176.08,
+      "sale": 218.34
+    },
+    {
+      "cod": "MF-RASC-430",
+      "nome": "Eixo Barra Montada Reta Cromado n120",
+      "grupo": "Eixo Barra Montada Reta Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505271-Barra_Recartilhada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 1,2m",
+      "cost": 177.26,
+      "sale": 219.8
+    },
+    {
+      "cod": "MF-RASC-431",
+      "nome": "Eixo Barra Montada Reta Cromado n130",
+      "grupo": "Eixo Barra Montada Reta Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505271-Barra_Recartilhada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 1,2m",
+      "cost": 179,
+      "sale": 221.96
+    },
+    {
+      "cod": "MF-RASC-432",
+      "nome": "Eixo Barra Montada W Cromado n18",
+      "grupo": "Eixo Barra Montada W Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505768-141029_Barra_recartilhada_com_Rosca_W.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada W com Rosca",
+      "cost": 170.7,
+      "sale": 211.67
+    },
+    {
+      "cod": "MF-RASC-433",
+      "nome": "Eixo Barra Montada W Cromado n35",
+      "grupo": "Eixo Barra Montada W Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505768-141029_Barra_recartilhada_com_Rosca_W.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada W com Rosca",
+      "cost": 171.82,
+      "sale": 213.06
+    },
+    {
+      "cod": "MF-RASC-434",
+      "nome": "Eixo Barra Montada W Cromado n40",
+      "grupo": "Eixo Barra Montada W Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505768-141029_Barra_recartilhada_com_Rosca_W.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada W com Rosca",
+      "cost": 176.19,
+      "sale": 218.48
+    },
+    {
+      "cod": "MF-RASC-435",
+      "nome": "Eixo Barra Montada W Cromado n45",
+      "grupo": "Eixo Barra Montada W Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505768-141029_Barra_recartilhada_com_Rosca_W.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada W com Rosca",
+      "cost": 177.8,
+      "sale": 220.47
+    },
+    {
+      "cod": "MF-RASC-436",
+      "nome": "Eixo Barra Montada W Cromado n65",
+      "grupo": "Eixo Barra Montada W Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505768-141029_Barra_recartilhada_com_Rosca_W.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada W com Rosca",
+      "cost": 179.6,
+      "sale": 222.7
+    },
+    {
+      "cod": "MF-RASC-437",
+      "nome": "Eixo Barra Montada W Cromado n75",
+      "grupo": "Eixo Barra Montada W Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505768-141029_Barra_recartilhada_com_Rosca_W.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada W com Rosca",
+      "cost": 180.37,
+      "sale": 223.66
+    },
+    {
+      "cod": "MF-RASC-438",
+      "nome": "Eixo Barra Montada W Cromado n90",
+      "grupo": "Eixo Barra Montada W Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505768-141029_Barra_recartilhada_com_Rosca_W.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada W com Rosca",
+      "cost": 184.13,
+      "sale": 228.32
+    },
+    {
+      "cod": "MF-RASC-439",
+      "nome": "Eixo Barra Montada W Cromado n110",
+      "grupo": "Eixo Barra Montada W Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505768-141029_Barra_recartilhada_com_Rosca_W.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada W com Rosca",
+      "cost": 185.46,
+      "sale": 229.97
+    },
+    {
+      "cod": "MF-RASC-440",
+      "nome": "Eixo Barra Montada W Cromado n120",
+      "grupo": "Eixo Barra Montada W Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505768-141029_Barra_recartilhada_com_Rosca_W.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada W com Rosca",
+      "cost": 186.57,
+      "sale": 231.35
+    },
+    {
+      "cod": "MF-RASC-441",
+      "nome": "Eixo Barra Montada W Cromado n130",
+      "grupo": "Eixo Barra Montada W Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505768-141029_Barra_recartilhada_com_Rosca_W.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada W com Rosca",
+      "cost": 188.25,
+      "sale": 233.43
+    },
+    {
+      "cod": "MF-RASC-442",
+      "nome": "Eixo Dumbbell Cromado n22",
+      "grupo": "Eixo Dumbbell Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm",
+      "cost": 33.86,
+      "sale": 41.99
+    },
+    {
+      "cod": "MF-RASC-443",
+      "nome": "Eixo Dumbbell Cromado n28",
+      "grupo": "Eixo Dumbbell Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm",
+      "cost": 34.47,
+      "sale": 42.74
+    },
+    {
+      "cod": "MF-RASC-444",
+      "nome": "Eixo Dumbbell Cromado n38",
+      "grupo": "Eixo Dumbbell Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm",
+      "cost": 36.9,
+      "sale": 45.76
+    },
+    {
+      "cod": "MF-RASC-445",
+      "nome": "Eixo Dumbbell Cromado n45",
+      "grupo": "Eixo Dumbbell Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm",
+      "cost": 37.52,
+      "sale": 46.52
+    },
+    {
+      "cod": "MF-RASC-446",
+      "nome": "Eixo Dumbbell Cromado n51",
+      "grupo": "Eixo Dumbbell Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm",
+      "cost": 38.41,
+      "sale": 47.63
+    },
+    {
+      "cod": "MF-RASC-447",
+      "nome": "Eixo Dumbbell Cromado n58",
+      "grupo": "Eixo Dumbbell Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm",
+      "cost": 39.81,
+      "sale": 49.36
+    },
+    {
+      "cod": "MF-RASC-448",
+      "nome": "Eixo Dumbbell Cromado n68",
+      "grupo": "Eixo Dumbbell Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm",
+      "cost": 41.66,
+      "sale": 51.66
+    },
+    {
+      "cod": "MF-RASC-449",
+      "nome": "Eixo Dumbbell Cromado n75",
+      "grupo": "Eixo Dumbbell Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm",
+      "cost": 42.21,
+      "sale": 52.34
+    },
+    {
+      "cod": "MF-RASC-450",
+      "nome": "Eixo Dumbbell Cromado n82",
+      "grupo": "Eixo Dumbbell Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm",
+      "cost": 43.54,
+      "sale": 53.99
+    },
+    {
+      "cod": "MF-RASC-451",
+      "nome": "Eixo Dumbbell Cromado n85",
+      "grupo": "Eixo Dumbbell Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm",
+      "cost": 43.54,
+      "sale": 53.99
+    },
+    {
+      "cod": "MF-RASC-452",
+      "nome": "Eixo Dumbbell Cromado n94",
+      "grupo": "Eixo Dumbbell Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm",
+      "cost": 46.08,
+      "sale": 57.14
+    },
+    {
+      "cod": "MF-RASC-453",
+      "nome": "Eixo Dumbbell Cromado n100",
+      "grupo": "Eixo Dumbbell Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm",
+      "cost": 47.5,
+      "sale": 58.9
+    },
+    {
+      "cod": "MF-RASC-454",
+      "nome": "Eixo Dumbbell Cromado n110",
+      "grupo": "Eixo Dumbbell Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm",
+      "cost": 48.25,
+      "sale": 59.83
+    },
+    {
+      "cod": "MF-RASC-455",
+      "nome": "Eixo Dumbbell Cromado n115",
+      "grupo": "Eixo Dumbbell Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm",
+      "cost": 48.66,
+      "sale": 60.34
+    },
+    {
+      "cod": "MF-RASC-456",
+      "nome": "Eixo Dumbbell Cromado n120",
+      "grupo": "Eixo Dumbbell Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm",
+      "cost": 49.63,
+      "sale": 61.54
+    },
+    {
+      "cod": "MF-RASC-457",
+      "nome": "Eixo Dumbbell Cromado n124",
+      "grupo": "Eixo Dumbbell Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm",
+      "cost": 50.25,
+      "sale": 62.31
+    },
+    {
+      "cod": "MF-RASC-458",
+      "nome": "Eixo Dumbbell Cromado n130",
+      "grupo": "Eixo Dumbbell Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm",
+      "cost": 53.51,
+      "sale": 66.35
+    },
+    {
+      "cod": "MF-RASC-459",
+      "nome": "Eixo Dumbbell Cromado n141",
+      "grupo": "Eixo Dumbbell Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm",
+      "cost": 54.06,
+      "sale": 67.03
+    },
+    {
+      "cod": "MF-RASC-460",
+      "nome": "Eixo Dumbbell Cromado n145",
+      "grupo": "Eixo Dumbbell Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm",
+      "cost": 54.48,
+      "sale": 67.56
+    },
+    {
+      "cod": "MF-RASC-461",
+      "nome": "Eixo Dumbbell Cromado n149",
+      "grupo": "Eixo Dumbbell Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm",
+      "cost": 57.37,
+      "sale": 71.14
+    },
+    {
+      "cod": "MF-RASC-462",
+      "nome": "Eixo Dumbbell Cromado n160",
+      "grupo": "Eixo Dumbbell Cromado",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+      "origem": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm",
+      "cost": 62.44,
+      "sale": 77.43
+    },
+    {
+      "cod": "MF-RASC-463",
+      "nome": "Dumbbell Montado Todo Injetado 8kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 156.67,
+      "sale": 194.27
+    },
+    {
+      "cod": "MF-RASC-464",
+      "nome": "Dumbbell Montado Todo Injetado 10kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 174.61,
+      "sale": 216.52
+    },
+    {
+      "cod": "MF-RASC-465",
+      "nome": "Dumbbell Montado Todo Injetado 12kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 192.56,
+      "sale": 238.77
+    },
+    {
+      "cod": "MF-RASC-466",
+      "nome": "Dumbbell Montado Todo Injetado 14kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 214.23,
+      "sale": 265.65
+    },
+    {
+      "cod": "MF-RASC-467",
+      "nome": "Dumbbell Montado Todo Injetado 16kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 233.32,
+      "sale": 289.32
+    },
+    {
+      "cod": "MF-RASC-468",
+      "nome": "Dumbbell Montado Todo Injetado 18kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 251.27,
+      "sale": 311.57
+    },
+    {
+      "cod": "MF-RASC-469",
+      "nome": "Dumbbell Montado Todo Injetado 20kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 269.23,
+      "sale": 333.85
+    },
+    {
+      "cod": "MF-RASC-470",
+      "nome": "Dumbbell Montado Todo Injetado 22kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 287.19,
+      "sale": 356.12
+    },
+    {
+      "cod": "MF-RASC-471",
+      "nome": "Dumbbell Montado Todo Injetado 24kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 309.05,
+      "sale": 383.22
+    },
+    {
+      "cod": "MF-RASC-472",
+      "nome": "Dumbbell Montado Todo Injetado 26kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 327.99,
+      "sale": 406.71
+    },
+    {
+      "cod": "MF-RASC-473",
+      "nome": "Dumbbell Montado Todo Injetado 28kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 345.96,
+      "sale": 428.99
+    },
+    {
+      "cod": "MF-RASC-474",
+      "nome": "Dumbbell Montado Todo Injetado 30kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 364.91,
+      "sale": 452.49
+    },
+    {
+      "cod": "MF-RASC-475",
+      "nome": "Dumbbell Montado Todo Injetado 32kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 382.88,
+      "sale": 474.77
+    },
+    {
+      "cod": "MF-RASC-476",
+      "nome": "Dumbbell Montado Todo Injetado 34kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 405.08,
+      "sale": 502.3
+    },
+    {
+      "cod": "MF-RASC-477",
+      "nome": "Dumbbell Montado Todo Injetado 36kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 423.71,
+      "sale": 525.4
+    },
+    {
+      "cod": "MF-RASC-478",
+      "nome": "Dumbbell Montado Todo Injetado 38kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 441.7,
+      "sale": 547.71
+    },
+    {
+      "cod": "MF-RASC-479",
+      "nome": "Dumbbell Montado Todo Injetado 40kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 459.7,
+      "sale": 570.03
+    },
+    {
+      "cod": "MF-RASC-480",
+      "nome": "Dumbbell Montado Todo Injetado 42kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 477.69,
+      "sale": 592.34
+    },
+    {
+      "cod": "MF-RASC-481",
+      "nome": "Dumbbell Montado Todo Injetado 44kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 499.75,
+      "sale": 619.69
+    },
+    {
+      "cod": "MF-RASC-482",
+      "nome": "Dumbbell Montado Todo Injetado 46kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 517.75,
+      "sale": 642.01
+    },
+    {
+      "cod": "MF-RASC-483",
+      "nome": "Dumbbell Montado Todo Injetado 48kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 537.55,
+      "sale": 666.56
+    },
+    {
+      "cod": "MF-RASC-484",
+      "nome": "Dumbbell Montado Todo Injetado 50kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 555.56,
+      "sale": 688.89
+    },
+    {
+      "cod": "MF-RASC-485",
+      "nome": "Dumbbell Montado Todo Injetado 60kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 664.32,
+      "sale": 823.76
+    },
+    {
+      "cod": "MF-RASC-486",
+      "nome": "Kit Dumbbell Montado Injetado Par 12 a 30 kg",
+      "grupo": "Kit Dumbbell Montado Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 5495.86,
+      "sale": 6814.87
+    },
+    {
+      "cod": "MF-RASC-487",
+      "nome": "Kit Dumbbell Montado Injetado Par 12 a 40 kg",
+      "grupo": "Kit Dumbbell Montado Injetado",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+      "origem": "PlaceFit — Dumbbell Montado preto (família)",
+      "cost": 9709.6,
+      "sale": 12039.9
+    }
+  ],
+  "kept": [
+    {
+      "cod": "MF-RASC-225",
+      "nome": "Suporte Apoio Bíceps Agachamento Supino",
+      "grupo": "Suporte Apoio Bíceps Agachamento Supino",
+      "motivo": "Sem imagem oficial limpa 800×800+ do mesmo tipo"
+    },
+    {
+      "cod": "MF-RASC-226",
+      "nome": "Sissy Squat",
+      "grupo": "Sissy Squat",
+      "motivo": "Sem imagem oficial limpa 800×800+ do mesmo tipo"
+    },
+    {
+      "cod": "MF-RASC-229",
+      "nome": "Luva HandGrip",
+      "grupo": "Luva HandGrip",
+      "motivo": "Sem imagem oficial limpa 800×800+ do mesmo tipo"
+    },
+    {
+      "cod": "MF-RASC-488",
+      "nome": "Kit Reparos Olímpica Rolamento SCH-1816",
+      "grupo": "Kit Reparos Olímpica Rolamento",
+      "motivo": "Sem imagem oficial limpa 800×800+ do mesmo tipo"
+    },
+    {
+      "cod": "MF-RASC-489",
+      "nome": "Kit Reparos Olímpica Rolamento SCH-1612",
+      "grupo": "Kit Reparos Olímpica Rolamento",
+      "motivo": "Sem imagem oficial limpa 800×800+ do mesmo tipo"
+    },
+    {
+      "cod": "MF-RASC-490",
+      "nome": "Borrachas Reposição Expositor Halter",
+      "grupo": "Borrachas Reposição Expositor Halter",
+      "motivo": "Sem imagem oficial limpa 800×800+ do mesmo tipo"
+    },
+    {
+      "cod": "MF-RASC-491",
+      "nome": "Tubo Papelão 2300x76x4 M",
+      "grupo": "Tubo Papelão",
+      "motivo": "Sem imagem oficial limpa 800×800+ do mesmo tipo"
+    },
+    {
+      "cod": "MF-RASC-492",
+      "nome": "Tubo Papelão 2070x76x4 F",
+      "grupo": "Tubo Papelão",
+      "motivo": "Sem imagem oficial limpa 800×800+ do mesmo tipo"
+    }
+  ],
+  "createdRev": 201
+}
