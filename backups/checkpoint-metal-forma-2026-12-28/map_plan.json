@@ -1,0 +1,2280 @@
+{
+ "map": {
+  "SUP-021": null,
+  "SUP-020": "https://www.metalforma.com.br/produto/suporte-expositor-4-em-1",
+  "SUP-013": "https://www.metalforma.com.br/produto/suporte-expositor-multiuso----4-prateleiras-1m",
+  "SUP-005": "https://www.metalforma.com.br/produto/suporte-expositor-anilhas-e-barras-para-academia-t-200kg",
+  "SUP-004": "https://www.metalforma.com.br/produto/suporte-expositor-anilha-para-academia-t-para-200kg",
+  "SUP-002": "https://www.metalforma.com.br/produto/suporte-expositor-anilha-tipo-gaiola-para-700kg",
+  "SUP-001": "https://www.metalforma.com.br/produto/suporte-expositor-anilha-tipo-gaiola-para-500kg",
+  "SUP-024": "https://www.metalforma.com.br/produto/suporte-expositor-parede-para-6-barras-olimpicas",
+  "SUP-023": "https://www.metalforma.com.br/produto/suporte-expositor-fogueteiro-para-12-barras-28mm-box",
+  "SUP-022": "https://www.metalforma.com.br/produto/suporte-expositor-fogueteiro-para-10-barras-28mm",
+  "SUP-019": "https://www.metalforma.com.br/produto/suporte-expositor-halter-parede-5-pares",
+  "SUP-018": "https://www.metalforma.com.br/produto/suporte-expositor-dumbbell-10-pares",
+  "SUP-017": "https://www.metalforma.com.br/produto/suporte-expositor-halter-5-pares-para-academia",
+  "SUP-016": "https://www.metalforma.com.br/produto/suporte-expositor-halter-10-pares-para-academia-",
+  "SUP-015": "https://www.metalforma.com.br/produto/suporte-expositor-halter-20-pares--personalizavel",
+  "SUP-012": "https://www.metalforma.com.br/produto/suporte-extensao-multiuso-1m---2-divisoes-wall-ball---2-divisoes-prateleira",
+  "SUP-011": "https://www.metalforma.com.br/produto/suporte-expositor-multiuso-1m-2-divisoes-wall-ball-2-divisoes-prateleira",
+  "SUP-008": "https://www.metalforma.com.br/produto/suporte-expositor-anilha-olimpica-vertical-fixo",
+  "SUP-007": "https://www.metalforma.com.br/produto/suporte-expositor-anilha-olimpica-com-rodizios",
+  "SUP-006": "https://www.metalforma.com.br/produto/suporte-expositor-anilha-olimpica-horizontal-com-2-rodizios",
+  "SUP-003": "https://www.metalforma.com.br/produto/suporte-expositor-anilha-olimpica-tipo-gaiola-para-700kg",
+  "PUX-022": "https://www.metalforma.com.br/produto/puxador-romano-d--cromado-com-giro",
+  "PUX-002": "https://www.metalforma.com.br/produto/puxador-romano-d-preto-com-giro",
+  "BAR-086": "https://www.metalforma.com.br/produto/presilha-para-barra-olimpica-lock-press-one",
+  "BAR-085": "https://www.metalforma.com.br/produto/presilha-para-barra-standard-lock-press-mini",
+  "BAR-084": "https://www.metalforma.com.br/produto/presilha-para-barra-oca-lock-press-pump",
+  "BAR-083": "https://www.metalforma.com.br/produto/presilha-barra-standard-espiral-2-voltas-1-1-8-",
+  "BAR-082": "https://www.metalforma.com.br/produto/presilha-para-barra-oca-espiral-2-voltas-1-",
+  "BAR-076": null,
+  "BAR-074": null,
+  "BAR-072": "https://www.metalforma.com.br/produto/barra-masculina-olimpica-20lbs-1-62m-cromada",
+  "BAR-071": null,
+  "BAR-069": null,
+  "BAR-067": "https://www.metalforma.com.br/produto/barra-masculina-olimpica-30lbs-2-0m-cromada",
+  "BAR-066": null,
+  "BAR-062": "https://www.metalforma.com.br/produto/barra-masculina-olimpica-40lbs-2-2m-cromada",
+  "BAR-061": "https://www.metalforma.com.br/produto/barra-olimpica-h-cromada-para-academia",
+  "BAR-060": "https://www.metalforma.com.br/produto/barra-olimpica-w-musculacao-cromada-",
+  "BAR-059": "https://www.metalforma.com.br/produto/barra-olimpica-para-musculacao-1-2m-cromada",
+  "BAR-058": "https://www.metalforma.com.br/produto/barra-olimpica-para-musculacao-1-5m-cromada-",
+  "BAR-057": "https://www.metalforma.com.br/produto/barra-olimpica-para-musculacao-1-8m-cromada",
+  "BAR-056": null,
+  "BAR-054": null,
+  "BAR-052": "https://www.metalforma.com.br/produto/barra-olimpica-feminina-10kg-1-62m-cromada",
+  "BAR-051": null,
+  "BAR-047": "https://www.metalforma.com.br/produto/barra-olimpica-feminina-15kg-2-0m-cromada",
+  "BAR-046": null,
+  "BAR-044": null,
+  "BAR-042": "https://www.metalforma.com.br/produto/barra-olimpica-feminina-20kg-2-2m-cromada",
+  "BAR-041": "https://www.metalforma.com.br/produto/barra-hexagonal-tubular-olimpica-preta-pegada-cromada-recartilhada",
+  "BAR-040": "https://www.metalforma.com.br/produto/barra-musculacao-hexagonal-tubular-preta-pegada-cromada-recartilhada",
+  "BAR-024": "https://www.metalforma.com.br/produto/barra-macica-cromada-recartilhada-w-1-2m-com-rosca",
+  "BAR-023": "https://www.metalforma.com.br/produto/barra-macica-cromada-recartilhada-reta-de-1-2m-com-rosca",
+  "BAR-022": null,
+  "BAR-021": null,
+  "BAR-020": "https://www.metalforma.com.br/produto/barra-macica-cromada-recartilhada-",
+  "BAR-019": null,
+  "BAR-018": "https://www.metalforma.com.br/produto/barra-feminina-macica-cromada-recartilhada-reta-2-2m-com-lock-press-mini",
+  "BAR-017": null,
+  "BAR-016": "https://www.metalforma.com.br/produto/barra-feminina-macica-cromada-recartilhada-reta-1-8m-com-lock-press-mini",
+  "BAR-015": null,
+  "BAR-014": "https://www.metalforma.com.br/produto/barra-crossfit-macica-cromada-recartilhada-reta-1-5m-com-lock-press-mini",
+  "BAR-013": "https://www.metalforma.com.br/produto/barra-crossfit-macica-cromada-recartilhada-reta-1-2m-com-lock-press-mini",
+  "BAR-012": "https://www.metalforma.com.br/produto/barra-crossfit-macica-cromada-recartilhada-reta-40cm-com-lock-press-mini",
+  "BAR-011": "https://www.metalforma.com.br/produto/barra-crossfit-macica-cromada-recartilhada-reta-30cm-com-lock-press-mini",
+  "BAR-010": "https://www.metalforma.com.br/produto/barra-para-academia-macica-cromada-recartilhada-",
+  "BAR-009": "https://www.metalforma.com.br/produto/barra-macica-masculina-cromada-recartilhada-",
+  "BAR-008": "https://www.metalforma.com.br/produto/barra-musculacao-macica-cromada-recartilhada-reta-2-2m-com-presilha-espiral",
+  "BAR-007": "https://www.metalforma.com.br/produto/barra-feminina-macica-cromado-recartilhada-reta-2m-com-presilha-espiral",
+  "BAR-006": "https://www.metalforma.com.br/produto/barra-para-academia-macica-cromada-recartilhada-reta-1-8m-com-presilha-espiral",
+  "BAR-005": null,
+  "BAR-004": "https://www.metalforma.com.br/produto/barra-masculina-crossfit-macica-cromado-recartilhada-reta-1-5m-com-presilha-espiral",
+  "BAR-003": "https://www.metalforma.com.br/produto/barra-musculacao-macica-recartilhada-reta-1-2m-com-presilha-espiral",
+  "BAR-002": "https://www.metalforma.com.br/produto/barra-masculina-macica-cromada-recartilhada-reta-40-cm-com-presilha-espiral",
+  "BAR-001": "https://www.metalforma.com.br/produto/barra-feminina-macica-cromada-recartilhada-reta-30-cm-com-presilha-espiral"
+ },
+ "missing": [
+  {
+   "url": "https://www.metalforma.com.br/produto/anilha-olimpica-5kg-bumper-hi-temp-",
+   "title": "Anilha Olímpica 5kg Bumper Hi-temp",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698343090-146868_146869_146870_146871_Anilha_Bumper_Hi_temp_5kg_10kg_15kg_20kg_01_(7).jpg",
+   "cats": [
+    "anilhas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/anilha-olimpica-10kg-bumper-hi-temp",
+   "title": "Anilha Olímpica 10kg Bumper Hi-temp",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698344299-146868_146869_146870_146871_Anilha_Bumper_Hi_temp_5kg_10kg_15kg_20kg_01_(4).jpg",
+   "cats": [
+    "anilhas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/anilha-olimpica-15kg-bumper-hi-temp-",
+   "title": "Anilha Olímpica 15kg Bumper Hi-temp",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698345469-146868_146869_146870_146871_Anilha_Bumper_Hi_temp_5kg_10kg_15kg_20kg_01_(1).jpg",
+   "cats": [
+    "anilhas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/anilhas-olimpicas-20kg-bumper-hi-temp",
+   "title": "Anilhas Olímpicas 20kg Bumper Hi-temp",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698345930-146868_146869_146870_146871_Anilha_Bumper_Hi_temp_5kg_10kg_15kg_20kg_01_(10).jpg",
+   "cats": [
+    "anilhas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/anilha-1kg-peso-para-barra-calibragem-hi-temp-",
+   "title": "Anilha1kg Peso para Barra Calibragem Hi-Temp",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698673300-Anilha_de_colibragem_hi_temp_(2).jpg",
+   "cats": [
+    "anilhas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/anilha-2kg-peso-para-barra-calibragem-hi-temp",
+   "title": "Anilha 2kg Peso para Barra Calibragem Hi-Temp",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698673788-Anilha_de_colibragem_hi_temp_(1).jpg",
+   "cats": [
+    "anilhas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/anilha-de-calibragem-hi-temp-3kg",
+   "title": "Anilha de Calibragem Hi-Temp 3kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718386033-anilha_de_calibragem_hi_temp_(1).jpg",
+   "cats": [
+    "anilhas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/anilha-injetada-1kg",
+   "title": "Anilha Injetada 1kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718387130-anilha_injetada.jpg",
+   "cats": [
+    "anilhas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/anilha-injetada-3kg",
+   "title": "Anilha Injetada 3kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718387623-anilha_injetada.jpg",
+   "cats": [
+    "anilhas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/anilha-injetada-5kg",
+   "title": "Anilha Injetada 5kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718387835-anilha_injetada.jpg",
+   "cats": [
+    "anilhas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-masculina-olimpica-30lbs-2-0m-ktl-e-coat",
+   "title": "Barra Masculina Olímpica 30lbs 2,0m KTL E-COAT",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700839025-147373Barra_olimpica_40LBS.jpg",
+   "cats": [
+    "barras-olimpicas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-masculina-olimpica-de-20lbs-e-1-62m",
+   "title": "Barra Masculina Olímpica de 20lbs e 1,62m",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700839480-Barra_olimpica_junior.jpg",
+   "cats": [
+    "barras-olimpicas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-olimpica-feminina-20kg-2-2m-ktl-e-coat",
+   "title": "Barra Olímpica Feminina 20kg 2,2m KTL E-COAT",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1703011626-BARRA_0LIMPICA_FEMININA_15KG.jpg",
+   "cats": [
+    "barras-olimpicas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-olimpica-feminina-15kg-2-0m-ktl-e-coat",
+   "title": "Barra Olímpica Feminina 15kg 2,0m KTL E-COAT",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715349150-Barra_olimpica_masculina.jpg",
+   "cats": [
+    "barras-olimpicas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-olimpica-feminina-10kg-1-62m-ktl-e-coat",
+   "title": "Barra Olímpica Feminina 10kg 1,62m KTL E-COAT",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715349469-Barra_olimpica_junior.jpg",
+   "cats": [
+    "barras-olimpicas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-olimpica-feminina-5kg-1-62m-ktl-e-coat",
+   "title": "Barra Olímpica Feminina 5kg 1,62m KTL E-COAT",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715349538-BARRA_0LIMPICA_JUNI0R_10KG__2.jpg",
+   "cats": [
+    "barras-olimpicas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-hexagonal-macica-olimpica-preta-pegada-cromada-recartilhada",
+   "title": "Barra Hexagonal Maciça Olímpica Preta Pegada Cromada Recartilhada",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705511614-BARRA_0LIMPICA_HEXAG0NAL.jpg",
+   "cats": [
+    "barras-olimpicas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-masculina-macica-recartilhada-reta-40-cm-com-presilha-espiral",
+   "title": "Barra Masculina Maciça Recartilhada Reta 40 cm  KTL E-COAT com Presilha Espiral",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698678715-Barra_Reta_Recartilhada_Cromada.jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-crossfit-macica-recartilhada-reta-40cm-com-presilha-espiral",
+   "title": "Barra Crossfit Maciça Recartilhada Reta 40cm com Presilha Espiral",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698689701-BARRA_0LIMPICA_FEMININA_15KG.jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-musculacao-macica-recartilhada-reta-1-5m-ktl-e-coat-com-presilha-espiral",
+   "title": "Barra Musculação Maciça Recartilhada Reta 1,5m KTL E-COAT com Presilha Espiral",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715352550-Barra_olimpica_1,2___1,5__1,8_(3)_(1).jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-masculina-macica-recartilhada-reta-1-8m-ktl-e-coat-com-presilha-espiral",
+   "title": "Barra Masculina Maciça Recartilhada Reta 1,8m KTL E-COAT com Presilha Espiral",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715351421-Barra_olimpica_1,2___1,5__1,8_(3)_(1).jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-crossfit-macica-recartilhada-reta-2m-ktl-e-coat-com-presilha-espiral",
+   "title": "Barra Crossfit Maciça Recartilhada Reta 2m KTL E-COAT com Presilha Espiral",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698688941-BARRA_0LIMPICA_FEMININA_15KG.jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-feminina-macica-recartilhada-reta-2-2m-ktl-e-coat-com-presilha-espiral",
+   "title": "Barra Feminina Maciça Recartilhada Reta 2,2m KTL E-COAT com Presilha Espiral",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698688859-BARRA_0LIMPICA_FEMININA_15KG.jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-macica-crossfit-recartilhada-",
+   "title": "Barra Maciça Crossfit Recartilhada",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698690348-Barra_W_olimpica.jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/box-jump-crossfit-",
+   "title": "Box Jump Crossfit 75 x 50 x 60cm",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1702665685-box_jump_(2).jpg",
+   "cats": [
+    "box-jump-e-steps"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/caixa-box-jump-crossfit-60-x-35-x-25cm",
+   "title": "Caixa Box Jump Crossfit 60 x 35 x 25cm",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1702666605-box_jump_(1).jpg",
+   "cats": [
+    "box-jump-e-steps"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/caixa-box-jump-crossfit-45-x-40-x-35cm",
+   "title": "Caixa Box Jump Crossfit 45 X 40 X 35cm",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1702667036-box_jump_(1).jpg",
+   "cats": [
+    "box-jump-e-steps"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/step-de-eva-para-ginastica-90-x-30-x-15",
+   "title": "Step de Eva para Ginástica 90 x 30 x 15cm",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1706283296-step_maior_(1).jpg",
+   "cats": [
+    "box-jump-e-steps"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/step-de-eva-para-ginastica-60-x-30-x-10cm",
+   "title": "Step de Eva para Ginástica 60 x 30 x 10cm",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1706282856-step_maior_(4).jpg",
+   "cats": [
+    "box-jump-e-steps"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/step-de-eva-para-ginastica-60-x-30-x-15cm-",
+   "title": "Step de Eva para Ginástica 60 x 30 x 15cm",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1706283224-step_menor_(1).jpg",
+   "cats": [
+    "box-jump-e-steps"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/caneleira-tornozeleira-para-academia-de-1kg",
+   "title": "Caneleira Tornozeleira para Academia de 1kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700846296-146877_146878_146874_146879_146880_146881_146875_146882__146883__146876_caneleira_(1).jpg",
+   "cats": [
+    "caneleira"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/caneleira-tornozeleira-para-academia-de-2kg",
+   "title": "Caneleira Tornozeleira para Academia de 2kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700847154-146877_146878_146874_146879_146880_146881_146875_146882__146883__146876_caneleira_(4).jpg",
+   "cats": [
+    "caneleira"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/caneleira-tornozeleira-para-academia-de-3kg",
+   "title": "Caneleira Tornozeleira para Academia de 3kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700847410-146877_146878_146874_146879_146880_146881_146875_146882__146883__146876_caneleira_(1).jpg",
+   "cats": [
+    "caneleira"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/caneleira-tornozeleira-para-academia-de-4kg",
+   "title": "Caneleira Tornozeleira para Academia de 4kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700847704-146877_146878_146874_146879_146880_146881_146875_146882__146883__146876_caneleira_(1).jpg",
+   "cats": [
+    "caneleira"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/caneleira-tornozeleira-para-academia-de-5kg",
+   "title": "Caneleira Tornozeleira para Academia de 5kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700847876-146877_146878_146874_146879_146880_146881_146875_146882__146883__146876_caneleira_(1).jpg",
+   "cats": [
+    "caneleira"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/caneleira-tornozeleira-para-academia-de-6kg",
+   "title": "Caneleira Tornozeleira para Academia de 6kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700848913-146877_146878_146874_146879_146880_146881_146875_146882__146883__146876_caneleira_(1).jpg",
+   "cats": [
+    "caneleira"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/caneleira-tornozeleira-para-academia-de-7kg",
+   "title": "Caneleira Tornozeleira para Academia de 7kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700849164-146877_146878_146874_146879_146880_146881_146875_146882__146883__146876_caneleira_(4).jpg",
+   "cats": [
+    "caneleira"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/caneleira-tornozeleira-para-academia-de-8kg",
+   "title": "Caneleira Tornozeleira para Academia de 8kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700849705-146877_146878_146874_146879_146880_146881_146875_146882__146883__146876_caneleira_(4).jpg",
+   "cats": [
+    "caneleira"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/caneleira-tornozeleira-para-academia-de-9kg",
+   "title": "Caneleira Tornozeleira para Academia de 9kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700849966-146877_146878_146874_146879_146880_146881_146875_146882__146883__146876_caneleira_(4).jpg",
+   "cats": [
+    "caneleira"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/caneleira-tornozeleira-para-academia-de-10kg",
+   "title": "Caneleira Tornozeleira para Academia de 10kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700850436-146877_146878_146874_146879_146880_146881_146875_146882__146883__146876_caneleira_(4).jpg",
+   "cats": [
+    "caneleira"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/strong-bag-20kg-saco-de-peso-para-academia",
+   "title": "Strong Bag 20kg Saco de Peso para academia",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698348809-147266_147267_147268_147269_Strongbag_20kg_40kg_60kg_80kg_(1).jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/colchonete-academia-profissional",
+   "title": "Colchonete Academia Profissional",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700856907-146935_Colchonete.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/bolsa-multiuso",
+   "title": "Bolsa Multiuso",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700857431-146936_bolsa_multiuso.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/abmat-–-almofada-abdominal",
+   "title": "ABMAT – Almofada Abdominal",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700858393-146908_abmat_posicao_2_(2).jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/jump-cama-elastica",
+   "title": "Jump Cama Elástica 32 molas cromadas",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700858655-jump.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/almofada-para-amortecimento-lpo",
+   "title": "Almofada para Amortecimento LPO",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700858836-146937almofada_de_amortecimento_lpo.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/anilha-olimpica-educativa-de-madeira",
+   "title": "Anilha Olímpica Educativa de Madeira",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700859112-147285anilhas_de_madeira_(3).jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/fita-de-treino-suspensao-trx",
+   "title": "Fita de Treino Suspensão TRX",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1702934349-fita_trx.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/protetor-de-barra-para-agachamento",
+   "title": "Protetor de Barra para Agachamento",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1702934771-protetor_de_barra.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/strong-bag-80kg-saco-de-peso-para-academia",
+   "title": "STRONG BAG 80KG SACO DE PESO PARA ACADEMIA",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708979459-Strong_bag.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/strong-bag-60kg-saco-de-peso-para-academia",
+   "title": "STRONG BAG 60KG SACO DE PESO PARA ACADEMIA",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708979997-Strong_bag.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/strong-bag-40kg-saco-de-peso-para-academia",
+   "title": "STRONG BAG 40KG SACO DE PESO PARA ACADEMIA",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708980703-Strong_bag.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/bulgarian-bag-5kg-saco-bulgaro",
+   "title": "Bulgarian Bag 5kg Saco Búlgaro",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715781173-Bulgarianbag_(2).jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/bulgarian-bag-7kg-saco-bulgaro",
+   "title": "Bulgarian Bag 7kg Saco Búlgaro",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715783306-Bulgarianbag_(1).jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/bulgarian-bag-10kg-saco-bulgaro",
+   "title": "Bulgarian Bag 10kg Saco Búlgaro",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715783550-Bulgarianbag_(1).jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/bulgarian-bag-15kg-saco-bulgaro---",
+   "title": "Bulgarian Bag 15kg Saco Búlgaro",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715783934-Bulgarianbag_(1).jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/kit-elasticos-mini-band-",
+   "title": "Kit Elásticos mini Band",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708973970-Mini_band_(1).jpg",
+   "cats": [
+    "elastico-de-forca"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/elastico-extensor-forte-para-treino",
+   "title": "Elástico extensor Forte para treino",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708974897-Elastico_extensor_forte_medio_leve_(1).jpg",
+   "cats": [
+    "elastico-de-forca"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/elastico-extensor-medio-para-treino",
+   "title": "Elástico extensor Médio para treino",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708977741-Elastico_extensor_forte_medio_leve_03.jpg",
+   "cats": [
+    "elastico-de-forca"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/elastico-extensor-leve-para-treino",
+   "title": "Elástico extensor Leve para treino",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708978145-Elastico_extensor_forte_medio_leve_02(2).jpg",
+   "cats": [
+    "elastico-de-forca"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/expositor-suporte-fogueteiro-para-10-barras-olimpica\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+   "title": "Expositor Suporte Fogueteiro para 10 Barras Olímpica",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705956044-146828_EXP0SIT0R_F0QUETEIR0_PARA_10_BARRAS_0LIMPICAS.jpg",
+   "cats": [
+    "expositores-olimpicos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/suporte-expositor-para-2-barras-olimpicas-parede-(horizontal)-personalizavel",
+   "title": "Suporte Expositor para 2 Barras Olímpicas parede (Horizontal) - Personalizável",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705957289-147151___Expositor_para_2_barras_0limpicas_parede_vertical_2.jpg",
+   "cats": [
+    "expositores-olimpicos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/suporte-expositor-anilha-t-olimpico",
+   "title": "Suporte Expositor Anilha T' Olímpico",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708116663-147058_EXP0SIT0R_ANILHA_T_PARA_200KG.jpg",
+   "cats": [
+    "expositores-olimpicos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/suporte-expositor-anilha-t--olimpico-+-8-barras",
+   "title": "Suporte Expositor Anilha T' Olímpico + 8 Barras",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708117120-147064_EXP0SIT0R_ANILHA_T_+_8_BARRAS_PARA_200KG.jpg",
+   "cats": [
+    "expositores-olimpicos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/suporte-expositor-para-6-barras-olimpicas-parede-(horizontal)--personalizavel",
+   "title": "Suporte Expositor para 6 Barras Olímpicas parede (Horizontal) - Personalizável",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708367236-147152___Expositor_para_6_barras_0limpicas_parede_vertical_2.jpg",
+   "cats": [
+    "expositores-olimpicos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/suporte-expositor-fogueteiro-para-12-barras-olimpica-box",
+   "title": "Suporte Expositor fogueteiro para 12 Barras Olímpica - Box PERSONALIZÁVEL",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708538388-146825_EXP0SIT0R_PARA_12_BARRAS_0LIMPICAS___CAIXA_(2).jpg",
+   "cats": [
+    "expositores-olimpicos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/suporte-expositor-parede-para-10-barras-olimpicas",
+   "title": "Suporte Expositor Parede para 10 Barras Olímpicas",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708539760-Suporte_para_10_Barras_Parede__4.jpg",
+   "cats": [
+    "expositores-olimpicos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/suporte-expositor-para-10-barras-olimpicas-parede-(horizontal)--personalizavel",
+   "title": "Suporte Expositor para 10 Barras Olímpicas parede (Horizontal) - Personalizável",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708540709-147153___Expositor_para_10_barras_0limpicas_parede_vertical_2.jpg",
+   "cats": [
+    "expositores-olimpicos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/suporte-expositor-dumbbell-12-pares-para-academia",
+   "title": "Suporte Expositor Dumbbell 12 pares para Academia",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700852396-145516_EXP0SIT0R_DUMBBELL_12_PARES_01.jpg",
+   "cats": [
+    "expositores-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/suporte-expositor-para-puxadores-anatomicos--parede",
+   "title": "Suporte Expositor para Puxadores Anatômicos - Parede",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1706647929-Expositor_p_Puxadores_Anatomicos___Parede___2.jpg",
+   "cats": [
+    "expositores-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/suporte-expositor-dumbbell-8-pares",
+   "title": "Suporte Expositor Dumbbell 8 pares",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708085994-145505_EXP0SIT0R_DUMBBELL_8_PARES_01.jpg",
+   "cats": [
+    "expositores-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/suporte-expositor-dumbbell-sextavado-estante",
+   "title": "Suporte Expositor Dumbbell Sextavado Estante",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708088397-145517_EXP0SIT0R_DUMBELL_SEXTAVAD0_ESTANTE.jpg",
+   "cats": [
+    "expositores-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/suporte-expositor-para-puxadores-anatomicos-triangulo",
+   "title": "Suporte Expositor para Puxadores Anatômicos - Triangulo",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708096482-Expositor_p_Puxadores_Anatomicos___Triangulo___2.jpg",
+   "cats": [
+    "expositores-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/suporte-extensao-wall-ball---4-divisoes-de-1m",
+   "title": "Suporte Extensão Wall Ball - 4 divisões de 1m",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708108864-145513__EXTENSA0_ESTANTE_WALL_BALL___4_DIVIS0ES.jpg",
+   "cats": [
+    "expositores-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/suporte-expositor-wall-ball---4-divisoes-de-(capacidade-12-wall-ball)",
+   "title": "Suporte Expositor Wall Ball - 4 Divisões de (capacidade 12 Wall Ball)",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708114165-145512_ESTANTE_WALL_BALL___4_DIVIS0ES.jpg",
+   "cats": [
+    "expositores-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/piso-emborrachado-100x100-preto-15mm-(m²-=-uma-unidade)",
+   "title": "Piso Emborrachado 100x100 Preto 15mm (m² = uma unidade)",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715870891-piso_superior_inclinado_preto.jpg",
+   "cats": [
+    "piso-emborrachado"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/power-bag-5kg-saco-de-peso",
+   "title": "Power Bag 5kg Saco de Peso",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1702935224-power_bag.jpg",
+   "cats": [
+    "power-bag"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/power-bag-10kg-saco-de-peso",
+   "title": "Power Bag 10kg Saco de Peso",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1702935480-power_bag.jpg",
+   "cats": [
+    "power-bag"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/power-bag-20kg-saco-de-peso",
+   "title": "Power Bag 20kg Saco de Peso",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1702935617-power_bag_(2).jpg",
+   "cats": [
+    "power-bag"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/power-bag-25kg-saco-de-peso",
+   "title": "Power Bag 25kg Saco de Peso",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705942861-power_bag.jpg",
+   "cats": [
+    "power-bag"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/power-bag-30kg-saco-de-peso",
+   "title": "Power Bag 30kg Saco de Peso",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1702935949-power_bag_(2).jpg",
+   "cats": [
+    "power-bag"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-pulley-frente-curvo-1-2m-cromado-com-manopla-e-giro-02",
+   "title": "Puxador Pulley Frente Curvo 1,2m Cromado com Manopla e Giro 02",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698257136-145030_Puxador_Pulley_Curvo_1,2m_Cromado_com_Manopla_e_Giro_02_(1).jpg",
+   "cats": [
+    "puxadores-cromados"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-pulley-reto-1-2m-cromado-com-manopla-e-giro-01",
+   "title": "Puxador Pulley Reto 1,2m Cromado com Manopla e Giro 01",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698258211-145035_Puxador_Pulley_Reto_1,2m_Cromado_com_Manopla_e_Giro_01_(2).jpg",
+   "cats": [
+    "puxadores-cromados"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/triceps-puxador-curvo-0-50m-cromado-com-manopla-e-giro-01",
+   "title": "Puxador para Tríceps Curvo 0,50m Cromado com Manopla e Giro 01",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698259477-145055_Puxador_Triceps_Curvo_0,50m_Cromado_com_Manopla_e_Giro_01_(1).jpg",
+   "cats": [
+    "puxadores-cromados"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-para-triceps-reto-0-50m-cromado-com-manopla-e-giro-03",
+   "title": "Puxador para Tríceps Reto 0,50m Cromado com Manopla e Giro 03",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698261263-145060_Puxador_Triceps_Reto_0,50m_Cromado_com_Manopla_e_Giro_03_(1).jpg",
+   "cats": [
+    "puxadores-cromados"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-multipegadas-cromado",
+   "title": "Puxador Multipegadas Cromado",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698264554-puxador_multipegada_cromado_(2).jpg",
+   "cats": [
+    "puxadores-cromados"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-corda-triceps-para-cross-over",
+   "title": "Puxador Corda Triceps para Cross Over",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1706280293-145000_Puxador_Corda.jpg",
+   "cats": [
+    "puxadores-cromados"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-estribo-aberto-cromado-com-manopla",
+   "title": "Puxador Estribo aberto Cromado com manopla",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705950288-145020_Puxador_Estribo_Aberto_Cromado_145020.jpg",
+   "cats": [
+    "puxadores-cromados"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-estribo-crossover-nylon",
+   "title": "Puxador Estribo Crossover Nylon",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705950970-147028_Puxador_Estribo_crossover_nylon_147028.jpg",
+   "cats": [
+    "puxadores-cromados"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/uxador-tornozeleira-polia-baixa",
+   "title": "Puxador Tornozeleira Polia Baixa",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705951320-Polia_Baixa_146933.jpg",
+   "cats": [
+    "puxadores-cromados"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-triangulo-cromado-pequeno-com-giro",
+   "title": "Puxador Triangulo Cromado Pequeno com giro",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705953836-145046_Puxador_Triangulo_Cromado_Pequeno_com_Giro_03.jpg",
+   "cats": [
+    "puxadores-cromados"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-triceps-bigode-macico-cromado-com-manopla-e-giro",
+   "title": "Puxador Tríceps Bigode Maciço Cromado com manopla e giro",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705955100-146792_Puxador_Triceps_Bigode_Cromado_146792.jpg",
+   "cats": [
+    "puxadores-cromados"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-v--cromado-com-manopla-e-giro",
+   "title": "Puxador V' Cromado com Manopla e giro",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708529188-145065_Puxador_triceps_V_com_giro_145065.jpg",
+   "cats": [
+    "puxadores-cromados"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-estribo-fechado-cromado-com-manopla",
+   "title": "Puxador Estribo Fechado Cromado com manopla",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708545345-Puxador_Estribo_Fechado_Cromado.jpg",
+   "cats": [
+    "puxadores-cromados"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-romano-d-angulado-38°-cromado",
+   "title": "Puxador Romano D Angulado 38° Cromado",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715969841-Puxador_Romano__D__Angulado_38°_Cromado_1_.jpg",
+   "cats": [
+    "puxadores-cromados"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-triangulo-cromado-grande-com-giro",
+   "title": "Puxador Triangulo Cromado Grande com giro",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718311044-puxador_triangulo_grande_cromado.jpg",
+   "cats": [
+    "puxadores-cromados"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-frente-multipregadas-preto",
+   "title": "Puxador Frente Multipregadas Preto",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698265502-puxador_multipegada_preto_(1).jpg",
+   "cats": [
+    "puxadores-pretos-eletrostaticos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxadores-anatomico-kit-com-3-pecas",
+   "title": "Puxadores Anatômico Kit com 3 Peças",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718111772-kit_puxadores_anatomicos_1_4_6.jpg",
+   "cats": [
+    "puxadores-pretos-eletrostaticos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/kit-puxadores-anatomico-5-pecas",
+   "title": "Kit Puxadores Anatômico 5 peças",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718114562-kit_puxadores_anatomicos1_3_4_5_6.jpg",
+   "cats": [
+    "puxadores-pretos-eletrostaticos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/kit-puxadores-anatomico-6-pecas",
+   "title": "Kit Puxadores Anatômico 6 peças",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698325365-kit_puxador_anatomico_1_2_3_4_5_6_(2).jpg",
+   "cats": [
+    "puxadores-pretos-eletrostaticos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-triceps-bigode-macico-preto-com-manopla-e-giro-",
+   "title": "Puxador Tríceps Bigode Maciço Preto com manopla e giro",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705944670-145051_Puxador_Triceps_Bigode_145051.jpg",
+   "cats": [
+    "puxadores-pretos-eletrostaticos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-estribo-aberto-preto-com-manopla-\t\t\t\t\t\t\t\t\t\t\t\t\t",
+   "title": "Puxador Estribo aberto Preto com Manopla",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705946571-146831_PUXAD0R_ESTRIB0_ABERT0.jpg",
+   "cats": [
+    "puxadores-pretos-eletrostaticos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-pulley-curvo-1-2m-preto-com-manopla-e-giro",
+   "title": "Puxador Pulley Curvo 1,2m Preto com Manopla e Giro",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705947806-146860_PUXAD0R_PULLEY_CURV0_1,20M.jpg",
+   "cats": [
+    "puxadores-pretos-eletrostaticos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-triceps-reto-0-50m-preto-com-manopla-e-giro",
+   "title": "Puxador Tríceps Reto 0,50m Preto com Manopla e Giro",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705949087-146821_PUXAD0R_TRICEPS_RET0_0,50m.jpg",
+   "cats": [
+    "puxadores-pretos-eletrostaticos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-romano-d-angulado-38°-preto",
+   "title": "Puxador Romano D' Angulado 38° Preto",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1706645721-Puxador_D_angulado.jpg",
+   "cats": [
+    "puxadores-pretos-eletrostaticos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-rotativo-pulley-com-giro",
+   "title": "Puxador Rotativo Pulley com Giro",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1707937374-147235_puxador_rotativo_pulley_c_giro_(4).jpg",
+   "cats": [
+    "puxadores-pretos-eletrostaticos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-rotativo-360-triceps-",
+   "title": "Puxador Rotativo 360 Tríceps",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1707939590-147234_puxador_rotativo_360_triceps_(2).jpg",
+   "cats": [
+    "puxadores-pretos-eletrostaticos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-rotativo-360-escapular",
+   "title": "Puxador Rotativo 360 Escapular",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1707943653-147264_puxador_rotativo_360_escapular_(1).jpg",
+   "cats": [
+    "puxadores-pretos-eletrostaticos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-multipegadas-triangulo-recartilhado",
+   "title": "Puxador Multipegadas Triângulo Recartilhado",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708093950-147263_puxador_multipegadas_triangulo_recartilhado_(4).jpg",
+   "cats": [
+    "puxadores-pretos-eletrostaticos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-triceps-curvo-0-50m-preto-com-manopla-e-giro",
+   "title": "Puxador Tríceps Curvo 0,50m Preto com manopla e giro",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708356652-PUXAD0R_TRICEPS_CURV0_0,50M.jpg",
+   "cats": [
+    "puxadores-pretos-eletrostaticos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-estribo-fechado-preto-com-manopla",
+   "title": "Puxador Estribo Fechado Preto com manopla",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708541567-PUXAD0R_ESTRIB0_FECHAD0.jpg",
+   "cats": [
+    "puxadores-pretos-eletrostaticos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-triangulo-preto-grande-com-giro",
+   "title": "Puxador Triângulo Preto Grande com giro",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708542423-Puxador_triangulo_G_com_giro_preto.jpg",
+   "cats": [
+    "puxadores-pretos-eletrostaticos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/banco-academia-regulavel-",
+   "title": "Banco Academia Regulável  PERSONALIZÁVEL",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1713805655-banco_regulavel_(2).jpg",
+   "cats": [
+    "suportes-para-exercicios-livres"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/aparelho-de-remo-indoor",
+   "title": "Aparelho de Remo Indoor",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708095770-Remo.jpg",
+   "cats": [
+    "suportes-para-exercicios-livres"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-paralela-chao-calistenia-parallette",
+   "title": "Barra Paralela Chão Calistenia Parallette",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708355952-147148_barra_paralete_2_(2).jpg",
+   "cats": [
+    "suportes-para-exercicios-livres"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/suporte-para-corda-naval-",
+   "title": "Suporte para Corda Naval",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708701592-147147___Suporte_Corda_Naval_2.jpg",
+   "cats": [
+    "suportes-para-exercicios-livres"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/suporte-para-barra-olimpica",
+   "title": "Suporte para Barra Olímpica",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715792818-146794_SUP0RTE_PARA_BARRA_C0M_REGULAGEM_02.jpg",
+   "cats": [
+    "suportes-para-exercicios-livres"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/suporte-para-barra-olimpica-com-regulagem",
+   "title": "Suporte para Barra Olímpica com Regulagem",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715794683-146794_SUP0RTE_PARA_BARRA_C0M_REGULAGEM_02.jpg",
+   "cats": [
+    "suportes-para-exercicios-livres"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/rack-de-agachamento-simples",
+   "title": "Rack de Agachamento Simples",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715796750-147065_Rack_de_Agachamento_02.jpg",
+   "cats": [
+    "suportes-para-exercicios-livres"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/suporte-para-fita-trx-",
+   "title": "Suporte para Fita TRX",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715799012-147066_Suporte_para_Fita_TRX_04.jpg",
+   "cats": [
+    "suportes-para-exercicios-livres"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/mina-terrestre-tradicional-360",
+   "title": "Mina Terrestre Tradicional 360",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715800300-147067_147068_Mina_terrestre_360__(2).jpg",
+   "cats": [
+    "suportes-para-exercicios-livres"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/fat-bar-para-anilhas-olimpicas",
+   "title": "Fat Bar para Anilhas Olímpicas",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715803204-Fat_bar.jpg",
+   "cats": [
+    "suportes-para-exercicios-livres"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/mina-terrestre-olimpica-360º-",
+   "title": "Mina Terrestre Olímpica 360º",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718312079-Mina_Terrestre_0limpica.jpg",
+   "cats": [
+    "suportes-para-exercicios-livres"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-pull-up-(barra-fixa)",
+   "title": "Barra Pull Up (Barra Fixa)",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718312474-147122__Pull_Up_Barra_Fixa.jpg",
+   "cats": [
+    "suportes-para-exercicios-livres"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/estrutura-do-banco-regulavel",
+   "title": "Estrutura do Banco Regulável",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718377715-Estrutura_banco_regulavel.jpg",
+   "cats": [
+    "suportes-para-exercicios-livres"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/argolas-de-suspensao",
+   "title": "Argolas de suspensão",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718378096-argola_de_madeira_(1).jpg",
+   "cats": [
+    "suportes-para-exercicios-livres"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/espaldar",
+   "title": "Espaldar",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718378331-Espaldar.jpg",
+   "cats": [
+    "suportes-para-exercicios-livres"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/suporte-de-seguranca-rack",
+   "title": "Suporte de Segurança Rack",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718378937-Suporte_seguranca__Rack.jpg",
+   "cats": [
+    "suportes-para-exercicios-livres"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/wall-ball-em-couro-2kg-",
+   "title": "Wall Ball em Couro 2kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715355306-wall_ball_1.jpg",
+   "cats": [
+    "wall-ball"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/wall-ball-em-couro-3kg",
+   "title": "Wall Ball em Couro 3kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715355570-wall_ball_1.jpg",
+   "cats": [
+    "wall-ball"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/wall-ball-em-couro-4kg",
+   "title": "Wall Ball em Couro 4kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715362016-wall_ball_1.jpg",
+   "cats": [
+    "wall-ball"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/wall-ball-em-couro-6kg",
+   "title": "Wall Ball em Couro 6kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715364945-wall_ball_1.jpg",
+   "cats": [
+    "wall-ball"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/wall-ball-em-couro-8kg",
+   "title": "Wall Ball em Couro 8kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715365724-wall_ball_1.jpg",
+   "cats": [
+    "wall-ball"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/wall-ball-em-couro-10kg",
+   "title": "Wall Ball em Couro 10kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715366881-wall_ball_1.jpg",
+   "cats": [
+    "wall-ball"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/wall-ball-em-couro-12kg",
+   "title": "Wall Ball em Couro 12kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715367728-wall_ball_1.jpg",
+   "cats": [
+    "wall-ball"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/wall-ball-em-couro-14kg",
+   "title": "Wall Ball em Couro 14kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715368486-wall_ball_1.jpg",
+   "cats": [
+    "wall-ball"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/wall-ball-em-couro-16kg",
+   "title": "Wall Ball em Couro 16kg",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715631504-wall_ball_1.jpg",
+   "cats": [
+    "wall-ball"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/wall-ball-em-couro-8-libras",
+   "title": "Wall Ball em Couro 8 Libras",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715631976-wall_ball_1.jpg",
+   "cats": [
+    "wall-ball"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/wall-ball-em-couro-10-libras",
+   "title": "Wall Ball em Couro 10 Libras",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715632630-wall_ball_1.jpg",
+   "cats": [
+    "wall-ball"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/wall-ball-em-couro-12-libras",
+   "title": "Wall Ball em Couro 12 Libras",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715633948-wall_ball_1.jpg",
+   "cats": [
+    "wall-ball"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/wall-ball-em-couro-14-libras",
+   "title": "Wall Ball em Couro 14 Libras",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715634205-wall_ball_1.jpg",
+   "cats": [
+    "wall-ball"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/wall-ball-em-couro-16-libras",
+   "title": "Wall Ball em Couro 16 Libras",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715692637-wall_ball_1.jpg",
+   "cats": [
+    "wall-ball"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/wall-ball-em-couro-18-libras-",
+   "title": "Wall Ball em Couro 18 Libras",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715700992-wall_ball_1.jpg",
+   "cats": [
+    "wall-ball"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/wall-ball-em-couro-20-libras",
+   "title": "Wall Ball em Couro 20 Libras",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715717682-wall_ball_1.jpg",
+   "cats": [
+    "wall-ball"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-olimpica-h-ktl-e-coat-para-academia-",
+   "title": "BARRA OLÍMPICA H' KTL E-COAT PARA ACADEMIA",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705518134-BARRA_RECARTILHADA_H.jpg",
+   "cats": [
+    "barras-olimpicas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/-barra-olimpica-feminina-5kg-55cm-ktl-e-coat",
+   "title": "Barra Olímpica Feminina 5kg 55cm KTL E-COAT",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705519668-147373Barra_olimpica_40LBS.jpg",
+   "cats": [
+    "barras-olimpicas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-olimpica-feminina-5kg-55cm-cromada",
+   "title": "Barra Olímpica Feminina 5kg 55cm Cromada",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705519836-147373Barra_olimpica_40LBS.jpg",
+   "cats": [
+    "barras-olimpicas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-olimpica-feminina-1-2m-ktl-e-coat-",
+   "title": "Barra Olímpica Feminina 1,2m KTL E-COAT",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705521739-147373Barra_olimpica_40LBS.jpg",
+   "cats": [
+    "barras-olimpicas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-olimpica-masculina-1-5m-ktl-e-coat",
+   "title": "Barra Olímpica Masculina 1,5m KTL E-COAT",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715352886-Barra_olimpica_1,2___1,5__1,8_(3)_(1).jpg",
+   "cats": [
+    "barras-olimpicas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-olimpica-masculina-1-8m-ktl-e-coat",
+   "title": "Barra Olímpica Masculina 1,8m KTL E-COAT",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715351820-Barra_olimpica_1,2___1,5__1,8_(3)_(1).jpg",
+   "cats": [
+    "barras-olimpicas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-olimpica-w-ktl-e-coat",
+   "title": "Barra Olímpica W' KTL E-COAT",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708633798-Barra_W_olimpica.jpg",
+   "cats": [
+    "barras-olimpicas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-olimpica-masculina-2-0m-cromada-eixo-1-1-8-",
+   "title": "Barra Olímpica Masculina 2,0m Cromada Eixo 1.1/8'",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705524520-147373Barra_olimpica_40LBS.jpg",
+   "cats": [
+    "barras-olimpicas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-olimpica-masculina-2-0m-ktl-e-coat-eixo-1-1-8",
+   "title": "Barra Olímpica Masculina 2,0m KTL E-COAT Eixo 1.1/8",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705525216-BARRA_0LIMPICA_MASCULINA_20KG.jpg",
+   "cats": [
+    "barras-olimpicas"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-masculina-crossfit-macica-recartilhada-h-ktl-e-coat-com-presilha-espiral",
+   "title": "Barra Masculina Crossfit Maciça Recartilhada  H' KTL E-COAT com  Presilha Espiral",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698691321-BARRA_RECARTILHADA_H.jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-musculacao-hexagonal-macica-preta-pegada-cromada-recartilhada",
+   "title": "Barra Musculação Hexagonal Maciça Preta Pegada Cromada Recartilhada",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715349668-BARRA_0LIMPICA_HEXAG0NAL.jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-oca-musculacao-macica-cromada-recartilhada-reta-40cm-com-rosca",
+   "title": "Barra Oca Musculação Maciça Cromada Recartilhada Reta 40cm com Rosca",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700834344-BARRA_RETA_0CA_0,30___0,40cm.jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-oca-musculacao-macica-cromada-recartilhada-reta-1-2m-com-rosca",
+   "title": "Barra Oca Musculação Maciça Cromada Recartilhada Reta 1,2m com Rosca",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700834713-BARRA_RETA_0CA_0,30___0,40cm.jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-oca-musculacao-macica-cromada-recartilhada-w-1-2m-com-rosca",
+   "title": "Barra Oca Musculação Maciça Cromada Recartilhada W' 1,2m com Rosca",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708633754-141029_Barra_recartilhada_com_Rosca_W.jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-masculina-olimpica-40lbs-2-2m-ktl-e-coat",
+   "title": "Barra Masculina Olímpica 40lbs 2,2m KTL E-COAT",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700838554-147373Barra_olimpica_40LBS.jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-crossfit-macica-recartilhada-reta-1-2m-ktl-e-coat-com-lock-press-mini",
+   "title": "Barra Crossfit Maciça Recartilhada Reta 1,2m KTL E-COAT com Lock Press Mini",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1703000023-BARRA_0LIMPICA_MASCULINA_20KG_PRATA.jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-feminina-macica-recartilhada-reta-1-5m-ktl-e-coat-com-lock-press-mini",
+   "title": "Barra Feminina Maciça Recartilhada Reta 1,5m KTL E-COAT com Lock Press Mini",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715352606-Barra_olimpica_1,2___1,5__1,8_(3)_(1).jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-feminina-macica-recartilhada-reta-1-8m-ktl-e-coat-com-lock-press-mini",
+   "title": "Barra Feminina Maciça Recartilhada Reta 1,8m KTL E-COAT com Lock Press Mini",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715351654-Barra_olimpica_1,2___1,5__1,8_(3)_(1).jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-feminina-macica-cromada-recartilhada-reta-2m-com-lock-press-mini",
+   "title": "Barra Feminina Maciça Cromada Recartilhada Reta 2m com  Lock Press Mini",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1703005393-BARRA_0LIMPICA_MASCULINA_20KG_PRATA.jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-feminina-macica-recartilhada-reta-2m-ktl-e-coat-com-lock-press-mini",
+   "title": "Barra Feminina Maciça Recartilhada Reta 2m KTL E-COAT com Lock Press Mini",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1703005580-BARRA_0LIMPICA_MASCULINA_20KG_PRATA.jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-masculina-macica-recartilhada-reta-2-2m-ktl-e-coat-com-lock-press-mini",
+   "title": "Barra Masculina Maciça Recartilhada Reta 2,2m KTL E-COAT com Lock Press Mini",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1703005962-BARRA_0LIMPICA_MASCULINA_20KG_PRATA.jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-masculina-macica-cromada-recartilhada-",
+   "title": "Barra Masculina Maciça Cromada Recartilhada",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1703006769-Barra_0limpica_W.jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-macica-recartilhada-",
+   "title": "Barra Maciça Recartilhada 'W' 1,2m KTL E-COAT com Lock Press Mini",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708633775-Barra_W_olimpica.jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-macica-recartilhada-‘h’-ktl-e-coat-com-lock-press-mini",
+   "title": "Barra Maciça Recartilhada ‘H’ KTL E-COAT com Lock Press Mini",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1703008969-BARRA_RECARTILHADA_H.jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-oca-musculacao-40cm-cromada-com-presilha-espiral",
+   "title": "Barra Oca Musculação 40cm Cromada com Presilha Espiral",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1703009562-BARRA_RETA_0CA_0,30___0,40cm.jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-oca-musculacao1-2m-cromada-com-presilha-espiral",
+   "title": "Barra Oca Musculação1,2m Cromada com Presilha Espiral",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1703010191-BARRA_RETA_0CA.jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-oca-musculacao-1-5m-cromada-com-presilha-espiral",
+   "title": "Barra Oca Musculação 1,5m Cromada com Presilha Espiral",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1703010652-BARRA_RETA_0CA.jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-macica-cromada-recartilhada-reta-40cm-com-rosca",
+   "title": "Barra Maciça Cromada Recartilhada Reta 40cm com Rosca",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+   "cats": [
+    "barras-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/bulgarian-bag-20kg-saco-bulgaro-",
+   "title": "Bulgarian Bag 20kg Saco Búlgaro",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715784883-Bulgarianbag_(1).jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/bulgarian-bag-25kg-saco-bulgaro-",
+   "title": "Bulgarian Bag 25kg Saco Búlgaro",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715785149-Bulgarianbag_(1).jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/alvo-wall-ball--personalizavel",
+   "title": "Alvo Wall Ball - Personalizável",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715873261-147222_Alvo_Wall_Ball___Personalizavel.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/j-cup-para-rack",
+   "title": "J - Cup para Rack",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715879862-147217_j_cup.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/metalon-rig-1000-mm",
+   "title": "Metalon Rig 1000 mm",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715881817-147218_147224_147226_147227_Metalon_rig_(todos_tamanhos).jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/metalon-rig-1500-mm",
+   "title": "Metalon Rig 1500 mm",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715883345-147218_147224_147226_147227_Metalon_rig_(todos_tamanhos).jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/metalon-rig-2560-mm",
+   "title": "Metalon Rig 2560 mm",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715885024-147218_147224_147226_147227_Metalon_rig_(todos_tamanhos).jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/metalon-rig-2860-mm",
+   "title": "Metalon Rig 2860 mm",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715886973-147218_147224_147226_147227_Metalon_rig_(todos_tamanhos).jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/pontalete-rig-para-box",
+   "title": "Pontalete Rig para Box",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715890716-Paralete.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/poste-3000-mm---personalizavel",
+   "title": "Poste 3000 mm - Personalizável",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715892134-147219_147223_Poste_3000mm_4500mm___Personalizavel_02.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/poste-4500-mm-personalizavel",
+   "title": "Poste 4500 mm - Personalizável",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715893362-147219_147223_Poste_3000mm_4500mm___Personalizavel_02.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-para-pull-up-duplo-1000-mm-",
+   "title": "Barra para Pull up Duplo 1000 mm",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715950647-147230_Pull_up_duplo_1000mm.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-para-pull-up-duplo-1500-mm",
+   "title": "Barra para Pull up duplo 1500 mm",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715952195-147232_Pull_up_duplo_1800mm.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-para-pull-up-duplo-1800-mm",
+   "title": "Barra para Pull up duplo 1800 mm",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715955184-147231_Pull_up_duplo_1500mm.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-para-pull-up-simples-1000-mm",
+   "title": "Barra para Pull up simples 1000 mm Personalizàvel",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715956597-147220_Pull_up_simples_1000mm.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-para-pull-p-simples-1500-mm--personalizavel",
+   "title": "Barra para Pull p simples 1500 mm - Personalizável",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715958205-147220_Pull_up_simples_1000mm.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/barra-para-pull-up-simples-1800-mm--personalizavel-",
+   "title": "Barra para Pull up simples 1800 mm - Personalizável",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715959503-147220_Pull_up_simples_1000mm.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/g-up-apoio-de-pe-para-barra-pull-up",
+   "title": "G-UP Apoio de pé para barra pull up PERSONALIZÁVEL",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715966793-147217_j__cup.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/escada-de-agilidade-(nylon)",
+   "title": "Escada de Agilidade (Nylon)",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718379765-escada_agilidade.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/corda-escalada-rope-climb-5m",
+   "title": "Corda Escalada Rope Climb 5m",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718379900-corda_escalada_rope_climb.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/pontalete-rig-mao-francesa",
+   "title": "Pontalete Rig Mão Francesa",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718380065-pontalete_rig_mao_francesa.jpg",
+   "cats": [
+    "diversos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/suporte-para-corda-de-pular--speed-rope",
+   "title": "Suporte para Corda de Pular / Speed Rope",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708375520-147150_speed_rope_sua_logo_aqui.jpg",
+   "cats": [
+    "expositores-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/suporte-para-elastico",
+   "title": "Suporte para Elástico",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708375973-147149_suporte_elastico_sua_logo_aqui.jpg",
+   "cats": [
+    "expositores-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/suporte-expositor-para-10-barras-montadas",
+   "title": "Suporte Expositor para 10 Barras Montadas",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708376450-Expositor_para_barra_montada__(2).jpg",
+   "cats": [
+    "expositores-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/extensao-estante-multiuso-4-prateleiras-1m",
+   "title": "Extensão Estante Multiuso -  4 prateleiras 1m",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708972138-extensao_estante_multiuso_4_prateleiras.jpg",
+   "cats": [
+    "expositores-standard"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-pulley-reto-1-2m-preto-com-manopla-e-giro",
+   "title": "Puxador Pulley Reto 1,2m Preto com manopla e giro",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708699028-146861_PUXAD0R_PULLEY_RET0_1,2metro.jpg",
+   "cats": [
+    "puxadores-pretos-eletrostaticos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-v-preto-com-manopla-e-giro",
+   "title": "Puxador V' Preto com Manopla e Giro",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708970041-146863_Puxador_V_Preto_com_Manopla_e_giro.jpg",
+   "cats": [
+    "puxadores-pretos-eletrostaticos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-triangulo-preto-pequeno-com-giro",
+   "title": "Puxador Triangulo Preto Pequeno com giro",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715971550-146838_puxador_triangulo_preto_pequeno_com_giro_(2).jpg",
+   "cats": [
+    "puxadores-pretos-eletrostaticos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/kit-puxadores-anatomicos-7-pecas",
+   "title": "Kit Puxadores Anatômicos 7 Peças",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718115355-kit_puxadores_anatomicos1_2_3_4_5_6_7.jpg",
+   "cats": [
+    "puxadores-pretos-eletrostaticos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/puxador-anatomico-costa-multipegadas",
+   "title": "Puxador Anatômico Costa Multipegadas",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718310476-puxador_multi_pegadas_anatomico_costas.jpg",
+   "cats": [
+    "puxadores-pretos-eletrostaticos"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/rack-de-agachamento-para-crosstraining",
+   "title": "Rack de Agachamento para Crosstraining",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718379164-Rack_de_Agachamento_Crosstraining_2.jpg",
+   "cats": [
+    "suportes-para-exercicios-livres"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/wall-ball-em-couro-22-libras-",
+   "title": "Wall Ball em Couro 22 Libras",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715718271-wall_ball_1.jpg",
+   "cats": [
+    "wall-ball"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/wall-ball-em-couro-24-libras",
+   "title": "Wall Ball em Couro 24 Libras",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715720507-wall_ball_1.jpg",
+   "cats": [
+    "wall-ball"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/wall-ball-em-couro-26-libras",
+   "title": "Wall Ball em Couro 26 Libras",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715777454-wall_ball_1.jpg",
+   "cats": [
+    "wall-ball"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/wall-ball-em-couro-28-libras",
+   "title": "Wall Ball em Couro 28 Libras",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715777583-wall_ball_1.jpg",
+   "cats": [
+    "wall-ball"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/wall-ball-em-couro-30-libras",
+   "title": "Wall Ball em Couro 30 Libras",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715778274-wall_ball_1.jpg",
+   "cats": [
+    "wall-ball"
+   ]
+  },
+  {
+   "url": "https://www.metalforma.com.br/produto/wall-ball-em-couro-32-libras-",
+   "title": "Wall Ball em Couro 32 Libras",
+   "image": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715778475-wall_ball_1.jpg",
+   "cats": [
+    "wall-ball"
+   ]
+  }
+ ],
+ "existing": [
+  {
+   "id": "6a57bd657fa67faa93ade157",
+   "cod": "SUP-021",
+   "nome": "Suporte 3 em 1 50x50 p/200kg",
+   "cat": "Suportes",
+   "preco": 466.55
+  },
+  {
+   "id": "6a57bd657fa67faa93ade156",
+   "cod": "SUP-020",
+   "nome": "Suporte 4 em 1 Tubular 1\".1/2\" p/300kg",
+   "cat": "Suportes",
+   "preco": 530.87
+  },
+  {
+   "id": "6a57bd657fa67faa93ade14f",
+   "cod": "SUP-013",
+   "nome": "Suporte Multiuso 4 Prateleiras 1m",
+   "cat": "Suportes",
+   "preco": 863.22
+  },
+  {
+   "id": "6a57bd657fa67faa93ade147",
+   "cod": "SUP-005",
+   "nome": "Suporte Anilha \"T\" + 8 Barras p/ 200kg",
+   "cat": "Barras",
+   "preco": 541.39
+  },
+  {
+   "id": "6a57bd657fa67faa93ade146",
+   "cod": "SUP-004",
+   "nome": "Suporte Anilha \"T\" p/ 200kg",
+   "cat": "Suportes",
+   "preco": 253.23
+  },
+  {
+   "id": "6a57bd657fa67faa93ade144",
+   "cod": "SUP-002",
+   "nome": "Suporte Anilha Tipo Gaiola p/ 700kg",
+   "cat": "Suportes",
+   "preco": 789.65
+  },
+  {
+   "id": "6a57bd657fa67faa93ade143",
+   "cod": "SUP-001",
+   "nome": "Suporte Anilha Tipo Gaiola p/ 500kg",
+   "cat": "Suportes",
+   "preco": 591.67
+  },
+  {
+   "id": "6a57bd657fa67faa93ade15a",
+   "cod": "SUP-024",
+   "nome": "Suporte Parede p/ 6 Barras Olímpicas",
+   "cat": "Barras",
+   "preco": 169.57
+  },
+  {
+   "id": "6a57bd657fa67faa93ade159",
+   "cod": "SUP-023",
+   "nome": "Suporte Fogueteiro para 12 Barras 28mm Box",
+   "cat": "Barras",
+   "preco": 281.81
+  },
+  {
+   "id": "6a57bd657fa67faa93ade158",
+   "cod": "SUP-022",
+   "nome": "Suporte Fogueteiro para 10 Barras 28mm",
+   "cat": "Barras",
+   "preco": 170.84
+  },
+  {
+   "id": "6a57bd657fa67faa93ade155",
+   "cod": "SUP-019",
+   "nome": "Suporte Halter Parede 5 Pares",
+   "cat": "Suportes",
+   "preco": 151.87
+  },
+  {
+   "id": "6a57bd657fa67faa93ade154",
+   "cod": "SUP-018",
+   "nome": "Suporte Halter Torre 3\" 10 Pares",
+   "cat": "Suportes",
+   "preco": 399.64
+  },
+  {
+   "id": "6a57bd657fa67faa93ade153",
+   "cod": "SUP-017",
+   "nome": "Suporte Halter 5 Pares",
+   "cat": "Suportes",
+   "preco": 186.77
+  },
+  {
+   "id": "6a57bd657fa67faa93ade152",
+   "cod": "SUP-016",
+   "nome": "Suporte Halter 10 Pares",
+   "cat": "Suportes",
+   "preco": 379.82
+  },
+  {
+   "id": "6a57bd657fa67faa93ade151",
+   "cod": "SUP-015",
+   "nome": "Suporte Halter 20 Pares",
+   "cat": "Suportes",
+   "preco": 707.66
+  },
+  {
+   "id": "6a57bd657fa67faa93ade14e",
+   "cod": "SUP-012",
+   "nome": "Extensão Multiuso 1m 2 Div. Wall Ball / 2 Div. Prateleira",
+   "cat": "Suportes",
+   "preco": 639.42
+  },
+  {
+   "id": "6a57bd657fa67faa93ade14d",
+   "cod": "SUP-011",
+   "nome": "Suporte Multiuso 1m 2 Div. Wall Ball / 2 Div. Prateleira",
+   "cat": "Suportes",
+   "preco": 735.33
+  },
+  {
+   "id": "6a57bd657fa67faa93ade14a",
+   "cod": "SUP-008",
+   "nome": "Suporte Anilha Olímpica Vertical Fixo",
+   "cat": "Suportes",
+   "preco": 192.8
+  },
+  {
+   "id": "6a57bd657fa67faa93ade149",
+   "cod": "SUP-007",
+   "nome": "Suporte Anilha Olímpica Vertical c/ 4 Rodízios",
+   "cat": "Suportes",
+   "preco": 327.7
+  },
+  {
+   "id": "6a57bd657fa67faa93ade148",
+   "cod": "SUP-006",
+   "nome": "Suporte Anilha Olímpica Horizontal c/ 2 Rodízios",
+   "cat": "Suportes",
+   "preco": 327.7
+  },
+  {
+   "id": "6a57bd657fa67faa93ade145",
+   "cod": "SUP-003",
+   "nome": "Suporte Anilha Olímpica Tipo Gaiola",
+   "cat": "Suportes",
+   "preco": 845.23
+  },
+  {
+   "id": "6a57bd657fa67faa93ade131",
+   "cod": "PUX-022",
+   "nome": "Puxador Romano \"D\" 1m Cromado",
+   "cat": "Puxadores",
+   "preco": 127.69
+  },
+  {
+   "id": "6a57bd17f3c30862052b59bc",
+   "cod": "PUX-002",
+   "nome": "Puxador Romano \"D\" 1m Preto",
+   "cat": "Puxadores",
+   "preco": 114.43
+  },
+  {
+   "id": "6a57bd17f3c30862052b59ba",
+   "cod": "BAR-086",
+   "nome": "Presilha Lock Press One 2\" (Olímpica)",
+   "cat": "Barras",
+   "preco": 35.9
+  },
+  {
+   "id": "6a57bd17f3c30862052b59b9",
+   "cod": "BAR-085",
+   "nome": "Presilha Lock Press Mini 1.1/8\" (28,5mm)",
+   "cat": "Barras",
+   "preco": 17.9
+  },
+  {
+   "id": "6a57bd17f3c30862052b59b8",
+   "cod": "BAR-084",
+   "nome": "Presilha Lock Press Pump 1\" (25,4mm)",
+   "cat": "Barras",
+   "preco": 17.9
+  },
+  {
+   "id": "6a57bd17f3c30862052b59b7",
+   "cod": "BAR-083",
+   "nome": "Presilha Espiral 2 Voltas 1.1/8\"",
+   "cat": "Barras",
+   "preco": 8.2
+  },
+  {
+   "id": "6a57bd17f3c30862052b59b6",
+   "cod": "BAR-082",
+   "nome": "Presilha Espiral 2 Voltas 1\"",
+   "cat": "Barras",
+   "preco": 8.2
+  },
+  {
+   "id": "6a57bd17f3c30862052b59b0",
+   "cod": "BAR-076",
+   "nome": "Barra Olímpica 20lbs 1.62m 4 Rolamentos Zinco Preto",
+   "cat": "Barras",
+   "preco": 409.66
+  },
+  {
+   "id": "6a57bd17f3c30862052b59ae",
+   "cod": "BAR-074",
+   "nome": "Barra Olímpica 20lbs 1.62m 4 Rolamentos Zinco Extra",
+   "cat": "Barras",
+   "preco": 409.66
+  },
+  {
+   "id": "6a57bd17f3c30862052b59ac",
+   "cod": "BAR-072",
+   "nome": "Barra Olímpica 20lbs 1.62m 4 Rolamentos Cromada",
+   "cat": "Barras",
+   "preco": 479.13
+  },
+  {
+   "id": "6a57bd17f3c30862052b59ab",
+   "cod": "BAR-071",
+   "nome": "Barra Olímpica 30lbs 2.0m 4 Rolamentos Zinco Preto",
+   "cat": "Barras",
+   "preco": 572.16
+  },
+  {
+   "id": "6a57bd17f3c30862052b59a9",
+   "cod": "BAR-069",
+   "nome": "Barra Olímpica 30lbs 2.0m 4 Rolamentos Zinco Extra",
+   "cat": "Barras",
+   "preco": 572.16
+  },
+  {
+   "id": "6a57bd17f3c30862052b59a7",
+   "cod": "BAR-067",
+   "nome": "Barra Olímpica 30lbs 2.0m 4 Rolamentos Cromada",
+   "cat": "Barras",
+   "preco": 572.16
+  },
+  {
+   "id": "6a57bd17f3c30862052b59a6",
+   "cod": "BAR-066",
+   "nome": "Barra Olímpica 40lbs 2.2m 4 Rolamentos Zinco Preto",
+   "cat": "Barras",
+   "preco": 649.7
+  },
+  {
+   "id": "6a57bd17f3c30862052b59a2",
+   "cod": "BAR-062",
+   "nome": "Barra Olímpica 40lbs 2.2m 4 Rolamentos Cromada",
+   "cat": "Barras",
+   "preco": 649.7
+  },
+  {
+   "id": "6a57bd17f3c30862052b59a1",
+   "cod": "BAR-061",
+   "nome": "Barra Olímpica \"H\" Cromada c/ Rolamento",
+   "cat": "Barras",
+   "preco": 479.13
+  },
+  {
+   "id": "6a57bd17f3c30862052b59a0",
+   "cod": "BAR-060",
+   "nome": "Barra Olímpica \"W\" Cromada c/ Rolamento",
+   "cat": "Barras",
+   "preco": 441.92
+  },
+  {
+   "id": "6a57bd17f3c30862052b599f",
+   "cod": "BAR-059",
+   "nome": "Barra Olímpica 1,2m Cromada c/ Rolamento",
+   "cat": "Barras",
+   "preco": 433.54
+  },
+  {
+   "id": "6a57bd17f3c30862052b599e",
+   "cod": "BAR-058",
+   "nome": "Barra Olímpica 1,5m Cromada c/ Rolamento",
+   "cat": "Barras",
+   "preco": 462.85
+  },
+  {
+   "id": "6a57bd17f3c30862052b599d",
+   "cod": "BAR-057",
+   "nome": "Barra Olímpica 1,8m Cromada c/ Rolamento",
+   "cat": "Barras",
+   "preco": 534.96
+  },
+  {
+   "id": "6a57bd17f3c30862052b599c",
+   "cod": "BAR-056",
+   "nome": "Barra Olímpica 10kg 1.62m 4 Rolamentos Zinco Preto",
+   "cat": "Barras",
+   "preco": 573.72
+  },
+  {
+   "id": "6a57bd17f3c30862052b599a",
+   "cod": "BAR-054",
+   "nome": "Barra Olímpica 10kg 1.62m 4 Rolamentos Zinco Extra",
+   "cat": "Barras",
+   "preco": 573.72
+  },
+  {
+   "id": "6a57bd17f3c30862052b5998",
+   "cod": "BAR-052",
+   "nome": "Barra Olímpica 10kg 1.62m 4 Rolamentos Cromada",
+   "cat": "Barras",
+   "preco": 573.72
+  },
+  {
+   "id": "6a57bd17f3c30862052b5997",
+   "cod": "BAR-051",
+   "nome": "Barra Olímpica 15kg 2.0m 4 Rolamentos Zinco Preto",
+   "cat": "Barras",
+   "preco": 736.52
+  },
+  {
+   "id": "6a57bd17f3c30862052b5993",
+   "cod": "BAR-047",
+   "nome": "Barra Olímpica 15kg 2.0m 4 Rolamentos Cromada",
+   "cat": "Barras",
+   "preco": 736.53
+  },
+  {
+   "id": "6a57bd17f3c30862052b5992",
+   "cod": "BAR-046",
+   "nome": "Barra Olímpica 20kg 2.2m 4 Rolamentos Zinco Preto",
+   "cat": "Barras",
+   "preco": 851.28
+  },
+  {
+   "id": "6a57bd17f3c30862052b5990",
+   "cod": "BAR-044",
+   "nome": "Barra Olímpica 20kg 2.2m 4 Rolamentos Zinco Extra",
+   "cat": "Barras",
+   "preco": 851.27
+  },
+  {
+   "id": "6a57bd17f3c30862052b598e",
+   "cod": "BAR-042",
+   "nome": "Barra Olímpica 20kg 2.2m 4 Rolamentos Cromada",
+   "cat": "Barras",
+   "preco": 851.27
+  },
+  {
+   "id": "6a57bd17f3c30862052b598d",
+   "cod": "BAR-041",
+   "nome": "Barra Hexagonal Tubular Olímpica Preta",
+   "cat": "Barras",
+   "preco": 472.94
+  },
+  {
+   "id": "6a57bd17f3c30862052b598c",
+   "cod": "BAR-040",
+   "nome": "Barra Hexagonal Tubular Preta Pegada",
+   "cat": "Barras",
+   "preco": 317.87
+  },
+  {
+   "id": "6a57bd17f3c30862052b597c",
+   "cod": "BAR-024",
+   "nome": "Barra Maciça Cromada Recartilhada \"W\" 1,2m c/ Rosca",
+   "cat": "Barras",
+   "preco": 219.43
+  },
+  {
+   "id": "6a57bd17f3c30862052b597b",
+   "cod": "BAR-023",
+   "nome": "Barra Maciça Cromada Recartilhada Reta 1,2m c/ Rosca",
+   "cat": "Barras",
+   "preco": 208.55
+  },
+  {
+   "id": "6a57bd17f3c30862052b597a",
+   "cod": "BAR-022",
+   "nome": "Barra Maciça Cromada Recartilhada Reta 40cm c/ Rosca",
+   "cat": "Barras",
+   "preco": 108.77
+  },
+  {
+   "id": "6a57bd17f3c30862052b5979",
+   "cod": "BAR-021",
+   "nome": "Barra Maciça Cromada Recartilhada Reta 30cm c/ Rosca",
+   "cat": "Barras",
+   "preco": 97.08
+  },
+  {
+   "id": "6a57bd17f3c30862052b5978",
+   "cod": "BAR-020",
+   "nome": "Barra Maciça Cromada Recartilhada \"H\" c/ Lock Press Mini",
+   "cat": "Barras",
+   "preco": 232.58
+  },
+  {
+   "id": "6a57bd17f3c30862052b5977",
+   "cod": "BAR-019",
+   "nome": "Barra Maciça Cromada Recartilhada \"W\" 1,2m c/ Lock Press Mini",
+   "cat": "Barras",
+   "preco": 179.87
+  },
+  {
+   "id": "6a57bd17f3c30862052b5976",
+   "cod": "BAR-018",
+   "nome": "Barra Maciça Cromada Recartilhada Reta 2,2m c/ Lock Press Mini",
+   "cat": "Barras",
+   "preco": 288.26
+  },
+  {
+   "id": "6a57bd17f3c30862052b5975",
+   "cod": "BAR-017",
+   "nome": "Barra Maciça Cromada Recartilhada Reta 2m c/ Lock Press Mini",
+   "cat": "Barras",
+   "preco": 261.89
+  },
+  {
+   "id": "6a57bd17f3c30862052b5974",
+   "cod": "BAR-016",
+   "nome": "Barra Maciça Cromada Recartilhada Reta 1,8m c/ Lock Press Mini",
+   "cat": "Barras",
+   "preco": 240.82
+  },
+  {
+   "id": "6a57bd17f3c30862052b5973",
+   "cod": "BAR-015",
+   "nome": "Barra Maciça Cromada Recartilhada Reta 1,6m c/ Lock Press Mini",
+   "cat": "Barras",
+   "preco": 221.11
+  },
+  {
+   "id": "6a57bd17f3c30862052b5972",
+   "cod": "BAR-014",
+   "nome": "Barra Maciça Cromada Recartilhada Reta 1,5m c/ Lock Press Mini",
+   "cat": "Barras",
+   "preco": 210.88
+  },
+  {
+   "id": "6a57bd17f3c30862052b5971",
+   "cod": "BAR-013",
+   "nome": "Barra Maciça Cromada Recartilhada Reta 1,2m c/ Lock Press Mini",
+   "cat": "Barras",
+   "preco": 182.34
+  },
+  {
+   "id": "6a57bd17f3c30862052b5970",
+   "cod": "BAR-012",
+   "nome": "Barra Maciça Cromada Recartilhada Reta 40cm c/ Lock Press Mini",
+   "cat": "Barras",
+   "preco": 80.58
+  },
+  {
+   "id": "6a57bd17f3c30862052b596f",
+   "cod": "BAR-011",
+   "nome": "Barra Maciça Cromada Recartilhada Reta 30cm c/ Lock Press Mini",
+   "cat": "Barras",
+   "preco": 68.89
+  },
+  {
+   "id": "6a57bd17f3c30862052b596e",
+   "cod": "BAR-010",
+   "nome": "Barra Maciça Cromada Recartilhada \"H\" c/ Presilha Espiral",
+   "cat": "Barras",
+   "preco": 217.09
+  },
+  {
+   "id": "6a57bd17f3c30862052b596d",
+   "cod": "BAR-009",
+   "nome": "Barra Maciça Cromada Recartilhada \"W\" 1,2m c/ Presilha Espiral",
+   "cat": "Barras",
+   "preco": 164.36
+  },
+  {
+   "id": "6a57bd17f3c30862052b596c",
+   "cod": "BAR-008",
+   "nome": "Barra Maciça Cromada Recartilhada Reta 2,2m c/ Presilha Espiral",
+   "cat": "Barras",
+   "preco": 272.75
+  },
+  {
+   "id": "6a57bd17f3c30862052b596b",
+   "cod": "BAR-007",
+   "nome": "Barra Maciça Cromada Recartilhada Reta 2m c/ Presilha Espiral",
+   "cat": "Barras",
+   "preco": 246.39
+  },
+  {
+   "id": "6a57bd17f3c30862052b596a",
+   "cod": "BAR-006",
+   "nome": "Barra Maciça Cromada Recartilhada Reta 1,8m c/ Presilha Espiral",
+   "cat": "Barras",
+   "preco": 224.06
+  },
+  {
+   "id": "6a57bd17f3c30862052b5969",
+   "cod": "BAR-005",
+   "nome": "Barra Maciça Cromada Recartilhada Reta 1,6m c/ Presilha Espiral",
+   "cat": "Barras",
+   "preco": 205.61
+  },
+  {
+   "id": "6a57bd17f3c30862052b5968",
+   "cod": "BAR-004",
+   "nome": "Barra Maciça Cromada Recartilhada Reta 1,5m c/ Presilha Espiral",
+   "cat": "Barras",
+   "preco": 195.38
+  },
+  {
+   "id": "6a57bd17f3c30862052b5967",
+   "cod": "BAR-003",
+   "nome": "Barra Maciça Cromada Recartilhada Reta 1,2m c/ Presilha Espiral",
+   "cat": "Barras",
+   "preco": 162.81
+  },
+  {
+   "id": "6a57bd17f3c30862052b5966",
+   "cod": "BAR-002",
+   "nome": "Barra Maciça Cromada Recartilhada Reta 40cm c/ Presilha Espiral",
+   "cat": "Barras",
+   "preco": 67.72
+  },
+  {
+   "id": "6a57bd17f3c30862052b5965",
+   "cod": "BAR-001",
+   "nome": "Barra Maciça Cromada Recartilhada Reta 30cm c/ Presilha Espiral",
+   "cat": "Barras",
+   "preco": 56.02
+  }
+ ]
+}
