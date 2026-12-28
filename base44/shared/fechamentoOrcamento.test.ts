@@ -118,6 +118,28 @@ Deno.test('(a2) primeira mensagem com pedido claro: só o PDF, sem saudação e 
   ok(res.motivo === 'orcamento_pdf' && c.out.pdfs.length === 1 && c.out.textos.length === 0, 'só o PDF');
 });
 
+Deno.test('(a3) item sem correspondência sai do orçamento, fica não cotado e o PDF sai sem alerta de parada', async () => {
+  const c = cenario({ cliente: CLIENTE_OK, conversa: { cliente_id: 'cl1' } });
+  const res = await c.turno('2 anilhas vazadas pintadas de 25kg e 1 esteira', lido({
+    itens: [linha('anilha vazada pintada 25kg', 2), linha('esteira', 1)]
+  }));
+  ok(res.motivo === 'orcamento_pdf', 'enviou: ' + res.motivo);
+  ok(c.out.pdfs.length === 1 && c.out.textos.length === 0 && c.out.avisos.length === 0, 'uma resposta, sem alerta de parada');
+  ok(c.t.Pedido.length === 1 && c.t.Pedido[0].itens.length === 1 && c.t.Pedido[0].itens[0].cod === 'AVP25', 'item sem correspondência ficou fora');
+  ok(c.t.Pedido[0].observacoes.includes('Não cotado:') && c.t.Pedido[0].observacoes.includes('esteira'), 'não cotado nas observações');
+  ok(c.out.pdfs[0].legenda.includes('Não cotado:') && c.out.pdfs[0].legenda.includes('esteira'), 'não cotado citado na mensagem');
+});
+
+Deno.test('(a4) quantidade faltando pergunta só a quantidade e não envia PDF', async () => {
+  const c = cenario({ cliente: CLIENTE_OK, conversa: { cliente_id: 'cl1' } });
+  const res = await c.turno('2 anilhas vazadas pintadas de 25kg', lido({
+    itens: [{ ...linha('anilha vazada pintada 25kg', 1), quantidade_informada: false }]
+  }));
+  ok(res.motivo === 'perguntou_quantidade', 'perguntou: ' + res.motivo);
+  ok(c.out.textos.length === 1 && c.out.textos[0] === 'Qual a quantidade de anilha vazada pintada 25kg?', 'pergunta curta: ' + c.out.textos.join(' | '));
+  ok(c.out.pdfs.length === 0 && c.t.Pedido.length === 0 && c.out.avisos.length === 0, 'sem PDF, sem orçamento e sem alerta de parada');
+});
+
 Deno.test('(b) lead novo sem CEP e com acabamento ambíguo recebe perguntas e só recebe o PDF depois de responder', async () => {
   const c = cenario();
   const r1 = await c.turno('10 anilhas vazadas 25kg', lido({ itens: [linha('anilha vazada 25kg', 10)] }));

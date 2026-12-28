@@ -5067,8 +5067,8 @@
   "workspace": {
     "packageJson": {
       "dependencies": [
-        "npm:@base44/sdk@~0.8.71",
-        "npm:@base44/vite-plugin@^1.0.56",
+        "npm:@base44/sdk@~0.8.72",
+        "npm:@base44/vite-plugin@^1.0.57",
         "npm:@eslint/js@^9.19.0",
         "npm:@hello-pangea/dnd@17",
         "npm:@hookform/resolvers@^4.1.2",

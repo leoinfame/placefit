@@ -74,10 +74,13 @@ Deno.test('suporte com capacidade desconhecida e quantidade não dita ficam para
   ok(um(L('suporte para barras e anilhas', 1, { tipo: 'suporte', armazena: ['barra', 'anilha'], capacidade_kg: 220 })).revisar.length > 0, 'suporte');
   ok(um({ descricao: 'Anilha Vazada Pintado 10kg', quantidade: 1, quantidade_informada: false }).revisar.length > 0, 'quantidade');
 });
-Deno.test('decidir: com algo a conferir nunca envia sozinho', () => {
+Deno.test('decidir: escolha de linha não bloqueia; suposição e quantidade faltando seguem regra própria', () => {
   const ped = { itens: [{}], cliente: { cpf_cnpj: '05594733000115' } };
   const r = { pronto: true, perguntas: [], nao_cotados: [], revisar: [], frete: 1, frete_origem: 'tabela MG', ressalvas: [], total: 10, itens: [{}] };
   ok(decidir(ped, r).acao === 'enviar', 'limpo envia');
-  const d = decidir(ped, { ...r, revisar: ['mais de uma linha atende'] });
-  ok(d.acao === 'revisar' && d.motivos[0] === 'mais de uma linha atende', 'trava');
+  ok(decidir(ped, { ...r, revisar: ['"x": mais de uma linha atende (escolhida: "Y").'] }).acao === 'enviar', 'escolha de linha não bloqueia');
+  ok(decidir(ped, { ...r, revisar: ['"x": 2 produtos atendem (escolhido: "Y").'] }).acao === 'enviar', 'produtos atendem não bloqueia');
+  ok(decidir(ped, { ...r, revisar: ['"x": virou alternativa por suposição'] }).acao === 'revisar', 'suposição bloqueia');
+  const q = decidir(ped, { ...r, semQuantidade: ['x'] });
+  ok(q.acao === 'perguntar' && q.perguntas[0] === 'Qual a quantidade de x?', 'quantidade faltando pergunta curta');
 });

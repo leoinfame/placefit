@@ -46,6 +46,23 @@ export const ESPERA_RAJADA_MS = 15000;
 const digitos = (s: string) => String(s || '').replace(/\D/g, '');
 export const brl = (v: number) => 'R$ ' + (Number(v) || 0).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
+/** Escolhas de linha já feitas pelo código (não são bloqueio; vão para as observações). */
+export const ehMultiplasLinhas = (texto: string) =>
+  /mais de uma linha atende|produtos atendem|suportes atendem|sa[ií]ram de linhas diferentes/i.test(String(texto || ''));
+
+/** Pergunta curta só com a quantidade que falta. */
+export function perguntaQuantidade(itens: string[] = []) {
+  const nomes = [...new Set((itens || []).map((x) => String(x || '').trim()).filter(Boolean))];
+  if (!nomes.length) return '';
+  return nomes.length === 1 ? `Qual a quantidade de ${nomes[0]}?` : `Qual a quantidade de cada item: ${nomes.join('; ')}?`;
+}
+
+export function textoNaoCotados(naoCotados: string[] = []) {
+  const lista = [...new Set((naoCotados || []).map((x) => String(x || '').trim()).filter(Boolean))];
+  if (!lista.length) return '';
+  return `Não cotado${lista.length > 1 ? 's' : ''}: ${lista.join(' ')}`;
+}
+
 export const SCHEMA_LEAD = {
   ...SCHEMA_PEDIDO,
   properties: { ...SCHEMA_PEDIDO.properties, pergunta: { type: 'string' }, endereco: { type: 'string' }, retirada: { type: 'string' } },
@@ -91,23 +108,29 @@ export function perguntaCadastro(perguntas: string[] = []) {
   return MSG_PEDIR_DADOS;
 }
 
-export function legendaOrcamento(nome: string, numero: string, total: number, cidade: string, uf: string, retirada = false) {
+export function legendaOrcamento(nome: string, numero: string, total: number, cidade: string, uf: string, retirada = false, naoCotados: string[] = []) {
   const primeiro = String(nome || '').trim().split(/\s+/)[0];
   const destino = [cidade, uf].filter(Boolean).join('/');
   const frete = retirada ? ', retirada no local (sem frete)' : destino ? `, já com o frete para ${destino}` : ', já com o frete';
+  const aviso = textoNaoCotados(naoCotados);
   return `${primeiro ? primeiro + ', s' : 'S'}egue o seu orçamento ${numero}.\n` +
     `Total: ${brl(total)}${frete}.\n\n` +
+    (aviso ? `${aviso}\n\n` : '') +
     'Válido por 30 dias. Se quiser ajustar algum item ou quantidade, é só me falar por aqui.';
 }
 
 /** Observações que vão no PDF do cliente: só as condições do cadastro da revenda, o destino do frete e o padrão usado. */
 export function observacoesCliente(owner: any, r: any) {
   const destino = [r?.cliente?.cidade, r?.cliente?.estado].filter(Boolean).join('/');
+  const nao = textoNaoCotados(r?.nao_cotados || []);
+  const escolhas = (r?.revisar || []).filter(ehMultiplasLinhas);
   return [
     owner?.condicoes_pagamento && `Pagamento: ${String(owner.condicoes_pagamento).trim()}`,
     owner?.prazo_producao && `Prazo: ${String(owner.prazo_producao).trim()}`,
     r?.retirada_confirmada ? 'Retirada no local (sem frete).' : destino && `Frete calculado para ${destino}.`,
     r?.padroes?.length && `Padrão adotado: ${r.padroes.join('; ')}.`,
+    nao,
+    escolhas.length && `Opção adotada para itens com mais de uma linha: ${escolhas.join(' ')}`,
     owner?.informacoes_frete && String(owner.informacoes_frete).trim()
   ].filter(Boolean).join('<br>');
 }
@@ -130,6 +153,8 @@ export function decidir(pedido: any, r: any | null) {
     return { acao: 'montar', motivos: [], pergunta };
   }
 
+  if (r.semQuantidade?.length) return { acao: 'perguntar', perguntas: [perguntaQuantidade(r.semQuantidade)], motivos: [], pergunta };
+
   const perguntas: string[] = r.perguntas || [];
   const cadastro = perguntas.filter((p: string) => /cliente novo|cidade\/uf|\bcep\b|nome\/raz|CPF\/CNPJ|pra qual cliente/i.test(p));
   const freteSemDestino = perguntas.filter((p: string) => /não calculo o frete|me passa o cep de entrega/i.test(p));
@@ -139,9 +164,10 @@ export function decidir(pedido: any, r: any | null) {
   const freteOk = String(r.frete_origem || '').startsWith('tabela') || String(r.frete_origem || '').startsWith('retirada');
   const temPerguntaCliente = Boolean(aoCliente.length || freteSemDestino.length || cadastro.length);
   const motivos: string[] = [];
-  if (r.nao_cotados?.length) motivos.push(`Itens sem correspondência no catálogo: ${r.nao_cotados.join('; ')}`);
-  // Etapa 2: suposição de linha/família, par x unidade ou quantidade nunca vai sozinha ao cliente
-  if (r.revisar?.length) motivos.push(...r.revisar);
+  // Item sem correspondência fica fora do orçamento e vai nas observações/mensagem; não bloqueia.
+  // Escolha de linha já feita pelo código (mais de uma linha atende) vai nas observações; não bloqueia.
+  const revisarBloqueantes = (r.revisar || []).filter((x: string) => !ehMultiplasLinhas(x));
+  if (revisarBloqueantes.length) motivos.push(...revisarBloqueantes);
   if ((r.frete === null || !freteOk) && !freteSemDestino.length) motivos.push('Frete não saiu da tabela de frete.');
   if ((r.ressalvas || []).some((x: string) => /confer[eê]ncia|indispon[ií]vel/i.test(x))) motivos.push(...r.ressalvas.filter((x: string) => /confer[eê]ncia|indispon[ií]vel/i.test(x)));
   if (r.itens?.some((i: any) => ('preco_unitario' in i && !(Number(i.preco_unitario) > 0)) || ('quantidade' in i && !(Number(i.quantidade) > 0)))) motivos.push('Item sem preço ou quantidade válidos.');
@@ -643,8 +669,8 @@ export async function atenderLead(ctx: Ctx): Promise<{ atuou: boolean; motivo: s
     }
     const itensTexto = (pedido.itens || []).map((i: any) => `${i.quantidade} ${i.descricao}`).join('; ');
 
-    const montar = ctx.deps?.montar || ((p: any, anterior: any) => montarRascunho(ctx.base44, ctx.owner.id, p, anterior, textoCliente));
-    const r = await montar(pedido, draft);
+    const montar = ctx.deps?.montar || ((p: any, anterior: any) => montarRascunho(ctx.base44, ctx.owner.id, p, anterior, textoCliente, { modoLead: true }));
+    const r = await montar(pedido, draft, { modoLead: true });
     if (r?.cliente?.id && ctx.conversa.cliente_id !== r.cliente.id) {
       await ctx.db.CRMConversa.update(ctx.conversa.id, { cliente_id: r.cliente.id });
       ctx.conversa.cliente_id = r.cliente.id;
@@ -653,6 +679,11 @@ export async function atenderLead(ctx: Ctx): Promise<{ atuou: boolean; motivo: s
     if (boasVindasPendente && d.acao !== 'enviar') return { atuou: false, motivo: 'boas_vindas' };
     // 16/12/2026 (Sr. Leo): passou os dados e a lista do que quer comprar → etapa "orcamento".
     if (d.acao !== 'pedir_dados' && pedido.itens.length) await pediuOrcamento(ctx.db, ctx.conversa);
+    // Falta quantidade de item que tem correspondência: pergunta só a quantidade, sem travar o resto.
+    if (r?.semQuantidade?.length) {
+      const txt = perguntaQuantidade(r.semQuantidade);
+      if (txt) return { atuou: await mandarUmaVez(ctx, msgs, txt), motivo: 'perguntou_quantidade' };
+    }
     if (d.acao === 'pedir_dados') {
       const txt = d.motivo === 'cep' ? MSG_PEDIR_CEP : d.motivo === 'endereco' ? perguntaCadastro(d.motivos) : MSG_PEDIR_DADOS;
       return { atuou: await mandarUmaVez(ctx, msgs, txt), motivo: 'pedir_dados' };
@@ -688,7 +719,7 @@ export async function atenderLead(ctx: Ctx): Promise<{ atuou: boolean; motivo: s
     const assinatura = assinaturaDoOrcamento(r, p);
     if (draft?.gravado_id === p.id && draft?.assinatura === assinatura) return { atuou: false, motivo: 'ja_preparado' };
 
-    const legenda = legendaOrcamento(ctx.conversa.nome_contato || cli?.nome || '', p.numero_pedido, p.total, r.cliente?.cidade, r.cliente?.estado, Boolean(r.retirada_confirmada));
+    const legenda = legendaOrcamento(ctx.conversa.nome_contato || cli?.nome || '', p.numero_pedido, p.total, r.cliente?.cidade, r.cliente?.estado, Boolean(r.retirada_confirmada), r.nao_cotados);
     const resumoTexto = resumoDoOrcamento(r, p, legenda);
 
     // PDF nativo (sem preço de fornecedor nem nota interna)

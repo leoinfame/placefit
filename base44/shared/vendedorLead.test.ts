@@ -19,7 +19,9 @@ Deno.test('decidir: lista sem documento pede dados; documento sem lista pede lis
 Deno.test('decidir: só envia sozinho quando está tudo claro', () => {
   const ped = { itens: [item()], cliente: { cpf_cnpj: '05594733000115' } };
   ok(decidir(ped, rOk()).acao === 'enviar', 'claro → envia');
-  ok(decidir(ped, { ...rOk(), nao_cotados: ['esteira'] }).acao === 'revisar', 'item fora do catálogo → dono');
+  ok(decidir(ped, { ...rOk(), nao_cotados: ['esteira'] }).acao === 'enviar', 'item fora do catálogo fica não cotado e não bloqueia');
+  ok(decidir(ped, { ...rOk(), revisar: ['"kettlebell 5, 10 e 15 kg": mais de uma linha atende (escolhida: "Kettlebell Pintado").'] }).acao === 'enviar', 'escolha de linha já feita não bloqueia');
+  ok(decidir(ped, { ...rOk(), semQuantidade: ['Halter Sextavado Pintado 5kg'] }).acao === 'perguntar', 'quantidade faltando → pergunta curta');
   ok(decidir(ped, { ...rOk(), frete: null, frete_origem: '', pronto: false, perguntas: ['Sem tabela de frete pra AM. Qual o valor do frete?'] }).acao === 'revisar', 'sem frete → dono');
   ok(decidir(ped, { ...rOk(), perguntas: ['"anilha 25": usar "Anilha Vazada Pintado 25kg"?'], pronto: false }).acao === 'perguntar', 'item ambíguo → pergunta objetiva ao cliente');
   ok(decidir(ped, { ...rOk(), revisar: ['"anilha 25" virou "Anilha Vazada Pintado 25kg" por suposição'], pronto: true }).acao === 'revisar', 'suposição nossa → dono');
@@ -40,6 +42,10 @@ Deno.test('legenda e observações do PDF do cliente (sem nota interna)', () => 
   ok(l.startsWith('Carlos, segue o seu orçamento ORC-1.') && l.includes('R$ 791,00') && l.includes('Belo Horizonte/MG'), 'legenda');
   const o = observacoesCliente({ condicoes_pagamento: '3x sem juros', prazo_producao: 'até 15 dias' }, rOk());
   ok(o.includes('3x sem juros') && o.includes('Belo Horizonte/MG') && !/gerente|Ressalva|Suposi|Receita/i.test(o), 'só condições');
+  const o2 = observacoesCliente({}, { ...rOk(), nao_cotados: ['"esteira": sem correspondência no catálogo.'], revisar: ['"kettlebell 5, 10 e 15 kg": mais de uma linha atende (escolhida: "Kettlebell Pintado").'] });
+  ok(o2.includes('Não cotado:') && o2.includes('esteira') && o2.includes('Opção adotada') && o2.includes('Kettlebell Pintado'), 'não cotado e escolha de linha nas observações');
+  const l2 = legendaOrcamento('Carlos Silva', 'ORC-1', 791, 'Belo Horizonte', 'MG', false, ['"esteira": sem correspondência no catálogo.']);
+  ok(l2.includes('Não cotado:') && l2.includes('esteira'), 'não cotado citado na mensagem ao cliente');
   const html = montarHtmlPedido({ pedido: { numero_pedido: 'ORC-1', data_pedido: '2026-11-03', itens: [{ cod: 'AVP25', nome: 'Anilha', quantidade: 2, preco_unitario: 170.5, subtotal: 341 }], subtotal: 341, frete: 450, total: 791, observacoes: o },
     user: { empresa: 'MuscularFit', logomarca: 'https://x/logo.png' }, cliente: { nome: 'MIC TRANSPORTES', observacoes: '' }, tipo: 'orcamento', pesoTotal: 50, colors: { primary: 'var(--pf-primary, #1e3a5f)' }, extraHead: '<script>window.__pronto=true</script>' });
   ok(html.includes('ORÇAMENTO') && html.includes('MIC TRANSPORTES') && html.includes('R$ 791,00') && html.includes('window.__pronto'), 'PDF do painel com o pedido');
@@ -91,7 +97,7 @@ function cenario(textos: string[], pedidoLido: any, r: any, opts: { cliente?: an
     deps: {
       ler: async (prompt: string) => { out.prompt = prompt; return structuredClone(pedidoLido); },
       montar: async () => r,
-      gravar: async () => {
+      gravar: async (_rr: any, op: any) => {
         out.gravou++;
         return {
           pedido: {
@@ -101,7 +107,8 @@ function cenario(textos: string[], pedidoLido: any, r: any, opts: { cliente?: an
               cod: 'COD' + (n + 1), nome: i.nome, quantidade: i.quantidade,
               preco_unitario: (Number(i.subtotal) || 0) / (Number(i.quantidade) || 1), subtotal: i.subtotal
             })),
-            data_pedido: '2026-11-03'
+            data_pedido: '2026-11-03',
+            observacoes: op?.observacoes || ''
           },
           divergencias: []
         };
@@ -152,14 +159,38 @@ Deno.test('fluxo: envio automático só com autorização expressa e pedido comp
   ok(out.textos.length === 0, 'uma única mensagem');
 });
 
-Deno.test('fluxo: item fora do catálogo → nada de preço ao cliente, nada de "estou conferindo"; dono avisado na hora', async () => {
+Deno.test('fluxo: item fora do catálogo → orçamento sem o item, não cotado nas observações e citado ao cliente, sem alerta de parada', async () => {
   const { ctx, out, t } = cenario(['quero 1 esteira e 2 anilhas 25kg', 'cnpj 05594733000115'],
-    { acao: 'orcamento', cliente: { cpf_cnpj: '05594733000115' }, itens: [item('esteira', 1), item()], pergunta: '', endereco: '' }, { ...rOk(), nao_cotados: ['esteira'] });
+    { acao: 'orcamento', cliente: { cpf_cnpj: '05594733000115' }, itens: [item('esteira', 1), item()], pergunta: '', endereco: '' }, { ...rOk(), nao_cotados: ['"esteira": sem correspondência no catálogo.'] });
+  ctx.envioAutomatico = true;
   const res = await atenderLead(ctx);
-  ok(res.motivo === 'escalou' && out.gravou === 0 && out.pdfs.length === 0, 'não gravou nem mandou orçamento');
-  ok(out.textos.length === 0, 'nada vai ao cliente (sem "recebi a lista" / "estou conferindo")');
-  ok(out.avisos.length === 1 && out.avisos[0].gravidade === 'grave' && out.avisos[0].detalhe.includes('esteira'), 'dono avisado com o motivo');
-  ok(t.CRMAlerta.length === 1, 'um alerta');
+  ok(res.motivo === 'orcamento_pdf' && out.gravou === 1 && out.pdfs.length === 1, 'gravou e enviou o orçamento: ' + res.motivo);
+  ok(out.textos.length === 0, 'uma única resposta: o PDF');
+  ok(out.avisos.length === 0, 'não avisa o dono como parada');
+  ok(out.pdfs[0].leg.includes('Não cotado:') && out.pdfs[0].leg.includes('esteira'), 'não cotado citado na mensagem');
+  ok(out.html.includes('Não cotado:') && out.html.includes('esteira'), 'não cotado nas observações do PDF');
+  ok(!t.CRMAlerta.some((a) => /vendedor automático parou/i.test(a.titulo)), 'sem alerta de parada');
+});
+
+Deno.test('fluxo: escolha de linha já feita → registra nas observações e não para', async () => {
+  const { ctx, out } = cenario(['1 kettlebell 5, 10 e 15 kg', 'cnpj 05594733000115'],
+    { acao: 'orcamento', cliente: { cpf_cnpj: '05594733000115' }, itens: [item('kettlebell 5, 10 e 15 kg', 1)], pergunta: '', endereco: '' },
+    { ...rOk(), revisar: ['"kettlebell 5, 10 e 15 kg": mais de uma linha atende (escolhida: "Kettlebell Pintado").'] });
+  ctx.envioAutomatico = true;
+  const res = await atenderLead(ctx);
+  ok(res.motivo === 'orcamento_pdf' && out.pdfs.length === 1 && out.avisos.length === 0, 'não para e envia: ' + res.motivo);
+  ok(out.html.includes('Opção adotada') && out.html.includes('Kettlebell Pintado'), 'escolha registrada nas observações');
+});
+
+Deno.test('fluxo: quantidade faltando → pergunta só a quantidade, sem orçamento e sem alerta de parada', async () => {
+  const { ctx, out, t } = cenario(['10 halter sextavado pintado 5kg', 'cnpj 05594733000115'],
+    { acao: 'orcamento', cliente: { cpf_cnpj: '05594733000115' }, itens: [item('halter sextavado pintado 5kg', 1)], pergunta: '', endereco: '' },
+    { ...rOk(), semQuantidade: ['halter sextavado pintado 5kg'] });
+  ctx.envioAutomatico = true;
+  const res = await atenderLead(ctx);
+  ok(res.motivo === 'perguntou_quantidade' && out.gravou === 0 && out.pdfs.length === 0 && out.avisos.length === 0, 'só pergunta: ' + res.motivo);
+  ok(out.textos.length === 1 && out.textos[0] === 'Qual a quantidade de halter sextavado pintado 5kg?', 'pergunta curta só da quantidade');
+  ok(!t.CRMAlerta.some((a) => /vendedor automático parou/i.test(a.titulo)), 'sem alerta de parada');
 });
 
 Deno.test('fluxo: lista sem CNPJ pede dados uma vez só; CNPJ sem lista pede a lista', async () => {

@@ -27,10 +27,13 @@ export type LinhaPedido = {
 };
 export type ItemComposto = { item: ItemCatalogo; quantidade: number; origem: string };
 export type Composicao = { itens: ItemComposto[]; perguntas: string[]; suposicoes: string[]; composicoes: string[]; naoCotados: string[];
+  // Itens com correspondência no catálogo, mas sem quantidade informada (modo lead: pergunta só a quantidade)
+  semQuantidade: string[];
   // Etapa 2 (24/11/2026): escolhas que uma pessoa precisa conferir antes de ir ao cliente (bloqueiam só o envio automático)
   revisar: string[];
   // Padrões já aprovados usados na montagem (vão indicados no orçamento do cliente)
   padroes: string[] };
+export type OpcoesComposicao = { modoLead?: boolean };
 
 const FAIXA = /\b(\d+(?:\.\d+)?) (?:a|ate) (\d+(?:\.\d+)?)\b/;
 const kg = (n: number) => String(n).replace('.', ',');
@@ -120,7 +123,7 @@ function barraComprida(catalogo: ItemCatalogo[], l: LinhaPedido, res: Composicao
  * se ainda não existir, tira 1 ou 2 características e mostra o que existe, preferindo manter o
  * que veio depois de "com" (o requisito do cliente). Nunca sai do tipo pedido.
  */
-function explicarFalta(catalogo: ItemCatalogo[], l: LinhaPedido, qtd: number, res: Composicao): boolean {
+function explicarFalta(catalogo: ItemCatalogo[], l: LinhaPedido, qtd: number, res: Composicao, modoLead = false): boolean {
   const tipo = tipoDoPedido(catalogo, l.descricao);
   if (!tipo) return false;
   const base = doTipo(catalogo, tipo);
@@ -134,12 +137,20 @@ function explicarFalta(catalogo: ItemCatalogo[], l: LinhaPedido, qtd: number, re
     const r = resolverItem(base, sem([]));
     // Palavra descartada pode ser característica de verdade ("emborrachada"): sempre pergunta, nunca entra sozinho
     if (r.status === 'ok') {
+      if (modoLead) {
+        res.naoCotados.push(`"${l.descricao}": sem correspondência exata no catálogo.`);
+        return true;
+      }
       const nomeTipo = toks.find((t) => mesmoTipo(palavrasDe(t)[0] || '', tipo)) || tipo;
       res.perguntas.push(`Não tem "${l.descricao}" do jeito que foi escrito (nenhuma ${nomeTipo} com "${ruido.join(' ')}"). ` +
         `Usar "${r.item.nome}"${r.item.cod ? ` (${r.item.cod})` : ''}?`);
       return true;
     }
     if (r.status === 'ambiguo') {
+      if (modoLead) {
+        res.naoCotados.push(`"${l.descricao}": sem correspondência exata no catálogo.`);
+        return true;
+      }
       const ops = [...r.opcoes].sort((a, b) => (melhor([a, b], sem([])) === a ? -1 : 1));
       res.perguntas.push(`"${l.descricao}": usar "${ops[0].nome}"${ops[0].cod ? ` (${ops[0].cod})` : ''}?` +
         (ops.length > 1 ? ` Outras: ${ops.slice(1, 4).map((o) => `"${o.nome}"`).join('; ')}.` : ''));
@@ -167,6 +178,10 @@ function explicarFalta(catalogo: ItemCatalogo[], l: LinhaPedido, qtd: number, re
   const motivo = o2 && o2.fora.every((f) => !o1.fora.includes(f))
     ? `"${o1.fora.join(' ')}" não vem com "${o2.fora.join(' ')}"`
     : `não existe com "${o1.fora.join(' ')}"`;
+  if (modoLead) {
+    res.naoCotados.push(`"${l.descricao}": sem correspondência no catálogo (${motivo}).`);
+    return true;
+  }
   res.perguntas.push(`Não tem "${l.descricao}": ${motivo}. Usar "${o1.item.nome}"${o1.item.cod ? ` (${o1.item.cod})` : ''}?` +
     (o2 ? ` Outra opção: "${o2.item.nome}"${o2.item.cod ? ` (${o2.item.cod})` : ''}.` : ''));
   return true;
@@ -416,12 +431,13 @@ function comporPorFicha(catalogo: ItemCatalogo[], l: LinhaPedido, qtd: number, r
   }
 }
 
-function resolverLinha(catalogo: ItemCatalogo[], l: LinhaPedido, res: Composicao) {
+function resolverLinha(catalogo: ItemCatalogo[], l: LinhaPedido, res: Composicao, opts: OpcoesComposicao = {}) {
+  const modoLead = Boolean(opts.modoLead);
   const informada = l.quantidade_informada !== false && Number(l.quantidade) > 0;
   const qtd = informada ? Number(l.quantidade) : 1;
   const porPeso = Boolean(l.pesos_kg?.length || l.composicao?.length);
-  if (!informada && !porPeso) res.revisar.push(`"${l.descricao}": quantidade não informada.`);
-  if (!informada && !porPeso) res.suposicoes.push(`"${l.descricao}": quantidade não informada, considerei 1${lerFaixa(l.descricao) ? ' de cada peso' : ''}.`);
+  if (!informada && !porPeso && !modoLead) res.revisar.push(`"${l.descricao}": quantidade não informada.`);
+  if (!informada && !porPeso && !modoLead) res.suposicoes.push(`"${l.descricao}": quantidade não informada, considerei 1${lerFaixa(l.descricao) ? ' de cada peso' : ''}.`);
 
   if (usaFicha(catalogo, l)) {
     // Nome ou código idêntico (dono escolheu uma opção da lista) decide antes da ficha
@@ -486,6 +502,10 @@ function resolverLinha(catalogo: ItemCatalogo[], l: LinhaPedido, res: Composicao
     alternativas.sort((a, b) => b.itens.length - a.itens.length || a.extras - b.extras);
     if (alternativas.length) {
       const f = alternativas[0];
+      if (modoLead) {
+        res.naoCotados.push(`"${l.descricao}": faixa sem família correspondente no catálogo.`);
+        return;
+      }
       res.perguntas.push(`Não tem "${l.descricao}" no catálogo. Usar "${f.nome} ${kg(faixa.de)} a ${kg(faixa.ate)} kg" ` +
         `(${f.itens.map((i) => kg(i.peso_kg!)).join('/')} kg, ${kg(qtd)} de cada)?`);
       return;
@@ -493,7 +513,7 @@ function resolverLinha(catalogo: ItemCatalogo[], l: LinhaPedido, res: Composicao
   }
 
   // Combinação inexistente: explica e oferece a linha certa do mesmo tipo
-  if (explicarFalta(catalogo, l, qtd, res)) return;
+  if (explicarFalta(catalogo, l, qtd, res, modoLead)) return;
 
   // Palavra-chave: a melhor alternativa DO MESMO TIPO vira sugestão; "não achei" só sem nenhuma
   const tipo = tipoPedido;
@@ -512,6 +532,10 @@ function resolverLinha(catalogo: ItemCatalogo[], l: LinhaPedido, res: Composicao
       sugestoes = doTipo(catalogo, tipo).filter(temNumeros).sort((a, b) => extrasDoItem(a, l.descricao) - extrasDoItem(b, l.descricao));
     }
     if (!sugestoes.length && tipo) {
+      if (modoLead) {
+        res.naoCotados.push(`"${l.descricao}": sem correspondência no catálogo.`);
+        return;
+      }
       const pesos = [...new Set(doTipo(catalogo, tipo).map((i) => i.peso_kg).filter((p): p is number => Boolean(p)))].sort((a, b) => a - b);
       const nomeTipo = normalizar(l.descricao).split(' ').find((t) => mesmoTipo(palavrasDe(t)[0] || '', tipo)) || tipo;
       const unidade = /\bkg\b/.test(normalizar(l.descricao)) ? ' kg' : '';
@@ -522,9 +546,17 @@ function resolverLinha(catalogo: ItemCatalogo[], l: LinhaPedido, res: Composicao
   }
   sugestoes = sugestoes.slice(0, 4);
   if (sugestoes.length) {
+    if (modoLead) {
+      res.naoCotados.push(`"${l.descricao}": sem correspondência no catálogo.`);
+      return;
+    }
     res.perguntas.push(`Não tem "${l.descricao}" no catálogo. Usar "${sugestoes[0].nome}"${sugestoes[0].cod ? ` (${sugestoes[0].cod})` : ''}?` +
       (sugestoes.length > 1 ? ` Outras: ${sugestoes.slice(1).map((o) => `"${o.nome}"`).join('; ')}.` : ''));
   } else {
+    if (modoLead) {
+      res.naoCotados.push(`"${l.descricao}": sem correspondência no catálogo.`);
+      return;
+    }
     res.perguntas.push(`Não achei "${l.descricao}" no catálogo (busquei por composição e por palavra-chave). Qual é o produto?`);
   }
 }
@@ -581,8 +613,8 @@ export function paresEmUnidades(linhas: LinhaPedido[]): string[] {
 const porPesoHalter = (i: ItemCatalogo) => tiposAceitos('halter').includes(primeiraPalavra(i.nome));
 
 /** Resolve todas as linhas do pedido em itens do catálogo, perguntas e suposições. */
-export function comporPedido(catalogo: ItemCatalogo[], linhas: LinhaPedido[]): Composicao {
-  const res: Composicao = { itens: [], perguntas: [], suposicoes: [], composicoes: [], naoCotados: [], revisar: [], padroes: [] };
+export function comporPedido(catalogo: ItemCatalogo[], linhas: LinhaPedido[], opts: OpcoesComposicao = {}): Composicao {
+  const res: Composicao = { itens: [], perguntas: [], suposicoes: [], composicoes: [], naoCotados: [], semQuantidade: [], revisar: [], padroes: [] };
   const n = (d: string) => normalizar(d);
   let restantes = [...(linhas || [])].filter((l) => String(l?.descricao || '').trim());
 
@@ -612,7 +644,28 @@ export function comporPedido(catalogo: ItemCatalogo[], linhas: LinhaPedido[]): C
     suportes = [];
   }
 
-  for (const l of restantes) resolverLinha(catalogo, l, res);
+  for (const l of restantes) resolverLinha(catalogo, l, res, opts);
+
+  // Modo lead: item com correspondência, mas sem quantidade, fica fora do orçamento e vira pergunta só de quantidade.
+  if (opts.modoLead) {
+    for (const l of linhas || []) {
+      const desc = String(l?.descricao || '').trim();
+      if (!desc || l.quantidade_informada !== false || l.pesos_kg?.length || l.composicao?.length) continue;
+      const key = normalizar(desc);
+      const pertence = (t: any) => { const n = normalizar(t); return n === key || n.startsWith(key + ' '); };
+      const itensDaLinha = res.itens.filter((i) => normalizar(i.origem) === key);
+      const perguntasDaLinha = res.perguntas.filter(pertence);
+      const naoCotada = res.naoCotados.some(pertence);
+      if (naoCotada || (!itensDaLinha.length && !perguntasDaLinha.length)) continue;
+      res.itens = res.itens.filter((i) => normalizar(i.origem) !== key);
+      res.perguntas = res.perguntas.filter((p) => !pertence(p));
+      res.suposicoes = res.suposicoes.filter((s) => !pertence(s));
+      res.composicoes = res.composicoes.filter((c) => !pertence(c));
+      res.revisar = res.revisar.filter((r) => !pertence(r));
+      res.padroes = res.padroes.filter((p) => !pertence(p));
+      if (!res.semQuantidade.some((d) => normalizar(d) === key)) res.semQuantidade.push(desc);
+    }
+  }
 
   // Etapa 2: produto cadastrado "por par" (caneleira, presilha...): o cadastro não garante se o preço é do par ou da
   // unidade, então a quantidade nunca vai sozinha ao cliente. Dumbbell/halter segue a regra do dono (preço por unidade).
@@ -626,7 +679,7 @@ export function comporPedido(catalogo: ItemCatalogo[], linhas: LinhaPedido[]): C
   // pergunta ou aviso de "não cotado" volta como pergunta numerada.
   const citada = (d: string) => {
     const k = normalizar(d);
-    const textos = [...res.perguntas, ...res.naoCotados, ...res.suposicoes, ...res.composicoes].map(normalizar);
+    const textos = [...res.perguntas, ...res.naoCotados, ...res.suposicoes, ...res.composicoes, ...res.semQuantidade].map(normalizar);
     return textos.some((t) => t.includes(k)) || res.itens.some((i) => normalizar(i.origem) === k);
   };
   for (const l of linhas || []) {

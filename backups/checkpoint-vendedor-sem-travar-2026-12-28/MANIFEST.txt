@@ -1,0 +1,1 @@
+Checkpoint antes de alterar o vendedor automatico (itens sem correspondencia, quantidade faltando, mais de uma linha) em 2026-12-28.

@@ -479,7 +479,7 @@ const semRepetir = (lista: string[]) => {
   });
 };
 
-export async function montarRascunho(base44: any, tenantId: string, pedido: any, anterior: any, fonteTexto = '', options: { somenteLeitura?: boolean } = {}) {
+export async function montarRascunho(base44: any, tenantId: string, pedido: any, anterior: any, fonteTexto = '', options: { somenteLeitura?: boolean; modoLead?: boolean } = {}) {
   const perguntas: string[] = [];
   const ressalvas: string[] = [];
 
@@ -490,7 +490,7 @@ export async function montarRascunho(base44: any, tenantId: string, pedido: any,
 
   const catalogo = await carregarCatalogo(base44, tenantId);
   if (!pedido.itens?.length) perguntas.push('Quais itens e quantidades?');
-  const comp = comporPedido(catalogo, pedido.itens || []);
+  const comp = comporPedido(catalogo, pedido.itens || [], { modoLead: Boolean(options.modoLead) });
   perguntas.push(...comp.perguntas);
 
   // Regra 5: quantidade divergente do pedido não grava, pergunta
@@ -598,7 +598,7 @@ export async function montarRascunho(base44: any, tenantId: string, pedido: any,
   perguntas.splice(0, perguntas.length, ...semRepetir(perguntas));
   return {
     pedido, cliente, itens, subtotal, peso_total: pesoTotal, frete, frete_origem: freteOrigem, frete_obs: freteObs, total,
-    composicoes: comp.composicoes, suposicoes, ressalvas, perguntas, pronto, nao_cotados: comp.naoCotados, revisar: comp.revisar,
+    composicoes: comp.composicoes, suposicoes, ressalvas, perguntas, pronto, nao_cotados: comp.naoCotados, semQuantidade: comp.semQuantidade, revisar: comp.revisar,
     padroes: comp.padroes || [], retirada_confirmada: retiradaConfirmada,
     gravado_id: anterior?.gravado_id || '', gravado_numero: anterior?.gravado_numero || ''
   };

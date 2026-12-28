@@ -157,3 +157,17 @@ Deno.test('peso pedido com produto de mesmo peso: sugere o de mesmo peso', () =>
   assertEquals(r.itens.length, 0);
   assert(r.perguntas[0].includes('Usar "Anilha Bumper Olímpica 20kg" (ABO20)?'), r.perguntas[0]);
 });
+
+Deno.test('modo lead: item sem correspondência vira não cotado e não pergunta alternativa', () => {
+  const r = comporPedido(catalogo, [{ descricao: 'esteira', quantidade: 1, quantidade_informada: true }], { modoLead: true });
+  assertEquals(r.itens.length, 0);
+  assertEquals(r.perguntas, []);
+  assert(r.naoCotados.some((x) => x.includes('esteira')), r.naoCotados.join(' | '));
+});
+
+Deno.test('modo lead: quantidade faltando sai do orçamento e vira semQuantidade', () => {
+  const r = comporPedido(catalogo2, [{ descricao: 'Anilha Sport Pintado 20kg', quantidade: 1, quantidade_informada: false }], { modoLead: true });
+  assertEquals(r.itens.length, 0);
+  assertEquals(r.semQuantidade, ['Anilha Sport Pintado 20kg']);
+  assertEquals(r.revisar, []);
+});
