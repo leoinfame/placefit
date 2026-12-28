@@ -295,5 +295,86 @@
       "vars": 21,
       "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/62eb97c10_dumbbell-sextavado-texturizado-pegada-cromada-halter-hexagonal-academia1.jpg"
     }
-  ]
+  ],
+  "summaryFinal": {
+    "planTemplates": 636,
+    "active": 622,
+    "inactive": 14,
+    "planSps": 636,
+    "activePlanSps": 622,
+    "planDup": 0,
+    "noFoto": 4,
+    "priceChanged": 0,
+    "otherChanged": 0,
+    "otherDeleted": 0,
+    "musTotal": 1535,
+    "musDup": 0,
+    "newMusLinks": 32,
+    "catalogProducts": 622,
+    "storeProducts": 380,
+    "storeVars": 1477
+  },
+  "catalogSupportExamples": [
+    {
+      "nome": "Bebedouro 50 Litros Em Aço Inox",
+      "preco": 2265.4,
+      "foto": "https://jgbebedouros.com.br/assets/images/bebedouro-robust-50-litros.webp"
+    },
+    {
+      "nome": "Bebedouro 100 Litros Em Aço Inox",
+      "preco": 2672,
+      "foto": "https://jgbebedouros.com.br/assets/images/bebedouro-robust-100-litros.webp"
+    },
+    {
+      "nome": "Bebedouro 200 Litros Em Aço Inox",
+      "preco": 3263,
+      "foto": "https://jgbebedouros.com.br/assets/images/bebedouro-robust-200-litros.webp"
+    },
+    {
+      "nome": "Colchonete",
+      "preco": 99.9,
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/e59791b62_foto_91abe89f144e7641.jpg"
+    },
+    {
+      "nome": "Espaldar De Aço",
+      "preco": 900,
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/715a85284_foto_f7f529a645716111.jpg"
+    },
+    {
+      "nome": "Halter Sextavado Texturizado Pegada Cromada de 1 a 10 kg + Suporte Inclinado",
+      "preco": 2540,
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Halter-Sextavados-Texturizado-Pegada-Cromada-de-1-a-10-kg-Suporte-Inclinado.jpg"
+    },
+    {
+      "nome": "Halter Sextavados Pintados Pegada Cromada de 1 a 10 kg + Suporte",
+      "preco": 1999,
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2026/01/kit-dumbbell-sextavados-pintados-pegada-cromada-2.jpeg"
+    },
+    {
+      "nome": "Halter Sextavados Texturizado Pegada Cromada de 1 a 10 kg + Suporte",
+      "preco": 2299,
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2026/01/kit-halter-sextavados-texturizados-pegada-cromada-1.jpeg"
+    },
+    {
+      "nome": "Kit Barras Montadas Anilhas Injetadas 12 a 30kg + Suporte",
+      "preco": 9919.7,
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/45c6e18e9_Kit-de-Barras-com-Anilhas.webp"
+    },
+    {
+      "nome": "Kit Dumbbell Anilha Injetado Pegada Recartilhada 12 a 20kg + Suporte",
+      "preco": 3110,
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/12/Dumbbells-Injetado-com-Anilha.jpg"
+    },
+    {
+      "nome": "Kit Dumbbell Anilha Injetado Pegada Recartilhada 12 a 30kg + Suporte",
+      "preco": 6989.79,
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/3488162f6_Dumbbells-Injetado-com-Anilha-suporte.webp"
+    },
+    {
+      "nome": "Kit Dumbbell Sextavado Maciço Pintado 12 a 30kg + Suporte",
+      "preco": 4139.88,
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/7f4bb1e46_kit-dumbells-sextavado.webp"
+    }
+  ],
+  "catalogFamilyCount": 102
 }
