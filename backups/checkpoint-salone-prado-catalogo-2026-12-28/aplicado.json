@@ -1,0 +1,67 @@
+{
+  "aplicado_em": "2026-12-28T02:57:32.692Z",
+  "tplUpdated": 151,
+  "spUpdated": 19,
+  "createdTemplates": 7,
+  "createdSps": 7,
+  "createdTemplateIds": [
+    {
+      "cod": "SUP-N030",
+      "id": "6b31d01c1dec913b90aa13ad"
+    },
+    {
+      "cod": "SUP-N031",
+      "id": "6b31d01c1dec913b90aa13ae"
+    },
+    {
+      "cod": "SUP-N032",
+      "id": "6b31d01c1dec913b90aa13af"
+    },
+    {
+      "cod": "TIJ-N023",
+      "id": "6b31d01c1dec913b90aa13b0"
+    },
+    {
+      "cod": "PUX-N019",
+      "id": "6b31d01c1dec913b90aa13b1"
+    },
+    {
+      "cod": "PUX-N020",
+      "id": "6b31d01c1dec913b90aa13b2"
+    },
+    {
+      "cod": "PUX-N021",
+      "id": "6b31d01c1dec913b90aa13b3"
+    }
+  ],
+  "createdSpIds": [
+    {
+      "id": "6b31d01c928b59b1487d72a4",
+      "product_id": "6b31d01c1dec913b90aa13ad"
+    },
+    {
+      "id": "6b31d01c928b59b1487d72a5",
+      "product_id": "6b31d01c1dec913b90aa13ae"
+    },
+    {
+      "id": "6b31d01c928b59b1487d72a6",
+      "product_id": "6b31d01c1dec913b90aa13af"
+    },
+    {
+      "id": "6b31d01c928b59b1487d72a7",
+      "product_id": "6b31d01c1dec913b90aa13b0"
+    },
+    {
+      "id": "6b31d01c928b59b1487d72a8",
+      "product_id": "6b31d01c1dec913b90aa13b1"
+    },
+    {
+      "id": "6b31d01c928b59b1487d72a9",
+      "product_id": "6b31d01c1dec913b90aa13b2"
+    },
+    {
+      "id": "6b31d01c928b59b1487d72aa",
+      "product_id": "6b31d01c1dec913b90aa13b3"
+    }
+  ]
+}

@@ -844,7 +844,7 @@
   ],
   "newTemplates": [
     {
-      "cod": "SUP-057",
+      "cod": "SUP-N030",
       "nome": "Suporte para Dumbbell Especial Maior - 5 pares",
       "categoria": "Suportes",
       "subcategoria": "Suporte para Dumbbell",
@@ -859,7 +859,7 @@
       "google_category": "3164"
     },
     {
-      "cod": "SUP-058",
+      "cod": "SUP-N031",
       "nome": "Suporte para Dumbbell Especial Maior - 6 pares",
       "categoria": "Suportes",
       "subcategoria": "Suporte para Dumbbell",
@@ -874,7 +874,7 @@
       "google_category": "3164"
     },
     {
-      "cod": "SUP-059",
+      "cod": "SUP-N032",
       "nome": "Suporte para Dumbbell Especial Maior - 8 pares",
       "categoria": "Suportes",
       "subcategoria": "Suporte para Dumbbell",
@@ -904,7 +904,7 @@
       "google_category": "3164"
     },
     {
-      "cod": "PUX-N014",
+      "cod": "PUX-N019",
       "nome": "Puxador U",
       "categoria": "Puxadores",
       "subcategoria": "Puxador U",
@@ -919,7 +919,7 @@
       "google_category": "3164"
     },
     {
-      "cod": "PUX-N015",
+      "cod": "PUX-N020",
       "nome": "Puxador Inox Padrão",
       "categoria": "Puxadores",
       "subcategoria": "Puxador Inox",
@@ -934,7 +934,7 @@
       "google_category": "3164"
     },
     {
-      "cod": "PUX-N016",
+      "cod": "PUX-N021",
       "nome": "Puxador Inox Especial",
       "categoria": "Puxadores",
       "subcategoria": "Puxador Inox",
@@ -951,8 +951,8 @@
   ],
   "newSps": [
     {
-      "cod": "SUP-057",
-      "product_id": "__NEW__SUP-057",
+      "cod": "SUP-N030",
+      "product_id": "__NEW__SUP-N030",
       "supplier_id": "6a4e33d4165db6abf459b282",
       "fabricante_id": "6a7a66b1a9a831fb2cbce629",
       "preco": 0,
@@ -962,8 +962,8 @@
       "observacoes": "Rascunho sem preço confirmado na tabela seller 2026."
     },
     {
-      "cod": "SUP-058",
-      "product_id": "__NEW__SUP-058",
+      "cod": "SUP-N031",
+      "product_id": "__NEW__SUP-N031",
       "supplier_id": "6a4e33d4165db6abf459b282",
       "fabricante_id": "6a7a66b1a9a831fb2cbce629",
       "preco": 0,
@@ -973,8 +973,8 @@
       "observacoes": "Rascunho sem preço confirmado na tabela seller 2026."
     },
     {
-      "cod": "SUP-059",
-      "product_id": "__NEW__SUP-059",
+      "cod": "SUP-N032",
+      "product_id": "__NEW__SUP-N032",
       "supplier_id": "6a4e33d4165db6abf459b282",
       "fabricante_id": "6a7a66b1a9a831fb2cbce629",
       "preco": 0,
@@ -995,8 +995,8 @@
       "observacoes": "Rascunho sem preço confirmado na tabela seller 2026."
     },
     {
-      "cod": "PUX-N014",
-      "product_id": "__NEW__PUX-N014",
+      "cod": "PUX-N019",
+      "product_id": "__NEW__PUX-N019",
       "supplier_id": "6a4e33d4165db6abf459b282",
       "fabricante_id": "6a7a66b1a9a831fb2cbce629",
       "preco": 0,
@@ -1006,8 +1006,8 @@
       "observacoes": "Rascunho sem preço confirmado na tabela seller 2026."
     },
     {
-      "cod": "PUX-N015",
-      "product_id": "__NEW__PUX-N015",
+      "cod": "PUX-N020",
+      "product_id": "__NEW__PUX-N020",
       "supplier_id": "6a4e33d4165db6abf459b282",
       "fabricante_id": "6a7a66b1a9a831fb2cbce629",
       "preco": 0,
@@ -1017,8 +1017,8 @@
       "observacoes": "Rascunho sem preço confirmado na tabela seller 2026."
     },
     {
-      "cod": "PUX-N016",
-      "product_id": "__NEW__PUX-N016",
+      "cod": "PUX-N021",
+      "product_id": "__NEW__PUX-N021",
       "supplier_id": "6a4e33d4165db6abf459b282",
       "fabricante_id": "6a7a66b1a9a831fb2cbce629",
       "preco": 0,
@@ -1962,21 +1962,21 @@
     ],
     "newDrafts": [
       {
-        "cod": "SUP-057",
+        "cod": "SUP-N030",
         "nome": "Suporte para Dumbbell Especial Maior - 5 pares",
         "code": "1834",
         "foto": true,
         "ativo": false
       },
       {
-        "cod": "SUP-058",
+        "cod": "SUP-N031",
         "nome": "Suporte para Dumbbell Especial Maior - 6 pares",
         "code": "1835",
         "foto": true,
         "ativo": false
       },
       {
-        "cod": "SUP-059",
+        "cod": "SUP-N032",
         "nome": "Suporte para Dumbbell Especial Maior - 8 pares",
         "code": "1836",
         "foto": true,
@@ -1990,21 +1990,21 @@
         "ativo": false
       },
       {
-        "cod": "PUX-N014",
+        "cod": "PUX-N019",
         "nome": "Puxador U",
         "code": "1875",
         "foto": false,
         "ativo": false
       },
       {
-        "cod": "PUX-N015",
+        "cod": "PUX-N020",
         "nome": "Puxador Inox Padrão",
         "code": "1798",
         "foto": false,
         "ativo": false
       },
       {
-        "cod": "PUX-N016",
+        "cod": "PUX-N021",
         "nome": "Puxador Inox Especial",
         "code": "1799",
         "foto": false,
