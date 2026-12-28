@@ -1,0 +1,27 @@
+{
+ "created_at": "2026-12-28T01:05:30.556Z",
+ "dir": "/app/backups/checkpoint-salone-prado-2026-12-28-pos-publicacao",
+ "counts": {
+  "acordos": 11,
+  "fabricantes": 16,
+  "templates": 3033,
+  "sps": 841,
+  "loja": 9
+ },
+ "files": [
+  "src/components/ComissaoConfig.jsx",
+  "src/pages/FabricantesRevendedor.jsx",
+  "src/pages/Fabricantes.jsx",
+  "src/components/produtos/CatalogoGeral.jsx",
+  "src/components/produtos/MeusProdutos.jsx",
+  "src/components/produtos/MeusProdutosFabricante.jsx",
+  "src/pages/Export.jsx",
+  "base44/shared/tabelaPdfHtml.js",
+  "src/pages/LojaPublica.jsx",
+  "src/pages/LojaProduto.jsx",
+  "src/App.jsx",
+  "src/Layout.jsx",
+  "src/pages/HomeApp.jsx",
+  "src/pages/LojaEcommerce.jsx"
+ ]
+}
