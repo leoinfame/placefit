@@ -1,0 +1,3716 @@
+{
+ "total": 530,
+ "missingAdd": [],
+ "ids": [
+  {
+   "id": "6b31b2d8d6bc5ea71eb157f5",
+   "product_id": "6ad7f481ed92765a107ba180",
+   "cod_origem": "ANI-N062-2.5KG",
+   "preco": 52.88,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb157f6",
+   "product_id": "6ad7f481ed92765a107ba181",
+   "cod_origem": "ANI-N062-05KG",
+   "preco": 105.75,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb157f7",
+   "product_id": "6ad7f481ed92765a107ba182",
+   "cod_origem": "ANI-N062-10KG",
+   "preco": 211.5,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb157f8",
+   "product_id": "6ad7f481ed92765a107ba184",
+   "cod_origem": "ANI-N062-20KG",
+   "preco": 423,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb157f9",
+   "product_id": "6ad7f481ed92765a107ba185",
+   "cod_origem": "ANI-N062-25KG",
+   "preco": 528.75,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb157fa",
+   "product_id": "6a3de23bc03bf79c138cbc58",
+   "cod_origem": "ASP1",
+   "preco": 9.18,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb157fb",
+   "product_id": "6a3de23bc03bf79c138cbc61",
+   "cod_origem": "ASPO1",
+   "preco": 9.18,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb157fc",
+   "product_id": "6a3de23bc03bf79c138cbc59",
+   "cod_origem": "ASP2",
+   "preco": 18.36,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb157fd",
+   "product_id": "6a3de23bc03bf79c138cbc62",
+   "cod_origem": "ASPO2",
+   "preco": 18.36,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb157fe",
+   "product_id": "6a3de23bc03bf79c138cbc5a",
+   "cod_origem": "ASP3",
+   "preco": 27.54,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb157ff",
+   "product_id": "6a3de23bc03bf79c138cbc63",
+   "cod_origem": "ASPO3",
+   "preco": 27.54,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15800",
+   "product_id": "6a3de23bc03bf79c138cbc5b",
+   "cod_origem": "ASP4",
+   "preco": 36.72,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15801",
+   "product_id": "6a3de23bc03bf79c138cbc64",
+   "cod_origem": "ASPO4",
+   "preco": 36.72,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15802",
+   "product_id": "6a3de23bc03bf79c138cbc5c",
+   "cod_origem": "ASP5",
+   "preco": 45.9,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15803",
+   "product_id": "6a3de23bc03bf79c138cbc65",
+   "cod_origem": "ASPO5",
+   "preco": 45.9,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15804",
+   "product_id": "6a3de23bc03bf79c138cbc5d",
+   "cod_origem": "ASP10",
+   "preco": 91.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15805",
+   "product_id": "6a3de23bc03bf79c138cbc66",
+   "cod_origem": "ASPO10",
+   "preco": 91.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15806",
+   "product_id": "6a3de23bc03bf79c138cbc5e",
+   "cod_origem": "ASP15",
+   "preco": 137.7,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15807",
+   "product_id": "6a3de23bc03bf79c138cbc67",
+   "cod_origem": "ASPO15",
+   "preco": 137.7,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15808",
+   "product_id": "6a3de23bc03bf79c138cbc5f",
+   "cod_origem": "ASP20",
+   "preco": 183.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15809",
+   "product_id": "6a3de23bc03bf79c138cbc68",
+   "cod_origem": "ASPO20",
+   "preco": 183.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1580a",
+   "product_id": "6a3de23bc03bf79c138cbc60",
+   "cod_origem": "ASP25",
+   "preco": 229.5,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1580b",
+   "product_id": "6a3de23bc03bf79c138cbc69",
+   "cod_origem": "ASPO25",
+   "preco": 229.5,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1580c",
+   "product_id": "6a3de23bc03bf79c138cbc10",
+   "cod_origem": "AVR1",
+   "preco": 9.72,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1580d",
+   "product_id": "6a3de23bc03bf79c138cbc19",
+   "cod_origem": "AVRO1",
+   "preco": 10.17,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1580e",
+   "product_id": "6a3de23bc03bf79c138cbc11",
+   "cod_origem": "AVR2",
+   "preco": 19.44,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1580f",
+   "product_id": "6a3de23bc03bf79c138cbc1a",
+   "cod_origem": "AVRO2",
+   "preco": 20.34,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15810",
+   "product_id": "6a3de23bc03bf79c138cbc12",
+   "cod_origem": "AVR3",
+   "preco": 29.16,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15811",
+   "product_id": "6a3de23bc03bf79c138cbc1b",
+   "cod_origem": "AVRO3",
+   "preco": 30.51,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15812",
+   "product_id": "6a3de23bc03bf79c138cbc13",
+   "cod_origem": "AVR4",
+   "preco": 38.88,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15813",
+   "product_id": "6a3de23bc03bf79c138cbc1c",
+   "cod_origem": "AVRO4",
+   "preco": 40.68,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15814",
+   "product_id": "6a3de23bc03bf79c138cbc14",
+   "cod_origem": "AVR5",
+   "preco": 48.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15815",
+   "product_id": "6a3de23bc03bf79c138cbc1d",
+   "cod_origem": "AVRO5",
+   "preco": 50.85,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15816",
+   "product_id": "6a3de23bc03bf79c138cbc15",
+   "cod_origem": "AVR10",
+   "preco": 97.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15817",
+   "product_id": "6a3de23bc03bf79c138cbc1e",
+   "cod_origem": "AVRO10",
+   "preco": 101.7,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15818",
+   "product_id": "6a3de23bc03bf79c138cbc16",
+   "cod_origem": "AVR15",
+   "preco": 145.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15819",
+   "product_id": "6a3de23bc03bf79c138cbc1f",
+   "cod_origem": "AVRO15",
+   "preco": 152.55,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1581a",
+   "product_id": "6a3de23bc03bf79c138cbc17",
+   "cod_origem": "AVR20",
+   "preco": 194.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1581b",
+   "product_id": "6a3de23bc03bf79c138cbc20",
+   "cod_origem": "AVRO20",
+   "preco": 203.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1581c",
+   "product_id": "6a3de23bc03bf79c138cbc18",
+   "cod_origem": "AVR25",
+   "preco": 243,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1581d",
+   "product_id": "6a3de23bc03bf79c138cbc21",
+   "cod_origem": "AVRO25",
+   "preco": 254.25,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1581e",
+   "product_id": "6a3de23bc03bf79c138cbc3b",
+   "cod_origem": "AVI20",
+   "preco": 219.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1581f",
+   "product_id": "6a3de23bc03bf79c138cbc44",
+   "cod_origem": "AVIO20",
+   "preco": 219.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15820",
+   "product_id": "6a3de23bc03bf79c138cbbfe",
+   "cod_origem": "AVP1",
+   "preco": 7.29,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15821",
+   "product_id": "6a3de23bc03bf79c138cbc07",
+   "cod_origem": "AVPO1",
+   "preco": 7.92,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15822",
+   "product_id": "6a3de23bc03bf79c138cbbff",
+   "cod_origem": "AVP2",
+   "preco": 14.58,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15823",
+   "product_id": "6a3de23bc03bf79c138cbc08",
+   "cod_origem": "AVPO2",
+   "preco": 15.84,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15824",
+   "product_id": "6a3de23bc03bf79c138cbc00",
+   "cod_origem": "AVP3",
+   "preco": 21.87,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15825",
+   "product_id": "6a3de23bc03bf79c138cbc09",
+   "cod_origem": "AVPO3",
+   "preco": 23.76,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15826",
+   "product_id": "6a3de23bc03bf79c138cbc01",
+   "cod_origem": "AVP4",
+   "preco": 29.16,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15827",
+   "product_id": "6a3de23bc03bf79c138cbc0a",
+   "cod_origem": "AVPO4",
+   "preco": 31.68,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15828",
+   "product_id": "6a3de23bc03bf79c138cbc02",
+   "cod_origem": "AVP5",
+   "preco": 36.45,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15829",
+   "product_id": "6a3de23bc03bf79c138cbc0b",
+   "cod_origem": "AVPO5",
+   "preco": 39.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1582a",
+   "product_id": "6a3de23bc03bf79c138cbc03",
+   "cod_origem": "AVP10",
+   "preco": 72.9,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1582b",
+   "product_id": "6a3de23bc03bf79c138cbc0c",
+   "cod_origem": "AVPO10",
+   "preco": 79.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1582c",
+   "product_id": "6a3de23bc03bf79c138cbc04",
+   "cod_origem": "AVP15",
+   "preco": 109.35,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1582d",
+   "product_id": "6a3de23bc03bf79c138cbc0d",
+   "cod_origem": "AVPO15",
+   "preco": 118.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1582e",
+   "product_id": "6a3de23bc03bf79c138cbc05",
+   "cod_origem": "AVP20",
+   "preco": 145.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1582f",
+   "product_id": "6a3de23bc03bf79c138cbc0e",
+   "cod_origem": "AVPO20",
+   "preco": 158.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15830",
+   "product_id": "6a3de23bc03bf79c138cbc06",
+   "cod_origem": "AVP25",
+   "preco": 182.25,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15831",
+   "product_id": "6a3de23bc03bf79c138cbc0f",
+   "cod_origem": "AVPO25",
+   "preco": 198,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15832",
+   "product_id": "6a3fd72af902fe48947f7969",
+   "cod_origem": "KP4",
+   "preco": 38.16,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15833",
+   "product_id": "6a3fd72af902fe48947f7930",
+   "cod_origem": "KE4",
+   "preco": 43.92,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15834",
+   "product_id": "6a3fd72af902fe48947f7943",
+   "cod_origem": "KEPP4",
+   "preco": 43.92,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15835",
+   "product_id": "6a3fd72af902fe48947f796a",
+   "cod_origem": "KP6",
+   "preco": 57.24,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15836",
+   "product_id": "6a3fd72af902fe48947f7931",
+   "cod_origem": "KE6",
+   "preco": 65.88,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15837",
+   "product_id": "6a3fd72af902fe48947f7944",
+   "cod_origem": "KEPP6",
+   "preco": 65.88,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15838",
+   "product_id": "6a3fd72af902fe48947f796b",
+   "cod_origem": "KP8",
+   "preco": 76.32,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15839",
+   "product_id": "6a3fd72af902fe48947f7932",
+   "cod_origem": "KE8",
+   "preco": 87.84,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1583a",
+   "product_id": "6a3fd72af902fe48947f7945",
+   "cod_origem": "KEPP8",
+   "preco": 87.84,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1583b",
+   "product_id": "6a3fd72af902fe48947f796c",
+   "cod_origem": "KP10",
+   "preco": 95.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1583c",
+   "product_id": "6a3fd72af902fe48947f7933",
+   "cod_origem": "KE10",
+   "preco": 109.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1583d",
+   "product_id": "6a3fd72af902fe48947f7946",
+   "cod_origem": "KEPP10",
+   "preco": 109.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1583e",
+   "product_id": "6a3fd72af902fe48947f796d",
+   "cod_origem": "KP12",
+   "preco": 114.48,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1583f",
+   "product_id": "6a3fd72af902fe48947f7934",
+   "cod_origem": "KE12",
+   "preco": 131.76,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15840",
+   "product_id": "6a3fd72af902fe48947f7947",
+   "cod_origem": "KEPP12",
+   "preco": 131.76,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15841",
+   "product_id": "6a3fd72af902fe48947f796e",
+   "cod_origem": "KP14",
+   "preco": 133.56,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15842",
+   "product_id": "6a3fd72af902fe48947f7935",
+   "cod_origem": "KE14",
+   "preco": 153.72,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15843",
+   "product_id": "6a3fd72af902fe48947f7948",
+   "cod_origem": "KEPP14",
+   "preco": 153.72,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15844",
+   "product_id": "6a3fd72af902fe48947f796f",
+   "cod_origem": "KP16",
+   "preco": 152.64,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15845",
+   "product_id": "6a3fd72af902fe48947f7936",
+   "cod_origem": "KE16",
+   "preco": 175.68,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15846",
+   "product_id": "6a3fd72af902fe48947f7949",
+   "cod_origem": "KEPP16",
+   "preco": 175.68,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15847",
+   "product_id": "6a3fd72af902fe48947f7970",
+   "cod_origem": "KP18",
+   "preco": 171.72,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15848",
+   "product_id": "6a3fd72af902fe48947f7937",
+   "cod_origem": "KE18",
+   "preco": 197.64,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15849",
+   "product_id": "6a3fd72af902fe48947f794a",
+   "cod_origem": "KEPP18",
+   "preco": 197.64,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1584a",
+   "product_id": "6a3fd72af902fe48947f7971",
+   "cod_origem": "KP20",
+   "preco": 190.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1584b",
+   "product_id": "6a3fd72af902fe48947f7938",
+   "cod_origem": "KE20",
+   "preco": 219.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1584c",
+   "product_id": "6a3fd72af902fe48947f794b",
+   "cod_origem": "KEPP20",
+   "preco": 219.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1584d",
+   "product_id": "6a3fd72af902fe48947f7972",
+   "cod_origem": "KP22",
+   "preco": 209.88,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1584e",
+   "product_id": "6a3fd72af902fe48947f7939",
+   "cod_origem": "KE22",
+   "preco": 241.56,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb1584f",
+   "product_id": "6a3fd72af902fe48947f794c",
+   "cod_origem": "KEPP22",
+   "preco": 241.56,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15850",
+   "product_id": "6a3fd72af902fe48947f7973",
+   "cod_origem": "KP24",
+   "preco": 228.96,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15851",
+   "product_id": "6a3fd72af902fe48947f793a",
+   "cod_origem": "KE24",
+   "preco": 263.52,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15852",
+   "product_id": "6a3fd72af902fe48947f794d",
+   "cod_origem": "KEPP24",
+   "preco": 263.52,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15853",
+   "product_id": "6a3fd72af902fe48947f7974",
+   "cod_origem": "KP26",
+   "preco": 248.04,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15854",
+   "product_id": "6a3fd72af902fe48947f793b",
+   "cod_origem": "KE26",
+   "preco": 285.48,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15855",
+   "product_id": "6a3fd72af902fe48947f794e",
+   "cod_origem": "KEPP26",
+   "preco": 285.48,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15856",
+   "product_id": "6a3fd72af902fe48947f7975",
+   "cod_origem": "KP28",
+   "preco": 267.12,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15857",
+   "product_id": "6a3fd72af902fe48947f793c",
+   "cod_origem": "KE28",
+   "preco": 307.44,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8d6bc5ea71eb15858",
+   "product_id": "6a3fd72af902fe48947f794f",
+   "cod_origem": "KEPP28",
+   "preco": 307.44,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df104d",
+   "product_id": "6a3fd72af902fe48947f7976",
+   "cod_origem": "KP30",
+   "preco": 286.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df104e",
+   "product_id": "6a3fd72af902fe48947f793d",
+   "cod_origem": "KE30",
+   "preco": 329.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df104f",
+   "product_id": "6a3fd72af902fe48947f7950",
+   "cod_origem": "KEPP30",
+   "preco": 329.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1050",
+   "product_id": "6a3fd72af902fe48947f7977",
+   "cod_origem": "KP32",
+   "preco": 305.28,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1051",
+   "product_id": "6a3fd72af902fe48947f793e",
+   "cod_origem": "KE32",
+   "preco": 351.36,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1052",
+   "product_id": "6a3fd72af902fe48947f7951",
+   "cod_origem": "KEPP32",
+   "preco": 351.36,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1053",
+   "product_id": "6a3fd72af902fe48947f7978",
+   "cod_origem": "KP34",
+   "preco": 324.36,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1054",
+   "product_id": "6a3fd72af902fe48947f793f",
+   "cod_origem": "KE34",
+   "preco": 373.32,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1055",
+   "product_id": "6a3fd72af902fe48947f7952",
+   "cod_origem": "KEPP34",
+   "preco": 373.32,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1056",
+   "product_id": "6a3fd72af902fe48947f7979",
+   "cod_origem": "KP36",
+   "preco": 343.44,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1057",
+   "product_id": "6a3fd72af902fe48947f7940",
+   "cod_origem": "KE36",
+   "preco": 395.28,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1058",
+   "product_id": "6a3fd72af902fe48947f7953",
+   "cod_origem": "KEPP36",
+   "preco": 395.28,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1059",
+   "product_id": "6a3fd72af902fe48947f797a",
+   "cod_origem": "KP38",
+   "preco": 362.52,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df105a",
+   "product_id": "6a3fd72af902fe48947f7941",
+   "cod_origem": "KE38",
+   "preco": 417.24,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df105b",
+   "product_id": "6a3fd72af902fe48947f7954",
+   "cod_origem": "KEPP38",
+   "preco": 417.24,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df105c",
+   "product_id": "6a3fd72af902fe48947f797b",
+   "cod_origem": "KP40",
+   "preco": 381.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df105d",
+   "product_id": "6a3fd72af902fe48947f7942",
+   "cod_origem": "KE40",
+   "preco": 439.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df105e",
+   "product_id": "6a3fd72af902fe48947f7955",
+   "cod_origem": "KEPP40",
+   "preco": 439.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df105f",
+   "product_id": "6a3e9f1164a9e1e30880a27d",
+   "cod_origem": "HBP1",
+   "preco": 7.29,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1060",
+   "product_id": "6a3e9f1164a9e1e30880a27e",
+   "cod_origem": "HBP2",
+   "preco": 14.58,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1061",
+   "product_id": "6a3e9f1164a9e1e30880a27f",
+   "cod_origem": "HBP3",
+   "preco": 21.87,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1062",
+   "product_id": "6a3e9f1164a9e1e30880a280",
+   "cod_origem": "HBP4",
+   "preco": 29.16,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1063",
+   "product_id": "6a3e9f1164a9e1e30880a281",
+   "cod_origem": "HBP5",
+   "preco": 36.45,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1064",
+   "product_id": "6a3e9f1164a9e1e30880a282",
+   "cod_origem": "HBP6",
+   "preco": 43.74,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1065",
+   "product_id": "6a3e9f1164a9e1e30880a283",
+   "cod_origem": "HBP7",
+   "preco": 51.03,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1066",
+   "product_id": "6a3e9f1164a9e1e30880a284",
+   "cod_origem": "HBP8",
+   "preco": 58.32,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1067",
+   "product_id": "6a3e9f1164a9e1e30880a285",
+   "cod_origem": "HBP9",
+   "preco": 65.61,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1068",
+   "product_id": "6a3e9f1164a9e1e30880a286",
+   "cod_origem": "HBP10",
+   "preco": 72.9,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1069",
+   "product_id": "6a3e9f1164a9e1e30880a287",
+   "cod_origem": "HBE1",
+   "preco": 9.72,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df106a",
+   "product_id": "6a3e9f1164a9e1e30880a288",
+   "cod_origem": "HBE2",
+   "preco": 19.44,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df106b",
+   "product_id": "6a3e9f1164a9e1e30880a289",
+   "cod_origem": "HBE3",
+   "preco": 29.16,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df106c",
+   "product_id": "6a3e9f1164a9e1e30880a28a",
+   "cod_origem": "HBE4",
+   "preco": 38.88,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df106d",
+   "product_id": "6a3e9f1164a9e1e30880a28b",
+   "cod_origem": "HBE5",
+   "preco": 48.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df106e",
+   "product_id": "6a3e9f1164a9e1e30880a28c",
+   "cod_origem": "HBE6",
+   "preco": 58.32,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df106f",
+   "product_id": "6a3e9f1164a9e1e30880a28d",
+   "cod_origem": "HBE7",
+   "preco": 68.04,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1070",
+   "product_id": "6a3e9f1164a9e1e30880a28e",
+   "cod_origem": "HBE8",
+   "preco": 77.76,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1071",
+   "product_id": "6a3e9f1164a9e1e30880a28f",
+   "cod_origem": "HBE9",
+   "preco": 87.48,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1072",
+   "product_id": "6a3e9f1164a9e1e30880a290",
+   "cod_origem": "HBE10",
+   "preco": 97.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1073",
+   "product_id": "6a3e9f1164a9e1e30880a29b",
+   "cod_origem": "HBI1",
+   "preco": 12.06,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1074",
+   "product_id": "6a3e9f1164a9e1e30880a29c",
+   "cod_origem": "HBI2",
+   "preco": 24.12,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1075",
+   "product_id": "6a3e9f1164a9e1e30880a29d",
+   "cod_origem": "HBI3",
+   "preco": 36.18,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1076",
+   "product_id": "6a3e9f1164a9e1e30880a29e",
+   "cod_origem": "HBI4",
+   "preco": 48.24,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1077",
+   "product_id": "6a3e9f1164a9e1e30880a29f",
+   "cod_origem": "HBI5",
+   "preco": 60.3,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1078",
+   "product_id": "6a3e9f1164a9e1e30880a2a0",
+   "cod_origem": "HBI6",
+   "preco": 72.36,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1079",
+   "product_id": "6a3e9f1164a9e1e30880a2a1",
+   "cod_origem": "HBI7",
+   "preco": 84.42,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df107a",
+   "product_id": "6a3e9f1164a9e1e30880a2a2",
+   "cod_origem": "HBI8",
+   "preco": 96.48,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df107b",
+   "product_id": "6a3e9f1164a9e1e30880a2a3",
+   "cod_origem": "HBI9",
+   "preco": 108.54,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df107c",
+   "product_id": "6a3e9f1164a9e1e30880a2a4",
+   "cod_origem": "HBI10",
+   "preco": 120.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df107d",
+   "product_id": "6a3fc1585187527190c4c1d0",
+   "cod_origem": "HSPP1",
+   "preco": 7.92,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df107e",
+   "product_id": "6a3fc1585187527190c4c1d1",
+   "cod_origem": "HSPP2",
+   "preco": 15.84,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df107f",
+   "product_id": "6a3fc1585187527190c4c1d2",
+   "cod_origem": "HSPP3",
+   "preco": 23.76,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1080",
+   "product_id": "6a3fc1585187527190c4c1d3",
+   "cod_origem": "HSPP4",
+   "preco": 31.68,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1081",
+   "product_id": "6a3fc1585187527190c4c1d4",
+   "cod_origem": "HSPP5",
+   "preco": 39.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1082",
+   "product_id": "6a3fc1585187527190c4c1d5",
+   "cod_origem": "HSPP6",
+   "preco": 47.52,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1083",
+   "product_id": "6a3fc1585187527190c4c1d6",
+   "cod_origem": "HSPP7",
+   "preco": 55.44,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1084",
+   "product_id": "6a3fc1585187527190c4c1d7",
+   "cod_origem": "HSPP8",
+   "preco": 63.36,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1085",
+   "product_id": "6a3fc1585187527190c4c1d8",
+   "cod_origem": "HSPP9",
+   "preco": 71.28,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1086",
+   "product_id": "6a3fc1585187527190c4c1d9",
+   "cod_origem": "HSPP10",
+   "preco": 79.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1087",
+   "product_id": "6b31b2d0816524082c0b300c",
+   "cod_origem": "ANI-N060-01",
+   "preco": 26.28,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1088",
+   "product_id": "6b31b2d0816524082c0b300d",
+   "cod_origem": "ANI-N061-01",
+   "preco": 26.28,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1089",
+   "product_id": "6b31b2d0816524082c0b300e",
+   "cod_origem": "ANI-N060-02",
+   "preco": 52.56,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df108a",
+   "product_id": "6b31b2d0816524082c0b300f",
+   "cod_origem": "ANI-N061-02",
+   "preco": 52.56,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df108b",
+   "product_id": "6b31b2d0816524082c0b3010",
+   "cod_origem": "ANI-N060-03",
+   "preco": 78.84,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df108c",
+   "product_id": "6b31b2d0816524082c0b3011",
+   "cod_origem": "ANI-N061-03",
+   "preco": 78.84,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df108d",
+   "product_id": "6b31b2d0816524082c0b3012",
+   "cod_origem": "ANI-N060-04",
+   "preco": 105.12,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df108e",
+   "product_id": "6b31b2d0816524082c0b3013",
+   "cod_origem": "ANI-N061-04",
+   "preco": 105.12,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df108f",
+   "product_id": "6b31b2d0816524082c0b3014",
+   "cod_origem": "ANI-N060-05",
+   "preco": 131.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1090",
+   "product_id": "6b31b2d0816524082c0b3015",
+   "cod_origem": "ANI-N061-05",
+   "preco": 131.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1091",
+   "product_id": "6b31b2d0816524082c0b3016",
+   "cod_origem": "ANI-N060-10",
+   "preco": 262.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1092",
+   "product_id": "6b31b2d0816524082c0b3017",
+   "cod_origem": "ANI-N061-10",
+   "preco": 262.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1093",
+   "product_id": "6b31b2d0816524082c0b3018",
+   "cod_origem": "ANI-N060-15",
+   "preco": 394.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1094",
+   "product_id": "6b31b2d0816524082c0b3019",
+   "cod_origem": "ANI-N061-15",
+   "preco": 394.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1095",
+   "product_id": "6b31b2d0816524082c0b301a",
+   "cod_origem": "ANI-N060-20",
+   "preco": 525.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1096",
+   "product_id": "6b31b2d0816524082c0b301b",
+   "cod_origem": "ANI-N061-20",
+   "preco": 525.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1097",
+   "product_id": "6b31b2d0816524082c0b301c",
+   "cod_origem": "ANI-N060-25",
+   "preco": 657,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1098",
+   "product_id": "6b31b2d0816524082c0b301d",
+   "cod_origem": "ANI-N061-25",
+   "preco": 657,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df1099",
+   "product_id": "6b31b2d0816524082c0b301e",
+   "cod_origem": "ANI-N060-30",
+   "preco": 788.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df109a",
+   "product_id": "6b31b2d0816524082c0b301f",
+   "cod_origem": "ANI-N061-30",
+   "preco": 788.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df109b",
+   "product_id": "6b31b2d0816524082c0b3020",
+   "cod_origem": "ANI-N065-05",
+   "preco": 224.1,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df109c",
+   "product_id": "6b31b2d0816524082c0b3021",
+   "cod_origem": "ANI-N065-10",
+   "preco": 448.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df109d",
+   "product_id": "6b31b2d0816524082c0b3022",
+   "cod_origem": "ANI-N065-20",
+   "preco": 896.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df109e",
+   "product_id": "6b31b2d0816524082c0b3023",
+   "cod_origem": "ANI-N065-25",
+   "preco": 1120.5,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df109f",
+   "product_id": "6b31b2d0816524082c0b3024",
+   "cod_origem": "ANI-N063-2.5",
+   "preco": 100.13,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df10a0",
+   "product_id": "6b31b2d0816524082c0b3025",
+   "cod_origem": "ANI-N063-5",
+   "preco": 200.25,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df10a1",
+   "product_id": "6b31b2d0816524082c0b3026",
+   "cod_origem": "ANI-N063-10",
+   "preco": 400.5,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df10a2",
+   "product_id": "6b31b2d0816524082c0b3027",
+   "cod_origem": "ANI-N063-20",
+   "preco": 801,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df10a3",
+   "product_id": "6b31b2d0816524082c0b3028",
+   "cod_origem": "ANI-N063-25",
+   "preco": 1001.25,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df10a4",
+   "product_id": "6b31b2d0816524082c0b3029",
+   "cod_origem": "ANI-N070-01",
+   "preco": 9.18,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df10a5",
+   "product_id": "6b31b2d0816524082c0b302a",
+   "cod_origem": "ANI-N071-01",
+   "preco": 9.18,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df10a6",
+   "product_id": "6b31b2d0816524082c0b302b",
+   "cod_origem": "ANI-N070-02",
+   "preco": 18.36,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df10a7",
+   "product_id": "6b31b2d0816524082c0b302c",
+   "cod_origem": "ANI-N071-02",
+   "preco": 18.36,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df10a8",
+   "product_id": "6b31b2d0816524082c0b302d",
+   "cod_origem": "ANI-N070-03",
+   "preco": 27.54,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df10a9",
+   "product_id": "6b31b2d0816524082c0b302e",
+   "cod_origem": "ANI-N071-03",
+   "preco": 27.54,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df10aa",
+   "product_id": "6b31b2d0816524082c0b302f",
+   "cod_origem": "ANI-N070-04",
+   "preco": 36.72,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df10ab",
+   "product_id": "6b31b2d0816524082c0b3030",
+   "cod_origem": "ANI-N071-04",
+   "preco": 36.72,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df10ac",
+   "product_id": "6b31b2d0816524082c0b3031",
+   "cod_origem": "ANI-N070-05",
+   "preco": 45.9,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df10ad",
+   "product_id": "6b31b2d0816524082c0b3032",
+   "cod_origem": "ANI-N071-05",
+   "preco": 45.9,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df10ae",
+   "product_id": "6b31b2d0816524082c0b3033",
+   "cod_origem": "ANI-N070-10",
+   "preco": 91.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df10af",
+   "product_id": "6b31b2d0816524082c0b3034",
+   "cod_origem": "ANI-N071-10",
+   "preco": 91.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8280e8c3ac2df10b0",
+   "product_id": "6b31b2d0816524082c0b3035",
+   "cod_origem": "ANI-N070-15",
+   "preco": 137.7,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038944",
+   "product_id": "6b31b2d0816524082c0b3036",
+   "cod_origem": "ANI-N071-15",
+   "preco": 137.7,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038945",
+   "product_id": "6b31b2d0816524082c0b3037",
+   "cod_origem": "ANI-N070-25",
+   "preco": 229.5,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038946",
+   "product_id": "6b31b2d0816524082c0b3038",
+   "cod_origem": "ANI-N071-25",
+   "preco": 229.5,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038947",
+   "product_id": "6b31b2d0816524082c0b3039",
+   "cod_origem": "ANI-N066-05",
+   "preco": 141.3,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038948",
+   "product_id": "6b31b2d0816524082c0b303a",
+   "cod_origem": "ANI-N066-10",
+   "preco": 282.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038949",
+   "product_id": "6b31b2d0816524082c0b303b",
+   "cod_origem": "ANI-N066-15",
+   "preco": 423.9,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503894a",
+   "product_id": "6b31b2d0816524082c0b303c",
+   "cod_origem": "ANI-N066-20",
+   "preco": 565.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503894b",
+   "product_id": "6b31b2d0816524082c0b303d",
+   "cod_origem": "HBP0.5",
+   "preco": 3.65,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503894c",
+   "product_id": "6b31b2d0816524082c0b303e",
+   "cod_origem": "HBE0.5",
+   "preco": 4.86,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503894d",
+   "product_id": "6b31b2d0816524082c0b303f",
+   "cod_origem": "HBI0.5",
+   "preco": 6.03,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503894e",
+   "product_id": "6b31b2d0816524082c0b3040",
+   "cod_origem": "DUM-N060-06",
+   "preco": 66.42,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503894f",
+   "product_id": "6b31b2d0816524082c0b3041",
+   "cod_origem": "DUM-N060-08",
+   "preco": 88.56,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038950",
+   "product_id": "6b31b2d0816524082c0b3042",
+   "cod_origem": "DUM-N060-10",
+   "preco": 110.7,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038951",
+   "product_id": "6b31b2d0816524082c0b3043",
+   "cod_origem": "DUM-N060-12",
+   "preco": 132.84,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038952",
+   "product_id": "6b31b2d0816524082c0b3044",
+   "cod_origem": "DUM-N060-14",
+   "preco": 154.98,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038953",
+   "product_id": "6b31b2d0816524082c0b3045",
+   "cod_origem": "DUM-N060-16",
+   "preco": 177.12,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038954",
+   "product_id": "6b31b2d0816524082c0b3046",
+   "cod_origem": "DUM-N060-18",
+   "preco": 199.26,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038955",
+   "product_id": "6b31b2d0816524082c0b3047",
+   "cod_origem": "DUM-N060-20",
+   "preco": 221.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038956",
+   "product_id": "6b31b2d0816524082c0b3048",
+   "cod_origem": "DUM-N060-22",
+   "preco": 243.54,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038957",
+   "product_id": "6b31b2d0816524082c0b3049",
+   "cod_origem": "DUM-N060-24",
+   "preco": 265.68,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038958",
+   "product_id": "6b31b2d0816524082c0b304a",
+   "cod_origem": "DUM-N060-26",
+   "preco": 287.82,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038959",
+   "product_id": "6b31b2d0816524082c0b304b",
+   "cod_origem": "DUM-N060-28",
+   "preco": 309.96,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503895a",
+   "product_id": "6b31b2d0816524082c0b304c",
+   "cod_origem": "DUM-N060-30",
+   "preco": 332.1,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503895b",
+   "product_id": "6b31b2d0816524082c0b304d",
+   "cod_origem": "DUM-N060-32",
+   "preco": 354.24,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503895c",
+   "product_id": "6b31b2d0816524082c0b304e",
+   "cod_origem": "DUM-N060-34",
+   "preco": 376.38,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503895d",
+   "product_id": "6b31b2d0816524082c0b304f",
+   "cod_origem": "DUM-N060-36",
+   "preco": 398.52,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503895e",
+   "product_id": "6b31b2d0816524082c0b3050",
+   "cod_origem": "DUM-N060-38",
+   "preco": 420.66,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503895f",
+   "product_id": "6b31b2d0816524082c0b3051",
+   "cod_origem": "DUM-N060-40",
+   "preco": 442.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038960",
+   "product_id": "6b31b2d0816524082c0b3052",
+   "cod_origem": "DUM-N060-42",
+   "preco": 464.94,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038961",
+   "product_id": "6b31b2d0816524082c0b3053",
+   "cod_origem": "DUM-N060-44",
+   "preco": 487.08,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038962",
+   "product_id": "6b31b2d0816524082c0b3054",
+   "cod_origem": "DUM-N060-46",
+   "preco": 509.22,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038963",
+   "product_id": "6b31b2d0816524082c0b3055",
+   "cod_origem": "DUM-N060-48",
+   "preco": 531.36,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038964",
+   "product_id": "6b31b2d0816524082c0b3056",
+   "cod_origem": "DUM-N060-50",
+   "preco": 553.5,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038965",
+   "product_id": "6b31b2d0816524082c0b3057",
+   "cod_origem": "DUM-N061-06",
+   "preco": 79.38,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038966",
+   "product_id": "6b31b2d0816524082c0b3058",
+   "cod_origem": "DUM-N061-08",
+   "preco": 105.84,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038967",
+   "product_id": "6b31b2d0816524082c0b3059",
+   "cod_origem": "DUM-N061-10",
+   "preco": 132.3,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038968",
+   "product_id": "6b31b2d0816524082c0b305a",
+   "cod_origem": "DUM-N061-12",
+   "preco": 158.76,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038969",
+   "product_id": "6b31b2d0816524082c0b305b",
+   "cod_origem": "DUM-N061-14",
+   "preco": 185.22,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503896a",
+   "product_id": "6b31b2d0816524082c0b305c",
+   "cod_origem": "DUM-N061-16",
+   "preco": 211.68,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503896b",
+   "product_id": "6b31b2d0816524082c0b305d",
+   "cod_origem": "DUM-N061-18",
+   "preco": 238.14,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503896c",
+   "product_id": "6b31b2d0816524082c0b305e",
+   "cod_origem": "DUM-N061-20",
+   "preco": 264.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503896d",
+   "product_id": "6b31b2d0816524082c0b305f",
+   "cod_origem": "DUM-N061-22",
+   "preco": 291.06,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503896e",
+   "product_id": "6b31b2d0816524082c0b3060",
+   "cod_origem": "DUM-N061-24",
+   "preco": 317.52,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503896f",
+   "product_id": "6b31b2d0816524082c0b3061",
+   "cod_origem": "DUM-N061-26",
+   "preco": 343.98,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038970",
+   "product_id": "6b31b2d0816524082c0b3062",
+   "cod_origem": "DUM-N061-28",
+   "preco": 370.44,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038971",
+   "product_id": "6b31b2d0816524082c0b3063",
+   "cod_origem": "DUM-N061-30",
+   "preco": 396.9,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038972",
+   "product_id": "6b31b2d0816524082c0b3064",
+   "cod_origem": "DUM-N061-32",
+   "preco": 423.36,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038973",
+   "product_id": "6b31b2d0816524082c0b3065",
+   "cod_origem": "DUM-N061-34",
+   "preco": 449.82,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038974",
+   "product_id": "6b31b2d0816524082c0b3066",
+   "cod_origem": "DUM-N061-36",
+   "preco": 476.28,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038975",
+   "product_id": "6b31b2d0816524082c0b3067",
+   "cod_origem": "DUM-N061-38",
+   "preco": 502.74,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038976",
+   "product_id": "6b31b2d0816524082c0b3068",
+   "cod_origem": "DUM-N061-40",
+   "preco": 529.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038977",
+   "product_id": "6b31b2d0816524082c0b3069",
+   "cod_origem": "DUM-N061-42",
+   "preco": 555.66,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038978",
+   "product_id": "6b31b2d0816524082c0b306a",
+   "cod_origem": "DUM-N061-44",
+   "preco": 582.12,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038979",
+   "product_id": "6b31b2d0816524082c0b306b",
+   "cod_origem": "DUM-N061-46",
+   "preco": 608.58,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503897a",
+   "product_id": "6b31b2d0816524082c0b306c",
+   "cod_origem": "DUM-N061-48",
+   "preco": 635.04,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503897b",
+   "product_id": "6b31b2d0816524082c0b306d",
+   "cod_origem": "DUM-N061-50",
+   "preco": 661.5,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503897c",
+   "product_id": "6b31b2d0816524082c0b306e",
+   "cod_origem": "DUM-N062-06",
+   "preco": 76.14,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503897d",
+   "product_id": "6b31b2d0816524082c0b306f",
+   "cod_origem": "DUM-N062-08",
+   "preco": 101.52,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503897e",
+   "product_id": "6b31b2d064d79b9c959191d4",
+   "cod_origem": "DUM-N062-10",
+   "preco": 126.9,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503897f",
+   "product_id": "6b31b2d064d79b9c959191d5",
+   "cod_origem": "DUM-N062-12",
+   "preco": 152.28,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038980",
+   "product_id": "6b31b2d064d79b9c959191d6",
+   "cod_origem": "DUM-N062-14",
+   "preco": 177.66,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038981",
+   "product_id": "6b31b2d064d79b9c959191d7",
+   "cod_origem": "DUM-N062-16",
+   "preco": 203.04,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038982",
+   "product_id": "6b31b2d064d79b9c959191d8",
+   "cod_origem": "DUM-N062-18",
+   "preco": 228.42,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038983",
+   "product_id": "6b31b2d064d79b9c959191d9",
+   "cod_origem": "DUM-N062-20",
+   "preco": 253.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038984",
+   "product_id": "6b31b2d064d79b9c959191da",
+   "cod_origem": "DUM-N062-22",
+   "preco": 279.18,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038985",
+   "product_id": "6b31b2d064d79b9c959191db",
+   "cod_origem": "DUM-N062-24",
+   "preco": 304.56,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038986",
+   "product_id": "6b31b2d064d79b9c959191dc",
+   "cod_origem": "DUM-N062-26",
+   "preco": 329.94,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038987",
+   "product_id": "6b31b2d064d79b9c959191dd",
+   "cod_origem": "DUM-N062-28",
+   "preco": 355.32,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038988",
+   "product_id": "6b31b2d064d79b9c959191de",
+   "cod_origem": "DUM-N062-30",
+   "preco": 380.7,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038989",
+   "product_id": "6b31b2d064d79b9c959191df",
+   "cod_origem": "DUM-N062-32",
+   "preco": 406.08,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503898a",
+   "product_id": "6b31b2d064d79b9c959191e0",
+   "cod_origem": "DUM-N062-34",
+   "preco": 431.46,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503898b",
+   "product_id": "6b31b2d064d79b9c959191e1",
+   "cod_origem": "DUM-N062-36",
+   "preco": 456.84,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503898c",
+   "product_id": "6b31b2d064d79b9c959191e2",
+   "cod_origem": "DUM-N062-38",
+   "preco": 482.22,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503898d",
+   "product_id": "6b31b2d064d79b9c959191e3",
+   "cod_origem": "DUM-N062-40",
+   "preco": 507.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503898e",
+   "product_id": "6b31b2d064d79b9c959191e4",
+   "cod_origem": "DUM-N062-42",
+   "preco": 532.98,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503898f",
+   "product_id": "6b31b2d064d79b9c959191e5",
+   "cod_origem": "DUM-N062-44",
+   "preco": 558.36,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038990",
+   "product_id": "6b31b2d064d79b9c959191e6",
+   "cod_origem": "DUM-N062-46",
+   "preco": 583.74,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038991",
+   "product_id": "6b31b2d064d79b9c959191e7",
+   "cod_origem": "DUM-N062-48",
+   "preco": 609.12,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038992",
+   "product_id": "6b31b2d064d79b9c959191e8",
+   "cod_origem": "DUM-N062-50",
+   "preco": 634.5,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038993",
+   "product_id": "6b31b2d064d79b9c959191e9",
+   "cod_origem": "DUM-N063-06",
+   "preco": 90.18,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038994",
+   "product_id": "6b31b2d064d79b9c959191ea",
+   "cod_origem": "DUM-N063-08",
+   "preco": 120.24,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038995",
+   "product_id": "6b31b2d064d79b9c959191eb",
+   "cod_origem": "DUM-N063-10",
+   "preco": 150.3,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038996",
+   "product_id": "6b31b2d064d79b9c959191ec",
+   "cod_origem": "DUM-N063-12",
+   "preco": 180.36,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038997",
+   "product_id": "6b31b2d064d79b9c959191ed",
+   "cod_origem": "DUM-N063-14",
+   "preco": 210.42,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038998",
+   "product_id": "6b31b2d064d79b9c959191ee",
+   "cod_origem": "DUM-N063-16",
+   "preco": 240.48,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f95038999",
+   "product_id": "6b31b2d064d79b9c959191ef",
+   "cod_origem": "DUM-N063-18",
+   "preco": 270.54,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503899a",
+   "product_id": "6b31b2d064d79b9c959191f0",
+   "cod_origem": "DUM-N063-20",
+   "preco": 300.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503899b",
+   "product_id": "6b31b2d064d79b9c959191f1",
+   "cod_origem": "DUM-N063-22",
+   "preco": 330.66,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503899c",
+   "product_id": "6b31b2d064d79b9c959191f2",
+   "cod_origem": "DUM-N063-24",
+   "preco": 360.72,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503899d",
+   "product_id": "6b31b2d064d79b9c959191f3",
+   "cod_origem": "DUM-N063-26",
+   "preco": 390.78,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503899e",
+   "product_id": "6b31b2d064d79b9c959191f4",
+   "cod_origem": "DUM-N063-28",
+   "preco": 420.84,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f9503899f",
+   "product_id": "6b31b2d064d79b9c959191f5",
+   "cod_origem": "DUM-N063-30",
+   "preco": 450.9,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f950389a0",
+   "product_id": "6b31b2d064d79b9c959191f6",
+   "cod_origem": "DUM-N063-32",
+   "preco": 480.96,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f950389a1",
+   "product_id": "6b31b2d064d79b9c959191f7",
+   "cod_origem": "DUM-N063-34",
+   "preco": 511.02,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f950389a2",
+   "product_id": "6b31b2d064d79b9c959191f8",
+   "cod_origem": "DUM-N063-36",
+   "preco": 541.08,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f950389a3",
+   "product_id": "6b31b2d064d79b9c959191f9",
+   "cod_origem": "DUM-N063-38",
+   "preco": 571.14,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f950389a4",
+   "product_id": "6b31b2d064d79b9c959191fa",
+   "cod_origem": "DUM-N063-40",
+   "preco": 601.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f950389a5",
+   "product_id": "6b31b2d064d79b9c959191fb",
+   "cod_origem": "DUM-N063-42",
+   "preco": 631.26,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f950389a6",
+   "product_id": "6b31b2d064d79b9c959191fc",
+   "cod_origem": "DUM-N063-44",
+   "preco": 661.32,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d843ef345f950389a7",
+   "product_id": "6b31b2d064d79b9c959191fd",
+   "cod_origem": "DUM-N063-46",
+   "preco": 691.38,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fee1",
+   "product_id": "6b31b2d064d79b9c959191fe",
+   "cod_origem": "DUM-N063-48",
+   "preco": 721.44,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fee2",
+   "product_id": "6b31b2d064d79b9c959191ff",
+   "cod_origem": "DUM-N063-50",
+   "preco": 751.5,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fee3",
+   "product_id": "6b31b2d064d79b9c95919200",
+   "cod_origem": "DUM-N064-06",
+   "preco": 105.3,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fee4",
+   "product_id": "6b31b2d064d79b9c95919201",
+   "cod_origem": "DUM-N064-08",
+   "preco": 140.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fee5",
+   "product_id": "6b31b2d064d79b9c95919202",
+   "cod_origem": "DUM-N064-10",
+   "preco": 175.5,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fee6",
+   "product_id": "6b31b2d064d79b9c95919203",
+   "cod_origem": "DUM-N064-12",
+   "preco": 210.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fee7",
+   "product_id": "6b31b2d064d79b9c95919204",
+   "cod_origem": "DUM-N064-14",
+   "preco": 245.7,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fee8",
+   "product_id": "6b31b2d064d79b9c95919205",
+   "cod_origem": "DUM-N064-16",
+   "preco": 280.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fee9",
+   "product_id": "6b31b2d064d79b9c95919206",
+   "cod_origem": "DUM-N064-18",
+   "preco": 315.9,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104feea",
+   "product_id": "6b31b2d064d79b9c95919207",
+   "cod_origem": "DUM-N064-20",
+   "preco": 351,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104feeb",
+   "product_id": "6b31b2d064d79b9c95919208",
+   "cod_origem": "DUM-N064-22",
+   "preco": 386.1,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104feec",
+   "product_id": "6b31b2d064d79b9c95919209",
+   "cod_origem": "DUM-N064-24",
+   "preco": 421.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104feed",
+   "product_id": "6b31b2d064d79b9c9591920a",
+   "cod_origem": "DUM-N064-26",
+   "preco": 456.3,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104feee",
+   "product_id": "6b31b2d064d79b9c9591920b",
+   "cod_origem": "DUM-N064-28",
+   "preco": 491.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104feef",
+   "product_id": "6b31b2d064d79b9c9591920c",
+   "cod_origem": "DUM-N064-30",
+   "preco": 526.5,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fef0",
+   "product_id": "6b31b2d064d79b9c9591920d",
+   "cod_origem": "DUM-N064-32",
+   "preco": 561.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fef1",
+   "product_id": "6b31b2d064d79b9c9591920e",
+   "cod_origem": "DUM-N064-34",
+   "preco": 596.7,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fef2",
+   "product_id": "6b31b2d064d79b9c9591920f",
+   "cod_origem": "DUM-N064-36",
+   "preco": 631.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fef3",
+   "product_id": "6b31b2d064d79b9c95919210",
+   "cod_origem": "DUM-N064-38",
+   "preco": 666.9,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fef4",
+   "product_id": "6b31b2d064d79b9c95919211",
+   "cod_origem": "DUM-N064-40",
+   "preco": 702,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fef5",
+   "product_id": "6b31b2d064d79b9c95919212",
+   "cod_origem": "DUM-N064-42",
+   "preco": 737.1,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fef6",
+   "product_id": "6b31b2d064d79b9c95919213",
+   "cod_origem": "DUM-N064-44",
+   "preco": 772.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fef7",
+   "product_id": "6b31b2d064d79b9c95919214",
+   "cod_origem": "DUM-N064-46",
+   "preco": 807.3,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fef8",
+   "product_id": "6b31b2d064d79b9c95919215",
+   "cod_origem": "DUM-N064-48",
+   "preco": 842.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fef9",
+   "product_id": "6b31b2d064d79b9c95919216",
+   "cod_origem": "DUM-N064-50",
+   "preco": 877.5,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fefa",
+   "product_id": "6b31b2d064d79b9c95919217",
+   "cod_origem": "DUM-N065-06",
+   "preco": 122.04,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fefb",
+   "product_id": "6b31b2d064d79b9c95919218",
+   "cod_origem": "DUM-N065-08",
+   "preco": 162.72,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fefc",
+   "product_id": "6b31b2d064d79b9c95919219",
+   "cod_origem": "DUM-N065-10",
+   "preco": 203.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fefd",
+   "product_id": "6b31b2d064d79b9c9591921a",
+   "cod_origem": "DUM-N065-12",
+   "preco": 244.08,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104fefe",
+   "product_id": "6b31b2d064d79b9c9591921b",
+   "cod_origem": "DUM-N065-14",
+   "preco": 284.76,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104feff",
+   "product_id": "6b31b2d064d79b9c9591921c",
+   "cod_origem": "DUM-N065-16",
+   "preco": 325.44,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff00",
+   "product_id": "6b31b2d064d79b9c9591921d",
+   "cod_origem": "DUM-N065-18",
+   "preco": 366.12,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff01",
+   "product_id": "6b31b2d064d79b9c9591921e",
+   "cod_origem": "DUM-N065-20",
+   "preco": 406.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff02",
+   "product_id": "6b31b2d064d79b9c9591921f",
+   "cod_origem": "DUM-N065-22",
+   "preco": 447.48,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff03",
+   "product_id": "6b31b2d064d79b9c95919220",
+   "cod_origem": "DUM-N065-24",
+   "preco": 488.16,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff04",
+   "product_id": "6b31b2d064d79b9c95919221",
+   "cod_origem": "DUM-N065-26",
+   "preco": 528.84,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff05",
+   "product_id": "6b31b2d064d79b9c95919222",
+   "cod_origem": "DUM-N065-28",
+   "preco": 569.52,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff06",
+   "product_id": "6b31b2d064d79b9c95919223",
+   "cod_origem": "DUM-N065-30",
+   "preco": 610.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff07",
+   "product_id": "6b31b2d064d79b9c95919224",
+   "cod_origem": "DUM-N065-32",
+   "preco": 650.88,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff08",
+   "product_id": "6b31b2d064d79b9c95919225",
+   "cod_origem": "DUM-N065-34",
+   "preco": 691.56,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff09",
+   "product_id": "6b31b2d064d79b9c95919226",
+   "cod_origem": "DUM-N065-36",
+   "preco": 732.24,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff0a",
+   "product_id": "6b31b2d064d79b9c95919227",
+   "cod_origem": "DUM-N065-38",
+   "preco": 772.92,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff0b",
+   "product_id": "6b31b2d064d79b9c95919228",
+   "cod_origem": "DUM-N065-40",
+   "preco": 813.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff0c",
+   "product_id": "6b31b2d064d79b9c95919229",
+   "cod_origem": "DUM-N065-42",
+   "preco": 854.28,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff0d",
+   "product_id": "6b31b2d064d79b9c9591922a",
+   "cod_origem": "DUM-N065-44",
+   "preco": 894.96,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff0e",
+   "product_id": "6b31b2d064d79b9c9591922b",
+   "cod_origem": "DUM-N065-46",
+   "preco": 935.64,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff0f",
+   "product_id": "6b31b2d064d79b9c9591922c",
+   "cod_origem": "DUM-N065-48",
+   "preco": 976.32,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff10",
+   "product_id": "6b31b2d064d79b9c9591922d",
+   "cod_origem": "DUM-N065-50",
+   "preco": 1017,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff11",
+   "product_id": "6b31b2d064d79b9c9591922e",
+   "cod_origem": "DUM-N045-06",
+   "preco": 83.7,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff12",
+   "product_id": "6b31b2d064d79b9c9591922f",
+   "cod_origem": "DUM-N045-08",
+   "preco": 111.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff13",
+   "product_id": "6b31b2d064d79b9c95919230",
+   "cod_origem": "DUM-N045-10",
+   "preco": 139.5,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff14",
+   "product_id": "6b31b2d064d79b9c95919231",
+   "cod_origem": "DUM-N045-12",
+   "preco": 167.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff15",
+   "product_id": "6b31b2d064d79b9c95919232",
+   "cod_origem": "DUM-N045-14",
+   "preco": 195.3,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff16",
+   "product_id": "6b31b2d064d79b9c95919233",
+   "cod_origem": "DUM-N045-16",
+   "preco": 223.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff17",
+   "product_id": "6b31b2d064d79b9c95919234",
+   "cod_origem": "DUM-N045-18",
+   "preco": 251.1,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff18",
+   "product_id": "6b31b2d064d79b9c95919235",
+   "cod_origem": "DUM-N045-20",
+   "preco": 279,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff19",
+   "product_id": "6b31b2d064d79b9c95919236",
+   "cod_origem": "DUM-N045-22",
+   "preco": 306.9,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff1a",
+   "product_id": "6b31b2d064d79b9c95919237",
+   "cod_origem": "DUM-N045-24",
+   "preco": 334.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff1b",
+   "product_id": "6b31b2d0c8a9a85785d66f7d",
+   "cod_origem": "DUM-N045-26",
+   "preco": 362.7,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff1c",
+   "product_id": "6b31b2d0c8a9a85785d66f7e",
+   "cod_origem": "DUM-N045-28",
+   "preco": 390.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff1d",
+   "product_id": "6b31b2d0c8a9a85785d66f7f",
+   "cod_origem": "DUM-N045-30",
+   "preco": 418.5,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff1e",
+   "product_id": "6b31b2d0c8a9a85785d66f80",
+   "cod_origem": "DUM-N045-32",
+   "preco": 446.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff1f",
+   "product_id": "6b31b2d0c8a9a85785d66f81",
+   "cod_origem": "DUM-N045-34",
+   "preco": 474.3,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff20",
+   "product_id": "6b31b2d0c8a9a85785d66f82",
+   "cod_origem": "DUM-N045-36",
+   "preco": 502.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff21",
+   "product_id": "6b31b2d0c8a9a85785d66f83",
+   "cod_origem": "DUM-N045-38",
+   "preco": 530.1,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff22",
+   "product_id": "6b31b2d0c8a9a85785d66f84",
+   "cod_origem": "DUM-N045-40",
+   "preco": 558,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff23",
+   "product_id": "6b31b2d0c8a9a85785d66f85",
+   "cod_origem": "DUM-N045-42",
+   "preco": 585.9,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff24",
+   "product_id": "6b31b2d0c8a9a85785d66f86",
+   "cod_origem": "DUM-N045-44",
+   "preco": 613.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff25",
+   "product_id": "6b31b2d0c8a9a85785d66f87",
+   "cod_origem": "DUM-N045-46",
+   "preco": 641.7,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff26",
+   "product_id": "6b31b2d0c8a9a85785d66f88",
+   "cod_origem": "DUM-N045-48",
+   "preco": 669.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff27",
+   "product_id": "6b31b2d0c8a9a85785d66f89",
+   "cod_origem": "AF-004-06",
+   "preco": 186.96,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff28",
+   "product_id": "6b31b2d0c8a9a85785d66f8a",
+   "cod_origem": "AF-004-08",
+   "preco": 249.28,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff29",
+   "product_id": "6b31b2d0c8a9a85785d66f8b",
+   "cod_origem": "AF-004-10",
+   "preco": 311.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff2a",
+   "product_id": "6b31b2d0c8a9a85785d66f8c",
+   "cod_origem": "AF-004-12",
+   "preco": 373.92,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff2b",
+   "product_id": "6b31b2d0c8a9a85785d66f8d",
+   "cod_origem": "AF-004-14",
+   "preco": 436.24,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff2c",
+   "product_id": "6b31b2d0c8a9a85785d66f8e",
+   "cod_origem": "AF-004-16",
+   "preco": 498.56,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff2d",
+   "product_id": "6b31b2d0c8a9a85785d66f8f",
+   "cod_origem": "AF-004-18",
+   "preco": 560.88,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff2e",
+   "product_id": "6b31b2d0c8a9a85785d66f90",
+   "cod_origem": "AF-004-20",
+   "preco": 623.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff2f",
+   "product_id": "6b31b2d0c8a9a85785d66f91",
+   "cod_origem": "AF-004-22",
+   "preco": 685.52,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff30",
+   "product_id": "6b31b2d0c8a9a85785d66f92",
+   "cod_origem": "AF-004-24",
+   "preco": 747.84,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff31",
+   "product_id": "6b31b2d0c8a9a85785d66f93",
+   "cod_origem": "AF-004-26",
+   "preco": 810.16,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff32",
+   "product_id": "6b31b2d0c8a9a85785d66f94",
+   "cod_origem": "AF-004-28",
+   "preco": 872.48,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff33",
+   "product_id": "6b31b2d0c8a9a85785d66f95",
+   "cod_origem": "AF-004-30",
+   "preco": 934.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff34",
+   "product_id": "6b31b2d0c8a9a85785d66f96",
+   "cod_origem": "AF-004-32",
+   "preco": 997.12,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff35",
+   "product_id": "6b31b2d0c8a9a85785d66f97",
+   "cod_origem": "AF-004-34",
+   "preco": 1059.44,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff36",
+   "product_id": "6b31b2d0c8a9a85785d66f98",
+   "cod_origem": "AF-004-36",
+   "preco": 1121.76,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff37",
+   "product_id": "6b31b2d0c8a9a85785d66f99",
+   "cod_origem": "AF-004-38",
+   "preco": 1184.08,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff38",
+   "product_id": "6b31b2d0c8a9a85785d66f9a",
+   "cod_origem": "AF-004-40",
+   "preco": 1246.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff39",
+   "product_id": "6b31b2d0c8a9a85785d66f9b",
+   "cod_origem": "AF-004-42",
+   "preco": 1308.72,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff3a",
+   "product_id": "6b31b2d0c8a9a85785d66f9c",
+   "cod_origem": "AF-004-44",
+   "preco": 1371.04,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff3b",
+   "product_id": "6b31b2d0c8a9a85785d66f9d",
+   "cod_origem": "AF-004-46",
+   "preco": 1433.36,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff3c",
+   "product_id": "6b31b2d0c8a9a85785d66f9e",
+   "cod_origem": "AF-004-48",
+   "preco": 1495.68,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff3d",
+   "product_id": "6b31b2d0c8a9a85785d66f9f",
+   "cod_origem": "AF-004-50",
+   "preco": 1558,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff3e",
+   "product_id": "6b31b2d0c8a9a85785d66fa0",
+   "cod_origem": "AF-005-06",
+   "preco": 186.96,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff3f",
+   "product_id": "6b31b2d0c8a9a85785d66fa1",
+   "cod_origem": "AF-005-08",
+   "preco": 249.28,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff40",
+   "product_id": "6b31b2d0c8a9a85785d66fa2",
+   "cod_origem": "AF-005-10",
+   "preco": 311.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff41",
+   "product_id": "6b31b2d0c8a9a85785d66fa3",
+   "cod_origem": "AF-005-12",
+   "preco": 373.92,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff42",
+   "product_id": "6b31b2d0c8a9a85785d66fa4",
+   "cod_origem": "AF-005-14",
+   "preco": 436.24,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff43",
+   "product_id": "6b31b2d0c8a9a85785d66fa5",
+   "cod_origem": "AF-005-16",
+   "preco": 498.56,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d83f7fd9f81104ff44",
+   "product_id": "6b31b2d0c8a9a85785d66fa6",
+   "cod_origem": "AF-005-18",
+   "preco": 560.88,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb777f",
+   "product_id": "6b31b2d0c8a9a85785d66fa7",
+   "cod_origem": "AF-005-20",
+   "preco": 623.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb7780",
+   "product_id": "6b31b2d0c8a9a85785d66fa8",
+   "cod_origem": "AF-005-22",
+   "preco": 685.52,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb7781",
+   "product_id": "6b31b2d0c8a9a85785d66fa9",
+   "cod_origem": "AF-005-24",
+   "preco": 747.84,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb7782",
+   "product_id": "6b31b2d0c8a9a85785d66faa",
+   "cod_origem": "AF-005-26",
+   "preco": 810.16,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb7783",
+   "product_id": "6b31b2d0c8a9a85785d66fab",
+   "cod_origem": "AF-005-28",
+   "preco": 872.48,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb7784",
+   "product_id": "6b31b2d0c8a9a85785d66fac",
+   "cod_origem": "AF-005-30",
+   "preco": 934.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb7785",
+   "product_id": "6b31b2d0c8a9a85785d66fad",
+   "cod_origem": "AF-005-32",
+   "preco": 997.12,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb7786",
+   "product_id": "6b31b2d0c8a9a85785d66fae",
+   "cod_origem": "AF-005-34",
+   "preco": 1059.44,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb7787",
+   "product_id": "6b31b2d0c8a9a85785d66faf",
+   "cod_origem": "AF-005-36",
+   "preco": 1121.76,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb7788",
+   "product_id": "6b31b2d0c8a9a85785d66fb0",
+   "cod_origem": "AF-005-38",
+   "preco": 1184.08,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb7789",
+   "product_id": "6b31b2d0c8a9a85785d66fb1",
+   "cod_origem": "AF-005-40",
+   "preco": 1246.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb778a",
+   "product_id": "6b31b2d0c8a9a85785d66fb2",
+   "cod_origem": "AF-005-42",
+   "preco": 1308.72,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb778b",
+   "product_id": "6b31b2d0c8a9a85785d66fb3",
+   "cod_origem": "AF-005-44",
+   "preco": 1371.04,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb778c",
+   "product_id": "6b31b2d0c8a9a85785d66fb4",
+   "cod_origem": "AF-005-46",
+   "preco": 1433.36,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb778d",
+   "product_id": "6b31b2d0c8a9a85785d66fb5",
+   "cod_origem": "AF-005-48",
+   "preco": 1495.68,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb778e",
+   "product_id": "6b31b2d0c8a9a85785d66fb6",
+   "cod_origem": "AF-005-50",
+   "preco": 1558,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb778f",
+   "product_id": "6b31b2d0c8a9a85785d66fb7",
+   "cod_origem": "DUM-N066-12",
+   "preco": 130.68,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb7790",
+   "product_id": "6b31b2d0c8a9a85785d66fb8",
+   "cod_origem": "DUM-N066-14",
+   "preco": 152.46,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb7791",
+   "product_id": "6b31b2d0c8a9a85785d66fb9",
+   "cod_origem": "DUM-N066-16",
+   "preco": 174.24,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb7792",
+   "product_id": "6b31b2d0c8a9a85785d66fba",
+   "cod_origem": "DUM-N066-18",
+   "preco": 196.02,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb7793",
+   "product_id": "6b31b2d0c8a9a85785d66fbb",
+   "cod_origem": "DUM-N066-20",
+   "preco": 217.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb7794",
+   "product_id": "6b31b2d0c8a9a85785d66fbc",
+   "cod_origem": "DUM-N066-22",
+   "preco": 239.58,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb7795",
+   "product_id": "6b31b2d0c8a9a85785d66fbd",
+   "cod_origem": "DUM-N066-24",
+   "preco": 261.36,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb7796",
+   "product_id": "6b31b2d0c8a9a85785d66fbe",
+   "cod_origem": "DUM-N066-26",
+   "preco": 283.14,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb7797",
+   "product_id": "6b31b2d0c8a9a85785d66fbf",
+   "cod_origem": "DUM-N066-28",
+   "preco": 304.92,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb7798",
+   "product_id": "6b31b2d0c8a9a85785d66fc0",
+   "cod_origem": "DUM-N066-30",
+   "preco": 326.7,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb7799",
+   "product_id": "6b31b2d0c8a9a85785d66fc1",
+   "cod_origem": "DUM-N067-12",
+   "preco": 150.12,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb779a",
+   "product_id": "6b31b2d0c8a9a85785d66fc2",
+   "cod_origem": "DUM-N067-14",
+   "preco": 175.14,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb779b",
+   "product_id": "6b31b2d0c8a9a85785d66fc3",
+   "cod_origem": "DUM-N067-16",
+   "preco": 200.16,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb779c",
+   "product_id": "6b31b2d0c8a9a85785d66fc4",
+   "cod_origem": "DUM-N067-18",
+   "preco": 225.18,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb779d",
+   "product_id": "6b31b2d0c8a9a85785d66fc5",
+   "cod_origem": "DUM-N067-20",
+   "preco": 250.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb779e",
+   "product_id": "6b31b2d0c8a9a85785d66fc6",
+   "cod_origem": "DUM-N067-22",
+   "preco": 275.22,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb779f",
+   "product_id": "6b31b2d0c8a9a85785d66fc7",
+   "cod_origem": "DUM-N067-24",
+   "preco": 300.24,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77a0",
+   "product_id": "6b31b2d0c8a9a85785d66fc8",
+   "cod_origem": "DUM-N067-26",
+   "preco": 325.26,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77a1",
+   "product_id": "6b31b2d0c8a9a85785d66fc9",
+   "cod_origem": "DUM-N067-28",
+   "preco": 350.28,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77a2",
+   "product_id": "6b31b2d0c8a9a85785d66fca",
+   "cod_origem": "DUM-N067-30",
+   "preco": 375.3,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77a3",
+   "product_id": "6b31b2d0c8a9a85785d66fcb",
+   "cod_origem": "DUM-N048-12",
+   "preco": 506.52,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77a4",
+   "product_id": "6b31b2d0c8a9a85785d66fcc",
+   "cod_origem": "DUM-N048-14",
+   "preco": 590.94,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77a5",
+   "product_id": "6b31b2d0c8a9a85785d66fcd",
+   "cod_origem": "DUM-N048-16",
+   "preco": 675.36,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77a6",
+   "product_id": "6b31b2d0c8a9a85785d66fce",
+   "cod_origem": "DUM-N048-18",
+   "preco": 759.78,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77a7",
+   "product_id": "6b31b2d0c8a9a85785d66fcf",
+   "cod_origem": "DUM-N048-20",
+   "preco": 844.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77a8",
+   "product_id": "6b31b2d0c8a9a85785d66fd0",
+   "cod_origem": "DUM-N048-22",
+   "preco": 928.62,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77a9",
+   "product_id": "6b31b2d0c8a9a85785d66fd1",
+   "cod_origem": "DUM-N048-24",
+   "preco": 1013.04,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77aa",
+   "product_id": "6b31b2d0c8a9a85785d66fd2",
+   "cod_origem": "DUM-N048-26",
+   "preco": 1097.46,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77ab",
+   "product_id": "6b31b2d0c8a9a85785d66fd3",
+   "cod_origem": "DUM-N048-28",
+   "preco": 1181.88,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77ac",
+   "product_id": "6b31b2d0c8a9a85785d66fd4",
+   "cod_origem": "DUM-N048-30",
+   "preco": 1266.3,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77ad",
+   "product_id": "6b31b2d0c8a9a85785d66fd5",
+   "cod_origem": "DUM-N048-32",
+   "preco": 1350.72,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77ae",
+   "product_id": "6b31b2d0c8a9a85785d66fd6",
+   "cod_origem": "DUM-N048-34",
+   "preco": 1435.14,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77af",
+   "product_id": "6b31b2d0c8a9a85785d66fd7",
+   "cod_origem": "DUM-N048-36",
+   "preco": 1519.56,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77b0",
+   "product_id": "6b31b2d0c8a9a85785d66fd8",
+   "cod_origem": "DUM-N048-38",
+   "preco": 1603.98,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77b1",
+   "product_id": "6b31b2d0c8a9a85785d66fd9",
+   "cod_origem": "DUM-N048-40",
+   "preco": 1688.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77b2",
+   "product_id": "6b31b2d0c8a9a85785d66fda",
+   "cod_origem": "DUM-N048-42",
+   "preco": 1772.82,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77b3",
+   "product_id": "6b31b2d0c8a9a85785d66fdb",
+   "cod_origem": "DUM-N048-44",
+   "preco": 1857.24,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77b4",
+   "product_id": "6b31b2d0c8a9a85785d66fdc",
+   "cod_origem": "DUM-N048-46",
+   "preco": 1941.66,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77b5",
+   "product_id": "6b31b2d0c8a9a85785d66fdd",
+   "cod_origem": "DUM-N048-48",
+   "preco": 2026.08,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77b6",
+   "product_id": "6b31b2d0c8a9a85785d66fde",
+   "cod_origem": "DUM-N049-12",
+   "preco": 506.52,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77b7",
+   "product_id": "6b31b2d0c8a9a85785d66fdf",
+   "cod_origem": "DUM-N049-14",
+   "preco": 590.94,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77b8",
+   "product_id": "6b31b2d0c8a9a85785d66fe0",
+   "cod_origem": "DUM-N049-16",
+   "preco": 675.36,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77b9",
+   "product_id": "6b31b2d06e5f9daa5c8ab950",
+   "cod_origem": "DUM-N049-18",
+   "preco": 759.78,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77ba",
+   "product_id": "6b31b2d06e5f9daa5c8ab951",
+   "cod_origem": "DUM-N049-20",
+   "preco": 844.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77bb",
+   "product_id": "6b31b2d06e5f9daa5c8ab952",
+   "cod_origem": "DUM-N049-22",
+   "preco": 928.62,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77bc",
+   "product_id": "6b31b2d06e5f9daa5c8ab953",
+   "cod_origem": "DUM-N049-24",
+   "preco": 1013.04,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77bd",
+   "product_id": "6b31b2d06e5f9daa5c8ab954",
+   "cod_origem": "DUM-N049-26",
+   "preco": 1097.46,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77be",
+   "product_id": "6b31b2d06e5f9daa5c8ab955",
+   "cod_origem": "DUM-N049-28",
+   "preco": 1181.88,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77bf",
+   "product_id": "6b31b2d06e5f9daa5c8ab956",
+   "cod_origem": "DUM-N049-30",
+   "preco": 1266.3,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77c0",
+   "product_id": "6b31b2d06e5f9daa5c8ab957",
+   "cod_origem": "DUM-N049-32",
+   "preco": 1350.72,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77c1",
+   "product_id": "6b31b2d06e5f9daa5c8ab958",
+   "cod_origem": "DUM-N049-34",
+   "preco": 1435.14,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77c2",
+   "product_id": "6b31b2d06e5f9daa5c8ab959",
+   "cod_origem": "DUM-N049-36",
+   "preco": 1519.56,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77c3",
+   "product_id": "6b31b2d06e5f9daa5c8ab95a",
+   "cod_origem": "DUM-N049-38",
+   "preco": 1603.98,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77c4",
+   "product_id": "6b31b2d06e5f9daa5c8ab95b",
+   "cod_origem": "DUM-N049-40",
+   "preco": 1688.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77c5",
+   "product_id": "6b31b2d06e5f9daa5c8ab95c",
+   "cod_origem": "DUM-N049-42",
+   "preco": 1772.82,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77c6",
+   "product_id": "6b31b2d06e5f9daa5c8ab95d",
+   "cod_origem": "DUM-N049-44",
+   "preco": 1857.24,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77c7",
+   "product_id": "6b31b2d06e5f9daa5c8ab95e",
+   "cod_origem": "DUM-N049-46",
+   "preco": 1941.66,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77c8",
+   "product_id": "6b31b2d06e5f9daa5c8ab95f",
+   "cod_origem": "DUM-N049-48",
+   "preco": 2026.08,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77c9",
+   "product_id": "6b31b2d06e5f9daa5c8ab960",
+   "cod_origem": "DUM-N050-12",
+   "preco": 291.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77ca",
+   "product_id": "6b31b2d06e5f9daa5c8ab961",
+   "cod_origem": "DUM-N050-14",
+   "preco": 340.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77cb",
+   "product_id": "6b31b2d06e5f9daa5c8ab962",
+   "cod_origem": "DUM-N050-16",
+   "preco": 388.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77cc",
+   "product_id": "6b31b2d06e5f9daa5c8ab963",
+   "cod_origem": "DUM-N050-18",
+   "preco": 437.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77cd",
+   "product_id": "6b31b2d06e5f9daa5c8ab964",
+   "cod_origem": "DUM-N050-20",
+   "preco": 486,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77ce",
+   "product_id": "6b31b2d06e5f9daa5c8ab965",
+   "cod_origem": "DUM-N050-22",
+   "preco": 534.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77cf",
+   "product_id": "6b31b2d06e5f9daa5c8ab966",
+   "cod_origem": "DUM-N050-24",
+   "preco": 583.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77d0",
+   "product_id": "6b31b2d06e5f9daa5c8ab967",
+   "cod_origem": "DUM-N050-26",
+   "preco": 631.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77d1",
+   "product_id": "6b31b2d06e5f9daa5c8ab968",
+   "cod_origem": "DUM-N050-28",
+   "preco": 680.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77d2",
+   "product_id": "6b31b2d06e5f9daa5c8ab969",
+   "cod_origem": "DUM-N050-30",
+   "preco": 729,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77d3",
+   "product_id": "6b31b2d06e5f9daa5c8ab96a",
+   "cod_origem": "DUM-N050-32",
+   "preco": 777.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77d4",
+   "product_id": "6b31b2d06e5f9daa5c8ab96b",
+   "cod_origem": "DUM-N050-34",
+   "preco": 826.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77d5",
+   "product_id": "6b31b2d06e5f9daa5c8ab96c",
+   "cod_origem": "DUM-N050-36",
+   "preco": 874.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77d6",
+   "product_id": "6b31b2d06e5f9daa5c8ab96d",
+   "cod_origem": "DUM-N050-38",
+   "preco": 923.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77d7",
+   "product_id": "6b31b2d06e5f9daa5c8ab96e",
+   "cod_origem": "DUM-N050-40",
+   "preco": 972,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77d8",
+   "product_id": "6b31b2d06e5f9daa5c8ab96f",
+   "cod_origem": "DUM-N050-42",
+   "preco": 1020.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77d9",
+   "product_id": "6b31b2d06e5f9daa5c8ab970",
+   "cod_origem": "DUM-N050-44",
+   "preco": 1069.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77da",
+   "product_id": "6b31b2d06e5f9daa5c8ab971",
+   "cod_origem": "DUM-N050-46",
+   "preco": 1117.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77db",
+   "product_id": "6b31b2d06e5f9daa5c8ab972",
+   "cod_origem": "DUM-N050-48",
+   "preco": 1166.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77dc",
+   "product_id": "6b31b2d06e5f9daa5c8ab973",
+   "cod_origem": "DUM-N051-12",
+   "preco": 307.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77dd",
+   "product_id": "6b31b2d06e5f9daa5c8ab974",
+   "cod_origem": "DUM-N051-14",
+   "preco": 359.1,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77de",
+   "product_id": "6b31b2d06e5f9daa5c8ab975",
+   "cod_origem": "DUM-N051-16",
+   "preco": 410.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77df",
+   "product_id": "6b31b2d06e5f9daa5c8ab976",
+   "cod_origem": "DUM-N051-18",
+   "preco": 461.7,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77e0",
+   "product_id": "6b31b2d06e5f9daa5c8ab977",
+   "cod_origem": "DUM-N051-20",
+   "preco": 513,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77e1",
+   "product_id": "6b31b2d06e5f9daa5c8ab978",
+   "cod_origem": "DUM-N051-22",
+   "preco": 564.3,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d80757d95f7cdb77e2",
+   "product_id": "6b31b2d06e5f9daa5c8ab979",
+   "cod_origem": "DUM-N051-24",
+   "preco": 615.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd07",
+   "product_id": "6b31b2d06e5f9daa5c8ab97a",
+   "cod_origem": "DUM-N051-26",
+   "preco": 666.9,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd08",
+   "product_id": "6b31b2d06e5f9daa5c8ab97b",
+   "cod_origem": "DUM-N051-28",
+   "preco": 718.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd09",
+   "product_id": "6b31b2d06e5f9daa5c8ab97c",
+   "cod_origem": "DUM-N051-30",
+   "preco": 769.5,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd0a",
+   "product_id": "6b31b2d06e5f9daa5c8ab97d",
+   "cod_origem": "DUM-N051-32",
+   "preco": 820.8,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd0b",
+   "product_id": "6b31b2d06e5f9daa5c8ab97e",
+   "cod_origem": "DUM-N051-34",
+   "preco": 872.1,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd0c",
+   "product_id": "6b31b2d06e5f9daa5c8ab97f",
+   "cod_origem": "DUM-N051-36",
+   "preco": 923.4,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd0d",
+   "product_id": "6b31b2d06e5f9daa5c8ab980",
+   "cod_origem": "DUM-N051-38",
+   "preco": 974.7,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd0e",
+   "product_id": "6b31b2d06e5f9daa5c8ab981",
+   "cod_origem": "DUM-N051-40",
+   "preco": 1026,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd0f",
+   "product_id": "6b31b2d06e5f9daa5c8ab982",
+   "cod_origem": "DUM-N051-42",
+   "preco": 1077.3,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd10",
+   "product_id": "6b31b2d06e5f9daa5c8ab983",
+   "cod_origem": "DUM-N051-44",
+   "preco": 1128.6,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd11",
+   "product_id": "6b31b2d06e5f9daa5c8ab984",
+   "cod_origem": "DUM-N051-46",
+   "preco": 1179.9,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd12",
+   "product_id": "6b31b2d06e5f9daa5c8ab985",
+   "cod_origem": "DUM-N051-48",
+   "preco": 1231.2,
+   "disponivel": true
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd13",
+   "product_id": "6b31b2d06e5f9daa5c8ab986",
+   "cod_origem": "WOOD-HALTER-01",
+   "preco": 0,
+   "disponivel": false
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd14",
+   "product_id": "6b31b2d06e5f9daa5c8ab987",
+   "cod_origem": "WOOD-HALTER-02",
+   "preco": 0,
+   "disponivel": false
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd15",
+   "product_id": "6b31b2d06e5f9daa5c8ab988",
+   "cod_origem": "WOOD-HALTER-03",
+   "preco": 0,
+   "disponivel": false
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd16",
+   "product_id": "6b31b2d06e5f9daa5c8ab989",
+   "cod_origem": "WOOD-HALTER-04",
+   "preco": 0,
+   "disponivel": false
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd17",
+   "product_id": "6b31b2d06e5f9daa5c8ab98a",
+   "cod_origem": "WOOD-HALTER-05",
+   "preco": 0,
+   "disponivel": false
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd18",
+   "product_id": "6b31b2d06e5f9daa5c8ab98b",
+   "cod_origem": "WOOD-HALTER-06",
+   "preco": 0,
+   "disponivel": false
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd19",
+   "product_id": "6b31b2d06e5f9daa5c8ab98c",
+   "cod_origem": "WOOD-HALTER-07",
+   "preco": 0,
+   "disponivel": false
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd1a",
+   "product_id": "6b31b2d06e5f9daa5c8ab98d",
+   "cod_origem": "WOOD-HALTER-08",
+   "preco": 0,
+   "disponivel": false
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd1b",
+   "product_id": "6b31b2d06e5f9daa5c8ab98e",
+   "cod_origem": "WOOD-HALTER-09",
+   "preco": 0,
+   "disponivel": false
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd1c",
+   "product_id": "6b31b2d06e5f9daa5c8ab98f",
+   "cod_origem": "WOOD-HALTER-10",
+   "preco": 0,
+   "disponivel": false
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd1d",
+   "product_id": "6b31b2d06e5f9daa5c8ab990",
+   "cod_origem": "WOOD-DUMBBELL-12",
+   "preco": 0,
+   "disponivel": false
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd1e",
+   "product_id": "6b31b2d06e5f9daa5c8ab991",
+   "cod_origem": "WOOD-DUMBBELL-14",
+   "preco": 0,
+   "disponivel": false
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd1f",
+   "product_id": "6b31b2d06e5f9daa5c8ab992",
+   "cod_origem": "WOOD-DUMBBELL-16",
+   "preco": 0,
+   "disponivel": false
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd20",
+   "product_id": "6b31b2d06e5f9daa5c8ab993",
+   "cod_origem": "WOOD-DUMBBELL-18",
+   "preco": 0,
+   "disponivel": false
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd21",
+   "product_id": "6b31b2d06e5f9daa5c8ab994",
+   "cod_origem": "WOOD-DUMBBELL-20",
+   "preco": 0,
+   "disponivel": false
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd22",
+   "product_id": "6b31b2d06e5f9daa5c8ab995",
+   "cod_origem": "WOOD-SUP-HALTER",
+   "preco": 0,
+   "disponivel": false
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd23",
+   "product_id": "6b31b2d06e5f9daa5c8ab996",
+   "cod_origem": "WOOD-SUP-DUMBBELL",
+   "preco": 0,
+   "disponivel": false
+  },
+  {
+   "id": "6b31b2d8f02ea324091ecd24",
+   "product_id": "6b31b2d06e5f9daa5c8ab997",
+   "cod_origem": "HMC-AVULSO",
+   "preco": 0,
+   "disponivel": false
+  }
+ ]
+}

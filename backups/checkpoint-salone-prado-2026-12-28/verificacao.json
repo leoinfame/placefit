@@ -1,0 +1,29 @@
+{
+ "generated_at": "2026-12-28T00:52:41.559Z",
+ "before": {
+  "spTotal": 276,
+  "active": 275
+ },
+ "after": {
+  "spTotal": 806,
+  "active": 775,
+  "inactive": 31,
+  "byCat": {
+   "Dumbbells": 343,
+   "Anilhas": 146,
+   "Halteres": 83,
+   "Kettlebells": 57,
+   "Barras": 18,
+   "Tijolinhos": 25,
+   "Suportes": 50,
+   "Estruturas": 1,
+   "Kits": 14,
+   "Acessórios": 10,
+   "Outros": 27,
+   "Pisos": 1
+  }
+ },
+ "duplicates": 0,
+ "priceBad": 0,
+ "missingAdd": []
+}
