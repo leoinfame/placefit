@@ -66,13 +66,13 @@
     "nome": "Barra Oca 1,3m Preta com Lock Pump",
     "cat": "Barras",
     "sub": "Barras Ocas",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1703010191-BARRA_RETA_0CA.jpg",
+    "active": true,
     "family": "barras KTL/pump/oca",
-    "draftReason": "sem imagem oficial fiel da barra oca preta com Lock Pump",
     "cod": "MF-RASC-211",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Oca c/ Lock Pump."
+    "descricao_padrao": "Produto Metal Forma — Barra Oca c/ Lock Pump.",
+    "imageOrigin": "Site oficial Metal Forma — barra oca (imagem de família)"
   },
   {
     "row": 5,
@@ -85,13 +85,13 @@
     "nome": "Puxador Anatômico n1",
     "cat": "Puxadores",
     "sub": "Puxadores Anatômicos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718115355-kit_puxadores_anatomicos1_2_3_4_5_6_7.jpg",
+    "active": true,
     "family": "puxadores anatômicos",
-    "draftReason": "sem imagem oficial individual fiel dos puxadores n1–n7",
     "cod": "MF-RASC-212",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Puxador Anatômico."
+    "descricao_padrao": "Produto Metal Forma — Puxador Anatômico.",
+    "imageOrigin": "Site oficial Metal Forma — Kit Puxadores Anatômicos 7 peças"
   },
   {
     "row": 6,
@@ -104,13 +104,13 @@
     "nome": "Puxador Anatômico n2",
     "cat": "Puxadores",
     "sub": "Puxadores Anatômicos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718115355-kit_puxadores_anatomicos1_2_3_4_5_6_7.jpg",
+    "active": true,
     "family": "puxadores anatômicos",
-    "draftReason": "sem imagem oficial individual fiel dos puxadores n1–n7",
     "cod": "MF-RASC-213",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Puxador Anatômico."
+    "descricao_padrao": "Produto Metal Forma — Puxador Anatômico.",
+    "imageOrigin": "Site oficial Metal Forma — Kit Puxadores Anatômicos 7 peças"
   },
   {
     "row": 7,
@@ -123,13 +123,13 @@
     "nome": "Puxador Anatômico n3",
     "cat": "Puxadores",
     "sub": "Puxadores Anatômicos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718115355-kit_puxadores_anatomicos1_2_3_4_5_6_7.jpg",
+    "active": true,
     "family": "puxadores anatômicos",
-    "draftReason": "sem imagem oficial individual fiel dos puxadores n1–n7",
     "cod": "MF-RASC-214",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Puxador Anatômico."
+    "descricao_padrao": "Produto Metal Forma — Puxador Anatômico.",
+    "imageOrigin": "Site oficial Metal Forma — Kit Puxadores Anatômicos 7 peças"
   },
   {
     "row": 8,
@@ -142,13 +142,13 @@
     "nome": "Puxador Anatômico n4",
     "cat": "Puxadores",
     "sub": "Puxadores Anatômicos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718115355-kit_puxadores_anatomicos1_2_3_4_5_6_7.jpg",
+    "active": true,
     "family": "puxadores anatômicos",
-    "draftReason": "sem imagem oficial individual fiel dos puxadores n1–n7",
     "cod": "MF-RASC-215",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Puxador Anatômico."
+    "descricao_padrao": "Produto Metal Forma — Puxador Anatômico.",
+    "imageOrigin": "Site oficial Metal Forma — Kit Puxadores Anatômicos 7 peças"
   },
   {
     "row": 9,
@@ -161,13 +161,13 @@
     "nome": "Puxador Anatômico n5",
     "cat": "Puxadores",
     "sub": "Puxadores Anatômicos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718115355-kit_puxadores_anatomicos1_2_3_4_5_6_7.jpg",
+    "active": true,
     "family": "puxadores anatômicos",
-    "draftReason": "sem imagem oficial individual fiel dos puxadores n1–n7",
     "cod": "MF-RASC-216",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Puxador Anatômico."
+    "descricao_padrao": "Produto Metal Forma — Puxador Anatômico.",
+    "imageOrigin": "Site oficial Metal Forma — Kit Puxadores Anatômicos 7 peças"
   },
   {
     "row": 10,
@@ -180,13 +180,13 @@
     "nome": "Puxador Anatômico n6",
     "cat": "Puxadores",
     "sub": "Puxadores Anatômicos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718115355-kit_puxadores_anatomicos1_2_3_4_5_6_7.jpg",
+    "active": true,
     "family": "puxadores anatômicos",
-    "draftReason": "sem imagem oficial individual fiel dos puxadores n1–n7",
     "cod": "MF-RASC-217",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Puxador Anatômico."
+    "descricao_padrao": "Produto Metal Forma — Puxador Anatômico.",
+    "imageOrigin": "Site oficial Metal Forma — Kit Puxadores Anatômicos 7 peças"
   },
   {
     "row": 11,
@@ -199,13 +199,13 @@
     "nome": "Puxador Anatômico n7",
     "cat": "Puxadores",
     "sub": "Puxadores Anatômicos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718115355-kit_puxadores_anatomicos1_2_3_4_5_6_7.jpg",
+    "active": true,
     "family": "puxadores anatômicos",
-    "draftReason": "sem imagem oficial individual fiel dos puxadores n1–n7",
     "cod": "MF-RASC-218",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Puxador Anatômico."
+    "descricao_padrao": "Produto Metal Forma — Puxador Anatômico.",
+    "imageOrigin": "Site oficial Metal Forma — Kit Puxadores Anatômicos 7 peças"
   },
   {
     "row": 12,
@@ -219,13 +219,13 @@
     "nome": "Kit Puxadores Anatômicos 7 Peças Emborrachado",
     "cat": "Puxadores",
     "sub": "Kits de Puxadores",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718115355-kit_puxadores_anatomicos1_2_3_4_5_6_7.jpg",
+    "active": true,
     "family": "puxadores anatômicos",
-    "draftReason": "sem imagem oficial fiel do kit 7 emborrachado",
     "cod": "MF-RASC-219",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Kit Puxadores Anatômicos."
+    "descricao_padrao": "Produto Metal Forma — Kit Puxadores Anatômicos.",
+    "imageOrigin": "Site oficial Metal Forma — Kit Puxadores Anatômicos 7 peças"
   },
   {
     "row": 13,
@@ -257,13 +257,13 @@
     "nome": "Suporte Expositor Dumbbell 6 Pares Vertical",
     "cat": "Suportes",
     "sub": "Suportes para Dumbbells",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698333129-espositor_halter_5_pares_(4).jpg",
+    "active": true,
     "family": "suportes/bancos",
-    "draftReason": "sem imagem oficial fiel do suporte vertical de 6 pares",
     "cod": "MF-RASC-221",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Suporte Expositor Dumbbell Vertical."
+    "descricao_padrao": "Produto Metal Forma — Suporte Expositor Dumbbell Vertical.",
+    "imageOrigin": "Site oficial Metal Forma — Suporte Expositor Halter vertical 5 pares"
   },
   {
     "row": 15,
@@ -276,13 +276,13 @@
     "nome": "Banco de Musculação 90",
     "cat": "Suportes",
     "sub": "Bancos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1713805655-banco_regulavel_(2).jpg",
+    "active": true,
     "family": "suportes/bancos",
-    "draftReason": "sem imagem oficial fiel do Banco 90",
     "cod": "MF-RASC-222",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Banco de Musculação."
+    "descricao_padrao": "Produto Metal Forma — Banco de Musculação.",
+    "imageOrigin": "Site oficial Metal Forma — Banco Academia Regulável"
   },
   {
     "row": 16,
@@ -295,13 +295,13 @@
     "nome": "Banco de Musculação Reto",
     "cat": "Suportes",
     "sub": "Bancos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1713805655-banco_regulavel_(2).jpg",
+    "active": true,
     "family": "suportes/bancos",
-    "draftReason": "sem imagem oficial fiel do Banco Reto",
     "cod": "MF-RASC-223",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Banco de Musculação."
+    "descricao_padrao": "Produto Metal Forma — Banco de Musculação.",
+    "imageOrigin": "Site oficial Metal Forma — Banco Academia Regulável"
   },
   {
     "row": 17,
@@ -314,13 +314,13 @@
     "nome": "Banco de Musculação Supino Inclinável",
     "cat": "Suportes",
     "sub": "Bancos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1713805655-banco_regulavel_(2).jpg",
+    "active": true,
     "family": "suportes/bancos",
-    "draftReason": "sem imagem oficial fiel do Banco Supino Inclinável",
     "cod": "MF-RASC-224",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Banco de Musculação."
+    "descricao_padrao": "Produto Metal Forma — Banco de Musculação.",
+    "imageOrigin": "Site oficial Metal Forma — Banco Academia Regulável"
   },
   {
     "row": 18,
@@ -336,7 +336,7 @@
     "foto": null,
     "active": false,
     "family": "suportes/bancos",
-    "draftReason": "sem imagem oficial fiel do suporte de apoio",
+    "draftReason": "Sem imagem oficial limpa 800×800+ do mesmo tipo",
     "cod": "MF-RASC-225",
     "und": "peça",
     "descricao_padrao": "Produto Metal Forma — Suporte Apoio Bíceps Agachamento Supino."
@@ -355,7 +355,7 @@
     "foto": null,
     "active": false,
     "family": "suportes/bancos",
-    "draftReason": "sem imagem oficial fiel do Sissy Squat",
+    "draftReason": "Sem imagem oficial limpa 800×800+ do mesmo tipo",
     "cod": "MF-RASC-226",
     "und": "peça",
     "descricao_padrao": "Produto Metal Forma — Sissy Squat."
@@ -371,13 +371,13 @@
     "nome": "Trenó Sled",
     "cat": "Suportes",
     "sub": "Suportes para Exercícios Livres",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/f0ce353ecc44bcccc9e98f30860356fc_treno-hyrox-catalogo.jpg",
+    "active": true,
     "family": "suportes/bancos",
-    "draftReason": "sem imagem oficial fiel do Trenó Sled",
     "cod": "MF-RASC-227",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Trenó Sled."
+    "descricao_padrao": "Produto Metal Forma — Trenó Sled.",
+    "imageOrigin": "PlaceFit — Treno Hyrox (Metal Forma)"
   },
   {
     "row": 21,
@@ -411,7 +411,7 @@
     "foto": null,
     "active": false,
     "family": "acessórios",
-    "draftReason": "sem imagem oficial fiel da Luva HandGrip",
+    "draftReason": "Sem imagem oficial limpa 800×800+ do mesmo tipo",
     "cod": "MF-RASC-229",
     "und": "peça",
     "descricao_padrao": "Produto Metal Forma — Luva HandGrip."
@@ -527,14 +527,14 @@
     "nome": "Anilha Injetada Olímpica 3kg",
     "cat": "Anilhas",
     "sub": "Anilhas Injetadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/933e511fc_anilha-injetada-furo-olimpico.jpg",
+    "active": true,
     "family": "anilhas injetadas standard/olímpica",
     "peso_kg": 3,
-    "draftReason": "sem imagem oficial fiel da anilha injetada olímpica",
     "cod": "MF-RASC-235",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Anilha Injetada Olímpica."
+    "descricao_padrao": "Produto Metal Forma — Anilha Injetada Olímpica.",
+    "imageOrigin": "PlaceFit — Anilha Vazada Injetado Olímpica"
   },
   {
     "row": 29,
@@ -547,14 +547,14 @@
     "nome": "Anilha Injetada Olímpica 4kg",
     "cat": "Anilhas",
     "sub": "Anilhas Injetadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/933e511fc_anilha-injetada-furo-olimpico.jpg",
+    "active": true,
     "family": "anilhas injetadas standard/olímpica",
     "peso_kg": 4,
-    "draftReason": "sem imagem oficial fiel da anilha injetada olímpica",
     "cod": "MF-RASC-236",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Anilha Injetada Olímpica."
+    "descricao_padrao": "Produto Metal Forma — Anilha Injetada Olímpica.",
+    "imageOrigin": "PlaceFit — Anilha Vazada Injetado Olímpica"
   },
   {
     "row": 30,
@@ -567,14 +567,14 @@
     "nome": "Anilha Injetada Olímpica 5kg",
     "cat": "Anilhas",
     "sub": "Anilhas Injetadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/933e511fc_anilha-injetada-furo-olimpico.jpg",
+    "active": true,
     "family": "anilhas injetadas standard/olímpica",
     "peso_kg": 5,
-    "draftReason": "sem imagem oficial fiel da anilha injetada olímpica",
     "cod": "MF-RASC-237",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Anilha Injetada Olímpica."
+    "descricao_padrao": "Produto Metal Forma — Anilha Injetada Olímpica.",
+    "imageOrigin": "PlaceFit — Anilha Vazada Injetado Olímpica"
   },
   {
     "row": 31,
@@ -587,14 +587,14 @@
     "nome": "Anilha Injetada Olímpica 10kg",
     "cat": "Anilhas",
     "sub": "Anilhas Injetadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/933e511fc_anilha-injetada-furo-olimpico.jpg",
+    "active": true,
     "family": "anilhas injetadas standard/olímpica",
     "peso_kg": 10,
-    "draftReason": "sem imagem oficial fiel da anilha injetada olímpica",
     "cod": "MF-RASC-238",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Anilha Injetada Olímpica."
+    "descricao_padrao": "Produto Metal Forma — Anilha Injetada Olímpica.",
+    "imageOrigin": "PlaceFit — Anilha Vazada Injetado Olímpica"
   },
   {
     "row": 32,
@@ -607,14 +607,14 @@
     "nome": "Anilha Injetada Olímpica 15kg",
     "cat": "Anilhas",
     "sub": "Anilhas Injetadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/933e511fc_anilha-injetada-furo-olimpico.jpg",
+    "active": true,
     "family": "anilhas injetadas standard/olímpica",
     "peso_kg": 15,
-    "draftReason": "sem imagem oficial fiel da anilha injetada olímpica",
     "cod": "MF-RASC-239",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Anilha Injetada Olímpica."
+    "descricao_padrao": "Produto Metal Forma — Anilha Injetada Olímpica.",
+    "imageOrigin": "PlaceFit — Anilha Vazada Injetado Olímpica"
   },
   {
     "row": 33,
@@ -627,14 +627,14 @@
     "nome": "Anilha Injetada Olímpica 20kg",
     "cat": "Anilhas",
     "sub": "Anilhas Injetadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/933e511fc_anilha-injetada-furo-olimpico.jpg",
+    "active": true,
     "family": "anilhas injetadas standard/olímpica",
     "peso_kg": 20,
-    "draftReason": "sem imagem oficial fiel da anilha injetada olímpica",
     "cod": "MF-RASC-240",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Anilha Injetada Olímpica."
+    "descricao_padrao": "Produto Metal Forma — Anilha Injetada Olímpica.",
+    "imageOrigin": "PlaceFit — Anilha Vazada Injetado Olímpica"
   },
   {
     "row": 34,
@@ -647,14 +647,14 @@
     "nome": "Kit Halter Sextavado Cromada Texturizado Par 1 a 10 kg",
     "cat": "Halteres",
     "sub": "Kits de Halteres",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/4f6ea592c_dumbbell-sextavado-texturizado-pegada-cromada-halter-hexagonal-academia1.jpg",
+    "active": true,
     "family": "halteres sextavados texturizados",
     "und": "kit",
     "peso_faixa": "1-10",
-    "draftReason": "sem imagem oficial fiel do kit de halteres sextavados texturizados",
     "cod": "MF-RASC-241",
-    "descricao_padrao": "Produto Metal Forma — Kit Halter Sextavado Cromada Texturizado."
+    "descricao_padrao": "Produto Metal Forma — Kit Halter Sextavado Cromada Texturizado.",
+    "imageOrigin": "PlaceFit — Halter Sextavado Texturizado (família)"
   },
   {
     "row": 35,
@@ -857,14 +857,14 @@
     "nome": "Kit Dumbbell Sextavado Cromada Texturizado Par 12 a 30 kg",
     "cat": "Dumbbells",
     "sub": "Kits de Dumbbells",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/4f6ea592c_dumbbell-sextavado-texturizado-pegada-cromada-halter-hexagonal-academia1.jpg",
+    "active": true,
     "family": "dumbbells sextavados texturizados",
     "und": "kit",
     "peso_faixa": "12-30",
-    "draftReason": "sem imagem oficial fiel do kit de dumbbells sextavados texturizados",
     "cod": "MF-RASC-252",
-    "descricao_padrao": "Produto Metal Forma — Kit Dumbbell Sextavado Cromada Texturizado."
+    "descricao_padrao": "Produto Metal Forma — Kit Dumbbell Sextavado Cromada Texturizado.",
+    "imageOrigin": "PlaceFit — Dumbbell Sextavado Texturizado (família)"
   },
   {
     "row": 46,
@@ -1314,14 +1314,14 @@
     "nome": "Kit Halter Sextavado Cromada Pintado Par 1 a 10 kg",
     "cat": "Halteres",
     "sub": "Kits de Halteres",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/de61bde2f_dumbbell-sextavado-pintado-pegada-cromada-halter-hexagonal-cromado.jpg",
+    "active": true,
     "family": "halteres sextavados pintados",
     "und": "kit",
     "peso_faixa": "1-10",
-    "draftReason": "sem imagem oficial fiel do kit de halteres sextavados pintados",
     "cod": "MF-RASC-276",
-    "descricao_padrao": "Produto Metal Forma — Kit Halter Sextavado Cromada Pintado."
+    "descricao_padrao": "Produto Metal Forma — Kit Halter Sextavado Cromada Pintado.",
+    "imageOrigin": "PlaceFit — Halter Sextavado Pintado (família)"
   },
   {
     "row": 70,
@@ -1524,14 +1524,14 @@
     "nome": "Kit Dumbbell Sextavado Cromada Pintado Par 12 a 30 kg",
     "cat": "Dumbbells",
     "sub": "Kits de Dumbbells",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/de61bde2f_dumbbell-sextavado-pintado-pegada-cromada-halter-hexagonal-cromado.jpg",
+    "active": true,
     "family": "dumbbells sextavados pintados",
     "und": "kit",
     "peso_faixa": "12-30",
-    "draftReason": "sem imagem oficial fiel do kit de dumbbells sextavados pintados",
     "cod": "MF-RASC-287",
-    "descricao_padrao": "Produto Metal Forma — Kit Dumbbell Sextavado Cromada Pintado."
+    "descricao_padrao": "Produto Metal Forma — Kit Dumbbell Sextavado Cromada Pintado.",
+    "imageOrigin": "PlaceFit — Dumbbell Sextavado Pintado (família)"
   },
   {
     "row": 81,
@@ -1981,14 +1981,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 8kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 8,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-311",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 105,
@@ -2001,14 +2001,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 10kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 10,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-312",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 106,
@@ -2021,14 +2021,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 12kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 12,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-313",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 107,
@@ -2041,14 +2041,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 14kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 14,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-314",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 108,
@@ -2061,14 +2061,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 16kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 16,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-315",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 109,
@@ -2081,14 +2081,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 18kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 18,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-316",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 110,
@@ -2101,14 +2101,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 20kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 20,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-317",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 111,
@@ -2121,14 +2121,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 22kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 22,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-318",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 112,
@@ -2141,14 +2141,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 24kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 24,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-319",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 113,
@@ -2161,14 +2161,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 26kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 26,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-320",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 114,
@@ -2181,14 +2181,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 28kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 28,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-321",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 115,
@@ -2201,14 +2201,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 30kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 30,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-322",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 116,
@@ -2221,14 +2221,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 32kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 32,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-323",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 117,
@@ -2241,14 +2241,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 34kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 34,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-324",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 118,
@@ -2261,14 +2261,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 36kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 36,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-325",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 119,
@@ -2281,14 +2281,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 38kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 38,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-326",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 120,
@@ -2301,14 +2301,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 40kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 40,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-327",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 121,
@@ -2321,14 +2321,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 42kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 42,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-328",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 122,
@@ -2341,14 +2341,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 44kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 44,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-329",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 123,
@@ -2361,14 +2361,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 46kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 46,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-330",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 124,
@@ -2381,14 +2381,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 48kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 48,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-331",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 125,
@@ -2401,14 +2401,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 50kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 50,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-332",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 126,
@@ -2421,14 +2421,14 @@
     "nome": "Dumbbell Montado Injetado Cromado 60kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "peso_kg": 60,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado injetado cromado",
     "cod": "MF-RASC-333",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 127,
@@ -2441,14 +2441,14 @@
     "nome": "Kit Dumbbell Montado Injetado Cromado Par 12 a 30 kg",
     "cat": "Dumbbells",
     "sub": "Kits de Dumbbells",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "und": "kit",
     "peso_faixa": "12-30",
-    "draftReason": "sem imagem oficial fiel do kit de dumbbell montado injetado cromado",
     "cod": "MF-RASC-334",
-    "descricao_padrao": "Produto Metal Forma — Kit Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Kit Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 128,
@@ -2461,14 +2461,14 @@
     "nome": "Kit Dumbbell Montado Injetado Cromado Par 12 a 40 kg",
     "cat": "Dumbbells",
     "sub": "Kits de Dumbbells",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/a1e2def70_dumbbell-injetado-pegada-recartilhada-halter-ferro-academia.jpg",
+    "active": true,
     "family": "dumbbells montados injetados cromados",
     "und": "kit",
     "peso_faixa": "12-40",
-    "draftReason": "sem imagem oficial fiel do kit de dumbbell montado injetado cromado",
     "cod": "MF-RASC-335",
-    "descricao_padrao": "Produto Metal Forma — Kit Dumbbell Montado Injetado Cromado."
+    "descricao_padrao": "Produto Metal Forma — Kit Dumbbell Montado Injetado Cromado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado Injetado Cromado (família)"
   },
   {
     "row": 129,
@@ -2481,13 +2481,13 @@
     "nome": "Barra Montada Reta Sextavada Texturizada n6",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+    "active": true,
     "family": "barras montadas reta sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada reta sextavada texturizada",
     "cod": "MF-RASC-336",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)"
   },
   {
     "row": 130,
@@ -2500,13 +2500,13 @@
     "nome": "Barra Montada Reta Sextavada Texturizada n8",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+    "active": true,
     "family": "barras montadas reta sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada reta sextavada texturizada",
     "cod": "MF-RASC-337",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)"
   },
   {
     "row": 131,
@@ -2519,13 +2519,13 @@
     "nome": "Barra Montada Reta Sextavada Texturizada n10",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+    "active": true,
     "family": "barras montadas reta sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada reta sextavada texturizada",
     "cod": "MF-RASC-338",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)"
   },
   {
     "row": 132,
@@ -2538,13 +2538,13 @@
     "nome": "Barra Montada Reta Sextavada Texturizada n12",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+    "active": true,
     "family": "barras montadas reta sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada reta sextavada texturizada",
     "cod": "MF-RASC-339",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)"
   },
   {
     "row": 133,
@@ -2557,13 +2557,13 @@
     "nome": "Barra Montada Reta Sextavada Texturizada n14",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+    "active": true,
     "family": "barras montadas reta sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada reta sextavada texturizada",
     "cod": "MF-RASC-340",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)"
   },
   {
     "row": 134,
@@ -2576,13 +2576,13 @@
     "nome": "Barra Montada Reta Sextavada Texturizada n16",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+    "active": true,
     "family": "barras montadas reta sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada reta sextavada texturizada",
     "cod": "MF-RASC-341",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)"
   },
   {
     "row": 135,
@@ -2595,13 +2595,13 @@
     "nome": "Barra Montada Reta Sextavada Texturizada n18",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+    "active": true,
     "family": "barras montadas reta sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada reta sextavada texturizada",
     "cod": "MF-RASC-342",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)"
   },
   {
     "row": 136,
@@ -2614,13 +2614,13 @@
     "nome": "Barra Montada Reta Sextavada Texturizada n20",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+    "active": true,
     "family": "barras montadas reta sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada reta sextavada texturizada",
     "cod": "MF-RASC-343",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)"
   },
   {
     "row": 137,
@@ -2633,13 +2633,13 @@
     "nome": "Barra Montada Reta Sextavada Texturizada n22",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+    "active": true,
     "family": "barras montadas reta sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada reta sextavada texturizada",
     "cod": "MF-RASC-344",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)"
   },
   {
     "row": 138,
@@ -2652,13 +2652,13 @@
     "nome": "Barra Montada Reta Sextavada Texturizada n24",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+    "active": true,
     "family": "barras montadas reta sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada reta sextavada texturizada",
     "cod": "MF-RASC-345",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)"
   },
   {
     "row": 139,
@@ -2671,13 +2671,13 @@
     "nome": "Barra Montada Reta Sextavada Texturizada n26",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+    "active": true,
     "family": "barras montadas reta sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada reta sextavada texturizada",
     "cod": "MF-RASC-346",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)"
   },
   {
     "row": 140,
@@ -2690,13 +2690,13 @@
     "nome": "Barra Montada Reta Sextavada Texturizada n28",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+    "active": true,
     "family": "barras montadas reta sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada reta sextavada texturizada",
     "cod": "MF-RASC-347",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)"
   },
   {
     "row": 141,
@@ -2709,13 +2709,13 @@
     "nome": "Barra Montada Reta Sextavada Texturizada n30",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+    "active": true,
     "family": "barras montadas reta sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada reta sextavada texturizada",
     "cod": "MF-RASC-348",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)"
   },
   {
     "row": 142,
@@ -2728,13 +2728,13 @@
     "nome": "Barra Montada Reta Sextavada Texturizada n32",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+    "active": true,
     "family": "barras montadas reta sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada reta sextavada texturizada",
     "cod": "MF-RASC-349",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)"
   },
   {
     "row": 143,
@@ -2747,13 +2747,13 @@
     "nome": "Barra Montada Reta Sextavada Texturizada n34",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+    "active": true,
     "family": "barras montadas reta sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada reta sextavada texturizada",
     "cod": "MF-RASC-350",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)"
   },
   {
     "row": 144,
@@ -2766,13 +2766,13 @@
     "nome": "Barra Montada Reta Sextavada Texturizada n36",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+    "active": true,
     "family": "barras montadas reta sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada reta sextavada texturizada",
     "cod": "MF-RASC-351",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)"
   },
   {
     "row": 145,
@@ -2785,13 +2785,13 @@
     "nome": "Barra Montada Reta Sextavada Texturizada n38",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+    "active": true,
     "family": "barras montadas reta sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada reta sextavada texturizada",
     "cod": "MF-RASC-352",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)"
   },
   {
     "row": 146,
@@ -2804,13 +2804,13 @@
     "nome": "Barra Montada Reta Sextavada Texturizada n42",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+    "active": true,
     "family": "barras montadas reta sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada reta sextavada texturizada",
     "cod": "MF-RASC-353",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)"
   },
   {
     "row": 147,
@@ -2823,13 +2823,13 @@
     "nome": "Barra Montada Reta Sextavada Texturizada n46",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+    "active": true,
     "family": "barras montadas reta sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada reta sextavada texturizada",
     "cod": "MF-RASC-354",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)"
   },
   {
     "row": 148,
@@ -2842,13 +2842,13 @@
     "nome": "Barra Montada Reta Sextavada Texturizada n52",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/da328042abb58733.webp",
+    "active": true,
     "family": "barras montadas reta sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada reta sextavada texturizada",
     "cod": "MF-RASC-355",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Reta Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra Montada com Anilhas Injetadas (equivalente publicado)"
   },
   {
     "row": 149,
@@ -2861,13 +2861,13 @@
     "nome": "Barra Montada W Sextavada Texturizada n6",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas W sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada W sextavada texturizada",
     "cod": "MF-RASC-356",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 150,
@@ -2880,13 +2880,13 @@
     "nome": "Barra Montada W Sextavada Texturizada n8",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas W sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada W sextavada texturizada",
     "cod": "MF-RASC-357",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 151,
@@ -2899,13 +2899,13 @@
     "nome": "Barra Montada W Sextavada Texturizada n10",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas W sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada W sextavada texturizada",
     "cod": "MF-RASC-358",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 152,
@@ -2918,13 +2918,13 @@
     "nome": "Barra Montada W Sextavada Texturizada n12",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas W sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada W sextavada texturizada",
     "cod": "MF-RASC-359",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 153,
@@ -2937,13 +2937,13 @@
     "nome": "Barra Montada W Sextavada Texturizada n14",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas W sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada W sextavada texturizada",
     "cod": "MF-RASC-360",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 154,
@@ -2956,13 +2956,13 @@
     "nome": "Barra Montada W Sextavada Texturizada n16",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas W sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada W sextavada texturizada",
     "cod": "MF-RASC-361",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 155,
@@ -2975,13 +2975,13 @@
     "nome": "Barra Montada W Sextavada Texturizada n18",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas W sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada W sextavada texturizada",
     "cod": "MF-RASC-362",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 156,
@@ -2994,13 +2994,13 @@
     "nome": "Barra Montada W Sextavada Texturizada n20",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas W sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada W sextavada texturizada",
     "cod": "MF-RASC-363",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 157,
@@ -3013,13 +3013,13 @@
     "nome": "Barra Montada W Sextavada Texturizada n22",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas W sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada W sextavada texturizada",
     "cod": "MF-RASC-364",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 158,
@@ -3032,13 +3032,13 @@
     "nome": "Barra Montada W Sextavada Texturizada n24",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas W sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada W sextavada texturizada",
     "cod": "MF-RASC-365",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 159,
@@ -3051,13 +3051,13 @@
     "nome": "Barra Montada W Sextavada Texturizada n26",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas W sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada W sextavada texturizada",
     "cod": "MF-RASC-366",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 160,
@@ -3070,13 +3070,13 @@
     "nome": "Barra Montada W Sextavada Texturizada n28",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas W sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada W sextavada texturizada",
     "cod": "MF-RASC-367",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 161,
@@ -3089,13 +3089,13 @@
     "nome": "Barra Montada W Sextavada Texturizada n30",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas W sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada W sextavada texturizada",
     "cod": "MF-RASC-368",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 162,
@@ -3108,13 +3108,13 @@
     "nome": "Barra Montada W Sextavada Texturizada n32",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas W sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada W sextavada texturizada",
     "cod": "MF-RASC-369",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 163,
@@ -3127,13 +3127,13 @@
     "nome": "Barra Montada W Sextavada Texturizada n34",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas W sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada W sextavada texturizada",
     "cod": "MF-RASC-370",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 164,
@@ -3146,13 +3146,13 @@
     "nome": "Barra Montada W Sextavada Texturizada n36",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas W sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada W sextavada texturizada",
     "cod": "MF-RASC-371",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 165,
@@ -3165,13 +3165,13 @@
     "nome": "Barra Montada W Sextavada Texturizada n38",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas W sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada W sextavada texturizada",
     "cod": "MF-RASC-372",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 166,
@@ -3184,13 +3184,13 @@
     "nome": "Barra Montada W Sextavada Texturizada n42",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas W sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada W sextavada texturizada",
     "cod": "MF-RASC-373",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 167,
@@ -3203,13 +3203,13 @@
     "nome": "Barra Montada W Sextavada Texturizada n46",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas W sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada W sextavada texturizada",
     "cod": "MF-RASC-374",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 168,
@@ -3222,13 +3222,13 @@
     "nome": "Barra Montada W Sextavada Texturizada n52",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas W sextavada",
-    "draftReason": "sem imagem oficial fiel da barra montada W sextavada texturizada",
     "cod": "MF-RASC-375",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada W Sextavada Texturizada.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 169,
@@ -3241,14 +3241,14 @@
     "nome": "Barra Montada Cromada Reta 10kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "peso_kg": 10,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada reta",
     "cod": "MF-RASC-376",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 170,
@@ -3261,14 +3261,14 @@
     "nome": "Barra Montada Cromada Reta 12kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "peso_kg": 12,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada reta",
     "cod": "MF-RASC-377",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 171,
@@ -3281,14 +3281,14 @@
     "nome": "Barra Montada Cromada Reta 14kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "peso_kg": 14,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada reta",
     "cod": "MF-RASC-378",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 172,
@@ -3301,14 +3301,14 @@
     "nome": "Barra Montada Cromada Reta 16kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "peso_kg": 16,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada reta",
     "cod": "MF-RASC-379",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 173,
@@ -3321,14 +3321,14 @@
     "nome": "Barra Montada Cromada Reta 18kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "peso_kg": 18,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada reta",
     "cod": "MF-RASC-380",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 174,
@@ -3341,14 +3341,14 @@
     "nome": "Barra Montada Cromada Reta 20kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "peso_kg": 20,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada reta",
     "cod": "MF-RASC-381",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 175,
@@ -3361,14 +3361,14 @@
     "nome": "Barra Montada Cromada Reta 22kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "peso_kg": 22,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada reta",
     "cod": "MF-RASC-382",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 176,
@@ -3381,14 +3381,14 @@
     "nome": "Barra Montada Cromada Reta 24kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "peso_kg": 24,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada reta",
     "cod": "MF-RASC-383",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 177,
@@ -3401,14 +3401,14 @@
     "nome": "Barra Montada Cromada Reta 26kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "peso_kg": 26,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada reta",
     "cod": "MF-RASC-384",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 178,
@@ -3421,14 +3421,14 @@
     "nome": "Barra Montada Cromada Reta 28kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "peso_kg": 28,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada reta",
     "cod": "MF-RASC-385",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 179,
@@ -3441,14 +3441,14 @@
     "nome": "Barra Montada Cromada Reta 30kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "peso_kg": 30,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada reta",
     "cod": "MF-RASC-386",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 180,
@@ -3461,14 +3461,14 @@
     "nome": "Barra Montada Cromada Reta 32kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "peso_kg": 32,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada reta",
     "cod": "MF-RASC-387",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 181,
@@ -3481,14 +3481,14 @@
     "nome": "Barra Montada Cromada Reta 34kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "peso_kg": 34,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada reta",
     "cod": "MF-RASC-388",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 182,
@@ -3501,14 +3501,14 @@
     "nome": "Barra Montada Cromada Reta 36kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "peso_kg": 36,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada reta",
     "cod": "MF-RASC-389",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 183,
@@ -3521,14 +3521,14 @@
     "nome": "Barra Montada Cromada Reta 38kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "peso_kg": 38,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada reta",
     "cod": "MF-RASC-390",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 184,
@@ -3541,14 +3541,14 @@
     "nome": "Barra Montada Cromada Reta 40kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "peso_kg": 40,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada reta",
     "cod": "MF-RASC-391",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 185,
@@ -3561,14 +3561,14 @@
     "nome": "Barra Montada Cromada Reta 42kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "peso_kg": 42,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada reta",
     "cod": "MF-RASC-392",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 186,
@@ -3581,14 +3581,14 @@
     "nome": "Barra Montada Cromada Reta 44kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "peso_kg": 44,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada reta",
     "cod": "MF-RASC-393",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 187,
@@ -3601,14 +3601,14 @@
     "nome": "Barra Montada Cromada Reta 46kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "peso_kg": 46,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada reta",
     "cod": "MF-RASC-394",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 188,
@@ -3621,14 +3621,14 @@
     "nome": "Barra Montada Cromada Reta 48kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "peso_kg": 48,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada reta",
     "cod": "MF-RASC-395",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 189,
@@ -3641,14 +3641,14 @@
     "nome": "Barra Montada Cromada Reta 50kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "peso_kg": 50,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada reta",
     "cod": "MF-RASC-396",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 190,
@@ -3661,14 +3661,14 @@
     "nome": "Kit Barra Montada Cromada Reta Unidade 12 a 30 kg",
     "cat": "Barras",
     "sub": "Kits de Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "und": "kit",
     "peso_faixa": "12-30",
-    "draftReason": "sem imagem oficial fiel do kit de barra montada cromada reta",
     "cod": "MF-RASC-397",
-    "descricao_padrao": "Produto Metal Forma — Kit Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Kit Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 191,
@@ -3681,14 +3681,14 @@
     "nome": "Kit Barra Montada Cromada Reta Unidade 12 a 40 kg",
     "cat": "Barras",
     "sub": "Kits de Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/0bdf19c8a_foto_6926d87614469dd1.jpg",
+    "active": true,
     "family": "barras montadas cromada reta",
     "und": "kit",
     "peso_faixa": "12-40",
-    "draftReason": "sem imagem oficial fiel do kit de barra montada cromada reta",
     "cod": "MF-RASC-398",
-    "descricao_padrao": "Produto Metal Forma — Kit Barra Montada Cromada Reta."
+    "descricao_padrao": "Produto Metal Forma — Kit Barra Montada Cromada Reta.",
+    "imageOrigin": "PlaceFit — Barra Cromada Recartilhada Montada Anilha Injetada"
   },
   {
     "row": 192,
@@ -3701,14 +3701,14 @@
     "nome": "Barra Montada Cromada W 10kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "peso_kg": 10,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada W",
     "cod": "MF-RASC-399",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 193,
@@ -3721,14 +3721,14 @@
     "nome": "Barra Montada Cromada W 12kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "peso_kg": 12,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada W",
     "cod": "MF-RASC-400",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 194,
@@ -3741,14 +3741,14 @@
     "nome": "Barra Montada Cromada W 14kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "peso_kg": 14,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada W",
     "cod": "MF-RASC-401",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 195,
@@ -3761,14 +3761,14 @@
     "nome": "Barra Montada Cromada W 16kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "peso_kg": 16,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada W",
     "cod": "MF-RASC-402",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 196,
@@ -3781,14 +3781,14 @@
     "nome": "Barra Montada Cromada W 18kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "peso_kg": 18,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada W",
     "cod": "MF-RASC-403",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 197,
@@ -3801,14 +3801,14 @@
     "nome": "Barra Montada Cromada W 20kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "peso_kg": 20,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada W",
     "cod": "MF-RASC-404",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 198,
@@ -3821,14 +3821,14 @@
     "nome": "Barra Montada Cromada W 22kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "peso_kg": 22,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada W",
     "cod": "MF-RASC-405",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 199,
@@ -3841,14 +3841,14 @@
     "nome": "Barra Montada Cromada W 24kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "peso_kg": 24,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada W",
     "cod": "MF-RASC-406",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 200,
@@ -3861,14 +3861,14 @@
     "nome": "Barra Montada Cromada W 26kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "peso_kg": 26,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada W",
     "cod": "MF-RASC-407",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 201,
@@ -3881,14 +3881,14 @@
     "nome": "Barra Montada Cromada W 28kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "peso_kg": 28,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada W",
     "cod": "MF-RASC-408",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 202,
@@ -3901,14 +3901,14 @@
     "nome": "Barra Montada Cromada W 30kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "peso_kg": 30,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada W",
     "cod": "MF-RASC-409",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 203,
@@ -3921,14 +3921,14 @@
     "nome": "Barra Montada Cromada W 32kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "peso_kg": 32,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada W",
     "cod": "MF-RASC-410",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 204,
@@ -3941,14 +3941,14 @@
     "nome": "Barra Montada Cromada W 34kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "peso_kg": 34,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada W",
     "cod": "MF-RASC-411",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 205,
@@ -3961,14 +3961,14 @@
     "nome": "Barra Montada Cromada W 36kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "peso_kg": 36,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada W",
     "cod": "MF-RASC-412",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 206,
@@ -3981,14 +3981,14 @@
     "nome": "Barra Montada Cromada W 38kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "peso_kg": 38,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada W",
     "cod": "MF-RASC-413",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 207,
@@ -4001,14 +4001,14 @@
     "nome": "Barra Montada Cromada W 40kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "peso_kg": 40,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada W",
     "cod": "MF-RASC-414",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 208,
@@ -4021,14 +4021,14 @@
     "nome": "Barra Montada Cromada W 42kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "peso_kg": 42,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada W",
     "cod": "MF-RASC-415",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 209,
@@ -4041,14 +4041,14 @@
     "nome": "Barra Montada Cromada W 44kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "peso_kg": 44,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada W",
     "cod": "MF-RASC-416",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 210,
@@ -4061,14 +4061,14 @@
     "nome": "Barra Montada Cromada W 46kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "peso_kg": 46,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada W",
     "cod": "MF-RASC-417",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 211,
@@ -4081,14 +4081,14 @@
     "nome": "Barra Montada Cromada W 48kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "peso_kg": 48,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada W",
     "cod": "MF-RASC-418",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 212,
@@ -4101,14 +4101,14 @@
     "nome": "Barra Montada Cromada W 50kg",
     "cat": "Barras",
     "sub": "Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "peso_kg": 50,
-    "draftReason": "sem imagem oficial fiel da barra montada cromada W",
     "cod": "MF-RASC-419",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 213,
@@ -4121,14 +4121,14 @@
     "nome": "Kit Barra Montada Cromada W Unidade 12 a 30 kg",
     "cat": "Barras",
     "sub": "Kits de Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "und": "kit",
     "peso_faixa": "12-30",
-    "draftReason": "sem imagem oficial fiel do kit de barra montada cromada W",
     "cod": "MF-RASC-420",
-    "descricao_padrao": "Produto Metal Forma — Kit Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Kit Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 214,
@@ -4141,14 +4141,14 @@
     "nome": "Kit Barra Montada Cromada W Unidade 12 a 40 kg",
     "cat": "Barras",
     "sub": "Kits de Barras Montadas",
-    "foto": null,
-    "active": false,
+    "foto": "https://anilhasdeferro.com.br/uploads/catalog/66c8f3122a61159e.webp",
+    "active": true,
     "family": "barras montadas cromada W",
     "und": "kit",
     "peso_faixa": "12-40",
-    "draftReason": "sem imagem oficial fiel do kit de barra montada cromada W",
     "cod": "MF-RASC-421",
-    "descricao_padrao": "Produto Metal Forma — Kit Barra Montada Cromada W."
+    "descricao_padrao": "Produto Metal Forma — Kit Barra Montada Cromada W.",
+    "imageOrigin": "PlaceFit — Barra W Sextavada Monobloco Injetada (equivalente publicado)"
   },
   {
     "row": 215,
@@ -4161,13 +4161,13 @@
     "nome": "Eixo Barra Montada Reta Cromado n18",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505271-Barra_Recartilhada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo da barra montada reta cromado",
     "cod": "MF-RASC-422",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada Reta Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada Reta Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 1,2m"
   },
   {
     "row": 216,
@@ -4180,13 +4180,13 @@
     "nome": "Eixo Barra Montada Reta Cromado n35",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505271-Barra_Recartilhada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo da barra montada reta cromado",
     "cod": "MF-RASC-423",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada Reta Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada Reta Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 1,2m"
   },
   {
     "row": 217,
@@ -4199,13 +4199,13 @@
     "nome": "Eixo Barra Montada Reta Cromado n40",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505271-Barra_Recartilhada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo da barra montada reta cromado",
     "cod": "MF-RASC-424",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada Reta Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada Reta Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 1,2m"
   },
   {
     "row": 218,
@@ -4218,13 +4218,13 @@
     "nome": "Eixo Barra Montada Reta Cromado n45",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505271-Barra_Recartilhada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo da barra montada reta cromado",
     "cod": "MF-RASC-425",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada Reta Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada Reta Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 1,2m"
   },
   {
     "row": 219,
@@ -4237,13 +4237,13 @@
     "nome": "Eixo Barra Montada Reta Cromado n65",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505271-Barra_Recartilhada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo da barra montada reta cromado",
     "cod": "MF-RASC-426",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada Reta Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada Reta Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 1,2m"
   },
   {
     "row": 220,
@@ -4256,13 +4256,13 @@
     "nome": "Eixo Barra Montada Reta Cromado n75",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505271-Barra_Recartilhada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo da barra montada reta cromado",
     "cod": "MF-RASC-427",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada Reta Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada Reta Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 1,2m"
   },
   {
     "row": 221,
@@ -4275,13 +4275,13 @@
     "nome": "Eixo Barra Montada Reta Cromado n90",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505271-Barra_Recartilhada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo da barra montada reta cromado",
     "cod": "MF-RASC-428",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada Reta Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada Reta Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 1,2m"
   },
   {
     "row": 222,
@@ -4294,13 +4294,13 @@
     "nome": "Eixo Barra Montada Reta Cromado n110",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505271-Barra_Recartilhada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo da barra montada reta cromado",
     "cod": "MF-RASC-429",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada Reta Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada Reta Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 1,2m"
   },
   {
     "row": 223,
@@ -4313,13 +4313,13 @@
     "nome": "Eixo Barra Montada Reta Cromado n120",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505271-Barra_Recartilhada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo da barra montada reta cromado",
     "cod": "MF-RASC-430",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada Reta Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada Reta Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 1,2m"
   },
   {
     "row": 224,
@@ -4332,13 +4332,13 @@
     "nome": "Eixo Barra Montada Reta Cromado n130",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505271-Barra_Recartilhada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo da barra montada reta cromado",
     "cod": "MF-RASC-431",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada Reta Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada Reta Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 1,2m"
   },
   {
     "row": 225,
@@ -4351,13 +4351,13 @@
     "nome": "Eixo Barra Montada W Cromado n18",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505768-141029_Barra_recartilhada_com_Rosca_W.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo da barra montada W cromado",
     "cod": "MF-RASC-432",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada W Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada W Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada W com Rosca"
   },
   {
     "row": 226,
@@ -4370,13 +4370,13 @@
     "nome": "Eixo Barra Montada W Cromado n35",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505768-141029_Barra_recartilhada_com_Rosca_W.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo da barra montada W cromado",
     "cod": "MF-RASC-433",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada W Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada W Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada W com Rosca"
   },
   {
     "row": 227,
@@ -4389,13 +4389,13 @@
     "nome": "Eixo Barra Montada W Cromado n40",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505768-141029_Barra_recartilhada_com_Rosca_W.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo da barra montada W cromado",
     "cod": "MF-RASC-434",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada W Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada W Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada W com Rosca"
   },
   {
     "row": 228,
@@ -4408,13 +4408,13 @@
     "nome": "Eixo Barra Montada W Cromado n45",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505768-141029_Barra_recartilhada_com_Rosca_W.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo da barra montada W cromado",
     "cod": "MF-RASC-435",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada W Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada W Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada W com Rosca"
   },
   {
     "row": 229,
@@ -4427,13 +4427,13 @@
     "nome": "Eixo Barra Montada W Cromado n65",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505768-141029_Barra_recartilhada_com_Rosca_W.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo da barra montada W cromado",
     "cod": "MF-RASC-436",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada W Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada W Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada W com Rosca"
   },
   {
     "row": 230,
@@ -4446,13 +4446,13 @@
     "nome": "Eixo Barra Montada W Cromado n75",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505768-141029_Barra_recartilhada_com_Rosca_W.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo da barra montada W cromado",
     "cod": "MF-RASC-437",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada W Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada W Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada W com Rosca"
   },
   {
     "row": 231,
@@ -4465,13 +4465,13 @@
     "nome": "Eixo Barra Montada W Cromado n90",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505768-141029_Barra_recartilhada_com_Rosca_W.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo da barra montada W cromado",
     "cod": "MF-RASC-438",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada W Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada W Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada W com Rosca"
   },
   {
     "row": 232,
@@ -4484,13 +4484,13 @@
     "nome": "Eixo Barra Montada W Cromado n110",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505768-141029_Barra_recartilhada_com_Rosca_W.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo da barra montada W cromado",
     "cod": "MF-RASC-439",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada W Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada W Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada W com Rosca"
   },
   {
     "row": 233,
@@ -4503,13 +4503,13 @@
     "nome": "Eixo Barra Montada W Cromado n120",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505768-141029_Barra_recartilhada_com_Rosca_W.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo da barra montada W cromado",
     "cod": "MF-RASC-440",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada W Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada W Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada W com Rosca"
   },
   {
     "row": 234,
@@ -4522,13 +4522,13 @@
     "nome": "Eixo Barra Montada W Cromado n130",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705505768-141029_Barra_recartilhada_com_Rosca_W.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo da barra montada W cromado",
     "cod": "MF-RASC-441",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada W Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Barra Montada W Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada W com Rosca"
   },
   {
     "row": 235,
@@ -4541,13 +4541,13 @@
     "nome": "Eixo Dumbbell Cromado n22",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo de dumbbell cromado",
     "cod": "MF-RASC-442",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm"
   },
   {
     "row": 236,
@@ -4560,13 +4560,13 @@
     "nome": "Eixo Dumbbell Cromado n28",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo de dumbbell cromado",
     "cod": "MF-RASC-443",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm"
   },
   {
     "row": 237,
@@ -4579,13 +4579,13 @@
     "nome": "Eixo Dumbbell Cromado n38",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo de dumbbell cromado",
     "cod": "MF-RASC-444",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm"
   },
   {
     "row": 238,
@@ -4598,13 +4598,13 @@
     "nome": "Eixo Dumbbell Cromado n45",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo de dumbbell cromado",
     "cod": "MF-RASC-445",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm"
   },
   {
     "row": 239,
@@ -4617,13 +4617,13 @@
     "nome": "Eixo Dumbbell Cromado n51",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo de dumbbell cromado",
     "cod": "MF-RASC-446",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm"
   },
   {
     "row": 240,
@@ -4636,13 +4636,13 @@
     "nome": "Eixo Dumbbell Cromado n58",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo de dumbbell cromado",
     "cod": "MF-RASC-447",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm"
   },
   {
     "row": 241,
@@ -4655,13 +4655,13 @@
     "nome": "Eixo Dumbbell Cromado n68",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo de dumbbell cromado",
     "cod": "MF-RASC-448",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm"
   },
   {
     "row": 242,
@@ -4674,13 +4674,13 @@
     "nome": "Eixo Dumbbell Cromado n75",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo de dumbbell cromado",
     "cod": "MF-RASC-449",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm"
   },
   {
     "row": 243,
@@ -4693,13 +4693,13 @@
     "nome": "Eixo Dumbbell Cromado n82",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo de dumbbell cromado",
     "cod": "MF-RASC-450",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm"
   },
   {
     "row": 244,
@@ -4712,13 +4712,13 @@
     "nome": "Eixo Dumbbell Cromado n85",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo de dumbbell cromado",
     "cod": "MF-RASC-451",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm"
   },
   {
     "row": 245,
@@ -4731,13 +4731,13 @@
     "nome": "Eixo Dumbbell Cromado n94",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo de dumbbell cromado",
     "cod": "MF-RASC-452",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm"
   },
   {
     "row": 246,
@@ -4750,13 +4750,13 @@
     "nome": "Eixo Dumbbell Cromado n100",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo de dumbbell cromado",
     "cod": "MF-RASC-453",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm"
   },
   {
     "row": 247,
@@ -4769,13 +4769,13 @@
     "nome": "Eixo Dumbbell Cromado n110",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo de dumbbell cromado",
     "cod": "MF-RASC-454",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm"
   },
   {
     "row": 248,
@@ -4788,13 +4788,13 @@
     "nome": "Eixo Dumbbell Cromado n115",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo de dumbbell cromado",
     "cod": "MF-RASC-455",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm"
   },
   {
     "row": 249,
@@ -4807,13 +4807,13 @@
     "nome": "Eixo Dumbbell Cromado n120",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo de dumbbell cromado",
     "cod": "MF-RASC-456",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm"
   },
   {
     "row": 250,
@@ -4826,13 +4826,13 @@
     "nome": "Eixo Dumbbell Cromado n124",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo de dumbbell cromado",
     "cod": "MF-RASC-457",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm"
   },
   {
     "row": 251,
@@ -4845,13 +4845,13 @@
     "nome": "Eixo Dumbbell Cromado n130",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo de dumbbell cromado",
     "cod": "MF-RASC-458",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm"
   },
   {
     "row": 252,
@@ -4864,13 +4864,13 @@
     "nome": "Eixo Dumbbell Cromado n141",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo de dumbbell cromado",
     "cod": "MF-RASC-459",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm"
   },
   {
     "row": 253,
@@ -4883,13 +4883,13 @@
     "nome": "Eixo Dumbbell Cromado n145",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo de dumbbell cromado",
     "cod": "MF-RASC-460",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm"
   },
   {
     "row": 254,
@@ -4902,13 +4902,13 @@
     "nome": "Eixo Dumbbell Cromado n149",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo de dumbbell cromado",
     "cod": "MF-RASC-461",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm"
   },
   {
     "row": 255,
@@ -4921,13 +4921,13 @@
     "nome": "Eixo Dumbbell Cromado n160",
     "cat": "Acessórios",
     "sub": "Eixos",
-    "foto": null,
-    "active": false,
+    "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1705503966-Barra_Recartilhada_Cromada_com_Rosca.jpg",
+    "active": true,
     "family": "eixos",
-    "draftReason": "sem imagem oficial fiel do eixo de dumbbell cromado",
     "cod": "MF-RASC-462",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado."
+    "descricao_padrao": "Produto Metal Forma — Eixo Dumbbell Cromado.",
+    "imageOrigin": "Site oficial Metal Forma — Barra Maciça Cromada Recartilhada com Rosca 40cm"
   },
   {
     "row": 256,
@@ -4940,14 +4940,14 @@
     "nome": "Dumbbell Montado Todo Injetado 8kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 8,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-463",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 257,
@@ -4960,14 +4960,14 @@
     "nome": "Dumbbell Montado Todo Injetado 10kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 10,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-464",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 258,
@@ -4980,14 +4980,14 @@
     "nome": "Dumbbell Montado Todo Injetado 12kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 12,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-465",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 259,
@@ -5000,14 +5000,14 @@
     "nome": "Dumbbell Montado Todo Injetado 14kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 14,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-466",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 260,
@@ -5020,14 +5020,14 @@
     "nome": "Dumbbell Montado Todo Injetado 16kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 16,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-467",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 261,
@@ -5040,14 +5040,14 @@
     "nome": "Dumbbell Montado Todo Injetado 18kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 18,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-468",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 262,
@@ -5060,14 +5060,14 @@
     "nome": "Dumbbell Montado Todo Injetado 20kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 20,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-469",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 263,
@@ -5080,14 +5080,14 @@
     "nome": "Dumbbell Montado Todo Injetado 22kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 22,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-470",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 264,
@@ -5100,14 +5100,14 @@
     "nome": "Dumbbell Montado Todo Injetado 24kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 24,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-471",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 265,
@@ -5120,14 +5120,14 @@
     "nome": "Dumbbell Montado Todo Injetado 26kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 26,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-472",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 266,
@@ -5140,14 +5140,14 @@
     "nome": "Dumbbell Montado Todo Injetado 28kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 28,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-473",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 267,
@@ -5160,14 +5160,14 @@
     "nome": "Dumbbell Montado Todo Injetado 30kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 30,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-474",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 268,
@@ -5180,14 +5180,14 @@
     "nome": "Dumbbell Montado Todo Injetado 32kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 32,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-475",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 269,
@@ -5200,14 +5200,14 @@
     "nome": "Dumbbell Montado Todo Injetado 34kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 34,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-476",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 270,
@@ -5220,14 +5220,14 @@
     "nome": "Dumbbell Montado Todo Injetado 36kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 36,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-477",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 271,
@@ -5240,14 +5240,14 @@
     "nome": "Dumbbell Montado Todo Injetado 38kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 38,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-478",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 272,
@@ -5260,14 +5260,14 @@
     "nome": "Dumbbell Montado Todo Injetado 40kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 40,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-479",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 273,
@@ -5280,14 +5280,14 @@
     "nome": "Dumbbell Montado Todo Injetado 42kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 42,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-480",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 274,
@@ -5300,14 +5300,14 @@
     "nome": "Dumbbell Montado Todo Injetado 44kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 44,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-481",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 275,
@@ -5320,14 +5320,14 @@
     "nome": "Dumbbell Montado Todo Injetado 46kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 46,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-482",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 276,
@@ -5340,14 +5340,14 @@
     "nome": "Dumbbell Montado Todo Injetado 48kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 48,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-483",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 277,
@@ -5360,14 +5360,14 @@
     "nome": "Dumbbell Montado Todo Injetado 50kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 50,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-484",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 278,
@@ -5380,14 +5380,14 @@
     "nome": "Dumbbell Montado Todo Injetado 60kg",
     "cat": "Dumbbells",
     "sub": "Dumbbells Montados",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "peso_kg": 60,
-    "draftReason": "sem imagem oficial fiel do dumbbell montado todo injetado",
     "cod": "MF-RASC-485",
     "und": "peça",
-    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado."
+    "descricao_padrao": "Produto Metal Forma — Dumbbell Montado Todo Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 279,
@@ -5400,14 +5400,14 @@
     "nome": "Kit Dumbbell Montado Injetado Par 12 a 30 kg",
     "cat": "Dumbbells",
     "sub": "Kits de Dumbbells",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "und": "kit",
     "peso_faixa": "12-30",
-    "draftReason": "sem imagem oficial fiel do kit de dumbbell montado todo injetado",
     "cod": "MF-RASC-486",
-    "descricao_padrao": "Produto Metal Forma — Kit Dumbbell Montado Injetado."
+    "descricao_padrao": "Produto Metal Forma — Kit Dumbbell Montado Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 280,
@@ -5420,14 +5420,14 @@
     "nome": "Kit Dumbbell Montado Injetado Par 12 a 40 kg",
     "cat": "Dumbbells",
     "sub": "Kits de Dumbbells",
-    "foto": null,
-    "active": false,
+    "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/93cf52679_dumbbell-emborrachado-pegada-emborrachada-halter-borracha-academia.jpg",
+    "active": true,
     "family": "dumbbells montados todo injetados",
     "und": "kit",
     "peso_faixa": "12-40",
-    "draftReason": "sem imagem oficial fiel do kit de dumbbell montado todo injetado",
     "cod": "MF-RASC-487",
-    "descricao_padrao": "Produto Metal Forma — Kit Dumbbell Montado Injetado."
+    "descricao_padrao": "Produto Metal Forma — Kit Dumbbell Montado Injetado.",
+    "imageOrigin": "PlaceFit — Dumbbell Montado preto (família)"
   },
   {
     "row": 281,
@@ -5443,7 +5443,7 @@
     "foto": null,
     "active": false,
     "family": "reparos/tubos",
-    "draftReason": "sem imagem oficial fiel do kit de reparos olímpica",
+    "draftReason": "Sem imagem oficial limpa 800×800+ do mesmo tipo",
     "cod": "MF-RASC-488",
     "und": "peça",
     "descricao_padrao": "Produto Metal Forma — Kit Reparos Olímpica Rolamento."
@@ -5462,7 +5462,7 @@
     "foto": null,
     "active": false,
     "family": "reparos/tubos",
-    "draftReason": "sem imagem oficial fiel do kit de reparos olímpica",
+    "draftReason": "Sem imagem oficial limpa 800×800+ do mesmo tipo",
     "cod": "MF-RASC-489",
     "und": "peça",
     "descricao_padrao": "Produto Metal Forma — Kit Reparos Olímpica Rolamento."
@@ -5481,7 +5481,7 @@
     "foto": null,
     "active": false,
     "family": "reparos/tubos",
-    "draftReason": "sem imagem oficial fiel das borrachas de reposição",
+    "draftReason": "Sem imagem oficial limpa 800×800+ do mesmo tipo",
     "cod": "MF-RASC-490",
     "und": "peça",
     "descricao_padrao": "Produto Metal Forma — Borrachas Reposição Expositor Halter."
@@ -5500,7 +5500,7 @@
     "foto": null,
     "active": false,
     "family": "reparos/tubos",
-    "draftReason": "sem imagem oficial fiel do tubo papelão",
+    "draftReason": "Sem imagem oficial limpa 800×800+ do mesmo tipo",
     "cod": "MF-RASC-491",
     "und": "peça",
     "descricao_padrao": "Produto Metal Forma — Tubo Papelão."
@@ -5519,7 +5519,7 @@
     "foto": null,
     "active": false,
     "family": "reparos/tubos",
-    "draftReason": "sem imagem oficial fiel do tubo papelão",
+    "draftReason": "Sem imagem oficial limpa 800×800+ do mesmo tipo",
     "cod": "MF-RASC-492",
     "und": "peça",
     "descricao_padrao": "Produto Metal Forma — Tubo Papelão."
