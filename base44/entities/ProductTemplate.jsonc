@@ -111,6 +111,15 @@
       "type": "string",
       "description": "URL da foto representativa do tipo de produto (\u00fanica para todos os fabricantes)"
     },
+    "foto_reutilizada": {
+      "type": "boolean",
+      "default": false,
+      "description": "Indica que a imagem foi reaproveitada de outro template equivalente do cat\u00e1logo compartilhado."
+    },
+    "foto_origem_template_id": {
+      "type": "string",
+      "description": "ID do ProductTemplate de origem da imagem compartilhada, para rastreabilidade."
+    },
     "google_category": {
       "type": "string",
       "description": "Categoria Google Shopping (ex: Sporting Goods > Exercise & Fitness > Free Weights > Weight Plates)",
