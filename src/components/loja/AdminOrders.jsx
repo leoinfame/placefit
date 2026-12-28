@@ -132,11 +132,11 @@ export default function AdminOrders({ stores }) {
             <AlertDialogTitle>Cancelar este pedido?</AlertDialogTitle>
             <AlertDialogDescription>
               Ele sai da fila de pendentes e fica registrado como cancelado.
-              {cancelTarget && <> Pedido {cancelTarget.numero_pedido || ""} de {cancelTarget.cliente_nome || "cliente"}, total de R$ {fmt(cancelTarget.total)}. Isso nao confirma pagamento, nao gera venda e nao apaga o registro.</>}
+              {cancelTarget && <> Pedido {cancelTarget.numero_pedido || ""} de {cancelTarget.cliente_nome || "cliente"}, total de R$ {fmt(cancelTarget.total)}. Isso não confirma pagamento, não gera venda e não apaga o registro.</>}
             </AlertDialogDescription>
           </AlertDialogHeader>
           <AlertDialogFooter>
-            <AlertDialogCancel disabled={cancelling}>Nao, voltar</AlertDialogCancel>
+            <AlertDialogCancel disabled={cancelling}>Não, voltar</AlertDialogCancel>
             <AlertDialogAction disabled={cancelling} onClick={(e) => { e.preventDefault(); cancelarPedido(); }} className="bg-red-600 hover:bg-red-700">
               {cancelling ? <Loader2 className="w-4 h-4 animate-spin" /> : "Confirmar cancelamento"}
             </AlertDialogAction>
