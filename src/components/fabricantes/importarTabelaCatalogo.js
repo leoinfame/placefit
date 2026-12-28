@@ -159,6 +159,7 @@ export async function importarItensNoCatalogo({ fabricante, itens, onProgress })
         tmpl = await base44.entities.ProductTemplate.create(dados);
         codigosUsados.add(cod);
         templatePorNome.set(normalizarNome(item.nome), tmpl);
+        templates.push(tmpl); // permite reaproveitar a foto entre variações importadas na mesma tabela
         criouTemplate = true;
         res.novosTemplates.push({ cod, nome: item.nome, cod_origem: item.cod });
       }
