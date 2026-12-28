@@ -1,0 +1,2662 @@
+[
+ {
+  "code": "141000",
+  "name": "Barra Maciça Reta 30cm Espiral",
+  "cost": 56.02
+ },
+ {
+  "code": "141001",
+  "name": "40cm Espiral",
+  "cost": 67.72
+ },
+ {
+  "code": "147165",
+  "name": "40cm KTL Espiral",
+  "cost": 67.72
+ },
+ {
+  "code": "141002",
+  "name": "1,2m Espiral",
+  "cost": 159.9
+ },
+ {
+  "code": "147168",
+  "name": "1,2m KTL",
+  "cost": 159.9
+ },
+ {
+  "code": "141003",
+  "name": "1,5m",
+  "cost": 195.38
+ },
+ {
+  "code": "147167",
+  "name": "1,5m KTL",
+  "cost": 195.38
+ },
+ {
+  "code": "141005",
+  "name": "1,8m",
+  "cost": 224.06
+ },
+ {
+  "code": "147169",
+  "name": "1,8m KTL",
+  "cost": 224.06
+ },
+ {
+  "code": "141006",
+  "name": "2m",
+  "cost": 246.39
+ },
+ {
+  "code": "147170",
+  "name": "2m KTL",
+  "cost": 246.39
+ },
+ {
+  "code": "141008",
+  "name": "2,2m",
+  "cost": 272.75
+ },
+ {
+  "code": "147171",
+  "name": "2,2m KTL",
+  "cost": 272.75
+ },
+ {
+  "code": "141009",
+  "name": "W 1,2m",
+  "cost": 174.9
+ },
+ {
+  "code": "147172",
+  "name": "W 1,2m KTL",
+  "cost": 174.9
+ },
+ {
+  "code": "141010",
+  "name": "H",
+  "cost": 179.0
+ },
+ {
+  "code": "147173",
+  "name": "H KTL",
+  "cost": 179.0
+ },
+ {
+  "code": "142000",
+  "name": "Hexagonal Maciça Preta Pegada Cromada",
+  "cost": 486.22
+ },
+ {
+  "code": "142003",
+  "name": "Hexagonal Tubular Preta Pegada Cromada",
+  "cost": 317.87
+ },
+ {
+  "code": "146754",
+  "name": "Reta 30cm Lock Press Mini",
+  "cost": 71.02
+ },
+ {
+  "code": "146755",
+  "name": "40cm Lock",
+  "cost": 82.72
+ },
+ {
+  "code": "147174",
+  "name": "40cm KTL Lock",
+  "cost": 82.72
+ },
+ {
+  "code": "146756",
+  "name": "1,2m Lock",
+  "cost": 174.9
+ },
+ {
+  "code": "147175",
+  "name": "1,2m KTL Lock",
+  "cost": 174.9
+ },
+ {
+  "code": "146757",
+  "name": "1,5m Lock",
+  "cost": 210.38
+ },
+ {
+  "code": "147176",
+  "name": "1,5m KTL Lock",
+  "cost": 210.38
+ },
+ {
+  "code": "146759",
+  "name": "1,8m Lock",
+  "cost": 239.06
+ },
+ {
+  "code": "147178",
+  "name": "1,8m KTL Lock",
+  "cost": 239.06
+ },
+ {
+  "code": "146760",
+  "name": "2m Lock",
+  "cost": 261.39
+ },
+ {
+  "code": "147179",
+  "name": "2m KTL Lock",
+  "cost": 261.39
+ },
+ {
+  "code": "146761",
+  "name": "2,2m Lock",
+  "cost": 287.75
+ },
+ {
+  "code": "147180",
+  "name": "2,2m KTL Lock",
+  "cost": 287.75
+ },
+ {
+  "code": "146762",
+  "name": "W 1,2m Lock",
+  "cost": 189.9
+ },
+ {
+  "code": "147181",
+  "name": "W KTL Lock",
+  "cost": 189.9
+ },
+ {
+  "code": "146763",
+  "name": "H Lock",
+  "cost": 194.0
+ },
+ {
+  "code": "147182",
+  "name": "H KTL Lock",
+  "cost": 194.0
+ },
+ {
+  "code": "141022",
+  "name": "Reta 40cm Rosca",
+  "cost": 108.77
+ },
+ {
+  "code": "141023",
+  "name": "1,2m Rosca",
+  "cost": 208.55
+ },
+ {
+  "code": "141029",
+  "name": "W 1,2m Rosca",
+  "cost": 223.55
+ },
+ {
+  "code": "141501",
+  "name": "Oca 40cm Cromada Espiral",
+  "cost": 34.97
+ },
+ {
+  "code": "141502",
+  "name": "Oca 1,2m Cromada Espiral",
+  "cost": 71.32
+ },
+ {
+  "code": "146769",
+  "name": "Oca Kit Pump 1,3m Preta Lock Pump",
+  "cost": 80.97
+ },
+ {
+  "code": "147367",
+  "name": "Olímpica 20kg 2,2m Cromada",
+  "cost": 851.27
+ },
+ {
+  "code": "147368",
+  "name": "20kg KTL",
+  "cost": 851.27
+ },
+ {
+  "code": "147370",
+  "name": "15kg 2,0m Cromada",
+  "cost": 736.53
+ },
+ {
+  "code": "147369",
+  "name": "15kg KTL",
+  "cost": 736.53
+ },
+ {
+  "code": "147371",
+  "name": "10kg 1,62m Cromada",
+  "cost": 573.72
+ },
+ {
+  "code": "147372",
+  "name": "10kg KTL",
+  "cost": 573.72
+ },
+ {
+  "code": "147184",
+  "name": "5kg 1,62m KTL",
+  "cost": 366.62
+ },
+ {
+  "code": "147373",
+  "name": "40lbs 2,2m Cromada",
+  "cost": 649.7
+ },
+ {
+  "code": "147374",
+  "name": "40lbs KTL",
+  "cost": 649.7
+ },
+ {
+  "code": "147375",
+  "name": "30lbs 2,0m Cromada",
+  "cost": 572.16
+ },
+ {
+  "code": "147376",
+  "name": "30lbs KTL",
+  "cost": 572.16
+ },
+ {
+  "code": "147377",
+  "name": "20lbs 1,62m Cromada",
+  "cost": 479.13
+ },
+ {
+  "code": "147378",
+  "name": "20lbs KTL",
+  "cost": 479.13
+ },
+ {
+  "code": "146776",
+  "name": "Hexagonal Maciça Olímpica",
+  "cost": 741.77
+ },
+ {
+  "code": "142002",
+  "name": "Hexagonal Tubular Olímpica",
+  "cost": 472.94
+ },
+ {
+  "code": "143030",
+  "name": "Olímpica 1,8m Cromada",
+  "cost": 547.96
+ },
+ {
+  "code": "143040",
+  "name": "1,5m Cromada",
+  "cost": 475.85
+ },
+ {
+  "code": "143050",
+  "name": "1,2m Cromada",
+  "cost": 446.54
+ },
+ {
+  "code": "143070",
+  "name": "W Cromada",
+  "cost": 466.54
+ },
+ {
+  "code": "143080",
+  "name": "H Cromada",
+  "cost": 479.13
+ },
+ {
+  "code": "147161",
+  "name": "H KTL",
+  "cost": 479.13
+ },
+ {
+  "code": "147183",
+  "name": "5kg 55cm KTL",
+  "cost": 357.18
+ },
+ {
+  "code": "147186",
+  "name": "5kg 55cm Cromada",
+  "cost": 357.18
+ },
+ {
+  "code": "147159",
+  "name": "1,2m KTL",
+  "cost": 446.64
+ },
+ {
+  "code": "147158",
+  "name": "1,5m KTL",
+  "cost": 475.85
+ },
+ {
+  "code": "147157",
+  "name": "1,8m KTL",
+  "cost": 547.96
+ },
+ {
+  "code": "147160",
+  "name": "W KTL",
+  "cost": 466.54
+ },
+ {
+  "code": "147379",
+  "name": "2,0m Cromada Eixo1.1/8",
+  "cost": 579.9
+ },
+ {
+  "code": "147380",
+  "name": "2,0m KTL Eixo",
+  "cost": 579.9
+ },
+ {
+  "code": "144500",
+  "name": "Presilha Espiral 1pol Oca",
+  "cost": 8.75
+ },
+ {
+  "code": "144501",
+  "name": "Espiral 1.1/8 Standard",
+  "cost": 8.75
+ },
+ {
+  "code": "144502",
+  "name": "Lock Press Pump",
+  "cost": 20.0
+ },
+ {
+  "code": "144503",
+  "name": "Lock Press Mini",
+  "cost": 20.0
+ },
+ {
+  "code": "144504",
+  "name": "Lock Press One Olímpica",
+  "cost": 32.0
+ },
+ {
+  "code": "146837",
+  "name": "Puxador Romano D Preto giro",
+  "cost": 122.81
+ },
+ {
+  "code": "147072",
+  "name": "Romano D Angulado38 Preto",
+  "cost": 105.26
+ },
+ {
+  "code": "146831",
+  "name": "Estribo Aberto Preto",
+  "cost": 81.71
+ },
+ {
+  "code": "146859",
+  "name": "Estribo Fechado Preto",
+  "cost": 91.52
+ },
+ {
+  "code": "146860",
+  "name": "Pulley Curvo1,2m Preto",
+  "cost": 116.51
+ },
+ {
+  "code": "146861",
+  "name": "Pulley Reto1,2m Preto",
+  "cost": 114.19
+ },
+ {
+  "code": "146864",
+  "name": "Triângulo Preto Grande",
+  "cost": 86.67
+ },
+ {
+  "code": "146838",
+  "name": "Triângulo Preto Pequeno",
+  "cost": 71.79
+ },
+ {
+  "code": "145051",
+  "name": "Tríceps Bigode Maciço Preto",
+  "cost": 99.96
+ },
+ {
+  "code": "146866",
+  "name": "Tríceps Curvo0,50 Preto",
+  "cost": 93.93
+ },
+ {
+  "code": "146821",
+  "name": "Tríceps Reto0,50 Preto",
+  "cost": 93.93
+ },
+ {
+  "code": "146863",
+  "name": "V Preto",
+  "cost": 95.06
+ },
+ {
+  "code": "145000",
+  "name": "Corda",
+  "cost": 81.26
+ },
+ {
+  "code": "145012",
+  "name": "Romano D Cromado",
+  "cost": 134.5
+ },
+ {
+  "code": "147025",
+  "name": "Romano D Angulado38 Cromado",
+  "cost": 111.11
+ },
+ {
+  "code": "145020",
+  "name": "Estribo Aberto Cromado",
+  "cost": 92.87
+ },
+ {
+  "code": "145025",
+  "name": "Estribo Fechado Cromado",
+  "cost": 103.58
+ },
+ {
+  "code": "147028",
+  "name": "Estribo Crossover Nylon",
+  "cost": 37.29
+ },
+ {
+  "code": "146933",
+  "name": "Polia Baixa Tornozeleira",
+  "cost": 37.68
+ },
+ {
+  "code": "145030",
+  "name": "Pulley Curvo Cromado",
+  "cost": 132.39
+ },
+ {
+  "code": "145035",
+  "name": "Pulley Reto Cromado",
+  "cost": 129.76
+ },
+ {
+  "code": "145041",
+  "name": "Triângulo Cromado Grande",
+  "cost": 98.5
+ },
+ {
+  "code": "145046",
+  "name": "Triângulo Cromado Pequeno",
+  "cost": 81.58
+ },
+ {
+  "code": "146792",
+  "name": "Tríceps Bigode Cromado",
+  "cost": 99.95
+ },
+ {
+  "code": "145055",
+  "name": "Tríceps Curvo Cromado",
+  "cost": 98.75
+ },
+ {
+  "code": "145060",
+  "name": "Tríceps Reto Cromado",
+  "cost": 96.1
+ },
+ {
+  "code": "145065",
+  "name": "V Cromado",
+  "cost": 108.02
+ },
+ {
+  "code": "147439",
+  "name": "Anatômico n1",
+  "cost": 65.86
+ },
+ {
+  "code": "147440",
+  "name": "n2",
+  "cost": 71.5
+ },
+ {
+  "code": "147441",
+  "name": "n3",
+  "cost": 73.26
+ },
+ {
+  "code": "147442",
+  "name": "n4",
+  "cost": 92.21
+ },
+ {
+  "code": "147443",
+  "name": "n5",
+  "cost": 95.86
+ },
+ {
+  "code": "147444",
+  "name": "n6",
+  "cost": 98.97
+ },
+ {
+  "code": "147445",
+  "name": "n7",
+  "cost": 146.56
+ },
+ {
+  "code": "147031",
+  "name": "Kit Anatômicos7",
+  "cost": 644.21
+ },
+ {
+  "code": "147364",
+  "name": "Kit1ao6",
+  "cost": 497.66
+ },
+ {
+  "code": "147365",
+  "name": "Kit1,3,4,5,6",
+  "cost": 426.16
+ },
+ {
+  "code": "147366",
+  "name": "Kit1,4,6",
+  "cost": 257.04
+ },
+ {
+  "code": "147265",
+  "name": "Kit7 Emborrachado",
+  "cost": 794.21
+ },
+ {
+  "code": "147056",
+  "name": "Multipegada",
+  "cost": 269.17
+ },
+ {
+  "code": "147263",
+  "name": "Multipegadas Triângulo Recartilhado",
+  "cost": 135.0
+ },
+ {
+  "code": "147262",
+  "name": "Anatômico Costa Multipegadas",
+  "cost": 185.0
+ },
+ {
+  "code": "147234",
+  "name": "Rotativo360 Tríceps",
+  "cost": 120.0
+ },
+ {
+  "code": "147235",
+  "name": "Rotativo Pulley",
+  "cost": 140.0
+ },
+ {
+  "code": "147264",
+  "name": "Rotativo360 Escapular",
+  "cost": 140.0
+ },
+ {
+  "code": "145506",
+  "name": "Expositor Anilha Olímpica Gaiola700kg",
+  "cost": 895.0
+ },
+ {
+  "code": "147058",
+  "name": "Anilha T Olímpico",
+  "cost": 388.83
+ },
+ {
+  "code": "147064",
+  "name": "T Olímpico+8Barras",
+  "cost": 687.23
+ },
+ {
+  "code": "145515",
+  "name": "Olímpica Horizontal2rodízios",
+  "cost": 327.7
+ },
+ {
+  "code": "147381",
+  "name": "Olímpica Rodízios",
+  "cost": 291.84
+ },
+ {
+  "code": "146806",
+  "name": "Olímpica Vertical Fixo",
+  "cost": 192.8
+ },
+ {
+  "code": "145514",
+  "name": "Parede6 Barras Olímpicas",
+  "cost": 142.1
+ },
+ {
+  "code": "146828",
+  "name": "Fogueteiro10 Olímpica",
+  "cost": 361.61
+ },
+ {
+  "code": "146825",
+  "name": "Fogueteiro12 Olímpica Box",
+  "cost": 381.33
+ },
+ {
+  "code": "147057",
+  "name": "Parede10 Olímpicas",
+  "cost": 169.57
+ },
+ {
+  "code": "147151",
+  "name": "2 Barras Olímpicas Parede Horizontal Personalizável",
+  "cost": 69.94
+ },
+ {
+  "code": "147152",
+  "name": "6 Barras",
+  "cost": 124.41
+ },
+ {
+  "code": "147153",
+  "name": "10 Barras",
+  "cost": 173.21
+ },
+ {
+  "code": "145500",
+  "name": "Anilha Gaiola500kg",
+  "cost": 520.9
+ },
+ {
+  "code": "145501",
+  "name": "Gaiola700kg",
+  "cost": 870.69
+ },
+ {
+  "code": "145502",
+  "name": "Anilha T200kg",
+  "cost": 253.09
+ },
+ {
+  "code": "145503",
+  "name": "T+8barras200kg",
+  "cost": 292.53
+ },
+ {
+  "code": "145516",
+  "name": "Dumbbell12pares",
+  "cost": 1153.8
+ },
+ {
+  "code": "145504",
+  "name": "Dumbbell10pares",
+  "cost": 1017.82
+ },
+ {
+  "code": "145505",
+  "name": "Dumbbell8pares",
+  "cost": 891.86
+ },
+ {
+  "code": "147527",
+  "name": "Dumbbell6Pares Vertical",
+  "cost": 530.0
+ },
+ {
+  "code": "145517",
+  "name": "Dumbbell Sextavado Estante",
+  "cost": 791.28
+ },
+ {
+  "code": "145512",
+  "name": "WallBall4div cap12",
+  "cost": 616.63
+ },
+ {
+  "code": "145513",
+  "name": "Extensão WallBall",
+  "cost": 457.87
+ },
+ {
+  "code": "145519",
+  "name": "Multiuso1m 2WallBall2Prateleira",
+  "cost": 680.02
+ },
+ {
+  "code": "145521",
+  "name": "Extensão Multiuso",
+  "cost": 533.41
+ },
+ {
+  "code": "145518",
+  "name": "Multiuso4prateleiras1m",
+  "cost": 795.02
+ },
+ {
+  "code": "145522",
+  "name": "Extensão Multiuso4prat",
+  "cost": 767.3
+ },
+ {
+  "code": "146817",
+  "name": "Halter20pares Personalizável",
+  "cost": 600.12
+ },
+ {
+  "code": "145507",
+  "name": "Halter10pares",
+  "cost": 379.82
+ },
+ {
+  "code": "146783",
+  "name": "Halter5pares",
+  "cost": 186.77
+ },
+ {
+  "code": "145509",
+  "name": "Halter Parede5pares",
+  "cost": 151.87
+ },
+ {
+  "code": "145511",
+  "name": "4em1",
+  "cost": 530.87
+ },
+ {
+  "code": "146824",
+  "name": "Fogueteiro10 Barras28mm",
+  "cost": 170.84
+ },
+ {
+  "code": "146867",
+  "name": "Fogueteiro12 28mm Box",
+  "cost": 254.09
+ },
+ {
+  "code": "146873",
+  "name": "10 Barras Montadas",
+  "cost": 532.83
+ },
+ {
+  "code": "147101",
+  "name": "Puxadores Anatômicos Parede",
+  "cost": 128.62
+ },
+ {
+  "code": "147102",
+  "name": "Puxadores Anatômicos Triângulo",
+  "cost": 374.75
+ },
+ {
+  "code": "147150",
+  "name": "Suporte Corda Pular",
+  "cost": 85.61
+ },
+ {
+  "code": "147149",
+  "name": "Suporte Elástico",
+  "cost": 91.46
+ },
+ {
+  "code": "146807",
+  "name": "Suporte Barra",
+  "cost": 264.06
+ },
+ {
+  "code": "146794",
+  "name": "Suporte Barra regulagem",
+  "cost": 316.51
+ },
+ {
+  "code": "147065",
+  "name": "Rack Agachamento Simples",
+  "cost": 489.28
+ },
+ {
+  "code": "147066",
+  "name": "Suporte Fita TRX",
+  "cost": 62.58
+ },
+ {
+  "code": "147067",
+  "name": "Mina Terrestre Tradicional360",
+  "cost": 95.13
+ },
+ {
+  "code": "147068",
+  "name": "Mina Olímpica360",
+  "cost": 108.4
+ },
+ {
+  "code": "147069",
+  "name": "FatBar Olímpicas",
+  "cost": 204.98
+ },
+ {
+  "code": "147122",
+  "name": "Barra PullUp Fixa",
+  "cost": 270.68
+ },
+ {
+  "code": "147148",
+  "name": "Paralete Paralela Chão",
+  "cost": 129.9
+ },
+ {
+  "code": "147147",
+  "name": "Suporte Corda Naval",
+  "cost": 81.78
+ },
+ {
+  "code": "147281",
+  "name": "Estrutura Banco Regulável",
+  "cost": 480.89
+ },
+ {
+  "code": "147282",
+  "name": "Banco Regulável",
+  "cost": 590.89
+ },
+ {
+  "code": "147306",
+  "name": "Espaldar",
+  "cost": 806.78
+ },
+ {
+  "code": "147304",
+  "name": "Suporte Segurança Rack",
+  "cost": 330.0
+ },
+ {
+  "code": "147305",
+  "name": "Rack Agachamento Crosstraining",
+  "cost": 1329.47
+ },
+ {
+  "code": "147465",
+  "name": "Banco90",
+  "cost": 367.19
+ },
+ {
+  "code": "147464",
+  "name": "Banco Reto",
+  "cost": 419.59
+ },
+ {
+  "code": "147466",
+  "name": "Suporte Apoio Bíceps Agachamento Supino",
+  "cost": 528.92
+ },
+ {
+  "code": "147123",
+  "name": "Sissy Squat",
+  "cost": 562.45
+ },
+ {
+  "code": "147081",
+  "name": "Banco Supino Inclinável",
+  "cost": 952.36
+ },
+ {
+  "code": "147600",
+  "name": "Trenó Sled",
+  "cost": 466.0
+ },
+ {
+  "code": "146868",
+  "name": "Bumper Hi-Temp5kg",
+  "cost": 82.67
+ },
+ {
+  "code": "146869",
+  "name": "10kg",
+  "cost": 165.33
+ },
+ {
+  "code": "146870",
+  "name": "15kg",
+  "cost": 248.0
+ },
+ {
+  "code": "146871",
+  "name": "20kg",
+  "cost": 330.67
+ },
+ {
+  "code": "146877",
+  "name": "Caneleira1kg",
+  "cost": 31.75
+ },
+ {
+  "code": "146878",
+  "name": "2kg",
+  "cost": 38.68
+ },
+ {
+  "code": "146874",
+  "name": "3kg",
+  "cost": 41.45
+ },
+ {
+  "code": "146879",
+  "name": "4kg",
+  "cost": 48.39
+ },
+ {
+  "code": "146880",
+  "name": "5kg",
+  "cost": 53.93
+ },
+ {
+  "code": "146881",
+  "name": "6kg",
+  "cost": 65.03
+ },
+ {
+  "code": "146875",
+  "name": "7kg",
+  "cost": 87.21
+ },
+ {
+  "code": "146882",
+  "name": "8kg",
+  "cost": 94.15
+ },
+ {
+  "code": "146883",
+  "name": "9kg",
+  "cost": 96.92
+ },
+ {
+  "code": "146876",
+  "name": "10kg",
+  "cost": 99.69
+ },
+ {
+  "code": "146897",
+  "name": "WallBall Couro2kg",
+  "cost": 134.36
+ },
+ {
+  "code": "146898",
+  "name": "3kg",
+  "cost": 134.36
+ },
+ {
+  "code": "146899",
+  "name": "4kg",
+  "cost": 166.25
+ },
+ {
+  "code": "146900",
+  "name": "6kg",
+  "cost": 166.25
+ },
+ {
+  "code": "146901",
+  "name": "8kg",
+  "cost": 166.25
+ },
+ {
+  "code": "146902",
+  "name": "10kg",
+  "cost": 166.25
+ },
+ {
+  "code": "146903",
+  "name": "12kg",
+  "cost": 166.25
+ },
+ {
+  "code": "146904",
+  "name": "14kg",
+  "cost": 166.25
+ },
+ {
+  "code": "146905",
+  "name": "16kg",
+  "cost": 184.28
+ },
+ {
+  "code": "146988",
+  "name": "8lb",
+  "cost": 154.39
+ },
+ {
+  "code": "146989",
+  "name": "10lb",
+  "cost": 154.39
+ },
+ {
+  "code": "146990",
+  "name": "12lb",
+  "cost": 154.39
+ },
+ {
+  "code": "146991",
+  "name": "14lb",
+  "cost": 154.39
+ },
+ {
+  "code": "146992",
+  "name": "16lb",
+  "cost": 154.39
+ },
+ {
+  "code": "146993",
+  "name": "18lb",
+  "cost": 154.39
+ },
+ {
+  "code": "146994",
+  "name": "20lb",
+  "cost": 154.39
+ },
+ {
+  "code": "146995",
+  "name": "22lb",
+  "cost": 154.39
+ },
+ {
+  "code": "146996",
+  "name": "24lb",
+  "cost": 154.39
+ },
+ {
+  "code": "146997",
+  "name": "26lb",
+  "cost": 154.39
+ },
+ {
+  "code": "146998",
+  "name": "28lb",
+  "cost": 154.39
+ },
+ {
+  "code": "146999",
+  "name": "30lb",
+  "cost": 154.39
+ },
+ {
+  "code": "147000",
+  "name": "32lb",
+  "cost": 168.42
+ },
+ {
+  "code": "146912",
+  "name": "PowerBag5kg",
+  "cost": 169.03
+ },
+ {
+  "code": "146915",
+  "name": "10kg",
+  "cost": 169.03
+ },
+ {
+  "code": "146916",
+  "name": "20kg",
+  "cost": 169.03
+ },
+ {
+  "code": "146917",
+  "name": "25kg",
+  "cost": 175.96
+ },
+ {
+  "code": "146921",
+  "name": "30kg",
+  "cost": 202.31
+ },
+ {
+  "code": "147143",
+  "name": "BoxJump75x50x60",
+  "cost": 300.0
+ },
+ {
+  "code": "147144",
+  "name": "60x35x25",
+  "cost": 269.33
+ },
+ {
+  "code": "147145",
+  "name": "45x40x35",
+  "cost": 256.01
+ },
+ {
+  "code": "147154",
+  "name": "StepEva90x30x15",
+  "cost": 262.69
+ },
+ {
+  "code": "147155",
+  "name": "60x30x10",
+  "cost": 135.88
+ },
+ {
+  "code": "147156",
+  "name": "60x30x15",
+  "cost": 179.35
+ },
+ {
+  "code": "147027",
+  "name": "Kit MiniBand5",
+  "cost": 13.33
+ },
+ {
+  "code": "146932",
+  "name": "Fita Suspensão TRX",
+  "cost": 126.04
+ },
+ {
+  "code": "146913",
+  "name": "Protetor Barra",
+  "cost": 33.13
+ },
+ {
+  "code": "146935",
+  "name": "Colchonete AG80",
+  "cost": 80.28
+ },
+ {
+  "code": "146908",
+  "name": "Abmat",
+  "cost": 71.96
+ },
+ {
+  "code": "146777",
+  "name": "Jump",
+  "cost": 266.67
+ },
+ {
+  "code": "146937",
+  "name": "Almofada LPO",
+  "cost": 607.21
+ },
+ {
+  "code": "147285",
+  "name": "Anilha Olímpica Educativa Madeira",
+  "cost": 97.11
+ },
+ {
+  "code": "147284",
+  "name": "Corda Escalada5m",
+  "cost": 392.27
+ },
+ {
+  "code": "147737",
+  "name": "Luva HandGrip",
+  "cost": 13.33
+ },
+ {
+  "code": "147198",
+  "name": "Anilha Injetada Standard1kg",
+  "cost": 8.9
+ },
+ {
+  "code": "147199",
+  "name": "2kg",
+  "cost": 17.8
+ },
+ {
+  "code": "147200",
+  "name": "3kg",
+  "cost": 26.7
+ },
+ {
+  "code": "147204",
+  "name": "4kg",
+  "cost": 35.6
+ },
+ {
+  "code": "147201",
+  "name": "5kg",
+  "cost": 44.5
+ },
+ {
+  "code": "147202",
+  "name": "10kg",
+  "cost": 89.0
+ },
+ {
+  "code": "147205",
+  "name": "15kg",
+  "cost": 133.5
+ },
+ {
+  "code": "147203",
+  "name": "20kg",
+  "cost": 178.0
+ },
+ {
+  "code": "147352",
+  "name": "Injetada Olímpica3kg",
+  "cost": 26.7
+ },
+ {
+  "code": "147403",
+  "name": "4kg",
+  "cost": 35.6
+ },
+ {
+  "code": "147353",
+  "name": "5kg",
+  "cost": 44.5
+ },
+ {
+  "code": "147354",
+  "name": "10kg",
+  "cost": 89.0
+ },
+ {
+  "code": "147455",
+  "name": "15kg",
+  "cost": 133.5
+ },
+ {
+  "code": "147355",
+  "name": "20kg",
+  "cost": 178.0
+ },
+ {
+  "code": "147222",
+  "name": "Alvo WallBall Personalizável",
+  "cost": 63.97
+ },
+ {
+  "code": "147217",
+  "name": "J-Cup",
+  "cost": 50.91
+ },
+ {
+  "code": "147218",
+  "name": "Metalon Rig1000mm",
+  "cost": 130.81
+ },
+ {
+  "code": "147224",
+  "name": "1500mm",
+  "cost": 191.23
+ },
+ {
+  "code": "147226",
+  "name": "2560mm",
+  "cost": 242.17
+ },
+ {
+  "code": "147227",
+  "name": "2860mm",
+  "cost": 335.58
+ },
+ {
+  "code": "147228",
+  "name": "Pontalete Rig Mão Francesa",
+  "cost": 185.86
+ },
+ {
+  "code": "147229",
+  "name": "Pontalete Rig",
+  "cost": 142.75
+ },
+ {
+  "code": "147219",
+  "name": "Poste3000 Personalizável",
+  "cost": 346.45
+ },
+ {
+  "code": "147223",
+  "name": "Poste4500",
+  "cost": 486.88
+ },
+ {
+  "code": "147230",
+  "name": "PullUp Duplo1000",
+  "cost": 138.75
+ },
+ {
+  "code": "147231",
+  "name": "Duplo1500",
+  "cost": 169.57
+ },
+ {
+  "code": "147232",
+  "name": "Duplo1800",
+  "cost": 219.69
+ },
+ {
+  "code": "147220",
+  "name": "PullUp Simples1000",
+  "cost": 84.74
+ },
+ {
+  "code": "147221",
+  "name": "Simples1500",
+  "cost": 141.51
+ },
+ {
+  "code": "147233",
+  "name": "Simples1800",
+  "cost": 162.45
+ },
+ {
+  "code": "147280",
+  "name": "G-Up",
+  "cost": 50.91
+ },
+ {
+  "code": "147269",
+  "name": "Strongbag80kg",
+  "cost": 282.73
+ },
+ {
+  "code": "147268",
+  "name": "60kg",
+  "cost": 267.48
+ },
+ {
+  "code": "147267",
+  "name": "40kg",
+  "cost": 219.48
+ },
+ {
+  "code": "147266",
+  "name": "20kg",
+  "cost": 184.28
+ },
+ {
+  "code": "147270",
+  "name": "Bulgarianbag5kg",
+  "cost": 230.04
+ },
+ {
+  "code": "147271",
+  "name": "7kg",
+  "cost": 230.04
+ },
+ {
+  "code": "147272",
+  "name": "10kg",
+  "cost": 230.04
+ },
+ {
+  "code": "147273",
+  "name": "15kg",
+  "cost": 230.04
+ },
+ {
+  "code": "147274",
+  "name": "20kg",
+  "cost": 237.2
+ },
+ {
+  "code": "147275",
+  "name": "25kg",
+  "cost": 237.2
+ },
+ {
+  "code": "147578",
+  "name": "Kit Halter Sextavado Cromada Texturizado Par1a10kg",
+  "cost": 1705.0
+ },
+ {
+  "code": "147252",
+  "name": "Halter Sextavado Cromada Texturizado1kg",
+  "cost": 80.0
+ },
+ {
+  "code": "147253",
+  "name": "2kg",
+  "cost": 85.0
+ },
+ {
+  "code": "147254",
+  "name": "3kg",
+  "cost": 107.0
+ },
+ {
+  "code": "147255",
+  "name": "4kg",
+  "cost": 130.0
+ },
+ {
+  "code": "147256",
+  "name": "5kg",
+  "cost": 155.0
+ },
+ {
+  "code": "147257",
+  "name": "6kg",
+  "cost": 186.0
+ },
+ {
+  "code": "147258",
+  "name": "7kg",
+  "cost": 217.0
+ },
+ {
+  "code": "147259",
+  "name": "8kg",
+  "cost": 248.0
+ },
+ {
+  "code": "147260",
+  "name": "9kg",
+  "cost": 279.0
+ },
+ {
+  "code": "147261",
+  "name": "10kg",
+  "cost": 310.0
+ },
+ {
+  "code": "147604",
+  "name": "Kit Dumbbell Sextavado Cromada Texturizado Par12a30kg",
+  "cost": 5880.0
+ },
+ {
+  "code": "147237",
+  "name": "Dumbbell Sextavado Cromada Texturizado12kg",
+  "cost": 336.0
+ },
+ {
+  "code": "147238",
+  "name": "12,5kg",
+  "cost": 350.0
+ },
+ {
+  "code": "147239",
+  "name": "14kg",
+  "cost": 392.0
+ },
+ {
+  "code": "147357",
+  "name": "15kg",
+  "cost": 420.0
+ },
+ {
+  "code": "147240",
+  "name": "16kg",
+  "cost": 448.0
+ },
+ {
+  "code": "147241",
+  "name": "17,5kg",
+  "cost": 490.0
+ },
+ {
+  "code": "147242",
+  "name": "18kg",
+  "cost": 504.0
+ },
+ {
+  "code": "147243",
+  "name": "20kg",
+  "cost": 560.0
+ },
+ {
+  "code": "147244",
+  "name": "22kg",
+  "cost": 616.0
+ },
+ {
+  "code": "147245",
+  "name": "22,5kg",
+  "cost": 630.0
+ },
+ {
+  "code": "147246",
+  "name": "24kg",
+  "cost": 672.0
+ },
+ {
+  "code": "147358",
+  "name": "25kg",
+  "cost": 700.0
+ },
+ {
+  "code": "147247",
+  "name": "26kg",
+  "cost": 728.0
+ },
+ {
+  "code": "147248",
+  "name": "28kg",
+  "cost": 784.0
+ },
+ {
+  "code": "147249",
+  "name": "30kg",
+  "cost": 840.0
+ },
+ {
+  "code": "147250",
+  "name": "32kg",
+  "cost": 896.0
+ },
+ {
+  "code": "147601",
+  "name": "34kg",
+  "cost": 952.0
+ },
+ {
+  "code": "147360",
+  "name": "35kg",
+  "cost": 980.0
+ },
+ {
+  "code": "147602",
+  "name": "36kg",
+  "cost": 1008.0
+ },
+ {
+  "code": "147603",
+  "name": "38kg",
+  "cost": 1064.0
+ },
+ {
+  "code": "147361",
+  "name": "40kg",
+  "cost": 1120.0
+ },
+ {
+  "code": "147362",
+  "name": "45kg",
+  "cost": 1260.0
+ },
+ {
+  "code": "147363",
+  "name": "50kg",
+  "cost": 1400.0
+ },
+ {
+  "code": "147623",
+  "name": "Kit Halter Sextavado Cromada Pintado Par1a10",
+  "cost": 1485.0
+ },
+ {
+  "code": "147613",
+  "name": "Halter Sextavado Cromada Pintado1kg",
+  "cost": 76.0
+ },
+ {
+  "code": "147614",
+  "name": "2kg",
+  "cost": 77.0
+ },
+ {
+  "code": "147615",
+  "name": "3kg",
+  "cost": 95.0
+ },
+ {
+  "code": "147616",
+  "name": "4kg",
+  "cost": 114.0
+ },
+ {
+  "code": "147617",
+  "name": "5kg",
+  "cost": 135.0
+ },
+ {
+  "code": "147618",
+  "name": "6kg",
+  "cost": 162.0
+ },
+ {
+  "code": "147619",
+  "name": "7kg",
+  "cost": 189.0
+ },
+ {
+  "code": "147620",
+  "name": "8kg",
+  "cost": 216.0
+ },
+ {
+  "code": "147621",
+  "name": "9kg",
+  "cost": 243.0
+ },
+ {
+  "code": "147622",
+  "name": "10kg",
+  "cost": 270.0
+ },
+ {
+  "code": "147647",
+  "name": "Kit Dumbbell Sextavado Cromada Pintado Par12a30",
+  "cost": 4830.0
+ },
+ {
+  "code": "147624",
+  "name": "Dumbbell Sextavado Cromada Pintado12kg",
+  "cost": 276.0
+ },
+ {
+  "code": "147625",
+  "name": "12,5",
+  "cost": 287.5
+ },
+ {
+  "code": "147626",
+  "name": "14",
+  "cost": 322.0
+ },
+ {
+  "code": "147627",
+  "name": "15",
+  "cost": 345.0
+ },
+ {
+  "code": "147628",
+  "name": "16",
+  "cost": 368.0
+ },
+ {
+  "code": "147629",
+  "name": "17,5",
+  "cost": 402.5
+ },
+ {
+  "code": "147630",
+  "name": "18",
+  "cost": 414.0
+ },
+ {
+  "code": "147631",
+  "name": "20",
+  "cost": 460.0
+ },
+ {
+  "code": "147632",
+  "name": "22",
+  "cost": 506.0
+ },
+ {
+  "code": "147633",
+  "name": "22,5",
+  "cost": 517.5
+ },
+ {
+  "code": "147634",
+  "name": "24",
+  "cost": 552.0
+ },
+ {
+  "code": "147635",
+  "name": "25",
+  "cost": 575.0
+ },
+ {
+  "code": "147636",
+  "name": "26",
+  "cost": 598.0
+ },
+ {
+  "code": "147637",
+  "name": "28",
+  "cost": 644.0
+ },
+ {
+  "code": "147638",
+  "name": "30",
+  "cost": 690.0
+ },
+ {
+  "code": "147639",
+  "name": "32",
+  "cost": 736.0
+ },
+ {
+  "code": "147640",
+  "name": "34",
+  "cost": 782.0
+ },
+ {
+  "code": "147641",
+  "name": "35",
+  "cost": 805.0
+ },
+ {
+  "code": "147642",
+  "name": "36",
+  "cost": 828.0
+ },
+ {
+  "code": "147643",
+  "name": "38",
+  "cost": 874.0
+ },
+ {
+  "code": "147644",
+  "name": "40",
+  "cost": 920.0
+ },
+ {
+  "code": "147645",
+  "name": "45",
+  "cost": 1035.0
+ },
+ {
+  "code": "147646",
+  "name": "50",
+  "cost": 1150.0
+ },
+ {
+  "code": "147532",
+  "name": "Dumbbell Montado Injetado Cromada8kg",
+  "cost": 120.44
+ },
+ {
+  "code": "147461",
+  "name": "10",
+  "cost": 138.39
+ },
+ {
+  "code": "147385",
+  "name": "12",
+  "cost": 156.33
+ },
+ {
+  "code": "147333",
+  "name": "14",
+  "cost": 179.19
+ },
+ {
+  "code": "147334",
+  "name": "16",
+  "cost": 198.34
+ },
+ {
+  "code": "147335",
+  "name": "18",
+  "cost": 216.3
+ },
+ {
+  "code": "147336",
+  "name": "20",
+  "cost": 234.26
+ },
+ {
+  "code": "147337",
+  "name": "22",
+  "cost": 252.22
+ },
+ {
+  "code": "147338",
+  "name": "24",
+  "cost": 274.79
+ },
+ {
+  "code": "147339",
+  "name": "26",
+  "cost": 293.96
+ },
+ {
+  "code": "147340",
+  "name": "28",
+  "cost": 311.93
+ },
+ {
+  "code": "147341",
+  "name": "30",
+  "cost": 332.41
+ },
+ {
+  "code": "147342",
+  "name": "32",
+  "cost": 350.39
+ },
+ {
+  "code": "147343",
+  "name": "34",
+  "cost": 371.88
+ },
+ {
+  "code": "147344",
+  "name": "36",
+  "cost": 390.76
+ },
+ {
+  "code": "147404",
+  "name": "38",
+  "cost": 408.75
+ },
+ {
+  "code": "147345",
+  "name": "40",
+  "cost": 426.75
+ },
+ {
+  "code": "147432",
+  "name": "42",
+  "cost": 444.74
+ },
+ {
+  "code": "147386",
+  "name": "44",
+  "cost": 471.46
+ },
+ {
+  "code": "147387",
+  "name": "46",
+  "cost": 489.47
+ },
+ {
+  "code": "147433",
+  "name": "48",
+  "cost": 511.88
+ },
+ {
+  "code": "147388",
+  "name": "50",
+  "cost": 529.9
+ },
+ {
+  "code": "147434",
+  "name": "60",
+  "cost": 624.32
+ },
+ {
+  "code": "147530",
+  "name": "Kit Dumbbell Montado Injetado Cromada Par12a30",
+  "cost": 4803.9
+ },
+ {
+  "code": "147531",
+  "name": "Kit12a40",
+  "cost": 8688.55
+ },
+ {
+  "code": "147579",
+  "name": "Barra Montada Reta Sextavada Texturizada n6",
+  "cost": 201.96
+ },
+ {
+  "code": "147580",
+  "name": "n8",
+  "cost": 220.7
+ },
+ {
+  "code": "147536",
+  "name": "n10",
+  "cost": 240.12
+ },
+ {
+  "code": "147537",
+  "name": "n12",
+  "cost": 259.66
+ },
+ {
+  "code": "147538",
+  "name": "n14",
+  "cost": 279.21
+ },
+ {
+  "code": "147539",
+  "name": "n16",
+  "cost": 298.45
+ },
+ {
+  "code": "147540",
+  "name": "n18",
+  "cost": 313.05
+ },
+ {
+  "code": "147541",
+  "name": "n20",
+  "cost": 333.74
+ },
+ {
+  "code": "147542",
+  "name": "n22",
+  "cost": 353.28
+ },
+ {
+  "code": "147543",
+  "name": "n24",
+  "cost": 372.71
+ },
+ {
+  "code": "147544",
+  "name": "n26",
+  "cost": 392.15
+ },
+ {
+  "code": "147545",
+  "name": "n28",
+  "cost": 411.69
+ },
+ {
+  "code": "147546",
+  "name": "n30",
+  "cost": 431.24
+ },
+ {
+  "code": "147547",
+  "name": "n32",
+  "cost": 450.78
+ },
+ {
+  "code": "147548",
+  "name": "n34",
+  "cost": 470.21
+ },
+ {
+  "code": "147549",
+  "name": "n36",
+  "cost": 489.65
+ },
+ {
+  "code": "147550",
+  "name": "n38",
+  "cost": 518.74
+ },
+ {
+  "code": "147552",
+  "name": "n42",
+  "cost": 569.42
+ },
+ {
+  "code": "147554",
+  "name": "n46",
+  "cost": 617.83
+ },
+ {
+  "code": "147581",
+  "name": "n52",
+  "cost": 666.24
+ },
+ {
+  "code": "147582",
+  "name": "Barra Montada W Sextavada Texturizada n6",
+  "cost": 234.35
+ },
+ {
+  "code": "147583",
+  "name": "n8",
+  "cost": 253.09
+ },
+ {
+  "code": "147557",
+  "name": "n10",
+  "cost": 272.5
+ },
+ {
+  "code": "147558",
+  "name": "n12",
+  "cost": 292.05
+ },
+ {
+  "code": "147559",
+  "name": "n14",
+  "cost": 316.12
+ },
+ {
+  "code": "147560",
+  "name": "n16",
+  "cost": 335.67
+ },
+ {
+  "code": "147561",
+  "name": "n18",
+  "cost": 345.44
+ },
+ {
+  "code": "147562",
+  "name": "n20",
+  "cost": 370.95
+ },
+ {
+  "code": "147563",
+  "name": "n22",
+  "cost": 395.33
+ },
+ {
+  "code": "147564",
+  "name": "n24",
+  "cost": 414.76
+ },
+ {
+  "code": "147565",
+  "name": "n26",
+  "cost": 419.7
+ },
+ {
+  "code": "147566",
+  "name": "n28",
+  "cost": 444.08
+ },
+ {
+  "code": "147567",
+  "name": "n30",
+  "cost": 468.45
+ },
+ {
+  "code": "147568",
+  "name": "n32",
+  "cost": 492.83
+ },
+ {
+  "code": "147569",
+  "name": "n34",
+  "cost": 512.26
+ },
+ {
+  "code": "147570",
+  "name": "n36",
+  "cost": 541.35
+ },
+ {
+  "code": "147571",
+  "name": "n38",
+  "cost": 592.03
+ },
+ {
+  "code": "147573",
+  "name": "n42",
+  "cost": 640.44
+ },
+ {
+  "code": "147575",
+  "name": "n46",
+  "cost": 688.85
+ },
+ {
+  "code": "147584",
+  "name": "n52",
+  "cost": 772.85
+ },
+ {
+  "code": "147311",
+  "name": "Barra Montada Cromada Reta10kg",
+  "cost": 217.48
+ },
+ {
+  "code": "147414",
+  "name": "12",
+  "cost": 235.52
+ },
+ {
+  "code": "147312",
+  "name": "14",
+  "cost": 253.57
+ },
+ {
+  "code": "147313",
+  "name": "16",
+  "cost": 271.63
+ },
+ {
+  "code": "147314",
+  "name": "18",
+  "cost": 309.13
+ },
+ {
+  "code": "147315",
+  "name": "20",
+  "cost": 327.2
+ },
+ {
+  "code": "147316",
+  "name": "22",
+  "cost": 345.27
+ },
+ {
+  "code": "147415",
+  "name": "24",
+  "cost": 363.34
+ },
+ {
+  "code": "147405",
+  "name": "26",
+  "cost": 385.59
+ },
+ {
+  "code": "147416",
+  "name": "28",
+  "cost": 406.46
+ },
+ {
+  "code": "147317",
+  "name": "30",
+  "cost": 431.5
+ },
+ {
+  "code": "147417",
+  "name": "32",
+  "cost": 449.6
+ },
+ {
+  "code": "147318",
+  "name": "34",
+  "cost": 467.7
+ },
+ {
+  "code": "147418",
+  "name": "36",
+  "cost": 485.81
+ },
+ {
+  "code": "147319",
+  "name": "38",
+  "cost": 510.87
+ },
+ {
+  "code": "147419",
+  "name": "40",
+  "cost": 529.0
+ },
+ {
+  "code": "147320",
+  "name": "42",
+  "cost": 547.13
+ },
+ {
+  "code": "147420",
+  "name": "44",
+  "cost": 565.27
+ },
+ {
+  "code": "147321",
+  "name": "46",
+  "cost": 587.58
+ },
+ {
+  "code": "147421",
+  "name": "48",
+  "cost": 605.74
+ },
+ {
+  "code": "147535",
+  "name": "50",
+  "cost": 623.89
+ },
+ {
+  "code": "147528",
+  "name": "Kit Barra Montada Reta Unidade12a30",
+  "cost": 3300.29
+ },
+ {
+  "code": "147692",
+  "name": "Kit12a40",
+  "cost": 5704.62
+ },
+ {
+  "code": "147322",
+  "name": "Barra Montada Cromada W10kg",
+  "cost": 231.31
+ },
+ {
+  "code": "147422",
+  "name": "12",
+  "cost": 249.37
+ },
+ {
+  "code": "147323",
+  "name": "14",
+  "cost": 267.44
+ },
+ {
+  "code": "147324",
+  "name": "16",
+  "cost": 285.52
+ },
+ {
+  "code": "147325",
+  "name": "18",
+  "cost": 323.04
+ },
+ {
+  "code": "147423",
+  "name": "20",
+  "cost": 341.13
+ },
+ {
+  "code": "147326",
+  "name": "22",
+  "cost": 359.22
+ },
+ {
+  "code": "147424",
+  "name": "24",
+  "cost": 377.32
+ },
+ {
+  "code": "147327",
+  "name": "26",
+  "cost": 399.6
+ },
+ {
+  "code": "147425",
+  "name": "28",
+  "cost": 420.49
+ },
+ {
+  "code": "147328",
+  "name": "30",
+  "cost": 445.55
+ },
+ {
+  "code": "147426",
+  "name": "32",
+  "cost": 463.67
+ },
+ {
+  "code": "147329",
+  "name": "34",
+  "cost": 481.8
+ },
+ {
+  "code": "147427",
+  "name": "36",
+  "cost": 499.94
+ },
+ {
+  "code": "147330",
+  "name": "38",
+  "cost": 525.03
+ },
+ {
+  "code": "147428",
+  "name": "40",
+  "cost": 543.18
+ },
+ {
+  "code": "147331",
+  "name": "42",
+  "cost": 561.34
+ },
+ {
+  "code": "147429",
+  "name": "44",
+  "cost": 579.51
+ },
+ {
+  "code": "147332",
+  "name": "46",
+  "cost": 601.85
+ },
+ {
+  "code": "147430",
+  "name": "48",
+  "cost": 620.03
+ },
+ {
+  "code": "147431",
+  "name": "50",
+  "cost": 638.22
+ },
+ {
+  "code": "147529",
+  "name": "Kit Barra Montada W Unidade12a30",
+  "cost": 3424.0
+ },
+ {
+  "code": "147693",
+  "name": "Kit12a40",
+  "cost": 5908.14
+ },
+ {
+  "code": "147188",
+  "name": "Eixo Barra Montada Reta Crom n18",
+  "cost": 160.63
+ },
+ {
+  "code": "147189",
+  "name": "n35",
+  "cost": 161.9
+ },
+ {
+  "code": "147469",
+  "name": "n40",
+  "cost": 166.41
+ },
+ {
+  "code": "147192",
+  "name": "n45",
+  "cost": 168.16
+ },
+ {
+  "code": "147470",
+  "name": "n65",
+  "cost": 170.03
+ },
+ {
+  "code": "147471",
+  "name": "n75",
+  "cost": 170.87
+ },
+ {
+  "code": "147195",
+  "name": "n90",
+  "cost": 174.7
+ },
+ {
+  "code": "147196",
+  "name": "n110",
+  "cost": 176.08
+ },
+ {
+  "code": "147394",
+  "name": "n120",
+  "cost": 177.26
+ },
+ {
+  "code": "147395",
+  "name": "n130",
+  "cost": 179.0
+ },
+ {
+  "code": "147208",
+  "name": "Eixo Barra Montada W Crom n18",
+  "cost": 170.7
+ },
+ {
+  "code": "147209",
+  "name": "n35",
+  "cost": 171.82
+ },
+ {
+  "code": "147474",
+  "name": "n40",
+  "cost": 176.19
+ },
+ {
+  "code": "147212",
+  "name": "n45",
+  "cost": 177.8
+ },
+ {
+  "code": "147472",
+  "name": "n65",
+  "cost": 179.6
+ },
+ {
+  "code": "147473",
+  "name": "n75",
+  "cost": 180.37
+ },
+ {
+  "code": "147215",
+  "name": "n90",
+  "cost": 184.13
+ },
+ {
+  "code": "147216",
+  "name": "n110",
+  "cost": 185.46
+ },
+ {
+  "code": "147396",
+  "name": "n120",
+  "cost": 186.57
+ },
+ {
+  "code": "147397",
+  "name": "n130",
+  "cost": 188.25
+ },
+ {
+  "code": "147287",
+  "name": "Eixo Dumbbell Cromado n22",
+  "cost": 33.86
+ },
+ {
+  "code": "147288",
+  "name": "n28",
+  "cost": 34.47
+ },
+ {
+  "code": "147289",
+  "name": "n38",
+  "cost": 36.9
+ },
+ {
+  "code": "147290",
+  "name": "n45",
+  "cost": 37.52
+ },
+ {
+  "code": "147291",
+  "name": "n51",
+  "cost": 38.41
+ },
+ {
+  "code": "147292",
+  "name": "n58",
+  "cost": 39.81
+ },
+ {
+  "code": "147293",
+  "name": "n68",
+  "cost": 41.66
+ },
+ {
+  "code": "147294",
+  "name": "n75",
+  "cost": 42.21
+ },
+ {
+  "code": "147295",
+  "name": "n82",
+  "cost": 43.54
+ },
+ {
+  "code": "147296",
+  "name": "n85",
+  "cost": 43.54
+ },
+ {
+  "code": "147297",
+  "name": "n94",
+  "cost": 46.08
+ },
+ {
+  "code": "147298",
+  "name": "n100",
+  "cost": 47.5
+ },
+ {
+  "code": "147299",
+  "name": "n110",
+  "cost": 48.25
+ },
+ {
+  "code": "147300",
+  "name": "n115",
+  "cost": 48.66
+ },
+ {
+  "code": "147301",
+  "name": "n120",
+  "cost": 49.63
+ },
+ {
+  "code": "147302",
+  "name": "n124",
+  "cost": 50.25
+ },
+ {
+  "code": "147479",
+  "name": "n130",
+  "cost": 53.51
+ },
+ {
+  "code": "147476",
+  "name": "n141",
+  "cost": 54.06
+ },
+ {
+  "code": "147402",
+  "name": "n145",
+  "cost": 54.48
+ },
+ {
+  "code": "147477",
+  "name": "n149",
+  "cost": 57.37
+ },
+ {
+  "code": "147412",
+  "name": "n160",
+  "cost": 62.44
+ },
+ {
+  "code": "147667",
+  "name": "Dumbbell Montado Todo Injetado8kg",
+  "cost": 156.67
+ },
+ {
+  "code": "147668",
+  "name": "10",
+  "cost": 174.61
+ },
+ {
+  "code": "147669",
+  "name": "12",
+  "cost": 192.56
+ },
+ {
+  "code": "147670",
+  "name": "14",
+  "cost": 214.23
+ },
+ {
+  "code": "147671",
+  "name": "16",
+  "cost": 233.32
+ },
+ {
+  "code": "147672",
+  "name": "18",
+  "cost": 251.27
+ },
+ {
+  "code": "147673",
+  "name": "20",
+  "cost": 269.23
+ },
+ {
+  "code": "147674",
+  "name": "22",
+  "cost": 287.19
+ },
+ {
+  "code": "147675",
+  "name": "24",
+  "cost": 309.05
+ },
+ {
+  "code": "147676",
+  "name": "26",
+  "cost": 327.99
+ },
+ {
+  "code": "147677",
+  "name": "28",
+  "cost": 345.96
+ },
+ {
+  "code": "147678",
+  "name": "30",
+  "cost": 364.91
+ },
+ {
+  "code": "147679",
+  "name": "32",
+  "cost": 382.88
+ },
+ {
+  "code": "147680",
+  "name": "34",
+  "cost": 405.08
+ },
+ {
+  "code": "147681",
+  "name": "36",
+  "cost": 423.71
+ },
+ {
+  "code": "147682",
+  "name": "38",
+  "cost": 441.7
+ },
+ {
+  "code": "147683",
+  "name": "40",
+  "cost": 459.7
+ },
+ {
+  "code": "147684",
+  "name": "42",
+  "cost": 477.69
+ },
+ {
+  "code": "147685",
+  "name": "44",
+  "cost": 499.75
+ },
+ {
+  "code": "147686",
+  "name": "46",
+  "cost": 517.75
+ },
+ {
+  "code": "147687",
+  "name": "48",
+  "cost": 537.55
+ },
+ {
+  "code": "147688",
+  "name": "50",
+  "cost": 555.56
+ },
+ {
+  "code": "147689",
+  "name": "60",
+  "cost": 664.32
+ },
+ {
+  "code": "147690",
+  "name": "Kit Dumbbell Montado Injetado12a30 Par",
+  "cost": 5495.86
+ },
+ {
+  "code": "147691",
+  "name": "Kit12a40 Par",
+  "cost": 9709.6
+ },
+ {
+  "code": "147128",
+  "name": "Kit Reparos Olímpica Rolamento SCH-1816",
+  "cost": 79.99
+ },
+ {
+  "code": "147129",
+  "name": "SCH-1612",
+  "cost": 71.99
+ },
+ {
+  "code": "147133",
+  "name": "Borrachas Reposição Expositor Halter",
+  "cost": 45.17
+ },
+ {
+  "code": "147130",
+  "name": "Tubo Papelão2300x76x4 M",
+  "cost": 15.4
+ },
+ {
+  "code": "147131",
+  "name": "Tubo2070x76x4 F",
+  "cost": 14.23
+ }
+]

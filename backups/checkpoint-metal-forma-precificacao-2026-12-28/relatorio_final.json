@@ -1,0 +1,632 @@
+{
+ "gerado_em": "2026-12-28",
+ "checkpoint": "backups/checkpoint-metal-forma-precificacao-2026-12-28",
+ "tabela": "TAB029 01/12/2025 - preço único sem impostos",
+ "antiga_2022": "Não utilizada; nenhum rascunho estava precificado antes (0 de 207 com preço).",
+ "calibragem": {
+  "ativos": 75,
+  "mapeados_tabela": 69,
+  "sem_item_tabela": [
+   {
+    "cod": "SUP-021",
+    "preco_atual": 466.55
+   },
+   {
+    "cod": "SUP-018",
+    "preco_atual": 399.64
+   },
+   {
+    "cod": "BAR-044",
+    "preco_atual": 851.27
+   },
+   {
+    "cod": "BAR-021",
+    "preco_atual": 97.08
+   },
+   {
+    "cod": "BAR-015",
+    "preco_atual": 221.11
+   },
+   {
+    "cod": "BAR-005",
+    "preco_atual": 205.61
+   }
+  ],
+  "iguais_ao_custo": 29,
+  "divergentes": 40,
+  "iguais_x124": 0,
+  "iguais_d76": 0,
+  "formula": "custo = coluna única; preço = custo × 1,24; impostos não incluídos; custo ÷ 0,76 não usada",
+  "exemplos": [
+   {
+    "cod": "BAR-001",
+    "preco_atual": 56.02,
+    "tab_code": "141000",
+    "custo": 56.02,
+    "x124": 69.46,
+    "d76": 73.71,
+    "igual": true,
+    "dif": 0.0
+   },
+   {
+    "cod": "BAR-003",
+    "preco_atual": 162.81,
+    "tab_code": "141002",
+    "custo": 159.9,
+    "x124": 198.28,
+    "d76": 210.39,
+    "igual": false,
+    "dif": 2.91
+   },
+   {
+    "cod": "BAR-042",
+    "preco_atual": 851.27,
+    "tab_code": "147367",
+    "custo": 851.27,
+    "x124": 1055.57,
+    "d76": 1120.09,
+    "igual": true,
+    "dif": 0.0
+   },
+   {
+    "cod": "BAR-061",
+    "preco_atual": 479.13,
+    "tab_code": "143080",
+    "custo": 479.13,
+    "x124": 594.12,
+    "d76": 630.43,
+    "igual": true,
+    "dif": 0.0
+   },
+   {
+    "cod": "SUP-001",
+    "preco_atual": 591.67,
+    "tab_code": "145500",
+    "custo": 520.9,
+    "x124": 645.92,
+    "d76": 685.39,
+    "igual": false,
+    "dif": 70.77
+   },
+   {
+    "cod": "BAR-086",
+    "preco_atual": 35.9,
+    "tab_code": "144504",
+    "custo": 32.0,
+    "x124": 39.68,
+    "d76": 42.11,
+    "igual": false,
+    "dif": 3.9
+   },
+   {
+    "cod": "PUX-022",
+    "preco_atual": 127.69,
+    "tab_code": "145012",
+    "custo": 134.5,
+    "x124": 166.78,
+    "d76": 176.97,
+    "igual": false,
+    "dif": -6.81
+   }
+  ],
+  "divergencias": [
+   {
+    "cod": "SUP-013",
+    "preco_atual": 863.22,
+    "tab_code": "145518",
+    "tab_name": "Multiuso4prateleiras1m",
+    "custo": 795.02,
+    "dif": 68.2
+   },
+   {
+    "cod": "SUP-005",
+    "preco_atual": 541.39,
+    "tab_code": "145503",
+    "tab_name": "T+8barras200kg",
+    "custo": 292.53,
+    "dif": 248.86
+   },
+   {
+    "cod": "SUP-004",
+    "preco_atual": 253.23,
+    "tab_code": "145502",
+    "tab_name": "Anilha T200kg",
+    "custo": 253.09,
+    "dif": 0.14
+   },
+   {
+    "cod": "SUP-002",
+    "preco_atual": 789.65,
+    "tab_code": "145501",
+    "tab_name": "Gaiola700kg",
+    "custo": 870.69,
+    "dif": -81.04
+   },
+   {
+    "cod": "SUP-001",
+    "preco_atual": 591.67,
+    "tab_code": "145500",
+    "tab_name": "Anilha Gaiola500kg",
+    "custo": 520.9,
+    "dif": 70.77
+   },
+   {
+    "cod": "SUP-024",
+    "preco_atual": 169.57,
+    "tab_code": "145514",
+    "tab_name": "Parede6 Barras Olímpicas",
+    "custo": 142.1,
+    "dif": 27.47
+   },
+   {
+    "cod": "SUP-023",
+    "preco_atual": 281.81,
+    "tab_code": "146867",
+    "tab_name": "Fogueteiro12 28mm Box",
+    "custo": 254.09,
+    "dif": 27.72
+   },
+   {
+    "cod": "SUP-015",
+    "preco_atual": 707.66,
+    "tab_code": "146817",
+    "tab_name": "Halter20pares Personalizável",
+    "custo": 600.12,
+    "dif": 107.54
+   },
+   {
+    "cod": "SUP-012",
+    "preco_atual": 639.42,
+    "tab_code": "145521",
+    "tab_name": "Extensão Multiuso",
+    "custo": 533.41,
+    "dif": 106.01
+   },
+   {
+    "cod": "SUP-011",
+    "preco_atual": 735.33,
+    "tab_code": "145519",
+    "tab_name": "Multiuso1m 2WallBall2Prateleira",
+    "custo": 680.02,
+    "dif": 55.31
+   },
+   {
+    "cod": "SUP-007",
+    "preco_atual": 327.7,
+    "tab_code": "147381",
+    "tab_name": "Olímpica Rodízios",
+    "custo": 291.84,
+    "dif": 35.86
+   },
+   {
+    "cod": "SUP-003",
+    "preco_atual": 845.23,
+    "tab_code": "145506",
+    "tab_name": "Expositor Anilha Olímpica Gaiola700kg",
+    "custo": 895.0,
+    "dif": -49.77
+   },
+   {
+    "cod": "PUX-022",
+    "preco_atual": 127.69,
+    "tab_code": "145012",
+    "tab_name": "Romano D Cromado",
+    "custo": 134.5,
+    "dif": -6.81
+   },
+   {
+    "cod": "PUX-002",
+    "preco_atual": 114.43,
+    "tab_code": "146837",
+    "tab_name": "Puxador Romano D Preto giro",
+    "custo": 122.81,
+    "dif": -8.38
+   },
+   {
+    "cod": "BAR-086",
+    "preco_atual": 35.9,
+    "tab_code": "144504",
+    "tab_name": "Lock Press One Olímpica",
+    "custo": 32.0,
+    "dif": 3.9
+   },
+   {
+    "cod": "BAR-085",
+    "preco_atual": 17.9,
+    "tab_code": "144503",
+    "tab_name": "Lock Press Mini",
+    "custo": 20.0,
+    "dif": -2.1
+   },
+   {
+    "cod": "BAR-084",
+    "preco_atual": 17.9,
+    "tab_code": "144502",
+    "tab_name": "Lock Press Pump",
+    "custo": 20.0,
+    "dif": -2.1
+   },
+   {
+    "cod": "BAR-083",
+    "preco_atual": 8.2,
+    "tab_code": "144501",
+    "tab_name": "Espiral 1.1/8 Standard",
+    "custo": 8.75,
+    "dif": -0.55
+   },
+   {
+    "cod": "BAR-082",
+    "preco_atual": 8.2,
+    "tab_code": "144500",
+    "tab_name": "Presilha Espiral 1pol Oca",
+    "custo": 8.75,
+    "dif": -0.55
+   },
+   {
+    "cod": "BAR-076",
+    "preco_atual": 409.66,
+    "tab_code": "147378",
+    "tab_name": "20lbs KTL",
+    "custo": 479.13,
+    "dif": -69.47
+   },
+   {
+    "cod": "BAR-074",
+    "preco_atual": 409.66,
+    "tab_code": "147378",
+    "tab_name": "20lbs KTL",
+    "custo": 479.13,
+    "dif": -69.47
+   },
+   {
+    "cod": "BAR-060",
+    "preco_atual": 441.92,
+    "tab_code": "143070",
+    "tab_name": "W Cromada",
+    "custo": 466.54,
+    "dif": -24.62
+   },
+   {
+    "cod": "BAR-059",
+    "preco_atual": 433.54,
+    "tab_code": "143050",
+    "tab_name": "1,2m Cromada",
+    "custo": 446.54,
+    "dif": -13.0
+   },
+   {
+    "cod": "BAR-058",
+    "preco_atual": 462.85,
+    "tab_code": "143040",
+    "tab_name": "1,5m Cromada",
+    "custo": 475.85,
+    "dif": -13.0
+   },
+   {
+    "cod": "BAR-057",
+    "preco_atual": 534.96,
+    "tab_code": "143030",
+    "tab_name": "Olímpica 1,8m Cromada",
+    "custo": 547.96,
+    "dif": -13.0
+   },
+   {
+    "cod": "BAR-051",
+    "preco_atual": 736.52,
+    "tab_code": "147369",
+    "tab_name": "15kg KTL",
+    "custo": 736.53,
+    "dif": -0.01
+   },
+   {
+    "cod": "BAR-046",
+    "preco_atual": 851.28,
+    "tab_code": "147368",
+    "tab_name": "20kg KTL",
+    "custo": 851.27,
+    "dif": 0.01
+   },
+   {
+    "cod": "BAR-024",
+    "preco_atual": 219.43,
+    "tab_code": "141029",
+    "tab_name": "W 1,2m Rosca",
+    "custo": 223.55,
+    "dif": -4.12
+   },
+   {
+    "cod": "BAR-020",
+    "preco_atual": 232.58,
+    "tab_code": "146763",
+    "tab_name": "H Lock",
+    "custo": 194.0,
+    "dif": 38.58
+   },
+   {
+    "cod": "BAR-019",
+    "preco_atual": 179.87,
+    "tab_code": "146762",
+    "tab_name": "W 1,2m Lock",
+    "custo": 189.9,
+    "dif": -10.03
+   },
+   {
+    "cod": "BAR-018",
+    "preco_atual": 288.26,
+    "tab_code": "146761",
+    "tab_name": "2,2m Lock",
+    "custo": 287.75,
+    "dif": 0.51
+   },
+   {
+    "cod": "BAR-017",
+    "preco_atual": 261.89,
+    "tab_code": "146760",
+    "tab_name": "2m Lock",
+    "custo": 261.39,
+    "dif": 0.5
+   },
+   {
+    "cod": "BAR-016",
+    "preco_atual": 240.82,
+    "tab_code": "146759",
+    "tab_name": "1,8m Lock",
+    "custo": 239.06,
+    "dif": 1.76
+   },
+   {
+    "cod": "BAR-014",
+    "preco_atual": 210.88,
+    "tab_code": "146757",
+    "tab_name": "1,5m Lock",
+    "custo": 210.38,
+    "dif": 0.5
+   },
+   {
+    "cod": "BAR-013",
+    "preco_atual": 182.34,
+    "tab_code": "146756",
+    "tab_name": "1,2m Lock",
+    "custo": 174.9,
+    "dif": 7.44
+   },
+   {
+    "cod": "BAR-012",
+    "preco_atual": 80.58,
+    "tab_code": "146755",
+    "tab_name": "40cm Lock",
+    "custo": 82.72,
+    "dif": -2.14
+   },
+   {
+    "cod": "BAR-011",
+    "preco_atual": 68.89,
+    "tab_code": "146754",
+    "tab_name": "Reta 30cm Lock Press Mini",
+    "custo": 71.02,
+    "dif": -2.13
+   },
+   {
+    "cod": "BAR-010",
+    "preco_atual": 217.09,
+    "tab_code": "141010",
+    "tab_name": "H",
+    "custo": 179.0,
+    "dif": 38.09
+   },
+   {
+    "cod": "BAR-009",
+    "preco_atual": 164.36,
+    "tab_code": "141009",
+    "tab_name": "W 1,2m",
+    "custo": 174.9,
+    "dif": -10.54
+   },
+   {
+    "cod": "BAR-003",
+    "preco_atual": 162.81,
+    "tab_code": "141002",
+    "tab_name": "1,2m Espiral",
+    "custo": 159.9,
+    "dif": 2.91
+   }
+  ]
+ },
+ "acordo": {
+  "antes": {
+   "tipo": "margem",
+   "percentual": 7,
+   "desconto_tabela": 0,
+   "ativo": true
+  },
+  "depois": {
+   "tipo": "margem",
+   "percentual": 24,
+   "desconto_tabela": 0,
+   "ativo": true,
+   "documento_origem": "TAB029 01/12/2025 - preço único sem impostos",
+   "vigencia_inicio": "2026-12-28"
+  }
+ },
+ "precificacao": {
+  "rascunhos_total": 207,
+  "precificados_publicados": 191,
+  "sem_correspondencia_inativos": 16,
+  "por_categoria": {
+   "Acessórios": 78,
+   "Suportes": 34,
+   "Puxadores": 35,
+   "Barras": 37,
+   "Anilhas": 7
+  },
+  "sem_correspondencia": [
+   {
+    "draft": "MF-RASC-189",
+    "name": "Escada de Agilidade (Nylon)",
+    "category": "Acessórios",
+    "subcategory": "Diversos",
+    "photo": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718379765-escada_agilidade.jpg"
+   },
+   {
+    "draft": "MF-RASC-170",
+    "name": "Barra Oca Musculação 1,5m Cromada com Presilha Espiral",
+    "category": "Barras",
+    "subcategory": "Barra Standard",
+    "photo": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1703010652-BARRA_RETA_0CA.jpg"
+   },
+   {
+    "draft": "MF-RASC-165",
+    "name": "Barra Masculina Maciça Cromada Recartilhada",
+    "category": "Barras",
+    "subcategory": "Barra Standard",
+    "photo": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1703006769-Barra_0limpica_W.jpg"
+   },
+   {
+    "draft": "MF-RASC-126",
+    "name": "Argolas de suspensão",
+    "category": "Suportes",
+    "subcategory": "Suporte Exercício",
+    "photo": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718378096-argola_de_madeira_(1).jpg"
+   },
+   {
+    "draft": "MF-RASC-114",
+    "name": "Aparelho de Remo Indoor",
+    "category": "Suportes",
+    "subcategory": "Suporte Exercício",
+    "photo": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708095770-Remo.jpg"
+   },
+   {
+    "draft": "MF-RASC-086",
+    "name": "Puxador Multipegadas Cromado",
+    "category": "Puxadores",
+    "subcategory": "Puxador Cromado",
+    "photo": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698264554-puxador_multipegada_cromado_(2).jpg"
+   },
+   {
+    "draft": "MF-RASC-076",
+    "name": "Piso Emborrachado 100x100 Preto 15mm (m² = uma unidade)",
+    "category": "Pisos",
+    "subcategory": "Piso Emborrachado",
+    "photo": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1715870891-piso_superior_inclinado_preto.jpg"
+   },
+   {
+    "draft": "MF-RASC-060",
+    "name": "Elástico extensor Leve para treino",
+    "category": "Acessórios",
+    "subcategory": "Elástico de Força",
+    "photo": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708978145-Elastico_extensor_forte_medio_leve_02(2).jpg"
+   },
+   {
+    "draft": "MF-RASC-059",
+    "name": "Elástico extensor Médio para treino",
+    "category": "Acessórios",
+    "subcategory": "Elástico de Força",
+    "photo": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708977741-Elastico_extensor_forte_medio_leve_03.jpg"
+   },
+   {
+    "draft": "MF-RASC-058",
+    "name": "Elástico extensor Forte para treino",
+    "category": "Acessórios",
+    "subcategory": "Elástico de Força",
+    "photo": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708974897-Elastico_extensor_forte_medio_leve_(1).jpg"
+   },
+   {
+    "draft": "MF-RASC-057",
+    "name": "Kit Elásticos mini Band",
+    "category": "Acessórios",
+    "subcategory": "Elástico de Força",
+    "photo": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708973970-Mini_band_(1).jpg"
+   },
+   {
+    "draft": "MF-RASC-043",
+    "name": "Bolsa Multiuso",
+    "category": "Acessórios",
+    "subcategory": "Diversos",
+    "photo": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700857431-146936_bolsa_multiuso.jpg"
+   },
+   {
+    "draft": "MF-RASC-024",
+    "name": "Barra Maciça Crossfit Recartilhada",
+    "category": "Barras",
+    "subcategory": "Barra Standard",
+    "photo": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698690348-Barra_W_olimpica.jpg"
+   },
+   {
+    "draft": "MF-RASC-007",
+    "name": "Anilha de Calibragem Hi-Temp 3kg",
+    "category": "Anilhas",
+    "subcategory": "Anilha",
+    "photo": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1718386033-anilha_de_calibragem_hi_temp_(1).jpg"
+   },
+   {
+    "draft": "MF-RASC-006",
+    "name": "Anilha 2kg Peso para Barra Calibragem Hi-Temp",
+    "category": "Anilhas",
+    "subcategory": "Anilha",
+    "photo": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698673788-Anilha_de_colibragem_hi_temp_(1).jpg"
+   },
+   {
+    "draft": "MF-RASC-005",
+    "name": "Anilha1kg Peso para Barra Calibragem Hi-Temp",
+    "category": "Anilhas",
+    "subcategory": "Anilha",
+    "photo": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698673300-Anilha_de_colibragem_hi_temp_(2).jpg"
+   }
+  ],
+  "exemplos": [
+   {
+    "draft": "MF-RASC-207",
+    "nome": "Wall Ball em Couro 32 Libras",
+    "tab_code": "147000",
+    "custo": 168.42,
+    "preco": 208.84
+   },
+   {
+    "draft": "MF-RASC-206",
+    "nome": "Wall Ball em Couro 30 Libras",
+    "tab_code": "146999",
+    "custo": 154.39,
+    "preco": 191.44
+   },
+   {
+    "draft": "MF-RASC-205",
+    "nome": "Wall Ball em Couro 28 Libras",
+    "tab_code": "146998",
+    "custo": 154.39,
+    "preco": 191.44
+   },
+   {
+    "draft": "MF-RASC-204",
+    "nome": "Wall Ball em Couro 26 Libras",
+    "tab_code": "146997",
+    "custo": 154.39,
+    "preco": 191.44
+   },
+   {
+    "draft": "MF-RASC-203",
+    "nome": "Wall Ball em Couro 24 Libras",
+    "tab_code": "146996",
+    "custo": 154.39,
+    "preco": 191.44
+   }
+  ]
+ },
+ "tabela_sem_produto": {
+  "total": 285,
+  "lista": "tabela_sem_produto.json",
+  "nao_cadastrados": true
+ },
+ "verificacao": {
+  "existentes_75_inalterados": true,
+  "acordo_24_ativo": true,
+  "catalogo_fabricante": 266,
+  "vitrine_itens_novos_unicos": 191,
+  "fabricantes_metal_forma": 1,
+  "comissao_selo": null,
+  "duplicados_produtos": 0,
+  "imagens_novas_800x800": 191,
+  "imagens_sem_foto": 0,
+  "publicado_codigo": false,
+  "mensagens_pedidos_outros_fabricantes": false
+ }
+}
