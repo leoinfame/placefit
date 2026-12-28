@@ -1,0 +1,47 @@
+{
+  "gerado_em": "2026-12-28T02:58:33.948Z",
+  "revTarget": 240,
+  "updated": 199,
+  "amostra": [
+    {
+      "id": "6a8c8efcb9d659ba5961f66c",
+      "preco": 32.94
+    },
+    {
+      "id": "6a8c8efcb9d659ba5961f66e",
+      "preco": 54.9
+    },
+    {
+      "id": "6a8c8efcb9d659ba5961f66d",
+      "preco": 43.92
+    },
+    {
+      "id": "6a8c8efcb9d659ba5961f66a",
+      "preco": 10.98
+    },
+    {
+      "id": "6a8c8efcb9d659ba5961f66b",
+      "preco": 21.96
+    },
+    {
+      "id": "6a8c8efcb9d659ba5961f670",
+      "preco": 164.7
+    },
+    {
+      "id": "6a8c8efcb9d659ba5961f66f",
+      "preco": 109.8
+    },
+    {
+      "id": "6a8c8efcb9d659ba5961f671",
+      "preco": 219.6
+    },
+    {
+      "id": "6a8cb65fae936eeb0bdb5cea",
+      "preco": 131.76
+    },
+    {
+      "id": "6a8cb65fae936eeb0bdb5cf3",
+      "preco": 329.4
+    }
+  ]
+}
