@@ -1,0 +1,60 @@
+{
+ "gerado_em": "2026-12-28T01:13:14.806Z",
+ "checkpoint": "/app/backups/checkpoint-salone-prado-2026-12-28-ajustes-loja",
+ "sem_publicacao": true,
+ "sem_mensagens_ou_pedidos": true,
+ "precos_alterados": false,
+ "cartoes_faixa_antigos": {
+  "templates_inativados": 5,
+  "lista": [
+   {
+    "cod": "ANI-N060",
+    "nome": "Anilha Injetada Evolution - Anel Inox 1 A 30 kg"
+   },
+   {
+    "cod": "ANI-N061",
+    "nome": "Anilha Injetada Evolution Olímpica - Anel Inox 1 A 30 kg"
+   },
+   {
+    "cod": "ANI-N062",
+    "nome": "Anilha Injetada Pro Olímpica - Anel Inox 2,5 A 25 kg"
+   },
+   {
+    "cod": "ANI-N063",
+    "nome": "Anilha Cromometal Olímpica - 2,5 A 25 kg"
+   },
+   {
+    "cod": "ANI-N065",
+    "nome": "Anilha Raios Niquel - Cromada -Anel Inox 5 A 25 kg"
+   }
+  ],
+  "vitrine_antes": 216,
+  "vitrine_depois": 211,
+  "cartoes_antigos_restantes": 0,
+  "sps_preservados": 16,
+  "precos_e_disponibilidade_preservados": true,
+  "anilhas_salome_restantes": "Somente grupos com seletor: Anilha Injetada Pro Olímpica - Anel Inox (7 variações) e Anilha Evo Níquel - Cromada - Anel Inox (4 ativas; 15 kg segue inativa).",
+  "outros_cartoes_simples": "Permanecem 2 anilhas simples de outros fornecedores (Muscular Fitness Brasil e Planeta Vendas), não são da Salomé e não foram alteradas.",
+  "catalogo_fabricante": "ProductTemplate inativos filtrados nas consultas (ativo:true); sem resíduo.",
+  "meus_produtos": "MeusProdutos ignora template ativo=false; Sua Tabela/Export também ignora template inativo e SP indisponível; sem resíduo."
+ },
+ "rodape_telefone": {
+  "alterado": false,
+  "diagnostico": "LojaConfig.whatsapp_contato está vazio; o rodapé usa o fallback getStoreData -> revendedor.whatsapp do perfil MuscularFit (usuário 697aeaf8e4420021ed5caeb1), que é (37) 99914-7206.",
+  "fontes": {
+   "loja_whatsapp_contato": null,
+   "perfil_muscularfit_whatsapp": "(37) 99914-7206",
+   "outros_usuarios_muscularfit_com_telefone": "(37) 99914-7206",
+   "fabricante_salome_telefone": "(37) 99907-9950 / (37) 3381-1944 (é o telefone do fabricante Salomé e Prado, não da loja MuscularFit)"
+  },
+  "motivo_nao_alterado": "Não existe outro número atual da MuscularFit cadastrado na loja ou no perfil; o rodapé já exibe o número do perfil da loja. Alterar para o telefone da Salomé seria trocar por outra empresa."
+ },
+ "contagens_finais": {
+  "vitrine_produtos": 211,
+  "cartoes_faixa_antigos_ativos": 0,
+  "templates_inativados_agora": 5,
+  "sps_preservados": 16,
+  "anilhas_salome_vitrine_grupos": 2,
+  "anilhas_salome_vitrine_variacoes_ativas": 11
+ }
+}
