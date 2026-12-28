@@ -54,6 +54,9 @@ Deno.serve(async (req) => {
     const activeTemplates = templates.filter(t => t.ativo !== false);
     const photosByGroup = fotosPorGrupo(activeTemplates);
 
+    const missingTemplateCount = available.filter(sp => !templateById.has(sp.product_id)).length;
+    const inactiveTemplateCount = available.filter(sp => templateById.has(sp.product_id) && templateById.get(sp.product_id).ativo === false).length;
+
     const items = available.map(sp => {
       const t = templateById.get(sp.product_id);
       if (!t || t.ativo === false) return null;
@@ -137,6 +140,8 @@ Deno.serve(async (req) => {
       total_variations: items.length,
       total_source_offers: available.length,
       omitted_offers: Math.max(0, available.length - items.length),
+      omitted_missing_template: missingTemplateCount,
+      omitted_inactive_template: inactiveTemplateCount,
       updated_at: new Date().toISOString(),
     }, { headers: corsHeaders(req) });
   } catch (error) {
