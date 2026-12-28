@@ -1,0 +1,951 @@
+{
+  "executado_em": "2026-12-28T03:34:29.360Z",
+  "activeFamilyCount": 102,
+  "publishedCount": 32,
+  "updates": 134,
+  "musCreated": 32,
+  "musExisting": 0,
+  "activeFamily": [
+    {
+      "id": "6a3de23b8b89cf4f585771ab",
+      "nome": "Anilha Tradicional Injetado 1kg",
+      "cod": "ATI1",
+      "familia": "ANILHA_TRAD",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/1b7787c9c_7c315ffc-9247-4b20-890d-2e8d5a2fc0b3.jpg"
+    },
+    {
+      "id": "6a3de23b8b89cf4f585771ac",
+      "nome": "Anilha Tradicional Injetado 2kg",
+      "cod": "ATI2",
+      "familia": "ANILHA_TRAD",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/1b7787c9c_7c315ffc-9247-4b20-890d-2e8d5a2fc0b3.jpg"
+    },
+    {
+      "id": "6a3de23b8b89cf4f585771ad",
+      "nome": "Anilha Tradicional Injetado 3kg",
+      "cod": "ATI3",
+      "familia": "ANILHA_TRAD",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/1b7787c9c_7c315ffc-9247-4b20-890d-2e8d5a2fc0b3.jpg"
+    },
+    {
+      "id": "6a3de23b8b89cf4f585771ae",
+      "nome": "Anilha Tradicional Injetado 4kg",
+      "cod": "ATI4",
+      "familia": "ANILHA_TRAD",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/1b7787c9c_7c315ffc-9247-4b20-890d-2e8d5a2fc0b3.jpg"
+    },
+    {
+      "id": "6a3de23b8b89cf4f585771af",
+      "nome": "Anilha Tradicional Injetado 5kg",
+      "cod": "ATI5",
+      "familia": "ANILHA_TRAD",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/1b7787c9c_7c315ffc-9247-4b20-890d-2e8d5a2fc0b3.jpg"
+    },
+    {
+      "id": "6a3de23b8b89cf4f585771b0",
+      "nome": "Anilha Tradicional Injetado 10kg",
+      "cod": "ATI10",
+      "familia": "ANILHA_TRAD",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/1b7787c9c_7c315ffc-9247-4b20-890d-2e8d5a2fc0b3.jpg"
+    },
+    {
+      "id": "6a3de23b8b89cf4f585771b1",
+      "nome": "Anilha Tradicional Injetado 15kg",
+      "cod": "ATI15",
+      "familia": "ANILHA_TRAD",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/1b7787c9c_7c315ffc-9247-4b20-890d-2e8d5a2fc0b3.jpg"
+    },
+    {
+      "id": "6a3de23b8b89cf4f585771b2",
+      "nome": "Anilha Tradicional Injetado 20kg",
+      "cod": "ATI20",
+      "familia": "ANILHA_TRAD",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/1b7787c9c_7c315ffc-9247-4b20-890d-2e8d5a2fc0b3.jpg"
+    },
+    {
+      "id": "6a3de23b8b89cf4f585771b3",
+      "nome": "Anilha Tradicional Injetado 25kg",
+      "cod": "ATI25",
+      "familia": "ANILHA_TRAD",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/1b7787c9c_7c315ffc-9247-4b20-890d-2e8d5a2fc0b3.jpg"
+    },
+    {
+      "id": "6a3de23b8b89cf4f585771b4",
+      "nome": "Anilha Tradicional Injetado Olímpica 1kg",
+      "cod": "ATIO1",
+      "familia": "ANILHA_OLI",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/c68b51cec_anilha-sport-injetada-furo-olimpico-sem-anel.jpg"
+    },
+    {
+      "id": "6a3de23b8b89cf4f585771b5",
+      "nome": "Anilha Tradicional Injetado Olímpica 2kg",
+      "cod": "ATIO2",
+      "familia": "ANILHA_OLI",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/c68b51cec_anilha-sport-injetada-furo-olimpico-sem-anel.jpg"
+    },
+    {
+      "id": "6a3de23b8b89cf4f585771b6",
+      "nome": "Anilha Tradicional Injetado Olímpica 3kg",
+      "cod": "ATIO3",
+      "familia": "ANILHA_OLI",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/c68b51cec_anilha-sport-injetada-furo-olimpico-sem-anel.jpg"
+    },
+    {
+      "id": "6a3de23b8b89cf4f585771b7",
+      "nome": "Anilha Tradicional Injetado Olímpica 4kg",
+      "cod": "ATIO4",
+      "familia": "ANILHA_OLI",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/c68b51cec_anilha-sport-injetada-furo-olimpico-sem-anel.jpg"
+    },
+    {
+      "id": "6a3de23b8b89cf4f585771b8",
+      "nome": "Anilha Tradicional Injetado Olímpica 5kg",
+      "cod": "ATIO5",
+      "familia": "ANILHA_OLI",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/c68b51cec_anilha-sport-injetada-furo-olimpico-sem-anel.jpg"
+    },
+    {
+      "id": "6a3de23b8b89cf4f585771b9",
+      "nome": "Anilha Tradicional Injetado Olímpica 10kg",
+      "cod": "ATIO10",
+      "familia": "ANILHA_OLI",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/c68b51cec_anilha-sport-injetada-furo-olimpico-sem-anel.jpg"
+    },
+    {
+      "id": "6a3de23b8b89cf4f585771ba",
+      "nome": "Anilha Tradicional Injetado Olímpica 15kg",
+      "cod": "ATIO15",
+      "familia": "ANILHA_OLI",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/c68b51cec_anilha-sport-injetada-furo-olimpico-sem-anel.jpg"
+    },
+    {
+      "id": "6a3de23b8b89cf4f585771bb",
+      "nome": "Anilha Tradicional Injetado Olímpica 20kg",
+      "cod": "ATIO20",
+      "familia": "ANILHA_OLI",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/c68b51cec_anilha-sport-injetada-furo-olimpico-sem-anel.jpg"
+    },
+    {
+      "id": "6a3de23b8b89cf4f585771bc",
+      "nome": "Anilha Tradicional Injetado Olímpica 25kg",
+      "cod": "ATIO25",
+      "familia": "ANILHA_OLI",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/c68b51cec_anilha-sport-injetada-furo-olimpico-sem-anel.jpg"
+    },
+    {
+      "id": "6a3feaaa0cc7ebc213990c1a",
+      "nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Pintada 10kg",
+      "cod": "DMOASEPT10",
+      "familia": "MONTADO",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/b4a86a008_dumbbell-pintado-pegada-emborrachada-halter-academia.png"
+    },
+    {
+      "id": "6a3feaaa0cc7ebc213990c1b",
+      "nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Pintada 12kg",
+      "cod": "DMOASEPT12",
+      "familia": "MONTADO",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/b4a86a008_dumbbell-pintado-pegada-emborrachada-halter-academia.png"
+    },
+    {
+      "id": "6a3feaaa0cc7ebc213990c1c",
+      "nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Pintada 14kg",
+      "cod": "DMOASEPT14",
+      "familia": "MONTADO",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/b4a86a008_dumbbell-pintado-pegada-emborrachada-halter-academia.png"
+    },
+    {
+      "id": "6a3feaaa0cc7ebc213990c1d",
+      "nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Pintada 16kg",
+      "cod": "DMOASEPT16",
+      "familia": "MONTADO",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/b4a86a008_dumbbell-pintado-pegada-emborrachada-halter-academia.png"
+    },
+    {
+      "id": "6a3feaaa0cc7ebc213990c1e",
+      "nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Pintada 18kg",
+      "cod": "DMOASEPT18",
+      "familia": "MONTADO",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/b4a86a008_dumbbell-pintado-pegada-emborrachada-halter-academia.png"
+    },
+    {
+      "id": "6a3feaaa0cc7ebc213990c1f",
+      "nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Pintada 20kg",
+      "cod": "DMOASEPT20",
+      "familia": "MONTADO",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/b4a86a008_dumbbell-pintado-pegada-emborrachada-halter-academia.png"
+    },
+    {
+      "id": "6a3feaaa0cc7ebc213990c20",
+      "nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Pintada 22kg",
+      "cod": "DMOASEPT22",
+      "familia": "MONTADO",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/b4a86a008_dumbbell-pintado-pegada-emborrachada-halter-academia.png"
+    },
+    {
+      "id": "6a3feaaa0cc7ebc213990c21",
+      "nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Pintada 24kg",
+      "cod": "DMOASEPT24",
+      "familia": "MONTADO",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/b4a86a008_dumbbell-pintado-pegada-emborrachada-halter-academia.png"
+    },
+    {
+      "id": "6a3feaaa0cc7ebc213990c22",
+      "nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Pintada 26kg",
+      "cod": "DMOASEPT26",
+      "familia": "MONTADO",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/b4a86a008_dumbbell-pintado-pegada-emborrachada-halter-academia.png"
+    },
+    {
+      "id": "6a3feaaa0cc7ebc213990c23",
+      "nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Pintada 28kg",
+      "cod": "DMOASEPT28",
+      "familia": "MONTADO",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/b4a86a008_dumbbell-pintado-pegada-emborrachada-halter-academia.png"
+    },
+    {
+      "id": "6a3feaaa0cc7ebc213990c24",
+      "nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Pintada 30kg",
+      "cod": "DMOASEPT30",
+      "familia": "MONTADO",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/b4a86a008_dumbbell-pintado-pegada-emborrachada-halter-academia.png"
+    },
+    {
+      "id": "6a3feaaa0cc7ebc213990c25",
+      "nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Pintada 32kg",
+      "cod": "DMOASEPT32",
+      "familia": "MONTADO",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/b4a86a008_dumbbell-pintado-pegada-emborrachada-halter-academia.png"
+    },
+    {
+      "id": "6a3feaaa0cc7ebc213990c26",
+      "nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Pintada 34kg",
+      "cod": "DMOASEPT34",
+      "familia": "MONTADO",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/b4a86a008_dumbbell-pintado-pegada-emborrachada-halter-academia.png"
+    },
+    {
+      "id": "6a3feaaa0cc7ebc213990c27",
+      "nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Pintada 36kg",
+      "cod": "DMOASEPT36",
+      "familia": "MONTADO",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/b4a86a008_dumbbell-pintado-pegada-emborrachada-halter-academia.png"
+    },
+    {
+      "id": "6a3feaaa0cc7ebc213990c28",
+      "nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Pintada 38kg",
+      "cod": "DMOASEPT38",
+      "familia": "MONTADO",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/b4a86a008_dumbbell-pintado-pegada-emborrachada-halter-academia.png"
+    },
+    {
+      "id": "6a3feaaa0cc7ebc213990c29",
+      "nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Pintada 40kg",
+      "cod": "DMOASEPT40",
+      "familia": "MONTADO",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/b4a86a008_dumbbell-pintado-pegada-emborrachada-halter-academia.png"
+    },
+    {
+      "id": "6a3feaaa0cc7ebc213990c2a",
+      "nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Pintada 42kg",
+      "cod": "DMOASEPT42",
+      "familia": "MONTADO",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/b4a86a008_dumbbell-pintado-pegada-emborrachada-halter-academia.png"
+    },
+    {
+      "id": "6a3feaaa0cc7ebc213990c2b",
+      "nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Pintada 44kg",
+      "cod": "DMOASEPT44",
+      "familia": "MONTADO",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/b4a86a008_dumbbell-pintado-pegada-emborrachada-halter-academia.png"
+    },
+    {
+      "id": "6a3feaaa0cc7ebc213990c2c",
+      "nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Pintada 46kg",
+      "cod": "DMOASEPT46",
+      "familia": "MONTADO",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/b4a86a008_dumbbell-pintado-pegada-emborrachada-halter-academia.png"
+    },
+    {
+      "id": "6a3feaaa0cc7ebc213990c2d",
+      "nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Pintada 48kg",
+      "cod": "DMOASEPT48",
+      "familia": "MONTADO",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/b4a86a008_dumbbell-pintado-pegada-emborrachada-halter-academia.png"
+    },
+    {
+      "id": "6a3feaaa0cc7ebc213990c2e",
+      "nome": "Dumbbell Montado Anilha Sport Emborrachado Pegada Pintada 50kg",
+      "cod": "DMOASEPT50",
+      "familia": "MONTADO",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/b4a86a008_dumbbell-pintado-pegada-emborrachada-halter-academia.png"
+    },
+    {
+      "id": "6a3feaac4a5d2ebad1e9494b",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 36kg",
+      "cod": "DSXEIN36",
+      "familia": "SEXT_INJ",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/6d9ecf037_dumbbell-sextavado-emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaac4a5d2ebad1e9494c",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 38kg",
+      "cod": "DSXEIN38",
+      "familia": "SEXT_INJ",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/6d9ecf037_dumbbell-sextavado-emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaac4a5d2ebad1e9494d",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 40kg",
+      "cod": "DSXEIN40",
+      "familia": "SEXT_INJ",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/6d9ecf037_dumbbell-sextavado-emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaac4a5d2ebad1e9494e",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 42kg",
+      "cod": "DSXEIN42",
+      "familia": "SEXT_INJ",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/6d9ecf037_dumbbell-sextavado-emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaac4a5d2ebad1e9494f",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 44kg",
+      "cod": "DSXEIN44",
+      "familia": "SEXT_INJ",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/6d9ecf037_dumbbell-sextavado-emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaac4a5d2ebad1e94950",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 46kg",
+      "cod": "DSXEIN46",
+      "familia": "SEXT_INJ",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/6d9ecf037_dumbbell-sextavado-emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaac4a5d2ebad1e94951",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 48kg",
+      "cod": "DSXEIN48",
+      "familia": "SEXT_INJ",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/6d9ecf037_dumbbell-sextavado-emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaac4a5d2ebad1e94952",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 50kg",
+      "cod": "DSXEIN50",
+      "familia": "SEXT_INJ",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/6d9ecf037_dumbbell-sextavado-emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19343",
+      "nome": "Dumbbell Monobloco Emborrachado Pegada Injetada 10kg",
+      "cod": "DMBEIN10",
+      "familia": "MONOBLOCO",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Dumbbell-Emborrachado-Pegada-Revestida.png"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19344",
+      "nome": "Dumbbell Monobloco Emborrachado Pegada Injetada 12kg",
+      "cod": "DMBEIN12",
+      "familia": "MONOBLOCO",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Dumbbell-Emborrachado-Pegada-Revestida.png"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19345",
+      "nome": "Dumbbell Monobloco Emborrachado Pegada Injetada 14kg",
+      "cod": "DMBEIN14",
+      "familia": "MONOBLOCO",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Dumbbell-Emborrachado-Pegada-Revestida.png"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19346",
+      "nome": "Dumbbell Monobloco Emborrachado Pegada Injetada 16kg",
+      "cod": "DMBEIN16",
+      "familia": "MONOBLOCO",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Dumbbell-Emborrachado-Pegada-Revestida.png"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19347",
+      "nome": "Dumbbell Monobloco Emborrachado Pegada Injetada 18kg",
+      "cod": "DMBEIN18",
+      "familia": "MONOBLOCO",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Dumbbell-Emborrachado-Pegada-Revestida.png"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19348",
+      "nome": "Dumbbell Monobloco Emborrachado Pegada Injetada 20kg",
+      "cod": "DMBEIN20",
+      "familia": "MONOBLOCO",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Dumbbell-Emborrachado-Pegada-Revestida.png"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19349",
+      "nome": "Dumbbell Monobloco Emborrachado Pegada Injetada 22kg",
+      "cod": "DMBEIN22",
+      "familia": "MONOBLOCO",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Dumbbell-Emborrachado-Pegada-Revestida.png"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f1934a",
+      "nome": "Dumbbell Monobloco Emborrachado Pegada Injetada 24kg",
+      "cod": "DMBEIN24",
+      "familia": "MONOBLOCO",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Dumbbell-Emborrachado-Pegada-Revestida.png"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f1934b",
+      "nome": "Dumbbell Monobloco Emborrachado Pegada Injetada 26kg",
+      "cod": "DMBEIN26",
+      "familia": "MONOBLOCO",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Dumbbell-Emborrachado-Pegada-Revestida.png"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f1934c",
+      "nome": "Dumbbell Monobloco Emborrachado Pegada Injetada 28kg",
+      "cod": "DMBEIN28",
+      "familia": "MONOBLOCO",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Dumbbell-Emborrachado-Pegada-Revestida.png"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f1934d",
+      "nome": "Dumbbell Monobloco Emborrachado Pegada Injetada 30kg",
+      "cod": "DMBEIN30",
+      "familia": "MONOBLOCO",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Dumbbell-Emborrachado-Pegada-Revestida.png"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f1934e",
+      "nome": "Dumbbell Monobloco Emborrachado Pegada Injetada 32kg",
+      "cod": "DMBEIN32",
+      "familia": "MONOBLOCO",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Dumbbell-Emborrachado-Pegada-Revestida.png"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f1934f",
+      "nome": "Dumbbell Monobloco Emborrachado Pegada Injetada 34kg",
+      "cod": "DMBEIN34",
+      "familia": "MONOBLOCO",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Dumbbell-Emborrachado-Pegada-Revestida.png"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19350",
+      "nome": "Dumbbell Monobloco Emborrachado Pegada Injetada 36kg",
+      "cod": "DMBEIN36",
+      "familia": "MONOBLOCO",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Dumbbell-Emborrachado-Pegada-Revestida.png"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19351",
+      "nome": "Dumbbell Monobloco Emborrachado Pegada Injetada 38kg",
+      "cod": "DMBEIN38",
+      "familia": "MONOBLOCO",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Dumbbell-Emborrachado-Pegada-Revestida.png"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19352",
+      "nome": "Dumbbell Monobloco Emborrachado Pegada Injetada 40kg",
+      "cod": "DMBEIN40",
+      "familia": "MONOBLOCO",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Dumbbell-Emborrachado-Pegada-Revestida.png"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19353",
+      "nome": "Dumbbell Monobloco Emborrachado Pegada Injetada 42kg",
+      "cod": "DMBEIN42",
+      "familia": "MONOBLOCO",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Dumbbell-Emborrachado-Pegada-Revestida.png"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19354",
+      "nome": "Dumbbell Monobloco Emborrachado Pegada Injetada 44kg",
+      "cod": "DMBEIN44",
+      "familia": "MONOBLOCO",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Dumbbell-Emborrachado-Pegada-Revestida.png"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19355",
+      "nome": "Dumbbell Monobloco Emborrachado Pegada Injetada 46kg",
+      "cod": "DMBEIN46",
+      "familia": "MONOBLOCO",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Dumbbell-Emborrachado-Pegada-Revestida.png"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19356",
+      "nome": "Dumbbell Monobloco Emborrachado Pegada Injetada 48kg",
+      "cod": "DMBEIN48",
+      "familia": "MONOBLOCO",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Dumbbell-Emborrachado-Pegada-Revestida.png"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19357",
+      "nome": "Dumbbell Monobloco Emborrachado Pegada Injetada 50kg",
+      "cod": "DMBEIN50",
+      "familia": "MONOBLOCO",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Dumbbell-Emborrachado-Pegada-Revestida.png"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19415",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 10kg",
+      "cod": "DSXEPT10",
+      "familia": "SEXT_PINT",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/10/Halter-Sextavado-Emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19416",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 12kg",
+      "cod": "DSXEPT12",
+      "familia": "SEXT_PINT",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/10/Halter-Sextavado-Emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19417",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 14kg",
+      "cod": "DSXEPT14",
+      "familia": "SEXT_PINT",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/10/Halter-Sextavado-Emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19418",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 16kg",
+      "cod": "DSXEPT16",
+      "familia": "SEXT_PINT",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/10/Halter-Sextavado-Emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19419",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 18kg",
+      "cod": "DSXEPT18",
+      "familia": "SEXT_PINT",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/10/Halter-Sextavado-Emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f1941a",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 20kg",
+      "cod": "DSXEPT20",
+      "familia": "SEXT_PINT",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/10/Halter-Sextavado-Emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f1941b",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 22kg",
+      "cod": "DSXEPT22",
+      "familia": "SEXT_PINT",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/10/Halter-Sextavado-Emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f1941c",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 24kg",
+      "cod": "DSXEPT24",
+      "familia": "SEXT_PINT",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/10/Halter-Sextavado-Emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f1941d",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 26kg",
+      "cod": "DSXEPT26",
+      "familia": "SEXT_PINT",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/10/Halter-Sextavado-Emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f1941e",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 28kg",
+      "cod": "DSXEPT28",
+      "familia": "SEXT_PINT",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/10/Halter-Sextavado-Emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f1941f",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 30kg",
+      "cod": "DSXEPT30",
+      "familia": "SEXT_PINT",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/10/Halter-Sextavado-Emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19420",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 32kg",
+      "cod": "DSXEPT32",
+      "familia": "SEXT_PINT",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/10/Halter-Sextavado-Emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19421",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 34kg",
+      "cod": "DSXEPT34",
+      "familia": "SEXT_PINT",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/10/Halter-Sextavado-Emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19422",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 36kg",
+      "cod": "DSXEPT36",
+      "familia": "SEXT_PINT",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/10/Halter-Sextavado-Emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19423",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 38kg",
+      "cod": "DSXEPT38",
+      "familia": "SEXT_PINT",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/10/Halter-Sextavado-Emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19424",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 40kg",
+      "cod": "DSXEPT40",
+      "familia": "SEXT_PINT",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/10/Halter-Sextavado-Emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19425",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 42kg",
+      "cod": "DSXEPT42",
+      "familia": "SEXT_PINT",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/10/Halter-Sextavado-Emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19426",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 44kg",
+      "cod": "DSXEPT44",
+      "familia": "SEXT_PINT",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/10/Halter-Sextavado-Emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19427",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 46kg",
+      "cod": "DSXEPT46",
+      "familia": "SEXT_PINT",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/10/Halter-Sextavado-Emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19428",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 48kg",
+      "cod": "DSXEPT48",
+      "familia": "SEXT_PINT",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/10/Halter-Sextavado-Emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19429",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Pintada 50kg",
+      "cod": "DSXEPT50",
+      "familia": "SEXT_PINT",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/10/Halter-Sextavado-Emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f1943f",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 10kg",
+      "cod": "DSXEIN10",
+      "familia": "SEXT_INJ",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/6d9ecf037_dumbbell-sextavado-emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19440",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 12kg",
+      "cod": "DSXEIN12",
+      "familia": "SEXT_INJ",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/6d9ecf037_dumbbell-sextavado-emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19441",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 14kg",
+      "cod": "DSXEIN14",
+      "familia": "SEXT_INJ",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/6d9ecf037_dumbbell-sextavado-emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19442",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 16kg",
+      "cod": "DSXEIN16",
+      "familia": "SEXT_INJ",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/6d9ecf037_dumbbell-sextavado-emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19443",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 18kg",
+      "cod": "DSXEIN18",
+      "familia": "SEXT_INJ",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/6d9ecf037_dumbbell-sextavado-emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19444",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 20kg",
+      "cod": "DSXEIN20",
+      "familia": "SEXT_INJ",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/6d9ecf037_dumbbell-sextavado-emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19445",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 22kg",
+      "cod": "DSXEIN22",
+      "familia": "SEXT_INJ",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/6d9ecf037_dumbbell-sextavado-emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19446",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 24kg",
+      "cod": "DSXEIN24",
+      "familia": "SEXT_INJ",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/6d9ecf037_dumbbell-sextavado-emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19447",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 26kg",
+      "cod": "DSXEIN26",
+      "familia": "SEXT_INJ",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/6d9ecf037_dumbbell-sextavado-emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19448",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 28kg",
+      "cod": "DSXEIN28",
+      "familia": "SEXT_INJ",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/6d9ecf037_dumbbell-sextavado-emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f19449",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 30kg",
+      "cod": "DSXEIN30",
+      "familia": "SEXT_INJ",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/6d9ecf037_dumbbell-sextavado-emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f1944a",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 32kg",
+      "cod": "DSXEIN32",
+      "familia": "SEXT_INJ",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/6d9ecf037_dumbbell-sextavado-emborrachado.jpg"
+    },
+    {
+      "id": "6a3feaacbbf27f5ae7f1944b",
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Injetada 34kg",
+      "cod": "DSXEIN34",
+      "familia": "SEXT_INJ",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/6d9ecf037_dumbbell-sextavado-emborrachado.jpg"
+    }
+  ],
+  "published": [
+    {
+      "id": "6b31d74e9005cfebd4a02317",
+      "nome": "Suporte Para Halteres 10 Pares",
+      "cod": "INV-SUP-01",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1698334145-expositor_halter_10pares_(1).jpg",
+      "preco": 950
+    },
+    {
+      "id": "6b31d74e9005cfebd4a02318",
+      "nome": "Suporte Para Anilhas 500 Kg",
+      "cod": "INV-SUP-02",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708115796-145500_Suporte_Gaiola_500kg.jpg",
+      "preco": 650
+    },
+    {
+      "id": "6b31d74e9005cfebd4a02319",
+      "nome": "Suporte Para Anilhas 6 Hastes 200 Kg",
+      "cod": "INV-SUP-03",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700851261-145503_EXP0SIT0R_ANILHA_T_+_8_BARRAS_PARA_200KG.jpg",
+      "preco": 450
+    },
+    {
+      "id": "6b31d74e9005cfebd4a0231a",
+      "nome": "Suporte Dumbell Capacidade 4 Pares Com Apoio Meia Lua",
+      "cod": "INV-SUP-04",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/acffae4bd6924c06.webp",
+      "preco": 650
+    },
+    {
+      "id": "6b31d74e9005cfebd4a0231b",
+      "nome": "Suporte Dumbell 4 Pares Sem Apoio",
+      "cod": "INV-SUP-05",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/acffae4bd6924c06.webp",
+      "preco": 550
+    },
+    {
+      "id": "6b31d74e9005cfebd4a0231c",
+      "nome": "Suporte Para Dumbell 10 Pares Meia Lua",
+      "cod": "INV-SUP-06",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/9412c5418_foto_cd945f5204df69a3.jpg",
+      "preco": 850
+    },
+    {
+      "id": "6b31d74e9005cfebd4a0231d",
+      "nome": "Suporte Para Colchonetes",
+      "cod": "INV-SUP-07",
+      "foto": "https://d1fitness.com.br/cdn/shop/files/Imagem03_1f154301-fc36-49ad-9931-e9c6b9e23822.png?v=1731002120&width=1946",
+      "preco": 550
+    },
+    {
+      "id": "6b31d74e9005cfebd4a0231e",
+      "nome": "Suporte Kettlebells",
+      "cod": "INV-SUP-08",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/bd76ef03402cc9aa.webp",
+      "preco": 750
+    },
+    {
+      "id": "6b31d74e9005cfebd4a0231f",
+      "nome": "Suporte Kettlebells E Bola",
+      "cod": "INV-SUP-09",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/0ecb9bd879c80a06.webp",
+      "preco": 950
+    },
+    {
+      "id": "6b31d74e9005cfebd4a02320",
+      "nome": "Suporte Para Anilhas Em T",
+      "cod": "INV-SUP-10",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1700850859-145502_EXP0SIT0R_ANILHA_T_PARA_200KG.jpg",
+      "preco": 450
+    },
+    {
+      "id": "6b31d74e9005cfebd4a02321",
+      "nome": "Suporte Caneleiras",
+      "cod": "INV-SUP-11",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/3f0175863_foto_2b8e20cf363fa7c0.jpg",
+      "preco": 650
+    },
+    {
+      "id": "6b31d74e9005cfebd4a02322",
+      "nome": "Suporte Para 15 Barras Olímpicas",
+      "cod": "INV-SUP-12",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/9f5ba4650_foto_32c4728feb962fef.jpg",
+      "preco": 600
+    },
+    {
+      "id": "6b31d74e9005cfebd4a02323",
+      "nome": "Suporte Para 10 Barras Olímpicas",
+      "cod": "INV-SUP-13",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/59f8f72b4_foto_2487482af04fc569.jpg",
+      "preco": 550
+    },
+    {
+      "id": "6b31d74e9005cfebd4a02324",
+      "nome": "Suporte Para 06 Barras Olímpicas",
+      "cod": "INV-SUP-14",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1706646683-EXP0SIT0R_PAREDE_PARA_6_BARRAS_0LIMPICAS.jpg",
+      "preco": 500
+    },
+    {
+      "id": "6b31d74e9005cfebd4a02325",
+      "nome": "Suporte Halteres 01 À 10 Kg",
+      "cod": "INV-SUP-15",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/0bd3b65d08dbfbac.webp",
+      "preco": 550
+    },
+    {
+      "id": "6b31d74e9005cfebd4a02326",
+      "nome": "Suporte Para Barras Montada Capacidade 06 Unidades",
+      "cod": "INV-SUP-16",
+      "foto": "https://invictusfit.com.br/wp-content/uploads/2025/11/Kit-Barra-Montada-Reta-Pintada-Suporte.jpg",
+      "preco": 550
+    },
+    {
+      "id": "6b31d74e9005cfebd4a02327",
+      "nome": "Suporte Para Bolas Capacidade 15 Unidades",
+      "cod": "INV-SUP-17",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708112847-145519_ESTANTE_MULTIUS0_2_DIV._WALL_BALL___2_DIV._PRATELEIRA_(2).jpg",
+      "preco": 550
+    },
+    {
+      "id": "6b31d74e9005cfebd4a02328",
+      "nome": "Suporte Para Dumbbells Sextavados 3 Andares Chapa",
+      "cod": "INV-SUP-18",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1707944467-145504_EXP0SIT0R_DUMBBELL_10_PARES_01.jpg",
+      "preco": 950
+    },
+    {
+      "id": "6b31d74e9005cfebd4a02329",
+      "nome": "Suporte Para Dumbbells Sextavados 3 Andares Cantoneiras",
+      "cod": "INV-SUP-19",
+      "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1707944467-145504_EXP0SIT0R_DUMBBELL_10_PARES_01.jpg",
+      "preco": 850
+    },
+    {
+      "id": "6b31d74e9005cfebd4a0232a",
+      "nome": "Suporte Para Dumbbell 12 Pares Sem Apoio",
+      "cod": "INV-SUP-20",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/a9a83740c6396314.webp",
+      "preco": 950
+    },
+    {
+      "id": "6b31d74e9005cfebd4a0232b",
+      "nome": "Suporte Para Dumbbell 12 Pares Meia Lua",
+      "cod": "INV-SUP-21",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/a9a83740c6396314.webp",
+      "preco": 1000
+    },
+    {
+      "id": "6b31d74e9005cfebd4a0232c",
+      "nome": "Suporte Para Dumbbell 10 Pares Sem Apoio",
+      "cod": "INV-SUP-22",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/9412c5418_foto_cd945f5204df69a3.jpg",
+      "preco": 750
+    },
+    {
+      "id": "6b31d74e9005cfebd4a0232d",
+      "nome": "Suporte Para Dumbbell 05 Pares Sem Apoio",
+      "cod": "INV-SUP-23",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/0bd3b65d08dbfbac.webp",
+      "preco": 550
+    },
+    {
+      "id": "6b31d74e9005cfebd4a0232e",
+      "nome": "Suporte Dumbbell 05 Pares Meia Lua",
+      "cod": "INV-SUP-24",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/0bd3b65d08dbfbac.webp",
+      "preco": 650
+    },
+    {
+      "id": "6b31d74e9005cfebd4a0232f",
+      "nome": "Suporte Para Barras Montadas Capacidade 10 Unidades",
+      "cod": "INV-SUP-25",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/fb237b6b8_foto_fc3269f973774c0a.jpg",
+      "preco": 750
+    },
+    {
+      "id": "6b31d74e9005cfebd4a02330",
+      "nome": "Suporte Para Dumbbell 9 Pares",
+      "cod": "INV-SUP-26",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/8099130bc_foto_ef4fc34333bada06.jpg",
+      "preco": 850
+    },
+    {
+      "id": "6b31d74fb2f228e2a4fbe01a",
+      "nome": "Colchonete",
+      "cod": "INV-OUT-01",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/e59791b62_foto_91abe89f144e7641.jpg",
+      "preco": 99.9
+    },
+    {
+      "id": "6b31d74fb2f228e2a4fbe01b",
+      "nome": "Mini Jump Com Aro De Reforço 32 Molas",
+      "cod": "INV-OUT-02",
+      "foto": "https://anilhasdeferro.com.br/uploads/catalog/d1e310237332a6d8.webp",
+      "preco": 300
+    },
+    {
+      "id": "6b31d74fb2f228e2a4fbe01c",
+      "nome": "Espaldar De Aço",
+      "cod": "INV-OUT-03",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/715a85284_foto_f7f529a645716111.jpg",
+      "preco": 900
+    },
+    {
+      "id": "6b31d74fb2f228e2a4fbe01f",
+      "nome": "Bebedouro 50 Litros Em Aço Inox",
+      "cod": "INV-OUT-06",
+      "foto": "https://jgbebedouros.com.br/assets/images/bebedouro-robust-50-litros.webp",
+      "preco": 2265.4
+    },
+    {
+      "id": "6b31d74fb2f228e2a4fbe020",
+      "nome": "Bebedouro 100 Litros Em Aço Inox",
+      "cod": "INV-OUT-07",
+      "foto": "https://jgbebedouros.com.br/assets/images/bebedouro-robust-100-litros.webp",
+      "preco": 2672
+    },
+    {
+      "id": "6b31d74fb2f228e2a4fbe021",
+      "nome": "Bebedouro 200 Litros Em Aço Inox",
+      "cod": "INV-OUT-08",
+      "foto": "https://jgbebedouros.com.br/assets/images/bebedouro-robust-200-litros.webp",
+      "preco": 3263
+    }
+  ],
+  "keptWithoutPhoto": []
+}
