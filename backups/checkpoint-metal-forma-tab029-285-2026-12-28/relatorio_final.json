@@ -1,0 +1,1981 @@
+{
+  "gerado_em": "2026-12-28T02:36:16.389Z",
+  "resumo": {
+    "cadastrados": 285,
+    "publicados": 76,
+    "rascunhos": 209,
+    "grupos": 40,
+    "gruposNovos": 35,
+    "gruposExistentesAmpliados": 5
+  },
+  "por_familia": {
+    "barras KTL/pump/oca": {
+      "total": 4,
+      "active": 3,
+      "draft": 1
+    },
+    "puxadores anatômicos": {
+      "total": 8,
+      "active": 0,
+      "draft": 8
+    },
+    "suportes/bancos": {
+      "total": 8,
+      "active": 1,
+      "draft": 7
+    },
+    "acessórios": {
+      "total": 2,
+      "active": 1,
+      "draft": 1
+    },
+    "anilhas injetadas standard/olímpica": {
+      "total": 11,
+      "active": 5,
+      "draft": 6
+    },
+    "halteres sextavados texturizados": {
+      "total": 11,
+      "active": 10,
+      "draft": 1
+    },
+    "dumbbells sextavados texturizados": {
+      "total": 24,
+      "active": 23,
+      "draft": 1
+    },
+    "halteres sextavados pintados": {
+      "total": 11,
+      "active": 10,
+      "draft": 1
+    },
+    "dumbbells sextavados pintados": {
+      "total": 24,
+      "active": 23,
+      "draft": 1
+    },
+    "dumbbells montados injetados cromados": {
+      "total": 25,
+      "active": 0,
+      "draft": 25
+    },
+    "barras montadas reta sextavada": {
+      "total": 20,
+      "active": 0,
+      "draft": 20
+    },
+    "barras montadas W sextavada": {
+      "total": 20,
+      "active": 0,
+      "draft": 20
+    },
+    "barras montadas cromada reta": {
+      "total": 23,
+      "active": 0,
+      "draft": 23
+    },
+    "barras montadas cromada W": {
+      "total": 23,
+      "active": 0,
+      "draft": 23
+    },
+    "eixos": {
+      "total": 41,
+      "active": 0,
+      "draft": 41
+    },
+    "dumbbells montados todo injetados": {
+      "total": 25,
+      "active": 0,
+      "draft": 25
+    },
+    "reparos/tubos": {
+      "total": 5,
+      "active": 0,
+      "draft": 5
+    }
+  },
+  "rascunhos": [
+    {
+      "cod": "MF-RASC-211",
+      "tab_code": "146769",
+      "nome": "Barra Oca 1,3m Preta com Lock Pump",
+      "grupo": "Barra Oca c/ Lock Pump",
+      "categoria": "Barras",
+      "cost": 80.97,
+      "motivo": "sem imagem oficial fiel da barra oca preta com Lock Pump"
+    },
+    {
+      "cod": "MF-RASC-212",
+      "tab_code": "147439",
+      "nome": "Puxador Anatômico n1",
+      "grupo": "Puxador Anatômico",
+      "categoria": "Puxadores",
+      "cost": 65.86,
+      "motivo": "sem imagem oficial individual fiel dos puxadores n1–n7"
+    },
+    {
+      "cod": "MF-RASC-213",
+      "tab_code": "147440",
+      "nome": "Puxador Anatômico n2",
+      "grupo": "Puxador Anatômico",
+      "categoria": "Puxadores",
+      "cost": 71.5,
+      "motivo": "sem imagem oficial individual fiel dos puxadores n1–n7"
+    },
+    {
+      "cod": "MF-RASC-214",
+      "tab_code": "147441",
+      "nome": "Puxador Anatômico n3",
+      "grupo": "Puxador Anatômico",
+      "categoria": "Puxadores",
+      "cost": 73.26,
+      "motivo": "sem imagem oficial individual fiel dos puxadores n1–n7"
+    },
+    {
+      "cod": "MF-RASC-215",
+      "tab_code": "147442",
+      "nome": "Puxador Anatômico n4",
+      "grupo": "Puxador Anatômico",
+      "categoria": "Puxadores",
+      "cost": 92.21,
+      "motivo": "sem imagem oficial individual fiel dos puxadores n1–n7"
+    },
+    {
+      "cod": "MF-RASC-216",
+      "tab_code": "147443",
+      "nome": "Puxador Anatômico n5",
+      "grupo": "Puxador Anatômico",
+      "categoria": "Puxadores",
+      "cost": 95.86,
+      "motivo": "sem imagem oficial individual fiel dos puxadores n1–n7"
+    },
+    {
+      "cod": "MF-RASC-217",
+      "tab_code": "147444",
+      "nome": "Puxador Anatômico n6",
+      "grupo": "Puxador Anatômico",
+      "categoria": "Puxadores",
+      "cost": 98.97,
+      "motivo": "sem imagem oficial individual fiel dos puxadores n1–n7"
+    },
+    {
+      "cod": "MF-RASC-218",
+      "tab_code": "147445",
+      "nome": "Puxador Anatômico n7",
+      "grupo": "Puxador Anatômico",
+      "categoria": "Puxadores",
+      "cost": 146.56,
+      "motivo": "sem imagem oficial individual fiel dos puxadores n1–n7"
+    },
+    {
+      "cod": "MF-RASC-219",
+      "tab_code": "147265",
+      "nome": "Kit Puxadores Anatômicos 7 Peças Emborrachado",
+      "grupo": "Kit Puxadores Anatômicos",
+      "categoria": "Puxadores",
+      "cost": 794.21,
+      "motivo": "sem imagem oficial fiel do kit 7 emborrachado"
+    },
+    {
+      "cod": "MF-RASC-221",
+      "tab_code": "147527",
+      "nome": "Suporte Expositor Dumbbell 6 Pares Vertical",
+      "grupo": "Suporte Expositor Dumbbell Vertical",
+      "categoria": "Suportes",
+      "cost": 530,
+      "motivo": "sem imagem oficial fiel do suporte vertical de 6 pares"
+    },
+    {
+      "cod": "MF-RASC-222",
+      "tab_code": "147465",
+      "nome": "Banco de Musculação 90",
+      "grupo": "Banco de Musculação",
+      "categoria": "Suportes",
+      "cost": 367.19,
+      "motivo": "sem imagem oficial fiel do Banco 90"
+    },
+    {
+      "cod": "MF-RASC-223",
+      "tab_code": "147464",
+      "nome": "Banco de Musculação Reto",
+      "grupo": "Banco de Musculação",
+      "categoria": "Suportes",
+      "cost": 419.59,
+      "motivo": "sem imagem oficial fiel do Banco Reto"
+    },
+    {
+      "cod": "MF-RASC-224",
+      "tab_code": "147466",
+      "nome": "Banco de Musculação Supino Inclinável",
+      "grupo": "Banco de Musculação",
+      "categoria": "Suportes",
+      "cost": 528.92,
+      "motivo": "sem imagem oficial fiel do Banco Supino Inclinável"
+    },
+    {
+      "cod": "MF-RASC-225",
+      "tab_code": "147123",
+      "nome": "Suporte Apoio Bíceps Agachamento Supino",
+      "grupo": "Suporte Apoio Bíceps Agachamento Supino",
+      "categoria": "Suportes",
+      "cost": 562.45,
+      "motivo": "sem imagem oficial fiel do suporte de apoio"
+    },
+    {
+      "cod": "MF-RASC-226",
+      "tab_code": "147081",
+      "nome": "Sissy Squat",
+      "grupo": "Sissy Squat",
+      "categoria": "Suportes",
+      "cost": 952.36,
+      "motivo": "sem imagem oficial fiel do Sissy Squat"
+    },
+    {
+      "cod": "MF-RASC-227",
+      "tab_code": "147600",
+      "nome": "Trenó Sled",
+      "grupo": "Trenó Sled",
+      "categoria": "Suportes",
+      "cost": 466,
+      "motivo": "sem imagem oficial fiel do Trenó Sled"
+    },
+    {
+      "cod": "MF-RASC-229",
+      "tab_code": "147737",
+      "nome": "Luva HandGrip",
+      "grupo": "Luva HandGrip",
+      "categoria": "Acessórios",
+      "cost": 13.33,
+      "motivo": "sem imagem oficial fiel da Luva HandGrip"
+    },
+    {
+      "cod": "MF-RASC-235",
+      "tab_code": "147352",
+      "nome": "Anilha Injetada Olímpica 3kg",
+      "grupo": "Anilha Injetada Olímpica",
+      "categoria": "Anilhas",
+      "cost": 26.7,
+      "motivo": "sem imagem oficial fiel da anilha injetada olímpica"
+    },
+    {
+      "cod": "MF-RASC-236",
+      "tab_code": "147403",
+      "nome": "Anilha Injetada Olímpica 4kg",
+      "grupo": "Anilha Injetada Olímpica",
+      "categoria": "Anilhas",
+      "cost": 35.6,
+      "motivo": "sem imagem oficial fiel da anilha injetada olímpica"
+    },
+    {
+      "cod": "MF-RASC-237",
+      "tab_code": "147353",
+      "nome": "Anilha Injetada Olímpica 5kg",
+      "grupo": "Anilha Injetada Olímpica",
+      "categoria": "Anilhas",
+      "cost": 44.5,
+      "motivo": "sem imagem oficial fiel da anilha injetada olímpica"
+    },
+    {
+      "cod": "MF-RASC-238",
+      "tab_code": "147354",
+      "nome": "Anilha Injetada Olímpica 10kg",
+      "grupo": "Anilha Injetada Olímpica",
+      "categoria": "Anilhas",
+      "cost": 89,
+      "motivo": "sem imagem oficial fiel da anilha injetada olímpica"
+    },
+    {
+      "cod": "MF-RASC-239",
+      "tab_code": "147455",
+      "nome": "Anilha Injetada Olímpica 15kg",
+      "grupo": "Anilha Injetada Olímpica",
+      "categoria": "Anilhas",
+      "cost": 133.5,
+      "motivo": "sem imagem oficial fiel da anilha injetada olímpica"
+    },
+    {
+      "cod": "MF-RASC-240",
+      "tab_code": "147355",
+      "nome": "Anilha Injetada Olímpica 20kg",
+      "grupo": "Anilha Injetada Olímpica",
+      "categoria": "Anilhas",
+      "cost": 178,
+      "motivo": "sem imagem oficial fiel da anilha injetada olímpica"
+    },
+    {
+      "cod": "MF-RASC-241",
+      "tab_code": "147578",
+      "nome": "Kit Halter Sextavado Cromada Texturizado Par 1 a 10 kg",
+      "grupo": "Kit Halter Sextavado Cromada Texturizado",
+      "categoria": "Halteres",
+      "cost": 1705,
+      "motivo": "sem imagem oficial fiel do kit de halteres sextavados texturizados"
+    },
+    {
+      "cod": "MF-RASC-252",
+      "tab_code": "147604",
+      "nome": "Kit Dumbbell Sextavado Cromada Texturizado Par 12 a 30 kg",
+      "grupo": "Kit Dumbbell Sextavado Cromada Texturizado",
+      "categoria": "Dumbbells",
+      "cost": 5880,
+      "motivo": "sem imagem oficial fiel do kit de dumbbells sextavados texturizados"
+    },
+    {
+      "cod": "MF-RASC-276",
+      "tab_code": "147623",
+      "nome": "Kit Halter Sextavado Cromada Pintado Par 1 a 10 kg",
+      "grupo": "Kit Halter Sextavado Cromada Pintado",
+      "categoria": "Halteres",
+      "cost": 1485,
+      "motivo": "sem imagem oficial fiel do kit de halteres sextavados pintados"
+    },
+    {
+      "cod": "MF-RASC-287",
+      "tab_code": "147647",
+      "nome": "Kit Dumbbell Sextavado Cromada Pintado Par 12 a 30 kg",
+      "grupo": "Kit Dumbbell Sextavado Cromada Pintado",
+      "categoria": "Dumbbells",
+      "cost": 4830,
+      "motivo": "sem imagem oficial fiel do kit de dumbbells sextavados pintados"
+    },
+    {
+      "cod": "MF-RASC-311",
+      "tab_code": "147532",
+      "nome": "Dumbbell Montado Injetado Cromado 8kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 120.44,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-312",
+      "tab_code": "147461",
+      "nome": "Dumbbell Montado Injetado Cromado 10kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 138.39,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-313",
+      "tab_code": "147385",
+      "nome": "Dumbbell Montado Injetado Cromado 12kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 156.33,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-314",
+      "tab_code": "147333",
+      "nome": "Dumbbell Montado Injetado Cromado 14kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 179.19,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-315",
+      "tab_code": "147334",
+      "nome": "Dumbbell Montado Injetado Cromado 16kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 198.34,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-316",
+      "tab_code": "147335",
+      "nome": "Dumbbell Montado Injetado Cromado 18kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 216.3,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-317",
+      "tab_code": "147336",
+      "nome": "Dumbbell Montado Injetado Cromado 20kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 234.26,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-318",
+      "tab_code": "147337",
+      "nome": "Dumbbell Montado Injetado Cromado 22kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 252.22,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-319",
+      "tab_code": "147338",
+      "nome": "Dumbbell Montado Injetado Cromado 24kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 274.79,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-320",
+      "tab_code": "147339",
+      "nome": "Dumbbell Montado Injetado Cromado 26kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 293.96,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-321",
+      "tab_code": "147340",
+      "nome": "Dumbbell Montado Injetado Cromado 28kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 311.93,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-322",
+      "tab_code": "147341",
+      "nome": "Dumbbell Montado Injetado Cromado 30kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 332.41,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-323",
+      "tab_code": "147342",
+      "nome": "Dumbbell Montado Injetado Cromado 32kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 350.39,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-324",
+      "tab_code": "147343",
+      "nome": "Dumbbell Montado Injetado Cromado 34kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 371.88,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-325",
+      "tab_code": "147344",
+      "nome": "Dumbbell Montado Injetado Cromado 36kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 390.76,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-326",
+      "tab_code": "147404",
+      "nome": "Dumbbell Montado Injetado Cromado 38kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 408.75,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-327",
+      "tab_code": "147345",
+      "nome": "Dumbbell Montado Injetado Cromado 40kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 426.75,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-328",
+      "tab_code": "147432",
+      "nome": "Dumbbell Montado Injetado Cromado 42kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 444.74,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-329",
+      "tab_code": "147386",
+      "nome": "Dumbbell Montado Injetado Cromado 44kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 471.46,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-330",
+      "tab_code": "147387",
+      "nome": "Dumbbell Montado Injetado Cromado 46kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 489.47,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-331",
+      "tab_code": "147433",
+      "nome": "Dumbbell Montado Injetado Cromado 48kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 511.88,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-332",
+      "tab_code": "147388",
+      "nome": "Dumbbell Montado Injetado Cromado 50kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 529.9,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-333",
+      "tab_code": "147434",
+      "nome": "Dumbbell Montado Injetado Cromado 60kg",
+      "grupo": "Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 624.32,
+      "motivo": "sem imagem oficial fiel do dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-334",
+      "tab_code": "147530",
+      "nome": "Kit Dumbbell Montado Injetado Cromado Par 12 a 30 kg",
+      "grupo": "Kit Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 4803.9,
+      "motivo": "sem imagem oficial fiel do kit de dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-335",
+      "tab_code": "147531",
+      "nome": "Kit Dumbbell Montado Injetado Cromado Par 12 a 40 kg",
+      "grupo": "Kit Dumbbell Montado Injetado Cromado",
+      "categoria": "Dumbbells",
+      "cost": 8688.55,
+      "motivo": "sem imagem oficial fiel do kit de dumbbell montado injetado cromado"
+    },
+    {
+      "cod": "MF-RASC-336",
+      "tab_code": "147579",
+      "nome": "Barra Montada Reta Sextavada Texturizada n6",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 201.96,
+      "motivo": "sem imagem oficial fiel da barra montada reta sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-337",
+      "tab_code": "147580",
+      "nome": "Barra Montada Reta Sextavada Texturizada n8",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 220.7,
+      "motivo": "sem imagem oficial fiel da barra montada reta sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-338",
+      "tab_code": "147536",
+      "nome": "Barra Montada Reta Sextavada Texturizada n10",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 240.12,
+      "motivo": "sem imagem oficial fiel da barra montada reta sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-339",
+      "tab_code": "147537",
+      "nome": "Barra Montada Reta Sextavada Texturizada n12",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 259.66,
+      "motivo": "sem imagem oficial fiel da barra montada reta sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-340",
+      "tab_code": "147538",
+      "nome": "Barra Montada Reta Sextavada Texturizada n14",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 279.21,
+      "motivo": "sem imagem oficial fiel da barra montada reta sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-341",
+      "tab_code": "147539",
+      "nome": "Barra Montada Reta Sextavada Texturizada n16",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 298.45,
+      "motivo": "sem imagem oficial fiel da barra montada reta sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-342",
+      "tab_code": "147540",
+      "nome": "Barra Montada Reta Sextavada Texturizada n18",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 313.05,
+      "motivo": "sem imagem oficial fiel da barra montada reta sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-343",
+      "tab_code": "147541",
+      "nome": "Barra Montada Reta Sextavada Texturizada n20",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 333.74,
+      "motivo": "sem imagem oficial fiel da barra montada reta sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-344",
+      "tab_code": "147542",
+      "nome": "Barra Montada Reta Sextavada Texturizada n22",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 353.28,
+      "motivo": "sem imagem oficial fiel da barra montada reta sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-345",
+      "tab_code": "147543",
+      "nome": "Barra Montada Reta Sextavada Texturizada n24",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 372.71,
+      "motivo": "sem imagem oficial fiel da barra montada reta sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-346",
+      "tab_code": "147544",
+      "nome": "Barra Montada Reta Sextavada Texturizada n26",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 392.15,
+      "motivo": "sem imagem oficial fiel da barra montada reta sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-347",
+      "tab_code": "147545",
+      "nome": "Barra Montada Reta Sextavada Texturizada n28",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 411.69,
+      "motivo": "sem imagem oficial fiel da barra montada reta sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-348",
+      "tab_code": "147546",
+      "nome": "Barra Montada Reta Sextavada Texturizada n30",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 431.24,
+      "motivo": "sem imagem oficial fiel da barra montada reta sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-349",
+      "tab_code": "147547",
+      "nome": "Barra Montada Reta Sextavada Texturizada n32",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 450.78,
+      "motivo": "sem imagem oficial fiel da barra montada reta sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-350",
+      "tab_code": "147548",
+      "nome": "Barra Montada Reta Sextavada Texturizada n34",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 470.21,
+      "motivo": "sem imagem oficial fiel da barra montada reta sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-351",
+      "tab_code": "147549",
+      "nome": "Barra Montada Reta Sextavada Texturizada n36",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 489.65,
+      "motivo": "sem imagem oficial fiel da barra montada reta sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-352",
+      "tab_code": "147550",
+      "nome": "Barra Montada Reta Sextavada Texturizada n38",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 518.74,
+      "motivo": "sem imagem oficial fiel da barra montada reta sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-353",
+      "tab_code": "147552",
+      "nome": "Barra Montada Reta Sextavada Texturizada n42",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 569.42,
+      "motivo": "sem imagem oficial fiel da barra montada reta sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-354",
+      "tab_code": "147554",
+      "nome": "Barra Montada Reta Sextavada Texturizada n46",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 617.83,
+      "motivo": "sem imagem oficial fiel da barra montada reta sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-355",
+      "tab_code": "147581",
+      "nome": "Barra Montada Reta Sextavada Texturizada n52",
+      "grupo": "Barra Montada Reta Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 666.24,
+      "motivo": "sem imagem oficial fiel da barra montada reta sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-356",
+      "tab_code": "147582",
+      "nome": "Barra Montada W Sextavada Texturizada n6",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 234.35,
+      "motivo": "sem imagem oficial fiel da barra montada W sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-357",
+      "tab_code": "147583",
+      "nome": "Barra Montada W Sextavada Texturizada n8",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 253.09,
+      "motivo": "sem imagem oficial fiel da barra montada W sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-358",
+      "tab_code": "147557",
+      "nome": "Barra Montada W Sextavada Texturizada n10",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 272.5,
+      "motivo": "sem imagem oficial fiel da barra montada W sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-359",
+      "tab_code": "147558",
+      "nome": "Barra Montada W Sextavada Texturizada n12",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 292.05,
+      "motivo": "sem imagem oficial fiel da barra montada W sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-360",
+      "tab_code": "147559",
+      "nome": "Barra Montada W Sextavada Texturizada n14",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 316.12,
+      "motivo": "sem imagem oficial fiel da barra montada W sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-361",
+      "tab_code": "147560",
+      "nome": "Barra Montada W Sextavada Texturizada n16",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 335.67,
+      "motivo": "sem imagem oficial fiel da barra montada W sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-362",
+      "tab_code": "147561",
+      "nome": "Barra Montada W Sextavada Texturizada n18",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 345.44,
+      "motivo": "sem imagem oficial fiel da barra montada W sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-363",
+      "tab_code": "147562",
+      "nome": "Barra Montada W Sextavada Texturizada n20",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 370.95,
+      "motivo": "sem imagem oficial fiel da barra montada W sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-364",
+      "tab_code": "147563",
+      "nome": "Barra Montada W Sextavada Texturizada n22",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 395.33,
+      "motivo": "sem imagem oficial fiel da barra montada W sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-365",
+      "tab_code": "147564",
+      "nome": "Barra Montada W Sextavada Texturizada n24",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 414.76,
+      "motivo": "sem imagem oficial fiel da barra montada W sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-366",
+      "tab_code": "147565",
+      "nome": "Barra Montada W Sextavada Texturizada n26",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 419.7,
+      "motivo": "sem imagem oficial fiel da barra montada W sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-367",
+      "tab_code": "147566",
+      "nome": "Barra Montada W Sextavada Texturizada n28",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 444.08,
+      "motivo": "sem imagem oficial fiel da barra montada W sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-368",
+      "tab_code": "147567",
+      "nome": "Barra Montada W Sextavada Texturizada n30",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 468.45,
+      "motivo": "sem imagem oficial fiel da barra montada W sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-369",
+      "tab_code": "147568",
+      "nome": "Barra Montada W Sextavada Texturizada n32",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 492.83,
+      "motivo": "sem imagem oficial fiel da barra montada W sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-370",
+      "tab_code": "147569",
+      "nome": "Barra Montada W Sextavada Texturizada n34",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 512.26,
+      "motivo": "sem imagem oficial fiel da barra montada W sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-371",
+      "tab_code": "147570",
+      "nome": "Barra Montada W Sextavada Texturizada n36",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 541.35,
+      "motivo": "sem imagem oficial fiel da barra montada W sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-372",
+      "tab_code": "147571",
+      "nome": "Barra Montada W Sextavada Texturizada n38",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 592.03,
+      "motivo": "sem imagem oficial fiel da barra montada W sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-373",
+      "tab_code": "147573",
+      "nome": "Barra Montada W Sextavada Texturizada n42",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 640.44,
+      "motivo": "sem imagem oficial fiel da barra montada W sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-374",
+      "tab_code": "147575",
+      "nome": "Barra Montada W Sextavada Texturizada n46",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 688.85,
+      "motivo": "sem imagem oficial fiel da barra montada W sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-375",
+      "tab_code": "147584",
+      "nome": "Barra Montada W Sextavada Texturizada n52",
+      "grupo": "Barra Montada W Sextavada Texturizada",
+      "categoria": "Barras",
+      "cost": 772.85,
+      "motivo": "sem imagem oficial fiel da barra montada W sextavada texturizada"
+    },
+    {
+      "cod": "MF-RASC-376",
+      "tab_code": "147311",
+      "nome": "Barra Montada Cromada Reta 10kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 217.48,
+      "motivo": "sem imagem oficial fiel da barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-377",
+      "tab_code": "147414",
+      "nome": "Barra Montada Cromada Reta 12kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 235.52,
+      "motivo": "sem imagem oficial fiel da barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-378",
+      "tab_code": "147312",
+      "nome": "Barra Montada Cromada Reta 14kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 253.57,
+      "motivo": "sem imagem oficial fiel da barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-379",
+      "tab_code": "147313",
+      "nome": "Barra Montada Cromada Reta 16kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 271.63,
+      "motivo": "sem imagem oficial fiel da barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-380",
+      "tab_code": "147314",
+      "nome": "Barra Montada Cromada Reta 18kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 309.13,
+      "motivo": "sem imagem oficial fiel da barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-381",
+      "tab_code": "147315",
+      "nome": "Barra Montada Cromada Reta 20kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 327.2,
+      "motivo": "sem imagem oficial fiel da barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-382",
+      "tab_code": "147316",
+      "nome": "Barra Montada Cromada Reta 22kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 345.27,
+      "motivo": "sem imagem oficial fiel da barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-383",
+      "tab_code": "147415",
+      "nome": "Barra Montada Cromada Reta 24kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 363.34,
+      "motivo": "sem imagem oficial fiel da barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-384",
+      "tab_code": "147405",
+      "nome": "Barra Montada Cromada Reta 26kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 385.59,
+      "motivo": "sem imagem oficial fiel da barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-385",
+      "tab_code": "147416",
+      "nome": "Barra Montada Cromada Reta 28kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 406.46,
+      "motivo": "sem imagem oficial fiel da barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-386",
+      "tab_code": "147317",
+      "nome": "Barra Montada Cromada Reta 30kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 431.5,
+      "motivo": "sem imagem oficial fiel da barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-387",
+      "tab_code": "147417",
+      "nome": "Barra Montada Cromada Reta 32kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 449.6,
+      "motivo": "sem imagem oficial fiel da barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-388",
+      "tab_code": "147318",
+      "nome": "Barra Montada Cromada Reta 34kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 467.7,
+      "motivo": "sem imagem oficial fiel da barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-389",
+      "tab_code": "147418",
+      "nome": "Barra Montada Cromada Reta 36kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 485.81,
+      "motivo": "sem imagem oficial fiel da barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-390",
+      "tab_code": "147319",
+      "nome": "Barra Montada Cromada Reta 38kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 510.87,
+      "motivo": "sem imagem oficial fiel da barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-391",
+      "tab_code": "147419",
+      "nome": "Barra Montada Cromada Reta 40kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 529,
+      "motivo": "sem imagem oficial fiel da barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-392",
+      "tab_code": "147320",
+      "nome": "Barra Montada Cromada Reta 42kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 547.13,
+      "motivo": "sem imagem oficial fiel da barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-393",
+      "tab_code": "147420",
+      "nome": "Barra Montada Cromada Reta 44kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 565.27,
+      "motivo": "sem imagem oficial fiel da barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-394",
+      "tab_code": "147321",
+      "nome": "Barra Montada Cromada Reta 46kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 587.58,
+      "motivo": "sem imagem oficial fiel da barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-395",
+      "tab_code": "147421",
+      "nome": "Barra Montada Cromada Reta 48kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 605.74,
+      "motivo": "sem imagem oficial fiel da barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-396",
+      "tab_code": "147535",
+      "nome": "Barra Montada Cromada Reta 50kg",
+      "grupo": "Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 623.89,
+      "motivo": "sem imagem oficial fiel da barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-397",
+      "tab_code": "147528",
+      "nome": "Kit Barra Montada Cromada Reta Unidade 12 a 30 kg",
+      "grupo": "Kit Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 3300.29,
+      "motivo": "sem imagem oficial fiel do kit de barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-398",
+      "tab_code": "147692",
+      "nome": "Kit Barra Montada Cromada Reta Unidade 12 a 40 kg",
+      "grupo": "Kit Barra Montada Cromada Reta",
+      "categoria": "Barras",
+      "cost": 5704.62,
+      "motivo": "sem imagem oficial fiel do kit de barra montada cromada reta"
+    },
+    {
+      "cod": "MF-RASC-399",
+      "tab_code": "147322",
+      "nome": "Barra Montada Cromada W 10kg",
+      "grupo": "Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 231.31,
+      "motivo": "sem imagem oficial fiel da barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-400",
+      "tab_code": "147422",
+      "nome": "Barra Montada Cromada W 12kg",
+      "grupo": "Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 249.37,
+      "motivo": "sem imagem oficial fiel da barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-401",
+      "tab_code": "147323",
+      "nome": "Barra Montada Cromada W 14kg",
+      "grupo": "Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 267.44,
+      "motivo": "sem imagem oficial fiel da barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-402",
+      "tab_code": "147324",
+      "nome": "Barra Montada Cromada W 16kg",
+      "grupo": "Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 285.52,
+      "motivo": "sem imagem oficial fiel da barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-403",
+      "tab_code": "147325",
+      "nome": "Barra Montada Cromada W 18kg",
+      "grupo": "Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 323.04,
+      "motivo": "sem imagem oficial fiel da barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-404",
+      "tab_code": "147423",
+      "nome": "Barra Montada Cromada W 20kg",
+      "grupo": "Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 341.13,
+      "motivo": "sem imagem oficial fiel da barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-405",
+      "tab_code": "147326",
+      "nome": "Barra Montada Cromada W 22kg",
+      "grupo": "Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 359.22,
+      "motivo": "sem imagem oficial fiel da barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-406",
+      "tab_code": "147424",
+      "nome": "Barra Montada Cromada W 24kg",
+      "grupo": "Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 377.32,
+      "motivo": "sem imagem oficial fiel da barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-407",
+      "tab_code": "147327",
+      "nome": "Barra Montada Cromada W 26kg",
+      "grupo": "Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 399.6,
+      "motivo": "sem imagem oficial fiel da barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-408",
+      "tab_code": "147425",
+      "nome": "Barra Montada Cromada W 28kg",
+      "grupo": "Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 420.49,
+      "motivo": "sem imagem oficial fiel da barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-409",
+      "tab_code": "147328",
+      "nome": "Barra Montada Cromada W 30kg",
+      "grupo": "Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 445.55,
+      "motivo": "sem imagem oficial fiel da barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-410",
+      "tab_code": "147426",
+      "nome": "Barra Montada Cromada W 32kg",
+      "grupo": "Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 463.67,
+      "motivo": "sem imagem oficial fiel da barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-411",
+      "tab_code": "147329",
+      "nome": "Barra Montada Cromada W 34kg",
+      "grupo": "Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 481.8,
+      "motivo": "sem imagem oficial fiel da barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-412",
+      "tab_code": "147427",
+      "nome": "Barra Montada Cromada W 36kg",
+      "grupo": "Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 499.94,
+      "motivo": "sem imagem oficial fiel da barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-413",
+      "tab_code": "147330",
+      "nome": "Barra Montada Cromada W 38kg",
+      "grupo": "Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 525.03,
+      "motivo": "sem imagem oficial fiel da barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-414",
+      "tab_code": "147428",
+      "nome": "Barra Montada Cromada W 40kg",
+      "grupo": "Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 543.18,
+      "motivo": "sem imagem oficial fiel da barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-415",
+      "tab_code": "147331",
+      "nome": "Barra Montada Cromada W 42kg",
+      "grupo": "Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 561.34,
+      "motivo": "sem imagem oficial fiel da barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-416",
+      "tab_code": "147429",
+      "nome": "Barra Montada Cromada W 44kg",
+      "grupo": "Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 579.51,
+      "motivo": "sem imagem oficial fiel da barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-417",
+      "tab_code": "147332",
+      "nome": "Barra Montada Cromada W 46kg",
+      "grupo": "Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 601.85,
+      "motivo": "sem imagem oficial fiel da barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-418",
+      "tab_code": "147430",
+      "nome": "Barra Montada Cromada W 48kg",
+      "grupo": "Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 620.03,
+      "motivo": "sem imagem oficial fiel da barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-419",
+      "tab_code": "147431",
+      "nome": "Barra Montada Cromada W 50kg",
+      "grupo": "Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 638.22,
+      "motivo": "sem imagem oficial fiel da barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-420",
+      "tab_code": "147529",
+      "nome": "Kit Barra Montada Cromada W Unidade 12 a 30 kg",
+      "grupo": "Kit Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 3424,
+      "motivo": "sem imagem oficial fiel do kit de barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-421",
+      "tab_code": "147693",
+      "nome": "Kit Barra Montada Cromada W Unidade 12 a 40 kg",
+      "grupo": "Kit Barra Montada Cromada W",
+      "categoria": "Barras",
+      "cost": 5908.14,
+      "motivo": "sem imagem oficial fiel do kit de barra montada cromada W"
+    },
+    {
+      "cod": "MF-RASC-422",
+      "tab_code": "147188",
+      "nome": "Eixo Barra Montada Reta Cromado n18",
+      "grupo": "Eixo Barra Montada Reta Cromado",
+      "categoria": "Acessórios",
+      "cost": 160.63,
+      "motivo": "sem imagem oficial fiel do eixo da barra montada reta cromado"
+    },
+    {
+      "cod": "MF-RASC-423",
+      "tab_code": "147189",
+      "nome": "Eixo Barra Montada Reta Cromado n35",
+      "grupo": "Eixo Barra Montada Reta Cromado",
+      "categoria": "Acessórios",
+      "cost": 161.9,
+      "motivo": "sem imagem oficial fiel do eixo da barra montada reta cromado"
+    },
+    {
+      "cod": "MF-RASC-424",
+      "tab_code": "147469",
+      "nome": "Eixo Barra Montada Reta Cromado n40",
+      "grupo": "Eixo Barra Montada Reta Cromado",
+      "categoria": "Acessórios",
+      "cost": 166.41,
+      "motivo": "sem imagem oficial fiel do eixo da barra montada reta cromado"
+    },
+    {
+      "cod": "MF-RASC-425",
+      "tab_code": "147192",
+      "nome": "Eixo Barra Montada Reta Cromado n45",
+      "grupo": "Eixo Barra Montada Reta Cromado",
+      "categoria": "Acessórios",
+      "cost": 168.16,
+      "motivo": "sem imagem oficial fiel do eixo da barra montada reta cromado"
+    },
+    {
+      "cod": "MF-RASC-426",
+      "tab_code": "147470",
+      "nome": "Eixo Barra Montada Reta Cromado n65",
+      "grupo": "Eixo Barra Montada Reta Cromado",
+      "categoria": "Acessórios",
+      "cost": 170.03,
+      "motivo": "sem imagem oficial fiel do eixo da barra montada reta cromado"
+    },
+    {
+      "cod": "MF-RASC-427",
+      "tab_code": "147471",
+      "nome": "Eixo Barra Montada Reta Cromado n75",
+      "grupo": "Eixo Barra Montada Reta Cromado",
+      "categoria": "Acessórios",
+      "cost": 170.87,
+      "motivo": "sem imagem oficial fiel do eixo da barra montada reta cromado"
+    },
+    {
+      "cod": "MF-RASC-428",
+      "tab_code": "147195",
+      "nome": "Eixo Barra Montada Reta Cromado n90",
+      "grupo": "Eixo Barra Montada Reta Cromado",
+      "categoria": "Acessórios",
+      "cost": 174.7,
+      "motivo": "sem imagem oficial fiel do eixo da barra montada reta cromado"
+    },
+    {
+      "cod": "MF-RASC-429",
+      "tab_code": "147196",
+      "nome": "Eixo Barra Montada Reta Cromado n110",
+      "grupo": "Eixo Barra Montada Reta Cromado",
+      "categoria": "Acessórios",
+      "cost": 176.08,
+      "motivo": "sem imagem oficial fiel do eixo da barra montada reta cromado"
+    },
+    {
+      "cod": "MF-RASC-430",
+      "tab_code": "147394",
+      "nome": "Eixo Barra Montada Reta Cromado n120",
+      "grupo": "Eixo Barra Montada Reta Cromado",
+      "categoria": "Acessórios",
+      "cost": 177.26,
+      "motivo": "sem imagem oficial fiel do eixo da barra montada reta cromado"
+    },
+    {
+      "cod": "MF-RASC-431",
+      "tab_code": "147395",
+      "nome": "Eixo Barra Montada Reta Cromado n130",
+      "grupo": "Eixo Barra Montada Reta Cromado",
+      "categoria": "Acessórios",
+      "cost": 179,
+      "motivo": "sem imagem oficial fiel do eixo da barra montada reta cromado"
+    },
+    {
+      "cod": "MF-RASC-432",
+      "tab_code": "147208",
+      "nome": "Eixo Barra Montada W Cromado n18",
+      "grupo": "Eixo Barra Montada W Cromado",
+      "categoria": "Acessórios",
+      "cost": 170.7,
+      "motivo": "sem imagem oficial fiel do eixo da barra montada W cromado"
+    },
+    {
+      "cod": "MF-RASC-433",
+      "tab_code": "147209",
+      "nome": "Eixo Barra Montada W Cromado n35",
+      "grupo": "Eixo Barra Montada W Cromado",
+      "categoria": "Acessórios",
+      "cost": 171.82,
+      "motivo": "sem imagem oficial fiel do eixo da barra montada W cromado"
+    },
+    {
+      "cod": "MF-RASC-434",
+      "tab_code": "147474",
+      "nome": "Eixo Barra Montada W Cromado n40",
+      "grupo": "Eixo Barra Montada W Cromado",
+      "categoria": "Acessórios",
+      "cost": 176.19,
+      "motivo": "sem imagem oficial fiel do eixo da barra montada W cromado"
+    },
+    {
+      "cod": "MF-RASC-435",
+      "tab_code": "147212",
+      "nome": "Eixo Barra Montada W Cromado n45",
+      "grupo": "Eixo Barra Montada W Cromado",
+      "categoria": "Acessórios",
+      "cost": 177.8,
+      "motivo": "sem imagem oficial fiel do eixo da barra montada W cromado"
+    },
+    {
+      "cod": "MF-RASC-436",
+      "tab_code": "147472",
+      "nome": "Eixo Barra Montada W Cromado n65",
+      "grupo": "Eixo Barra Montada W Cromado",
+      "categoria": "Acessórios",
+      "cost": 179.6,
+      "motivo": "sem imagem oficial fiel do eixo da barra montada W cromado"
+    },
+    {
+      "cod": "MF-RASC-437",
+      "tab_code": "147473",
+      "nome": "Eixo Barra Montada W Cromado n75",
+      "grupo": "Eixo Barra Montada W Cromado",
+      "categoria": "Acessórios",
+      "cost": 180.37,
+      "motivo": "sem imagem oficial fiel do eixo da barra montada W cromado"
+    },
+    {
+      "cod": "MF-RASC-438",
+      "tab_code": "147215",
+      "nome": "Eixo Barra Montada W Cromado n90",
+      "grupo": "Eixo Barra Montada W Cromado",
+      "categoria": "Acessórios",
+      "cost": 184.13,
+      "motivo": "sem imagem oficial fiel do eixo da barra montada W cromado"
+    },
+    {
+      "cod": "MF-RASC-439",
+      "tab_code": "147216",
+      "nome": "Eixo Barra Montada W Cromado n110",
+      "grupo": "Eixo Barra Montada W Cromado",
+      "categoria": "Acessórios",
+      "cost": 185.46,
+      "motivo": "sem imagem oficial fiel do eixo da barra montada W cromado"
+    },
+    {
+      "cod": "MF-RASC-440",
+      "tab_code": "147396",
+      "nome": "Eixo Barra Montada W Cromado n120",
+      "grupo": "Eixo Barra Montada W Cromado",
+      "categoria": "Acessórios",
+      "cost": 186.57,
+      "motivo": "sem imagem oficial fiel do eixo da barra montada W cromado"
+    },
+    {
+      "cod": "MF-RASC-441",
+      "tab_code": "147397",
+      "nome": "Eixo Barra Montada W Cromado n130",
+      "grupo": "Eixo Barra Montada W Cromado",
+      "categoria": "Acessórios",
+      "cost": 188.25,
+      "motivo": "sem imagem oficial fiel do eixo da barra montada W cromado"
+    },
+    {
+      "cod": "MF-RASC-442",
+      "tab_code": "147287",
+      "nome": "Eixo Dumbbell Cromado n22",
+      "grupo": "Eixo Dumbbell Cromado",
+      "categoria": "Acessórios",
+      "cost": 33.86,
+      "motivo": "sem imagem oficial fiel do eixo de dumbbell cromado"
+    },
+    {
+      "cod": "MF-RASC-443",
+      "tab_code": "147288",
+      "nome": "Eixo Dumbbell Cromado n28",
+      "grupo": "Eixo Dumbbell Cromado",
+      "categoria": "Acessórios",
+      "cost": 34.47,
+      "motivo": "sem imagem oficial fiel do eixo de dumbbell cromado"
+    },
+    {
+      "cod": "MF-RASC-444",
+      "tab_code": "147289",
+      "nome": "Eixo Dumbbell Cromado n38",
+      "grupo": "Eixo Dumbbell Cromado",
+      "categoria": "Acessórios",
+      "cost": 36.9,
+      "motivo": "sem imagem oficial fiel do eixo de dumbbell cromado"
+    },
+    {
+      "cod": "MF-RASC-445",
+      "tab_code": "147290",
+      "nome": "Eixo Dumbbell Cromado n45",
+      "grupo": "Eixo Dumbbell Cromado",
+      "categoria": "Acessórios",
+      "cost": 37.52,
+      "motivo": "sem imagem oficial fiel do eixo de dumbbell cromado"
+    },
+    {
+      "cod": "MF-RASC-446",
+      "tab_code": "147291",
+      "nome": "Eixo Dumbbell Cromado n51",
+      "grupo": "Eixo Dumbbell Cromado",
+      "categoria": "Acessórios",
+      "cost": 38.41,
+      "motivo": "sem imagem oficial fiel do eixo de dumbbell cromado"
+    },
+    {
+      "cod": "MF-RASC-447",
+      "tab_code": "147292",
+      "nome": "Eixo Dumbbell Cromado n58",
+      "grupo": "Eixo Dumbbell Cromado",
+      "categoria": "Acessórios",
+      "cost": 39.81,
+      "motivo": "sem imagem oficial fiel do eixo de dumbbell cromado"
+    },
+    {
+      "cod": "MF-RASC-448",
+      "tab_code": "147293",
+      "nome": "Eixo Dumbbell Cromado n68",
+      "grupo": "Eixo Dumbbell Cromado",
+      "categoria": "Acessórios",
+      "cost": 41.66,
+      "motivo": "sem imagem oficial fiel do eixo de dumbbell cromado"
+    },
+    {
+      "cod": "MF-RASC-449",
+      "tab_code": "147294",
+      "nome": "Eixo Dumbbell Cromado n75",
+      "grupo": "Eixo Dumbbell Cromado",
+      "categoria": "Acessórios",
+      "cost": 42.21,
+      "motivo": "sem imagem oficial fiel do eixo de dumbbell cromado"
+    },
+    {
+      "cod": "MF-RASC-450",
+      "tab_code": "147295",
+      "nome": "Eixo Dumbbell Cromado n82",
+      "grupo": "Eixo Dumbbell Cromado",
+      "categoria": "Acessórios",
+      "cost": 43.54,
+      "motivo": "sem imagem oficial fiel do eixo de dumbbell cromado"
+    },
+    {
+      "cod": "MF-RASC-451",
+      "tab_code": "147296",
+      "nome": "Eixo Dumbbell Cromado n85",
+      "grupo": "Eixo Dumbbell Cromado",
+      "categoria": "Acessórios",
+      "cost": 43.54,
+      "motivo": "sem imagem oficial fiel do eixo de dumbbell cromado"
+    },
+    {
+      "cod": "MF-RASC-452",
+      "tab_code": "147297",
+      "nome": "Eixo Dumbbell Cromado n94",
+      "grupo": "Eixo Dumbbell Cromado",
+      "categoria": "Acessórios",
+      "cost": 46.08,
+      "motivo": "sem imagem oficial fiel do eixo de dumbbell cromado"
+    },
+    {
+      "cod": "MF-RASC-453",
+      "tab_code": "147298",
+      "nome": "Eixo Dumbbell Cromado n100",
+      "grupo": "Eixo Dumbbell Cromado",
+      "categoria": "Acessórios",
+      "cost": 47.5,
+      "motivo": "sem imagem oficial fiel do eixo de dumbbell cromado"
+    },
+    {
+      "cod": "MF-RASC-454",
+      "tab_code": "147299",
+      "nome": "Eixo Dumbbell Cromado n110",
+      "grupo": "Eixo Dumbbell Cromado",
+      "categoria": "Acessórios",
+      "cost": 48.25,
+      "motivo": "sem imagem oficial fiel do eixo de dumbbell cromado"
+    },
+    {
+      "cod": "MF-RASC-455",
+      "tab_code": "147300",
+      "nome": "Eixo Dumbbell Cromado n115",
+      "grupo": "Eixo Dumbbell Cromado",
+      "categoria": "Acessórios",
+      "cost": 48.66,
+      "motivo": "sem imagem oficial fiel do eixo de dumbbell cromado"
+    },
+    {
+      "cod": "MF-RASC-456",
+      "tab_code": "147301",
+      "nome": "Eixo Dumbbell Cromado n120",
+      "grupo": "Eixo Dumbbell Cromado",
+      "categoria": "Acessórios",
+      "cost": 49.63,
+      "motivo": "sem imagem oficial fiel do eixo de dumbbell cromado"
+    },
+    {
+      "cod": "MF-RASC-457",
+      "tab_code": "147302",
+      "nome": "Eixo Dumbbell Cromado n124",
+      "grupo": "Eixo Dumbbell Cromado",
+      "categoria": "Acessórios",
+      "cost": 50.25,
+      "motivo": "sem imagem oficial fiel do eixo de dumbbell cromado"
+    },
+    {
+      "cod": "MF-RASC-458",
+      "tab_code": "147479",
+      "nome": "Eixo Dumbbell Cromado n130",
+      "grupo": "Eixo Dumbbell Cromado",
+      "categoria": "Acessórios",
+      "cost": 53.51,
+      "motivo": "sem imagem oficial fiel do eixo de dumbbell cromado"
+    },
+    {
+      "cod": "MF-RASC-459",
+      "tab_code": "147476",
+      "nome": "Eixo Dumbbell Cromado n141",
+      "grupo": "Eixo Dumbbell Cromado",
+      "categoria": "Acessórios",
+      "cost": 54.06,
+      "motivo": "sem imagem oficial fiel do eixo de dumbbell cromado"
+    },
+    {
+      "cod": "MF-RASC-460",
+      "tab_code": "147402",
+      "nome": "Eixo Dumbbell Cromado n145",
+      "grupo": "Eixo Dumbbell Cromado",
+      "categoria": "Acessórios",
+      "cost": 54.48,
+      "motivo": "sem imagem oficial fiel do eixo de dumbbell cromado"
+    },
+    {
+      "cod": "MF-RASC-461",
+      "tab_code": "147477",
+      "nome": "Eixo Dumbbell Cromado n149",
+      "grupo": "Eixo Dumbbell Cromado",
+      "categoria": "Acessórios",
+      "cost": 57.37,
+      "motivo": "sem imagem oficial fiel do eixo de dumbbell cromado"
+    },
+    {
+      "cod": "MF-RASC-462",
+      "tab_code": "147412",
+      "nome": "Eixo Dumbbell Cromado n160",
+      "grupo": "Eixo Dumbbell Cromado",
+      "categoria": "Acessórios",
+      "cost": 62.44,
+      "motivo": "sem imagem oficial fiel do eixo de dumbbell cromado"
+    },
+    {
+      "cod": "MF-RASC-463",
+      "tab_code": "147667",
+      "nome": "Dumbbell Montado Todo Injetado 8kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 156.67,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-464",
+      "tab_code": "147668",
+      "nome": "Dumbbell Montado Todo Injetado 10kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 174.61,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-465",
+      "tab_code": "147669",
+      "nome": "Dumbbell Montado Todo Injetado 12kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 192.56,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-466",
+      "tab_code": "147670",
+      "nome": "Dumbbell Montado Todo Injetado 14kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 214.23,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-467",
+      "tab_code": "147671",
+      "nome": "Dumbbell Montado Todo Injetado 16kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 233.32,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-468",
+      "tab_code": "147672",
+      "nome": "Dumbbell Montado Todo Injetado 18kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 251.27,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-469",
+      "tab_code": "147673",
+      "nome": "Dumbbell Montado Todo Injetado 20kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 269.23,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-470",
+      "tab_code": "147674",
+      "nome": "Dumbbell Montado Todo Injetado 22kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 287.19,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-471",
+      "tab_code": "147675",
+      "nome": "Dumbbell Montado Todo Injetado 24kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 309.05,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-472",
+      "tab_code": "147676",
+      "nome": "Dumbbell Montado Todo Injetado 26kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 327.99,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-473",
+      "tab_code": "147677",
+      "nome": "Dumbbell Montado Todo Injetado 28kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 345.96,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-474",
+      "tab_code": "147678",
+      "nome": "Dumbbell Montado Todo Injetado 30kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 364.91,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-475",
+      "tab_code": "147679",
+      "nome": "Dumbbell Montado Todo Injetado 32kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 382.88,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-476",
+      "tab_code": "147680",
+      "nome": "Dumbbell Montado Todo Injetado 34kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 405.08,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-477",
+      "tab_code": "147681",
+      "nome": "Dumbbell Montado Todo Injetado 36kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 423.71,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-478",
+      "tab_code": "147682",
+      "nome": "Dumbbell Montado Todo Injetado 38kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 441.7,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-479",
+      "tab_code": "147683",
+      "nome": "Dumbbell Montado Todo Injetado 40kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 459.7,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-480",
+      "tab_code": "147684",
+      "nome": "Dumbbell Montado Todo Injetado 42kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 477.69,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-481",
+      "tab_code": "147685",
+      "nome": "Dumbbell Montado Todo Injetado 44kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 499.75,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-482",
+      "tab_code": "147686",
+      "nome": "Dumbbell Montado Todo Injetado 46kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 517.75,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-483",
+      "tab_code": "147687",
+      "nome": "Dumbbell Montado Todo Injetado 48kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 537.55,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-484",
+      "tab_code": "147688",
+      "nome": "Dumbbell Montado Todo Injetado 50kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 555.56,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-485",
+      "tab_code": "147689",
+      "nome": "Dumbbell Montado Todo Injetado 60kg",
+      "grupo": "Dumbbell Montado Todo Injetado",
+      "categoria": "Dumbbells",
+      "cost": 664.32,
+      "motivo": "sem imagem oficial fiel do dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-486",
+      "tab_code": "147690",
+      "nome": "Kit Dumbbell Montado Injetado Par 12 a 30 kg",
+      "grupo": "Kit Dumbbell Montado Injetado",
+      "categoria": "Dumbbells",
+      "cost": 5495.86,
+      "motivo": "sem imagem oficial fiel do kit de dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-487",
+      "tab_code": "147691",
+      "nome": "Kit Dumbbell Montado Injetado Par 12 a 40 kg",
+      "grupo": "Kit Dumbbell Montado Injetado",
+      "categoria": "Dumbbells",
+      "cost": 9709.6,
+      "motivo": "sem imagem oficial fiel do kit de dumbbell montado todo injetado"
+    },
+    {
+      "cod": "MF-RASC-488",
+      "tab_code": "147128",
+      "nome": "Kit Reparos Olímpica Rolamento SCH-1816",
+      "grupo": "Kit Reparos Olímpica Rolamento",
+      "categoria": "Acessórios",
+      "cost": 79.99,
+      "motivo": "sem imagem oficial fiel do kit de reparos olímpica"
+    },
+    {
+      "cod": "MF-RASC-489",
+      "tab_code": "147129",
+      "nome": "Kit Reparos Olímpica Rolamento SCH-1612",
+      "grupo": "Kit Reparos Olímpica Rolamento",
+      "categoria": "Acessórios",
+      "cost": 71.99,
+      "motivo": "sem imagem oficial fiel do kit de reparos olímpica"
+    },
+    {
+      "cod": "MF-RASC-490",
+      "tab_code": "147133",
+      "nome": "Borrachas Reposição Expositor Halter",
+      "grupo": "Borrachas Reposição Expositor Halter",
+      "categoria": "Acessórios",
+      "cost": 45.17,
+      "motivo": "sem imagem oficial fiel das borrachas de reposição"
+    },
+    {
+      "cod": "MF-RASC-491",
+      "tab_code": "147130",
+      "nome": "Tubo Papelão 2300x76x4 M",
+      "grupo": "Tubo Papelão",
+      "categoria": "Acessórios",
+      "cost": 15.4,
+      "motivo": "sem imagem oficial fiel do tubo papelão"
+    },
+    {
+      "cod": "MF-RASC-492",
+      "tab_code": "147131",
+      "nome": "Tubo Papelão 2070x76x4 F",
+      "grupo": "Tubo Papelão",
+      "categoria": "Acessórios",
+      "cost": 14.23,
+      "motivo": "sem imagem oficial fiel do tubo papelão"
+    }
+  ]
+}
