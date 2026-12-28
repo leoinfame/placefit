@@ -1,0 +1,22 @@
+{
+ "acordoBefore": [
+  {
+   "id": "6a7a70a2fcbf95b7bdad6486",
+   "fabricante_nome": "Salomé e Prado Ind.& Com. Ltda-ME",
+   "percentual": 7,
+   "desconto_tabela": 10,
+   "tipo": "comissao",
+   "observacoes": "Comissao da PLACEFIT, nao do revendedor. Os precos foram cadastrados com 10% de desconto sobre a tabela, conforme combinado com o fabricante."
+  }
+ ],
+ "fabUpdates": [
+  {
+   "id": "6a7a66b1a9a831fb2cbce629",
+   "observacoes_admin": "\n28/12/2026: Comissão PlaceFit 7% (já registrada no acordo); contato comercial Guilherme — vendasinstitucional@anilhasdeferro.com.br (e-mail geral contato@anilhasdeferro.com.br mantido). Correção de dados do catálogo Salomé e Prado/Anilhas de Ferro."
+  },
+  {
+   "id": "6a7a4fcfa3e5992c5a5cc2c5",
+   "observacoes_admin": "CONSOLIDACAO 10/08/2026: unifica os dois cadastros duplicados do CNPJ 14.239.003/0000-19. Origem A = User 6939b4af8b0d991779e4727e (lucas@anilhasdeferro.com.br, pessoa real, trouxe historia/instrucoes IA/politica de frete, estava aprovado=false). Origem B = User 6a4e33d4165db6abf459b282 (anilhasdeferro@placefit.com.br, User-fantasma, trouxe razao social correta, logo e aprovado=true). user_id aponta para A. WhatsApp alternativo registrado em B: (37) 99193-1552. Nenhum dos dois tinha SupplierProduct, entao nenhum preco foi migrado. O User-fantasma B pode ser desativado apos validacao.\n28/12/2026: Comissão PlaceFit 7% (já registrada no acordo); contato comercial Guilherme — vendasinstitucional@anilhasdeferro.com.br (e-mail geral contato@anilhasdeferro.com.br mantido). Correção de dados do catálogo Salomé e Prado/Anilhas de Ferro."
+  }
+ ]
+}
