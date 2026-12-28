@@ -83,4 +83,6 @@ Deno.test('decidir: escolha de linha não bloqueia; suposição e quantidade fal
   ok(decidir(ped, { ...r, revisar: ['"x": virou alternativa por suposição'] }).acao === 'revisar', 'suposição bloqueia');
   const q = decidir(ped, { ...r, semQuantidade: ['x'] });
   ok(q.acao === 'perguntar' && q.perguntas[0] === 'Qual a quantidade de x?', 'quantidade faltando pergunta curta');
+  const q2 = decidir(ped, { ...r, revisar: ['"x": quantidade não informada.'] });
+  ok(q2.acao === 'perguntar' && q2.perguntas[0] === 'Qual a quantidade de x?', 'revisão antiga de quantidade também pergunta curta');
 });

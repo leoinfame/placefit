@@ -153,7 +153,14 @@ export function decidir(pedido: any, r: any | null) {
     return { acao: 'montar', motivos: [], pergunta };
   }
 
-  if (r.semQuantidade?.length) return { acao: 'perguntar', perguntas: [perguntaQuantidade(r.semQuantidade)], motivos: [], pergunta };
+  const faltamQtd = [...new Set([
+    ...((r.semQuantidade || []) as string[]),
+    ...((r.revisar || []) as string[])
+      .filter((x: string) => /quantidade não informada/i.test(String(x)))
+      .map((x: string) => (String(x).match(/^"([^"]+)"/) || ['', ''])[1])
+      .filter(Boolean)
+  ])];
+  if (faltamQtd.length) return { acao: 'perguntar', perguntas: [perguntaQuantidade(faltamQtd)], motivos: [], pergunta };
 
   const perguntas: string[] = r.perguntas || [];
   const cadastro = perguntas.filter((p: string) => /cliente novo|cidade\/uf|\bcep\b|nome\/raz|CPF\/CNPJ|pra qual cliente/i.test(p));
@@ -166,7 +173,7 @@ export function decidir(pedido: any, r: any | null) {
   const motivos: string[] = [];
   // Item sem correspondência fica fora do orçamento e vai nas observações/mensagem; não bloqueia.
   // Escolha de linha já feita pelo código (mais de uma linha atende) vai nas observações; não bloqueia.
-  const revisarBloqueantes = (r.revisar || []).filter((x: string) => !ehMultiplasLinhas(x));
+  const revisarBloqueantes = (r.revisar || []).filter((x: string) => !ehMultiplasLinhas(x) && !/quantidade não informada/i.test(String(x)));
   if (revisarBloqueantes.length) motivos.push(...revisarBloqueantes);
   if ((r.frete === null || !freteOk) && !freteSemDestino.length) motivos.push('Frete não saiu da tabela de frete.');
   if ((r.ressalvas || []).some((x: string) => /confer[eê]ncia|indispon[ií]vel/i.test(x))) motivos.push(...r.ressalvas.filter((x: string) => /confer[eê]ncia|indispon[ií]vel/i.test(x)));
@@ -212,7 +219,7 @@ export type Ctx = {
   geradorIa?: boolean;
   deps?: Partial<{
     ler: (prompt: string) => Promise<any>;
-    montar: (pedido: any, anterior: any) => Promise<any>;
+    montar: (pedido: any, anterior: any, opcoes?: { modoLead?: boolean }) => Promise<any>;
     gravar: (r: any, opcoes: any) => Promise<any>;
     pdf: (html: string) => Promise<Uint8Array>;
     consultarCnpj: (d: string) => Promise<any>;
