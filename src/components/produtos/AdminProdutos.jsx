@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useMemo, useCallback } from "react";
 import { base44 } from "@/api/base44Client";
 import {
-  Search, Plus, Pencil, Trash2, Loader2, Package, PackageSearch,
+  Search, Plus, Pencil, Trash2, Loader2, Package,
   DollarSign, AlertTriangle, ShieldCheck, Layers, Power, PowerOff, Check, Upload, GitMerge, FileText,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
