@@ -1,0 +1,299 @@
+{
+  "executado_em": "2026-12-28T03:34:43.015Z",
+  "summary": {
+    "planTemplates": 636,
+    "active": 622,
+    "inactive": 14,
+    "planSps": 636,
+    "planDup": 0,
+    "groups": 42,
+    "grouped": 577,
+    "ungrouped": 59,
+    "noFoto": 4,
+    "noDesc": 0,
+    "priceChanged": 0,
+    "otherChanged": 0,
+    "otherDeleted": 0,
+    "musTotal": 1535,
+    "musDup": 0,
+    "newMusLinks": 32,
+    "storeProducts": 380,
+    "storeVars": 1477,
+    "activePlanInStore": 510
+  },
+  "noFoto": [
+    {
+      "nome": "Wall Ball",
+      "cod": "INV-OUT-04",
+      "ativo": false
+    },
+    {
+      "nome": "Gaiola Funcional",
+      "cod": "INV-OUT-05",
+      "ativo": false
+    },
+    {
+      "nome": "Kettlebell Texturizado",
+      "cod": "INV-OUT-09",
+      "ativo": false
+    },
+    {
+      "nome": "Dumbbell Monobloco Injetado",
+      "cod": "INV-OUT-10",
+      "ativo": false
+    }
+  ],
+  "inactive": [
+    {
+      "nome": "Tijolinho Injetado 5 kg",
+      "cod": "INV-TIJ-01",
+      "foto": true,
+      "preco": 0
+    },
+    {
+      "nome": "Tijolinho",
+      "cod": "INV-TIJ-02",
+      "foto": true,
+      "preco": 0
+    },
+    {
+      "nome": "Guia Jau",
+      "cod": "INV-TIJ-03",
+      "foto": true,
+      "preco": 0
+    },
+    {
+      "nome": "Wall Ball",
+      "cod": "INV-OUT-04",
+      "foto": false,
+      "preco": 0
+    },
+    {
+      "nome": "Gaiola Funcional",
+      "cod": "INV-OUT-05",
+      "foto": false,
+      "preco": 0
+    },
+    {
+      "nome": "Kettlebell Texturizado",
+      "cod": "INV-OUT-09",
+      "foto": false,
+      "preco": 0
+    },
+    {
+      "nome": "Dumbbell Monobloco Injetado",
+      "cod": "INV-OUT-10",
+      "foto": false,
+      "preco": 0
+    },
+    {
+      "nome": "Barra Masculina Olímpica 40lbs 2,2m Cromada",
+      "cod": "INV-BAR-01",
+      "foto": true,
+      "preco": 0
+    },
+    {
+      "nome": "Kettlebell Injetado",
+      "cod": "INV-KTI-01",
+      "foto": true,
+      "preco": 0
+    },
+    {
+      "nome": "Halter Monobloco Texturizado",
+      "cod": "INV-HMT-01",
+      "foto": true,
+      "preco": 0
+    },
+    {
+      "nome": "Dumbbell Sextavado Texturizado",
+      "cod": "INV-DUM-01",
+      "foto": true,
+      "preco": 0
+    },
+    {
+      "nome": "Dumbbell Monobloco Texturizado",
+      "cod": "INV-DUM-02",
+      "foto": true,
+      "preco": 0
+    },
+    {
+      "nome": "Dumbbell Pintado Pegada Revestida",
+      "cod": "INV-DUM-03",
+      "foto": true,
+      "preco": 0
+    },
+    {
+      "nome": "Dumbbell Emborrachado Pegada Revestida",
+      "cod": "INV-DUM-04",
+      "foto": true,
+      "preco": 0
+    }
+  ],
+  "supportExamples": [
+    {
+      "nome": "Kit Halter Sextavado Injetado 1 a 10kg + Suporte",
+      "vars": 1,
+      "precos": [
+        2994.91
+      ]
+    },
+    {
+      "nome": "Colchonete Comum 90x50x3 D20",
+      "vars": 1,
+      "precos": [
+        46.94
+      ]
+    },
+    {
+      "nome": "Suporte Colchonete",
+      "vars": 1,
+      "precos": [
+        535
+      ]
+    },
+    {
+      "nome": "Suporte Dumbbell",
+      "vars": 2,
+      "precos": [
+        558,
+        868
+      ]
+    },
+    {
+      "nome": "Suporte Kit Puxador Anatômico",
+      "vars": 1,
+      "precos": [
+        450
+      ]
+    },
+    {
+      "nome": "Kit Dumbbell Anilha Injetado Pegada Recartilhada + Suporte",
+      "vars": 2,
+      "precos": [
+        3110,
+        6989.79
+      ]
+    },
+    {
+      "nome": "Kit Dumbbell Sextavado Maciço Pintado 12 a 30kg + Suporte",
+      "vars": 1,
+      "precos": [
+        4139.88
+      ]
+    },
+    {
+      "nome": "Kit Dumbbell Sextavado Maciço Texturizado/Emborrachado 12 a 30kg + Suporte",
+      "vars": 1,
+      "precos": [
+        6989.79
+      ]
+    },
+    {
+      "nome": "Kit Barras Montadas Anilhas Injetadas + Suporte",
+      "vars": 1,
+      "precos": [
+        9919.7
+      ]
+    },
+    {
+      "nome": "Suporte Anilha \"T\" + 8 Barras p/",
+      "vars": 1,
+      "precos": [
+        362.74
+      ]
+    },
+    {
+      "nome": "Suporte Fogueteiro para 10 Barras 28mm",
+      "vars": 1,
+      "precos": [
+        211.84
+      ]
+    },
+    {
+      "nome": "Suporte Fogueteiro para 12 Barras 28mm Box",
+      "vars": 1,
+      "precos": [
+        315.07
+      ]
+    },
+    {
+      "nome": "Suporte Parede p/ 6 Barras Olímpicas",
+      "vars": 1,
+      "precos": [
+        176.2
+      ]
+    },
+    {
+      "nome": "Suporte Fogueteiro para 10 Barras Olímpicas",
+      "vars": 1,
+      "precos": [
+        448.4
+      ]
+    },
+    {
+      "nome": "Suporte Fogueteiro para 12 Barras Olímpicas Box",
+      "vars": 1,
+      "precos": [
+        508.2
+      ]
+    },
+    {
+      "nome": "Suporte 3x1 (Anilha, Barra e Halter)",
+      "vars": 1,
+      "precos": [
+        558
+      ]
+    },
+    {
+      "nome": "Suporte para Barras Montadas",
+      "vars": 4,
+      "precos": [
+        481.5,
+        620,
+        682
+      ]
+    },
+    {
+      "nome": "Suporte para Barras",
+      "vars": 6,
+      "precos": [
+        186,
+        248,
+        310
+      ]
+    },
+    {
+      "nome": "Suporte para Barras Olímpicas",
+      "vars": 6,
+      "precos": [
+        186,
+        285.2,
+        310
+      ]
+    },
+    {
+      "nome": "Suporte Para Barra C/ Regulagem Para Exercício Livre",
+      "vars": 1,
+      "precos": [
+        553.85
+      ]
+    }
+  ],
+  "familyExamples": [
+    {
+      "nome": "Dumbbell Monobloco Emborrachado Pegada Recartilhada",
+      "vars": 21,
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/5391df9d2_foto_f81f464878a1adf0.jpg"
+    },
+    {
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Emborrachada",
+      "vars": 12,
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/6d9ecf037_dumbbell-sextavado-emborrachado.jpg"
+    },
+    {
+      "nome": "Dumbbell Sextavado Emborrachado Pegada Recartilhada",
+      "vars": 21,
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/62eb97c10_dumbbell-sextavado-texturizado-pegada-cromada-halter-hexagonal-academia1.jpg"
+    }
+  ]
+}
