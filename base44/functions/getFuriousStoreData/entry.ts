@@ -17,12 +17,28 @@ async function fetchAll(filterFn, pageSize = 500) {
   return [...byId.values()];
 }
 
-const baseName = (name) => (name || "").replace(/\\s+\\d+([.,]\\d+)?\\s*kg$/i, "").trim();
+// Normaliza medidas e pesos que aparecem no nome para reunir SKUs da mesma família.
+// O grupo_variacao cadastrado na PlaceFit sempre tem prioridade.
+const familyName = (name) => (name || "")
+  .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+  .toLowerCase()
+  .replace(/\b\d+(?:[.,]\d+)?\s*(?:kg|kgs|g|gr|lbs?|mm|cm|mts?|metros?|pol|polegadas?)\b/gi, " ")
+  .replace(/\b\d+(?:[.,]\d+)?\s*[x×]\s*\d+(?:[.,]\d+)?(?:\s*[x×]\s*\d+(?:[.,]\d+)?)?(?:\s*(?:mm|cm|mts?|m))?\b/gi, " ")
+  .replace(/ø\s*\d+(?:[.,]\d+)?\s*(?:mm|cm)?/gi, " ")
+  .replace(/\b\d+\s*\/\s*\d+\s*["”]/g, " ")
+  .replace(/\s+/g, " ").replace(/[·,;–—-]+$/g, "").trim();
+
+const variationLabel = (t) => {
+  if (t.variacao_rotulo) return t.variacao_rotulo;
+  if (Number(t.peso_kg) > 0) return String(t.peso_kg) + " kg";
+  const name = t.nome || "";
+  const measures = name.match(/\d+(?:[.,]\d+)?\s*(?:kg|kgs|g|gr|lbs?|mm|cm|mts?|metros?)|\d+(?:[.,]\d+)?\s*[x×]\s*\d+(?:[.,]\d+)?(?:\s*[x×]\s*\d+(?:[.,]\d+)?)?(?:\s*(?:mm|cm|mts?|m))?|ø\s*\d+(?:[.,]\d+)?\s*(?:mm|cm)?/i);
+  return measures ? measures[0] : name;
+};
+
 const groupKey = (t) => t.grupo_variacao
-  ? `gv|${t.grupo_variacao}`
-  : [baseName(t.nome), t.categoria, t.subcategoria, t.tipo_anilha, t.tipo_furo,
-      t.acabamento, t.pegada, t.barra_acabamento, t.bojo_formato, t.dumbell_tipo,
-      t.piso_formato, t.tijolinho_tipo].map(v => v ?? "").join("|");
+  ? \`gv|\${t.grupo_variacao}\`
+  : \`family|\${t.categoria || ""}|\${familyName(t.nome)}\`;
 
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") {
@@ -73,7 +89,7 @@ Deno.serve(async (req) => {
       if (!groups.has(key)) {
         groups.set(key, {
           id: key,
-          nome: gv || baseName(t.nome),
+          nome: gv || familyName(t.nome) || t.nome,
           categoria: t.categoria || "Outros",
           subcategoria: t.subcategoria || "",
           foto: (gv && photosByGroup[gv]) || t.foto || "",
@@ -88,7 +104,7 @@ Deno.serve(async (req) => {
         nome: t.nome,
         cod: t.cod || "",
         cod_origem: sp.cod_origem || "",
-        rotulo: gv ? (t.variacao_rotulo || "") : "",
+        rotulo: variationLabel(t),
         peso_kg: t.peso_kg ?? null,
         preco: price,
         tem_preco: price !== null,
