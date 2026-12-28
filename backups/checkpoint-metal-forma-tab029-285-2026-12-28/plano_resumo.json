@@ -1,7 +1,7 @@
 {
   "count": 285,
-  "active": 10,
-  "draft": 275,
+  "active": 76,
+  "draft": 209,
   "byFam": {
     "barras KTL/pump/oca": {
       "total": 4,
@@ -30,23 +30,23 @@
     },
     "halteres sextavados texturizados": {
       "total": 11,
-      "active": 0,
-      "draft": 11
+      "active": 10,
+      "draft": 1
     },
     "dumbbells sextavados texturizados": {
       "total": 24,
-      "active": 0,
-      "draft": 24
+      "active": 23,
+      "draft": 1
     },
     "halteres sextavados pintados": {
       "total": 11,
-      "active": 0,
-      "draft": 11
+      "active": 10,
+      "draft": 1
     },
     "dumbbells sextavados pintados": {
       "total": 24,
-      "active": 0,
-      "draft": 24
+      "active": 23,
+      "draft": 1
     },
     "dumbbells montados injetados cromados": {
       "total": 25,
@@ -87,36 +87,6 @@
       "total": 5,
       "active": 0,
       "draft": 5
-    }
-  },
-  "byCat": {
-    "Barras": {
-      "total": 90,
-      "active": 3
-    },
-    "Puxadores": {
-      "total": 8,
-      "active": 0
-    },
-    "Suportes": {
-      "total": 8,
-      "active": 1
-    },
-    "Acessórios": {
-      "total": 48,
-      "active": 1
-    },
-    "Anilhas": {
-      "total": 11,
-      "active": 5
-    },
-    "Halteres": {
-      "total": 22,
-      "active": 0
-    },
-    "Dumbbells": {
-      "total": 98,
-      "active": 0
     }
   },
   "newGroupCount": 35,
@@ -244,7 +214,7 @@
     {
       "group": "Halter Sextavado Cromada Texturizado",
       "n": 10,
-      "active": 0,
+      "active": 10,
       "joinedExisting": false,
       "cods": "MF-RASC-242,MF-RASC-243,MF-RASC-244,MF-RASC-245,MF-RASC-246,MF-RASC-247,MF-RASC-248,MF-RASC-249,MF-RASC-250,MF-RASC-251"
     },
@@ -258,7 +228,7 @@
     {
       "group": "Dumbbell Sextavado Cromada Texturizado",
       "n": 23,
-      "active": 0,
+      "active": 23,
       "joinedExisting": false,
       "cods": "MF-RASC-253,MF-RASC-254,MF-RASC-255,MF-RASC-256,MF-RASC-257,MF-RASC-258,MF-RASC-259,MF-RASC-260,MF-RASC-261,MF-RASC-262,MF-RASC-263,MF-RASC-264,MF-RASC-265,MF-RASC-266,MF-RASC-267,MF-RASC-268,MF-RASC-269,MF-RASC-270,MF-RASC-271,MF-RASC-272,MF-RASC-273,MF-RASC-274,MF-RASC-275"
     },
@@ -272,7 +242,7 @@
     {
       "group": "Halter Sextavado Cromada Pintado",
       "n": 10,
-      "active": 0,
+      "active": 10,
       "joinedExisting": false,
       "cods": "MF-RASC-277,MF-RASC-278,MF-RASC-279,MF-RASC-280,MF-RASC-281,MF-RASC-282,MF-RASC-283,MF-RASC-284,MF-RASC-285,MF-RASC-286"
     },
@@ -286,7 +256,7 @@
     {
       "group": "Dumbbell Sextavado Cromada Pintado",
       "n": 23,
-      "active": 0,
+      "active": 23,
       "joinedExisting": false,
       "cods": "MF-RASC-288,MF-RASC-289,MF-RASC-290,MF-RASC-291,MF-RASC-292,MF-RASC-293,MF-RASC-294,MF-RASC-295,MF-RASC-296,MF-RASC-297,MF-RASC-298,MF-RASC-299,MF-RASC-300,MF-RASC-301,MF-RASC-302,MF-RASC-303,MF-RASC-304,MF-RASC-305,MF-RASC-306,MF-RASC-307,MF-RASC-308,MF-RASC-309,MF-RASC-310"
     },
