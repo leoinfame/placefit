@@ -6,6 +6,7 @@ import { Label } from "@/components/ui/label";
 import { Card, CardContent } from "@/components/ui/card";
 import { Table, TableHeader, TableBody, TableHead, TableRow, TableCell } from "@/components/ui/table";
 import { useToast } from "@/components/ui/use-toast";
+import { withReusableProductPhoto } from "@/utils/productImageReuse";
 
 const CATEGORIAS = [
   "Anilhas","Halteres","Dumbbells","Barras Montadas",
@@ -211,12 +212,15 @@ export default function ImportarTemplatesCsv({ onClose, onImported }) {
     setProcessing(true);
     setResult(null);
     try {
-      const created = await base44.entities.ProductTemplate.bulkCreate(preview);
-      const count = Array.isArray(created) ? created.length : preview.length;
+      const existingTemplates = await base44.entities.ProductTemplate.list("cod", 10000);
+      const prepared = preview.map((item) => withReusableProductPhoto(item, existingTemplates));
+      const reusedPhotos = prepared.filter((item) => item.foto_reutilizada).length;
+      const created = await base44.entities.ProductTemplate.bulkCreate(prepared);
+      const count = Array.isArray(created) ? created.length : prepared.length;
       setResult({ created: count, total: preview.length });
       toast({
         title: "Importação concluída!",
-        description: `${count} template(s) criado(s).`,
+        description: `${count} template(s) criado(s).${reusedPhotos ? ` ${reusedPhotos} imagem(ns) reaproveitada(s) do catálogo.` : ""}`, 
       });
       if (onImported) onImported();
       if (onClose) onClose();
