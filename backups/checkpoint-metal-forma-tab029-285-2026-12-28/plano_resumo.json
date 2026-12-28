@@ -1,0 +1,406 @@
+{
+  "count": 285,
+  "active": 10,
+  "draft": 275,
+  "byFam": {
+    "barras KTL/pump/oca": {
+      "total": 4,
+      "active": 3,
+      "draft": 1
+    },
+    "puxadores anatômicos": {
+      "total": 8,
+      "active": 0,
+      "draft": 8
+    },
+    "suportes/bancos": {
+      "total": 8,
+      "active": 1,
+      "draft": 7
+    },
+    "acessórios": {
+      "total": 2,
+      "active": 1,
+      "draft": 1
+    },
+    "anilhas injetadas standard/olímpica": {
+      "total": 11,
+      "active": 5,
+      "draft": 6
+    },
+    "halteres sextavados texturizados": {
+      "total": 11,
+      "active": 0,
+      "draft": 11
+    },
+    "dumbbells sextavados texturizados": {
+      "total": 24,
+      "active": 0,
+      "draft": 24
+    },
+    "halteres sextavados pintados": {
+      "total": 11,
+      "active": 0,
+      "draft": 11
+    },
+    "dumbbells sextavados pintados": {
+      "total": 24,
+      "active": 0,
+      "draft": 24
+    },
+    "dumbbells montados injetados cromados": {
+      "total": 25,
+      "active": 0,
+      "draft": 25
+    },
+    "barras montadas reta sextavada": {
+      "total": 20,
+      "active": 0,
+      "draft": 20
+    },
+    "barras montadas W sextavada": {
+      "total": 20,
+      "active": 0,
+      "draft": 20
+    },
+    "barras montadas cromada reta": {
+      "total": 23,
+      "active": 0,
+      "draft": 23
+    },
+    "barras montadas cromada W": {
+      "total": 23,
+      "active": 0,
+      "draft": 23
+    },
+    "eixos": {
+      "total": 41,
+      "active": 0,
+      "draft": 41
+    },
+    "dumbbells montados todo injetados": {
+      "total": 25,
+      "active": 0,
+      "draft": 25
+    },
+    "reparos/tubos": {
+      "total": 5,
+      "active": 0,
+      "draft": 5
+    }
+  },
+  "byCat": {
+    "Barras": {
+      "total": 90,
+      "active": 3
+    },
+    "Puxadores": {
+      "total": 8,
+      "active": 0
+    },
+    "Suportes": {
+      "total": 8,
+      "active": 1
+    },
+    "Acessórios": {
+      "total": 48,
+      "active": 1
+    },
+    "Anilhas": {
+      "total": 11,
+      "active": 5
+    },
+    "Halteres": {
+      "total": 22,
+      "active": 0
+    },
+    "Dumbbells": {
+      "total": 98,
+      "active": 0
+    }
+  },
+  "newGroupCount": 35,
+  "joinedExistingCount": 5,
+  "groups": [
+    {
+      "group": "Barra Maciça Recartilhada Reta c/ Presilha Espiral",
+      "n": 1,
+      "active": 1,
+      "joinedExisting": true,
+      "cods": "MF-RASC-208"
+    },
+    {
+      "group": "Barra Maciça Recartilhada W 1,2m KTL E-COAT",
+      "n": 1,
+      "active": 1,
+      "joinedExisting": false,
+      "cods": "MF-RASC-209"
+    },
+    {
+      "group": "Barra Maciça Recartilhada Reta c/ Lock Press Mini",
+      "n": 1,
+      "active": 1,
+      "joinedExisting": true,
+      "cods": "MF-RASC-210"
+    },
+    {
+      "group": "Barra Oca c/ Lock Pump",
+      "n": 1,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-211"
+    },
+    {
+      "group": "Puxador Anatômico",
+      "n": 7,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-212,MF-RASC-213,MF-RASC-214,MF-RASC-215,MF-RASC-216,MF-RASC-217,MF-RASC-218"
+    },
+    {
+      "group": "Kit Puxadores Anatômicos",
+      "n": 1,
+      "active": 0,
+      "joinedExisting": true,
+      "cods": "MF-RASC-219"
+    },
+    {
+      "group": "Suporte Expositor Dumbbell",
+      "n": 1,
+      "active": 1,
+      "joinedExisting": true,
+      "cods": "MF-RASC-220"
+    },
+    {
+      "group": "Suporte Expositor Dumbbell Vertical",
+      "n": 1,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-221"
+    },
+    {
+      "group": "Banco de Musculação",
+      "n": 3,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-222,MF-RASC-223,MF-RASC-224"
+    },
+    {
+      "group": "Suporte Apoio Bíceps Agachamento Supino",
+      "n": 1,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-225"
+    },
+    {
+      "group": "Sissy Squat",
+      "n": 1,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-226"
+    },
+    {
+      "group": "Trenó Sled",
+      "n": 1,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-227"
+    },
+    {
+      "group": "Kit MiniBand 5",
+      "n": 1,
+      "active": 1,
+      "joinedExisting": false,
+      "cods": "MF-RASC-228"
+    },
+    {
+      "group": "Luva HandGrip",
+      "n": 1,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-229"
+    },
+    {
+      "group": "Anilha Injetada",
+      "n": 5,
+      "active": 5,
+      "joinedExisting": true,
+      "cods": "MF-RASC-230,MF-RASC-231,MF-RASC-232,MF-RASC-233,MF-RASC-234"
+    },
+    {
+      "group": "Anilha Injetada Olímpica",
+      "n": 6,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-235,MF-RASC-236,MF-RASC-237,MF-RASC-238,MF-RASC-239,MF-RASC-240"
+    },
+    {
+      "group": "Kit Halter Sextavado Cromada Texturizado",
+      "n": 1,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-241"
+    },
+    {
+      "group": "Halter Sextavado Cromada Texturizado",
+      "n": 10,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-242,MF-RASC-243,MF-RASC-244,MF-RASC-245,MF-RASC-246,MF-RASC-247,MF-RASC-248,MF-RASC-249,MF-RASC-250,MF-RASC-251"
+    },
+    {
+      "group": "Kit Dumbbell Sextavado Cromada Texturizado",
+      "n": 1,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-252"
+    },
+    {
+      "group": "Dumbbell Sextavado Cromada Texturizado",
+      "n": 23,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-253,MF-RASC-254,MF-RASC-255,MF-RASC-256,MF-RASC-257,MF-RASC-258,MF-RASC-259,MF-RASC-260,MF-RASC-261,MF-RASC-262,MF-RASC-263,MF-RASC-264,MF-RASC-265,MF-RASC-266,MF-RASC-267,MF-RASC-268,MF-RASC-269,MF-RASC-270,MF-RASC-271,MF-RASC-272,MF-RASC-273,MF-RASC-274,MF-RASC-275"
+    },
+    {
+      "group": "Kit Halter Sextavado Cromada Pintado",
+      "n": 1,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-276"
+    },
+    {
+      "group": "Halter Sextavado Cromada Pintado",
+      "n": 10,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-277,MF-RASC-278,MF-RASC-279,MF-RASC-280,MF-RASC-281,MF-RASC-282,MF-RASC-283,MF-RASC-284,MF-RASC-285,MF-RASC-286"
+    },
+    {
+      "group": "Kit Dumbbell Sextavado Cromada Pintado",
+      "n": 1,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-287"
+    },
+    {
+      "group": "Dumbbell Sextavado Cromada Pintado",
+      "n": 23,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-288,MF-RASC-289,MF-RASC-290,MF-RASC-291,MF-RASC-292,MF-RASC-293,MF-RASC-294,MF-RASC-295,MF-RASC-296,MF-RASC-297,MF-RASC-298,MF-RASC-299,MF-RASC-300,MF-RASC-301,MF-RASC-302,MF-RASC-303,MF-RASC-304,MF-RASC-305,MF-RASC-306,MF-RASC-307,MF-RASC-308,MF-RASC-309,MF-RASC-310"
+    },
+    {
+      "group": "Dumbbell Montado Injetado Cromado",
+      "n": 23,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-311,MF-RASC-312,MF-RASC-313,MF-RASC-314,MF-RASC-315,MF-RASC-316,MF-RASC-317,MF-RASC-318,MF-RASC-319,MF-RASC-320,MF-RASC-321,MF-RASC-322,MF-RASC-323,MF-RASC-324,MF-RASC-325,MF-RASC-326,MF-RASC-327,MF-RASC-328,MF-RASC-329,MF-RASC-330,MF-RASC-331,MF-RASC-332,MF-RASC-333"
+    },
+    {
+      "group": "Kit Dumbbell Montado Injetado Cromado",
+      "n": 2,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-334,MF-RASC-335"
+    },
+    {
+      "group": "Barra Montada Reta Sextavada Texturizada",
+      "n": 20,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-336,MF-RASC-337,MF-RASC-338,MF-RASC-339,MF-RASC-340,MF-RASC-341,MF-RASC-342,MF-RASC-343,MF-RASC-344,MF-RASC-345,MF-RASC-346,MF-RASC-347,MF-RASC-348,MF-RASC-349,MF-RASC-350,MF-RASC-351,MF-RASC-352,MF-RASC-353,MF-RASC-354,MF-RASC-355"
+    },
+    {
+      "group": "Barra Montada W Sextavada Texturizada",
+      "n": 20,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-356,MF-RASC-357,MF-RASC-358,MF-RASC-359,MF-RASC-360,MF-RASC-361,MF-RASC-362,MF-RASC-363,MF-RASC-364,MF-RASC-365,MF-RASC-366,MF-RASC-367,MF-RASC-368,MF-RASC-369,MF-RASC-370,MF-RASC-371,MF-RASC-372,MF-RASC-373,MF-RASC-374,MF-RASC-375"
+    },
+    {
+      "group": "Barra Montada Cromada Reta",
+      "n": 21,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-376,MF-RASC-377,MF-RASC-378,MF-RASC-379,MF-RASC-380,MF-RASC-381,MF-RASC-382,MF-RASC-383,MF-RASC-384,MF-RASC-385,MF-RASC-386,MF-RASC-387,MF-RASC-388,MF-RASC-389,MF-RASC-390,MF-RASC-391,MF-RASC-392,MF-RASC-393,MF-RASC-394,MF-RASC-395,MF-RASC-396"
+    },
+    {
+      "group": "Kit Barra Montada Cromada Reta",
+      "n": 2,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-397,MF-RASC-398"
+    },
+    {
+      "group": "Barra Montada Cromada W",
+      "n": 21,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-399,MF-RASC-400,MF-RASC-401,MF-RASC-402,MF-RASC-403,MF-RASC-404,MF-RASC-405,MF-RASC-406,MF-RASC-407,MF-RASC-408,MF-RASC-409,MF-RASC-410,MF-RASC-411,MF-RASC-412,MF-RASC-413,MF-RASC-414,MF-RASC-415,MF-RASC-416,MF-RASC-417,MF-RASC-418,MF-RASC-419"
+    },
+    {
+      "group": "Kit Barra Montada Cromada W",
+      "n": 2,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-420,MF-RASC-421"
+    },
+    {
+      "group": "Eixo Barra Montada Reta Cromado",
+      "n": 10,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-422,MF-RASC-423,MF-RASC-424,MF-RASC-425,MF-RASC-426,MF-RASC-427,MF-RASC-428,MF-RASC-429,MF-RASC-430,MF-RASC-431"
+    },
+    {
+      "group": "Eixo Barra Montada W Cromado",
+      "n": 10,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-432,MF-RASC-433,MF-RASC-434,MF-RASC-435,MF-RASC-436,MF-RASC-437,MF-RASC-438,MF-RASC-439,MF-RASC-440,MF-RASC-441"
+    },
+    {
+      "group": "Eixo Dumbbell Cromado",
+      "n": 21,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-442,MF-RASC-443,MF-RASC-444,MF-RASC-445,MF-RASC-446,MF-RASC-447,MF-RASC-448,MF-RASC-449,MF-RASC-450,MF-RASC-451,MF-RASC-452,MF-RASC-453,MF-RASC-454,MF-RASC-455,MF-RASC-456,MF-RASC-457,MF-RASC-458,MF-RASC-459,MF-RASC-460,MF-RASC-461,MF-RASC-462"
+    },
+    {
+      "group": "Dumbbell Montado Todo Injetado",
+      "n": 23,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-463,MF-RASC-464,MF-RASC-465,MF-RASC-466,MF-RASC-467,MF-RASC-468,MF-RASC-469,MF-RASC-470,MF-RASC-471,MF-RASC-472,MF-RASC-473,MF-RASC-474,MF-RASC-475,MF-RASC-476,MF-RASC-477,MF-RASC-478,MF-RASC-479,MF-RASC-480,MF-RASC-481,MF-RASC-482,MF-RASC-483,MF-RASC-484,MF-RASC-485"
+    },
+    {
+      "group": "Kit Dumbbell Montado Injetado",
+      "n": 2,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-486,MF-RASC-487"
+    },
+    {
+      "group": "Kit Reparos Olímpica Rolamento",
+      "n": 2,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-488,MF-RASC-489"
+    },
+    {
+      "group": "Borrachas Reposição Expositor Halter",
+      "n": 1,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-490"
+    },
+    {
+      "group": "Tubo Papelão",
+      "n": 2,
+      "active": 0,
+      "joinedExisting": false,
+      "cods": "MF-RASC-491,MF-RASC-492"
+    }
+  ]
+}
