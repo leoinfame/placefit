@@ -1,0 +1,84 @@
+{
+ "data": "2026-12-28T02:16:02.208Z",
+ "storeGroups": 306,
+ "storeVars": 1154,
+ "dupGroupNames": [
+  "Anilha Bumper Olímpica",
+  "Puxador Estribo Crossover Nylon"
+ ],
+ "examples": {
+  "PUX_022": {
+   "grupo": "Puxador Romano \"D\"",
+   "cod": "PUX-022",
+   "preco": 166.78
+  },
+  "SUP_001": {
+   "grupo": "Suporte Anilha Tipo Gaiola p/",
+   "cod": "SUP-001",
+   "preco": 645.92
+  },
+  "SUP_002": {
+   "grupo": "Suporte Anilha Tipo Gaiola p/",
+   "cod": "SUP-002",
+   "preco": 1079.66
+  },
+  "BAR_002": {
+   "grupo": "Barra Maciça Cromada Recartilhada Reta c/ Presilha Espiral",
+   "cod": "BAR-002",
+   "preco": 83.97
+  }
+ },
+ "fabCat": {
+  "count": 266,
+  "sample": {
+   "id": "6a57bd657fa67faa93ade143",
+   "supplier_product_id": "6a7bc658eb702f19a1c23be5",
+   "nome": "Suporte Anilha Tipo Gaiola p/ 500kg",
+   "cod": "SUP-001",
+   "categoria": "Suportes",
+   "und": "peça",
+   "foto": "https://metalformaadm.webtrafego.com.br/acesso/imagens/1708115796-145500_Suporte_Gaiola_500kg.jpg",
+   "peso": null,
+   "dimensoes": "",
+   "preco_fabricante": 520.9,
+   "cod_origem": null,
+   "aprovado_produto": true,
+   "ativo": true
+  }
+ },
+ "costChanges": 40,
+ "saleChanges": 51,
+ "noMatch": [
+  {
+   "cod": "SUP-021",
+   "cost": 466.55,
+   "sale": 578.52
+  },
+  {
+   "cod": "SUP-018",
+   "cost": 399.64,
+   "sale": 495.55
+  },
+  {
+   "cod": "BAR-044",
+   "cost": 851.27,
+   "sale": 1055.57
+  },
+  {
+   "cod": "BAR-021",
+   "cost": 97.08,
+   "sale": 120.38
+  },
+  {
+   "cod": "BAR-015",
+   "cost": 221.11,
+   "sale": 274.18
+  },
+  {
+   "cod": "BAR-005",
+   "cost": 205.61,
+   "sale": 254.96
+  }
+ ],
+ "checkpoint": "backups/checkpoint-metal-forma-tab029-2026-12-28"
+}
