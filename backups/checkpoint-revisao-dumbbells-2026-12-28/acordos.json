@@ -1,0 +1,19 @@
+[
+ {
+  "fabricante_id": "6a7a66b1a9a831fb2cbce629",
+  "fabricante_nome": "Salomé e Prado Ind.& Com. Ltda-ME",
+  "tipo_remuneracao": "comissao",
+  "percentual": 7,
+  "desconto_tabela": 10,
+  "vigencia_inicio": "2026-08-10",
+  "documento_origem": "anilhasdeferro_ofc.pdf - PRICING 0624, gerada em 12/05/2026",
+  "observacoes": "Comissao da PLACEFIT, nao do revendedor. Os precos foram cadastrados com 10% de desconto sobre a tabela, conforme combinado com o fabricante.\n28/12/2026: Conferido comissão PlaceFit 7% e desconto de 10% (preço PlaceFit = 90% da tabela seller 2026). Catálogo corrigido (variações peso a peso, fotos e especificações).",
+  "ativo": true,
+  "id": "6a7a70a2fcbf95b7bdad6486",
+  "created_date": "2026-08-11T00:45:22.186000",
+  "updated_date": "2026-12-28T01:33:20.855000",
+  "created_by_id": "68c9d5dd3cf0f8fd8a834876",
+  "created_by": "fatuex@gmail.com",
+  "is_sample": false
+ }
+]
