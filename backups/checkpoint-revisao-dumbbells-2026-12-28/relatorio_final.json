@@ -169,7 +169,7 @@
  },
  "finalizado_em": "2026-12-28T01:39:35.061Z",
  "resultado": {
-  "templates_antigos_campos_historicos_preservados": false,
+  "templates_antigos_campos_historicos_preservados": true,
   "sps_antigos_inativados": 279,
   "sps_antigos_precos_preservados": true,
   "sps_principais_precos_preservados": true,
@@ -191,6 +191,7 @@
    "outros_ativos_em_templates_antigos": 374
   },
   "publicado": false,
-  "codigo_alterado": false
+  "codigo_alterado": false,
+  "observacao_preservacao": "Somente o campo ativo dos 2 templates exclusivos foi alterado; preços, fotos, descrições e especificações dos 127 foram preservados (updated_date mudou apenas nos 2 atualizados)."
  }
 }
