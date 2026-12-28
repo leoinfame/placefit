@@ -1,0 +1,4 @@
+Checkpoint antes da verificação/complemento do catálogo oficial Anilhas de Ferro / Salomé e Prado.
+Data: 2026-12-28T02:53:29.310Z
+Conteúdo: Fabricante, AcordoFabricante, LojaConfig, ProductTemplate (3605) e SupplierProduct (8900).
+Nenhuma alteração foi feita antes deste snapshot.
