@@ -35,7 +35,7 @@ const familyTitle = (name) => (name || "")
   .replace(/\b\d+(?:[.,]\d+)?\s*(?:kg|kgs|g|gr|lbs?|mm|cm|mts?|metros?|pol|polegadas?)\b/gi, " ")
   .replace(/\b\d+(?:[.,]\d+)?\s*[x×]\s*\d+(?:[.,]\d+)?(?:\s*[x×]\s*\d+(?:[.,]\d+)?)?(?:\s*(?:mm|cm|mts?|m))?\b/gi, " ")
   .replace(/\b\d+\s*\/\s*\d+\s*["”]/g, " ")
-  .replace(/\s+/g, " ").replace(/[·,;–—-]+$/g, "").trim();
+  .replace(/\s+/g, " ").replace(/[·,;–—-]+$/g, "").replace(/[\s,;]+$/g, "").trim();
 
 const variationLabel = (t) => {
   if (t.variacao_rotulo) return t.variacao_rotulo;
