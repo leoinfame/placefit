@@ -1,47 +1,59 @@
 {
-  "gerado_em": "2026-12-28T02:58:33.948Z",
-  "revTarget": 240,
-  "updated": 199,
-  "amostra": [
-    {
-      "id": "6a8c8efcb9d659ba5961f66c",
-      "preco": 32.94
-    },
-    {
-      "id": "6a8c8efcb9d659ba5961f66e",
-      "preco": 54.9
-    },
-    {
-      "id": "6a8c8efcb9d659ba5961f66d",
-      "preco": 43.92
-    },
+  "gerado_em": "2026-12-28T02:59:42.736Z",
+  "restaurados_outros_fabricantes": 195,
+  "salome_ajustados": 34,
+  "amostra_restore": [
     {
       "id": "6a8c8efcb9d659ba5961f66a",
-      "preco": 10.98
+      "preco": 8.5,
+      "margem": 0
     },
     {
       "id": "6a8c8efcb9d659ba5961f66b",
-      "preco": 21.96
+      "preco": 17,
+      "margem": 0
     },
     {
-      "id": "6a8c8efcb9d659ba5961f670",
-      "preco": 164.7
+      "id": "6a8c8efcb9d659ba5961f66c",
+      "preco": 25.5,
+      "margem": 0
     },
     {
-      "id": "6a8c8efcb9d659ba5961f66f",
-      "preco": 109.8
+      "id": "6a8c8efcb9d659ba5961f66d",
+      "preco": 34,
+      "margem": 0
     },
     {
-      "id": "6a8c8efcb9d659ba5961f671",
-      "preco": 219.6
+      "id": "6a8c8efcb9d659ba5961f66e",
+      "preco": 42.5,
+      "margem": 0
+    }
+  ],
+  "amostra_salome": [
+    {
+      "id": "6ac7f6d51986392edd922296",
+      "preco": 65.88,
+      "margem": 0
     },
     {
-      "id": "6a8cb65fae936eeb0bdb5cea",
-      "preco": 131.76
+      "id": "6ac7f6d51986392edd922297",
+      "preco": 38.25,
+      "margem": 0
     },
     {
-      "id": "6a8cb65fae936eeb0bdb5cf3",
-      "preco": 329.4
+      "id": "6ac7f6d51986392edd922298",
+      "preco": 51.03,
+      "margem": 0
+    },
+    {
+      "id": "6ac7f6d51986392edd922299",
+      "preco": 4.59,
+      "margem": 0
+    },
+    {
+      "id": "6ac7f6d51986392edd92229a",
+      "preco": 0.81,
+      "margem": 0
     }
   ]
 }
