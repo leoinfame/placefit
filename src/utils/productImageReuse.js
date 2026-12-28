@@ -7,7 +7,7 @@ export function normalizeProductImageIdentity(value = "") {
     .replace(/\b\d+(?:[.,]\d+)?\s*(?:kg|kgs|g|gr|gramas?|mm|cm|mts?|metros?|pol|polegadas?)\b/gi, " ")
     .replace(/\b\d+(?:[.,]\d+)?\s*[x×]\s*\d+(?:[.,]\d+)?(?:\s*[x×]\s*\d+(?:[.,]\d+)?)?\b/gi, " ")
     .replace(/\b\d+\s*(?:pares?|peças?|unidades?|degraus?|barras?)\b/gi, " ")
-    .replace(/\b\d+\s*\/\s*\d+(?:[.,]\d+)?\s*["”]?/g, " ")
+    .replace(/\b\d+(?:[.,]\d+)?\s*\/\s*\d+(?:[.,]\d+)?\s*["”]?/g, " ")
     .replace(/\b\d+(?:[.,]\d+)?\s*["”]/g, " ")
     .replace(/[^a-z0-9\s]/g, " ")
     .replace(/\bhalteres\b/g, "halter")
