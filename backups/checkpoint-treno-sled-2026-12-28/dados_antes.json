@@ -1,0 +1,75 @@
+{
+  "data_checkpoint": "2026-12-28",
+  "observacao": "Backup antes de renomear os trenós para incluir Sled. Nenhum preço, foto, vínculo ou variação será alterado.",
+  "templates": [
+    {
+      "id": "6a57bdb389f31864ba0fb477",
+      "nome": "Treno",
+      "cod": "EST-011",
+      "categoria": "Estruturas",
+      "subcategoria": "Hack/Gaiola",
+      "und": "peça",
+      "descricao_padrao": null,
+      "foto": null,
+      "ativo": true,
+      "grupo_variacao": null,
+      "variacao_rotulo": null
+    },
+    {
+      "id": "6b2b4673d4e417125080fb61",
+      "nome": "Treno standart",
+      "cod": "TRENO-STD-MF",
+      "categoria": "Estruturas",
+      "subcategoria": null,
+      "und": "peça",
+      "descricao_padrao": "Trenó da MuscularFit para exercícios de empurrar e puxar em treinos de força e condicionamento. Tem hastes de apoio para empurrar, suporte central para anilhas e pontos de engate para tração. Medidas do modelo MuscularFit: ainda não informadas.",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/005bc21f6e0d8aca4bdf83dfc9822762_treno-standart-catalogo.jpg",
+      "ativo": true,
+      "grupo_variacao": null,
+      "variacao_rotulo": null
+    },
+    {
+      "id": "6b2b46b16d86769eb5ccc2b7",
+      "nome": "Treno Hyrox",
+      "cod": "TRENO-HYROX-MF",
+      "categoria": "Estruturas",
+      "subcategoria": null,
+      "und": "peça",
+      "descricao_padrao": "Trenó da MuscularFit para treinar as estações de empurrar e puxar na preparação para HYROX. As quatro hastes removíveis encaixam nos cantos da base. O modelo tem suporte central para anilhas e pontos de engate para tração. Medidas: 104,3 × 60 × 99,7 cm (comprimento × largura × altura), as mesmas do trenó oficial Centr × HYROX, versão com patins substituíveis.",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/f0ce353ecc44bcccc9e98f30860356fc_treno-hyrox-catalogo.jpg",
+      "ativo": true,
+      "grupo_variacao": null,
+      "variacao_rotulo": null
+    },
+    {
+      "id": "6b31cafb8e3a697fb6a8ef7d",
+      "nome": "Trenó Sled",
+      "cod": "MF-RASC-227",
+      "categoria": "Suportes",
+      "subcategoria": "Suportes para Exercícios Livres",
+      "und": "peça",
+      "descricao_padrao": "Produto Metal Forma — Trenó Sled.",
+      "foto": "https://base44.app/api/apps/68c9d5dd3cf0f8fd8a834875/files/mp/public/68c9d5dd3cf0f8fd8a834875/f0ce353ecc44bcccc9e98f30860356fc_treno-hyrox-catalogo.jpg",
+      "ativo": true,
+      "grupo_variacao": "Trenó Sled",
+      "variacao_rotulo": "Trenó Sled"
+    }
+  ],
+  "supplierProducts": [
+    {"id": "6ae173f239c411f5b0f8711f", "product_id": "6a57bdb389f31864ba0fb477", "supplier_id": "6adffb19908e9b22856a5529", "fabricante_id": null, "fabricante_nome": "CrossRigs", "preco": 481.5, "margem": 24, "disponivel": true},
+    {"id": "6ad95bd6d26f4ec241047698", "product_id": "6a57bdb389f31864ba0fb477", "supplier_id": "6ad95a33b6bbc5c49bf5bdf6", "fabricante_id": null, "fabricante_nome": "CrossRigs", "preco": 481.5, "margem": 20, "disponivel": true},
+    {"id": "6a7b9cc7901262ab98d1b8e0", "product_id": "6a57bdb389f31864ba0fb477", "supplier_id": null, "fabricante_id": "6a7a4fcfa3e5992c5a5cc2d0", "fabricante_nome": null, "preco": 450, "margem": 0, "disponivel": true, "observacoes": "Tabela CrossRigs — Treno (absoluto)"},
+    {"id": "6a57d3060e7870d7861ee906", "product_id": "6a57bdb389f31864ba0fb477", "supplier_id": "68f1e4539a5bf3f514f25e13", "fabricante_id": "6a7a4fcfa3e5992c5a5cc2c6", "fabricante_nome": null, "preco": 558, "margem": 0, "disponivel": true, "cod_origem": "EST-HAC-011"},
+    {"id": "6b2b4821116394e3e095507b", "product_id": "6b2b4673d4e417125080fb61", "supplier_id": "697aeaf8e4420021ed5caeb1", "fabricante_id": null, "fabricante_nome": "Muscular Fitness", "preco": 650, "margem": 24, "disponivel": true},
+    {"id": "6b2b46b2ff37868f31c5f668", "product_id": "6b2b4673d4e417125080fb61", "supplier_id": null, "fabricante_id": "6a7a4fcfa3e5992c5a5cc2c8", "fabricante_nome": "Muscular Fitness", "preco": 650, "margem": 0, "disponivel": true},
+    {"id": "6b2b4821116394e3e095507a", "product_id": "6b2b46b16d86769eb5ccc2b7", "supplier_id": "697aeaf8e4420021ed5caeb1", "fabricante_id": null, "fabricante_nome": "Muscular Fitness", "preco": 850, "margem": 24, "disponivel": true},
+    {"id": "6b2b46da0555ef0aecbe8bc8", "product_id": "6b2b46b16d86769eb5ccc2b7", "supplier_id": null, "fabricante_id": "6a7a4fcfa3e5992c5a5cc2c8", "fabricante_nome": "Muscular Fitness", "preco": 850, "margem": 0, "disponivel": true},
+    {"id": "6b31cafbfbfe88930cc9b681", "product_id": "6b31cafb8e3a697fb6a8ef7d", "supplier_id": null, "fabricante_id": "6a7a4fcfa3e5992c5a5cc2cc", "fabricante_nome": null, "preco": 466, "margem": 0, "disponivel": true, "cod_origem": "147600", "observacoes": "TAB029 01/12/2025 — Trenó Sled"}
+  ],
+  "fabricantes": {
+    "6a7a4fcfa3e5992c5a5cc2d0": {"nome_fantasia": "CrossRigs", "razao_social": "CrossRigs"},
+    "6a7a4fcfa3e5992c5a5cc2c6": {"nome_fantasia": "Anilhas e Halteres Brasil", "razao_social": "Anilhas e Halteres Brasil"},
+    "6a7a4fcfa3e5992c5a5cc2c8": {"nome_fantasia": "Muscular Fitness", "razao_social": "Muscular Fitness Brasil Ltda"},
+    "6a7a4fcfa3e5992c5a5cc2cc": {"nome_fantasia": "Metal Forma", "razao_social": "Metalforma Indústria e Comércio LTDA"}
+  }
+}
