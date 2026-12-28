@@ -28,7 +28,7 @@ const familyName = (name) => (name || "")
   .replace(/\b\d+(?:[.,]\d+)?\s*[x×]\s*\d+(?:[.,]\d+)?(?:\s*[x×]\s*\d+(?:[.,]\d+)?)?(?:\s*(?:mm|cm|mts?|m))?\b/gi, " ")
   .replace(/ø\s*\d+(?:[.,]\d+)?\s*(?:mm|cm)?/gi, " ")
   .replace(/\b\d+\s*\/\s*\d+\s*["”]/g, " ")
-  .replace(/\s+/g, " ").replace(/[·,;–—-]+$/g, "").trim();
+  .replace(/\s+/g, " ").replace(/[·,;–—-]+$/g, "").replace(/[,;]\s*$/g, "").trim();
 
 const familyTitle = (name) => (name || "")
   .replace(/ø\s*/gi, " ")
