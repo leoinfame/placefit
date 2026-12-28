@@ -135,6 +135,8 @@ Deno.serve(async (req) => {
       products,
       total_products: products.length,
       total_variations: items.length,
+      total_source_offers: available.length,
+      omitted_offers: Math.max(0, available.length - items.length),
       updated_at: new Date().toISOString(),
     }, { headers: corsHeaders(req) });
   } catch (error) {
