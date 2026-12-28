@@ -1,0 +1,170 @@
+{
+ "gerado_em": "2026-12-28T01:54:46.335Z",
+ "checkpoint": "/app/backups/checkpoint-metal-forma-2026-12-28",
+ "auditoria": {
+  "fabricante_unico": true,
+  "duplicidade_fabricante": false,
+  "user_legado_vinculado": true,
+  "user_email_login_alterado": false,
+  "acordo": {
+   "tipo": "margem",
+   "percentual": 7,
+   "desconto": 0,
+   "ativo": true,
+   "observacao": "origem MuscularFit 2025 sem confirmação documental"
+  },
+  "precos_existentes_alterados": false,
+  "existentes_total": 75,
+  "existentes_ativos": 75,
+  "existentes_fora_ou_divergentes": [
+   {
+    "cod": "SUP-021",
+    "nome": "Suporte 3 em 1 50x50 p/200kg",
+    "cat": "Suportes",
+    "preco": 466.55
+   },
+   {
+    "cod": "BAR-076",
+    "nome": "Barra Olímpica 20lbs 1.62m 4 Rolamentos Zinco Preto",
+    "cat": "Barras",
+    "preco": 409.66
+   },
+   {
+    "cod": "BAR-074",
+    "nome": "Barra Olímpica 20lbs 1.62m 4 Rolamentos Zinco Extra",
+    "cat": "Barras",
+    "preco": 409.66
+   },
+   {
+    "cod": "BAR-071",
+    "nome": "Barra Olímpica 30lbs 2.0m 4 Rolamentos Zinco Preto",
+    "cat": "Barras",
+    "preco": 572.16
+   },
+   {
+    "cod": "BAR-069",
+    "nome": "Barra Olímpica 30lbs 2.0m 4 Rolamentos Zinco Extra",
+    "cat": "Barras",
+    "preco": 572.16
+   },
+   {
+    "cod": "BAR-066",
+    "nome": "Barra Olímpica 40lbs 2.2m 4 Rolamentos Zinco Preto",
+    "cat": "Barras",
+    "preco": 649.7
+   },
+   {
+    "cod": "BAR-056",
+    "nome": "Barra Olímpica 10kg 1.62m 4 Rolamentos Zinco Preto",
+    "cat": "Barras",
+    "preco": 573.72
+   },
+   {
+    "cod": "BAR-054",
+    "nome": "Barra Olímpica 10kg 1.62m 4 Rolamentos Zinco Extra",
+    "cat": "Barras",
+    "preco": 573.72
+   },
+   {
+    "cod": "BAR-051",
+    "nome": "Barra Olímpica 15kg 2.0m 4 Rolamentos Zinco Preto",
+    "cat": "Barras",
+    "preco": 736.52
+   },
+   {
+    "cod": "BAR-046",
+    "nome": "Barra Olímpica 20kg 2.2m 4 Rolamentos Zinco Preto",
+    "cat": "Barras",
+    "preco": 851.28
+   },
+   {
+    "cod": "BAR-044",
+    "nome": "Barra Olímpica 20kg 2.2m 4 Rolamentos Zinco Extra",
+    "cat": "Barras",
+    "preco": 851.27
+   },
+   {
+    "cod": "BAR-021",
+    "nome": "Barra Maciça Cromada Recartilhada Reta 30cm c/ Rosca",
+    "cat": "Barras",
+    "preco": 97.08
+   },
+   {
+    "cod": "BAR-019",
+    "nome": "Barra Maciça Cromada Recartilhada \"W\" 1,2m c/ Lock Press Mini",
+    "cat": "Barras",
+    "preco": 179.87
+   },
+   {
+    "cod": "BAR-015",
+    "nome": "Barra Maciça Cromada Recartilhada Reta 1,6m c/ Lock Press Mini",
+    "cat": "Barras",
+    "preco": 221.11
+   },
+   {
+    "cod": "BAR-005",
+    "nome": "Barra Maciça Cromada Recartilhada Reta 1,6m c/ Presilha Espiral",
+    "cat": "Barras",
+    "preco": 205.61
+   }
+  ],
+  "site_total": 267,
+  "existentes_mapeados_site": 60,
+  "site_faltantes_cadastro": 207,
+  "drafts_criados": 207,
+  "drafts_ativos": 0,
+  "drafts_com_preco": 0,
+  "drafts_com_foto": 207,
+  "fotos_existentes_trocadas": 60,
+  "existentes_sem_foto": 14,
+  "existentes_foto_baixa_mantida": [
+   "SUP-021"
+  ]
+ },
+ "contagens_antes": {
+  "categorias": {
+   "Barras": 56,
+   "Suportes": 17,
+   "Puxadores": 2
+  },
+  "fotos_com": 56,
+  "fotos_sem": 19,
+  "fotos_baixa_resolucao": 24
+ },
+ "contagens_depois": {
+  "categorias_ativas": {
+   "Barras": 52,
+   "Suportes": 21,
+   "Puxadores": 2
+  },
+  "fotos_com": 61,
+  "fotos_sem": 14,
+  "fotos_baixa_resolucao": 1
+ },
+ "rascunhos_por_categoria": {
+  "Acessórios": 84,
+  "Suportes": 36,
+  "Puxadores": 36,
+  "Barras": 40,
+  "Pisos": 1,
+  "Anilhas": 10
+ },
+ "rascunhos_por_subcategoria": {
+  "Acessórios / Wall Ball": 22,
+  "Suportes / Suporte Exercício": 17,
+  "Puxadores / Puxador Pintado": 21,
+  "Suportes / Suporte/Expositor": 19,
+  "Acessórios / Diversos": 37,
+  "Barras / Barra Standard": 24,
+  "Barras / Barra Olímpica": 16,
+  "Puxadores / Puxador Cromado": 15,
+  "Acessórios / Power Bag": 5,
+  "Pisos / Piso Emborrachado": 1,
+  "Acessórios / Elástico de Força": 4,
+  "Acessórios / Caneleira": 10,
+  "Acessórios / Box Jump e Steps": 6,
+  "Anilhas / Anilha": 10
+ },
+ "publicado": false,
+ "codigo_alterado": false
+}
