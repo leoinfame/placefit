@@ -10,7 +10,8 @@ const FIELD_MAP = {
   suporte_modelo: 'sm', suporte_estrutura: 'se', suporte_degraus: 'sd',
   suporte_capacidade_pares: 'scp', suporte_capacidade_unidades: 'scu',
   suporte_torre_capacidade: 'stc', suporte_torre_tipo: 'stt',
-  pegada: 'pg', peso_faixa: 'pfa', peso_kg: 'pk', und: 'u', foto: 'f', ativo: 'at'
+  pegada: 'pg', peso_faixa: 'pfa', peso_kg: 'pk', und: 'u', foto: 'f', ativo: 'at',
+  grupo_variacao: 'gv', variacao_rotulo: 'vr'
 };
 
 const TEMPLATE_FIELDS = Object.keys(FIELD_MAP);
@@ -132,6 +133,7 @@ Deno.serve(async (req) => {
           fabNome = fabNameByEntityId[sp.fabricante_id];
         }
         if (!fabNome) continue;
+        if (sp.disponivel === false) continue;
         if (!sp.preco || sp.preco <= 0) continue;
         if (!pricesByProduct[sp.product_id]) pricesByProduct[sp.product_id] = [];
         pricesByProduct[sp.product_id].push({

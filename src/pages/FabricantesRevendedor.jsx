@@ -693,6 +693,7 @@ RESPONDA EM PORTUGUÊS BRASILEIRO DE FORMA PROFISSIONAL E COMERCIAL.
                     <ComissaoConfig
                       fabricanteNome={fabricante.empresa || fabricante.full_name}
                       fabricanteId={fabricante.legacy_id || fabricante.id}
+                      comissaoPercentual={fabricante.comissao_percentual}
                       revendedorId={user?.id}
                     />
                   </div>

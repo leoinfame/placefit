@@ -16,9 +16,42 @@ Deno.serve(async (req) => {
             return Response.json({ error: 'Não autorizado' }, { status: 401 });
         }
 
-        const lista = await base44.asServiceRole.entities.Fabricante.filter(
-            { aprovado: true, ativo: true }, 'nome_fantasia', 5000
-        );
+        const [lista, acordos, todosFabricantes] = await Promise.all([
+            base44.asServiceRole.entities.Fabricante.filter(
+                { aprovado: true, ativo: true }, 'nome_fantasia', 5000
+            ),
+            base44.asServiceRole.entities.AcordoFabricante.list(),
+            base44.asServiceRole.entities.Fabricante.list(),
+        ]);
+
+        const norm = (s: any) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+        const fabPorId: Record<string, any> = {};
+        for (const f of todosFabricantes) if (f?.id) fabPorId[f.id] = f;
+
+        // Acordo ativo de comissao por fabricante (a entidade AcordoFabricante e admin-only;
+        // o revendedor so precisa do percentual para o selo "Comissao: X%").
+        // Casa pelo id do Fabricante, user_id, CNPJ ou nome normalizado (existem cadastros
+        // duplicados do mesmo fabricante com o acordo apontando para o id antigo).
+        const comissaoPorChave: Record<string, any> = {};
+        for (const a of acordos) {
+            if (!a || a.ativo === false) continue;
+            if (a.tipo_remuneracao !== 'comissao') continue;
+            const fab = fabPorId[a.fabricante_id] || {};
+            const chaves = [
+                a.fabricante_id && `id:${a.fabricante_id}`,
+                fab.user_id && `user:${fab.user_id}`,
+                norm(fab.cnpj) && `cnpj:${norm(fab.cnpj)}`,
+                norm(fab.razao_social) && `nome:${norm(fab.razao_social)}`,
+                norm(fab.nome_fantasia) && `nome:${norm(fab.nome_fantasia)}`,
+                norm(a.fabricante_nome) && `nome:${norm(a.fabricante_nome)}`,
+            ].filter(Boolean) as string[];
+            for (const k of chaves) {
+                const prev = comissaoPorChave[k];
+                if (!prev || String(a.updated_date || '') > String(prev.updated_date || '')) {
+                    comissaoPorChave[k] = a;
+                }
+            }
+        }
 
         // 16/12/2026: a logo costuma ser salva no perfil do usuario (Perfil / tela de usuarios),
         // e nao no cadastro de Fabricante. Quando o cadastro estiver sem logo, usa a do usuario vinculado.
@@ -61,6 +94,17 @@ Deno.serve(async (req) => {
                 informacoes_frete: f.informacoes_frete || '',
                 politica_troca: f.politica_troca || '',
                 instrucoes_agente_ia: f.instrucoes_agente_ia || '',
+                comissao_percentual: (() => {
+                    const chaves = [
+                        `id:${f.id}`,
+                        f.user_id && `user:${f.user_id}`,
+                        norm(f.cnpj) && `cnpj:${norm(f.cnpj)}`,
+                        norm(f.razao_social) && `nome:${norm(f.razao_social)}`,
+                        norm(f.nome_fantasia) && `nome:${norm(f.nome_fantasia)}`,
+                    ].filter(Boolean) as string[];
+                    const acordo = chaves.map(k => comissaoPorChave[k]).find(Boolean);
+                    return acordo ? Number(acordo.percentual) : null;
+                })(),
                 tipo_usuario: 'fabricante',
                 aprovado: true,
             };

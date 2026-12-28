@@ -189,7 +189,9 @@ export default function CatalogoGeral({ user }) {
           fabData[p.fabricante_nome].sum += p.preco / tmpl.peso_kg;
           fabData[p.fabricante_nome].count++;
         } else if (!hasWeights && p.preco != null) {
-          fabData[p.fabricante_nome].preco = p.preco;
+          if (fabData[p.fabricante_nome].preco == null || p.preco < fabData[p.fabricante_nome].preco) {
+            fabData[p.fabricante_nome].preco = p.preco;
+          }
         }
       }
     }

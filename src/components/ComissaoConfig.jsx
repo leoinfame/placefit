@@ -11,12 +11,11 @@ import { toast } from "sonner";
 // Config por revendedor de como o lucro de um fabricante e calculado:
 // - paga_comissao = true  -> lucro = percentual_comissao % sobre o valor da venda
 // - paga_comissao = false -> lucro = markup (preco de venda - custo do fabricante)
-export default function ComissaoConfig({ fabricanteNome, fabricanteId, revendedorId }) {
+export default function ComissaoConfig({ fabricanteNome, fabricanteId, comissaoPercentual, revendedorId }) {
   const [open, setOpen] = useState(false);
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
   const [record, setRecord] = useState(null);
-  const [acordoFab, setAcordoFab] = useState(null);
   const [pagaComissao, setPagaComissao] = useState(false);
   const [percentual, setPercentual] = useState(0);
 
@@ -37,17 +36,6 @@ export default function ComissaoConfig({ fabricanteNome, fabricanteId, revendedo
         setRecord(rec);
         setPagaComissao(rec?.paga_comissao || false);
         setPercentual(rec?.percentual_comissao || 0);
-        if (!rec) {
-          let acordosFab = [];
-          try {
-            acordosFab = fabricanteId
-              ? await base44.entities.AcordoFabricante.filter({ fabricante_id: fabricanteId })
-              : await base44.entities.AcordoFabricante.filter({ fabricante_nome: fabricanteNome });
-          } catch (e) {}
-          if (active) {
-            setAcordoFab((acordosFab || []).find(a => a.ativo !== false && a.tipo_remuneracao === "comissao") || null);
-          }
-        }
       } catch (e) {
         console.error("Erro ao carregar acordo de comissao:", e);
       } finally {
@@ -86,13 +74,15 @@ export default function ComissaoConfig({ fabricanteNome, fabricanteId, revendedo
     }
   };
 
-  const comissaoFab = !record?.paga_comissao && acordoFab ? acordoFab.percentual : null;
+  const comissaoFab = comissaoPercentual != null && comissaoPercentual !== ""
+    ? Number(comissaoPercentual)
+    : null;
+  const comissaoReseller = record?.paga_comissao ? (record.percentual_comissao || 0) : null;
+  const comissaoExibir = comissaoFab != null && !isNaN(comissaoFab) ? comissaoFab : comissaoReseller;
   const label = loading
     ? "Comissao..."
-    : record?.paga_comissao
-    ? `Comissao: ${record.percentual_comissao || 0}%`
-    : comissaoFab != null
-    ? `Comissão: ${comissaoFab}%`
+    : comissaoExibir != null
+    ? `Comissão: ${comissaoExibir}%`
     : "Lucro: markup";
 
   return (

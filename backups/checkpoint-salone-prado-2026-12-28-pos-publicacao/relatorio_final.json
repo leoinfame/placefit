@@ -1,0 +1,161 @@
+{
+ "gerado_em": "2026-12-28T01:08:24.356Z",
+ "checkpoint": "/app/backups/checkpoint-salone-prado-2026-12-28-pos-publicacao",
+ "sem_publicacao": true,
+ "sem_mensagens_ou_pedidos": true,
+ "pendencias": {
+  "selo_fabricantes": {
+   "evidencia": {
+    "acordo": {
+     "fabricante_id": "6a7a4fcfa3e5992c5a5cc2c5",
+     "tipo_remuneracao": "comissao",
+     "percentual": 7,
+     "desconto_tabela": 10,
+     "ativo": true
+    },
+    "fabricante_aprovado_exibido": "6a7a66b1a9a831fb2cbce629"
+   },
+   "causa": "AcordoFabricante e admin-only e o acordo aponta para o cadastro duplicado 6a7a4fcfa3e5992c5a5cc2c5; getFabricantes retorna o cadastro aprovado 6a7a66b1a9a831fb2cbce629. ComissaoConfig tentava ler AcordoFabricante no cliente (bloqueado por RLS) e recebia legacy_id (user_id) em vez do id do Fabricante.",
+   "correcao": "getFabricantes resolve o acordo por id, user_id, CNPJ e nome normalizado e devolve comissao_percentual; FabricantesRevendedor passa comissaoPercentual ao ComissaoConfig; selo prioriza acordo de comissao do fabricante.",
+   "teste": "getFabricantes -> Salomé e Prado comissao_percentual=7",
+   "calculo_alterado": false
+  },
+  "evo_niquel_15kg": {
+   "correcao": "Template ANI-N064-15 inativado; 4 SupplierProducts (incluindo Salomé, MuscularFit e outros) com disponivel=false; preços preservados em R$ 672,30; getProdutosData e Export passam a ignorar SP indisponível e template inativo.",
+   "teste": "getProdutosData pricesByProduct[6ac9b21454ebf421bd0f770a]=null; getStoreData muscularfitcombr mostra Evo Níquel somente 5/10/20/25 kg",
+   "variacoes_restantes": [
+    "5 kg",
+    "10 kg",
+    "20 kg",
+    "25 kg"
+   ]
+  },
+  "peso_mao": {
+   "causa": "Dados já estavam no mesmo grupo, mas getProdutosData.FIELD_MAP não enviava grupo_variacao/variacao_rotulo; as telas recebiam sem grupo e separavam 1 kg e 2 kg.",
+   "correcao": "Adicionados grupo_variacao (gv) e variacao_rotulo (vr) ao FIELD_MAP; acabamento do 2 kg ajustado para Emborrachado.",
+   "teste": "getProdutosData retorna SPD-PM-2KG e ACE-N098 com gv=Peso de Mão Emborrachado, vr 2 kg/1 kg e pesos 2/1; preços 19,08/9,54",
+   "preco_1kg": 9.54,
+   "preco_2kg": 19.08
+  },
+  "barras_montadas": {
+   "templates_antigos_inativados": [
+    "ANI-N067",
+    "ANI-N068",
+    "ANI-N069",
+    "BAR-N019",
+    "BAR-N020"
+   ],
+   "sps_salome_antigos_desativados": 5,
+   "variacoes_criadas": {
+    "anilhas_injetadas": {
+     "grupo": "Barra Montada com Anilhas Injetadas",
+     "pesos": 23,
+     "faixa": "6 a 50 kg (passo 2)",
+     "preco_kg": 22.14,
+     "exemplo_6kg": 132.84,
+     "exemplo_50kg": 1107
+    },
+    "anilhas_emborrachadas": {
+     "grupo": "Barra Montada com Anilhas Emborrachadas",
+     "pesos": 23,
+     "faixa": "6 a 50 kg (passo 2)",
+     "preco_kg": 22.14,
+     "exemplo_6kg": 132.84,
+     "exemplo_50kg": 1107
+    },
+    "anilhas_pintadas": {
+     "grupo": "Barra Montada com Anilhas Pintadas",
+     "pesos": 14,
+     "faixa": "6 a 32 kg (passo 2)",
+     "preco_kg": 21.6,
+     "exemplo_6kg": 129.6,
+     "exemplo_32kg": 691.2
+    },
+    "w_monobloco": {
+     "grupo": "Barra W Sextavada Monobloco Injetada",
+     "pesos": 9,
+     "faixa": "10 a 50 kg (passo 5)",
+     "preco_kg": 25.29,
+     "exemplo_10kg": 252.9,
+     "exemplo_50kg": 1264.5
+    },
+    "reta_monobloco": {
+     "grupo": "Barra Reta Sextavada Monobloco Injetada",
+     "pesos": 9,
+     "faixa": "10 a 50 kg (passo 5)",
+     "preco_kg": 24.3,
+     "exemplo_10kg": 243,
+     "exemplo_50kg": 1215
+    }
+   },
+   "templates_criados": 78,
+   "sps_salome_criados": 78,
+   "ajuste_tela": "CatalogoGeral passou a exibir o menor preço do fabricante em grupos sem categoria de peso (antes mostrava o último/maior peso)"
+  },
+  "dumbbells_duplicados": {
+   "duplicados_inativados": [
+    "DUM-N051",
+    "DUM-N045"
+   ],
+   "novas_variacoes": [
+    {
+     "cod": "DUM-N051-50",
+     "grupo": "Dumbbell Monobloco Sextavado Injetado Pegada Inox",
+     "peso": 50,
+     "preco": 1282.5,
+     "foto": true
+    },
+    {
+     "cod": "DUM-N045-50",
+     "grupo": "Dumbbell Injetado Quadrado Pegada Alumínio",
+     "peso": 50,
+     "preco": 697.5,
+     "foto": true
+    }
+   ],
+   "sps_migrados": 6,
+   "observacao": "Os 3 SPs de cada duplicado (Salomé e Prado + 2 outros fornecedores) foram migrados para a variação correta com o mesmo preço; nenhum preço perdido."
+  },
+  "loja_muscularfit": {
+   "estado_plataforma": "Dominio customizado loja.muscularfit.com.br DNS verificado e conectado ao app (adicionado 2026-08-21)",
+   "loja_config": {
+    "id": "6a7fb951760739e8f3e23e7e",
+    "slug": "muscularfitcombr",
+    "nome_loja": "MuscularFit",
+    "dominio_loja": "https://loja.muscularfit.com.br",
+    "ativo": true
+   },
+   "diagnostico": "O app nao tinha redirecionamento por host para a vitrine; apenas hub.* era tratado. O root do dominio caia em HomeApp institucional.",
+   "correcao": "Adicionado redirecionamento reversivel em App.jsx: host exato loja.muscularfit.com.br com pathname / -> /loja/muscularfitcombr",
+   "publicar_para_efeito": true
+  }
+ },
+ "contagens_finais": {
+  "sp_total": 919,
+  "sp_ativos": 895,
+  "sp_inativos": 24,
+  "sp_ativos_com_template_ativo": 895,
+  "grupos_produto_ativos": 160,
+  "por_categoria": {
+   "Barras": 101,
+   "Puxadores": 20,
+   "Kits": 35,
+   "Tijolinhos": 29,
+   "Acessorios": 20,
+   "Dumbbells": 343,
+   "Anilhas": 146,
+   "Halteres": 83,
+   "Kettlebells": 57,
+   "Suportes": 50,
+   "Estruturas": 1,
+   "Outros": 9,
+   "Pisos": 1
+  },
+  "templates_criados": 80,
+  "templates_inativados": 8,
+  "sps_criados": 78,
+  "sps_migrados": 6,
+  "sps_desativados": 9,
+  "duplicados_grupo_rotulo_ativos": 0
+ }
+}

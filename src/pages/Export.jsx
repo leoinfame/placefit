@@ -48,11 +48,11 @@ export default function Export() {
   const colors = useLogoColors(user?.logomarca);
 
   const generatePreview = (productsData, supplierProductsData) => {
-    const availableProducts = supplierProductsData.filter(sp => sp.preco > 0);
+    const availableProducts = supplierProductsData.filter(sp => sp.preco > 0 && sp.disponivel !== false);
 
     const preview = availableProducts.map(sp => {
       const product = productsData.find(p => p.id === sp.product_id);
-      if (!product) return null;
+      if (!product || product.ativo === false) return null;
       // Preço final com margem aplicada (ou preço promocional se definido)
       const precoFinal = sp.sale_price || (sp.preco * (1 + (sp.margem || 0) / 100));
       return {
@@ -74,7 +74,7 @@ export default function Export() {
   };
 
   const generatePreviewForFabricante = (productsData, supplierProductsData = []) => {
-    const preview = productsData.map(product => {
+    const preview = productsData.filter(product => product.ativo !== false).map(product => {
       const supplierProduct = supplierProductsData.find(sp => sp.product_id === product.id);
       const preco = supplierProduct?.preco || 0;
       
@@ -118,7 +118,7 @@ export default function Export() {
 
       if (isFabricante) {
         const configuredTemplateIds = supplierProductsData.map(sp => sp.product_id);
-        const productsData = allTemplates.filter(t => configuredTemplateIds.includes(t.id));
+        const productsData = allTemplates.filter(t => configuredTemplateIds.includes(t.id) && t.ativo !== false);
         setProducts(productsData);
         setSupplierProducts(supplierProductsData);
         generatePreviewForFabricante(productsData, supplierProductsData);

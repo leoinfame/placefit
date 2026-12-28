@@ -84,6 +84,12 @@ const AuthenticatedApp = () => {
     return null;
   }
 
+  // Vitrine em dominio proprio: loja.muscularfit.com.br abre direto a loja MuscularFit
+  if (window.location.hostname === 'loja.muscularfit.com.br' && window.location.pathname === '/') {
+    window.location.replace('/loja/muscularfitcombr');
+    return null;
+  }
+
   // Always render public paths without auth check
   if (isPublicPath()) {
     return (

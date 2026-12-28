@@ -92,7 +92,7 @@ export default function MeusProdutos({ user }) {
       const groupMap = new Map();
       for (const sp of allSps) {
         const tmpl = tmplMap.get(sp.product_id);
-        if (!tmpl) continue;
+        if (!tmpl || tmpl.ativo === false) continue;
         const key = getGroupKey(tmpl);
         if (!groupMap.has(key)) {
           groupMap.set(key, {
