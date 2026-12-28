@@ -133,6 +133,10 @@
       "type": "string",
       "description": "ID do Pedido (orcamento/venda) interno gerado a partir deste pedido da loja"
     },
+    "cancelado_em": {
+      "type": "string",
+      "description": "Data/hora (ISO) em que o pedido foi cancelado pelo dono da loja"
+    },
     "pedidos_compra_ids": {
       "type": "array",
       "items": {
