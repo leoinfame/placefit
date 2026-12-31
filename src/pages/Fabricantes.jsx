@@ -5,7 +5,8 @@ import VincularUsuarioDialog from "@/components/fabricantes/VincularUsuarioDialo
 import AcordoComercialCard from "@/components/fabricantes/AcordoComercialCard";
 import ProdutoTemplateDialog from "@/components/fabricantes/ProdutoTemplateDialog";
 import { gerarTabelaRevenda } from "@/components/fabricantes/tabelaRevenda";
-import { importarItensNoCatalogo, mapearColunas, linhaParaItem } from "@/components/fabricantes/importarTabelaCatalogo";
+import { analisarItens, importarItensNoCatalogo, mapearColunas, linhaParaItem } from "@/components/fabricantes/importarTabelaCatalogo";
+import ConferenciaImportacaoDialog from "@/components/fabricantes/ConferenciaImportacaoDialog";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
@@ -55,6 +56,7 @@ export default function Fabricantes() {
   const [editingFabricante, setEditingFabricante] = useState(null);
   const [uploadingLogo, setUploadingLogo] = useState(false);
   const [importing, setImporting] = useState(false);
+  const [conferencia, setConferencia] = useState(null);
   const [exporting, setExporting] = useState(false);
   const [showTableDialog, setShowTableDialog] = useState(false);
   const [unlinkedUsers, setUnlinkedUsers] = useState([]);
@@ -248,11 +250,31 @@ export default function Fabricantes() {
         .map(line => linhaParaItem(parseCSVLine(line), idx))
         .filter(it => it.nome || it.cod);
 
-      const r = await importarItensNoCatalogo({ fabricante: selectedFabricante, itens });
+      // Nada e gravado aqui: primeiro mostra o que ja existe, o que e parecido e o que e novo
+      const plano = await analisarItens({ fabricante: selectedFabricante, itens });
+      setConferencia({ fabricante: selectedFabricante, plano });
+    } catch (error) {
+      console.error("Erro ao ler tabela:", error);
+      toast({
+        title: "Erro",
+        description: "Erro ao processar arquivo. Verifique o formato.",
+        variant: "destructive"
+      });
+    }
+    setImporting(false);
+    e.target.value = '';
+  };
+
+  const confirmarImportacao = async (decisoes) => {
+    const { fabricante, plano } = conferencia;
+    setImporting(true);
+    try {
+      const r = await importarItensNoCatalogo({ fabricante, plano, decisoes });
+      setConferencia(null);
 
       toast({
         title: "Importação concluída!",
-        description: `${r.criados} novo(s) no catálogo, ${r.vinculados} vinculado(s) a produtos existentes, ${r.atualizados} atualizado(s).${r.erros.length ? ` ${r.erros.length} com erro.` : ""}`,
+        description: `${r.criados} novo(s) no catálogo, ${r.vinculados} vinculado(s) a produtos existentes, ${r.atualizados} atualizado(s), ${r.pulados} não importado(s).${r.erros.length ? ` ${r.erros.length} com erro.` : ""}`,
       });
       if (r.novosTemplates.length) {
         toast({
@@ -263,17 +285,16 @@ export default function Fabricantes() {
       }
       r.erros.slice(0, 3).forEach(msg => toast({ title: "Linha não importada", description: msg, variant: "destructive", duration: 6000 }));
 
-      viewFabricanteDetails(selectedFabricante);
+      viewFabricanteDetails(fabricante);
     } catch (error) {
       console.error("Erro ao importar:", error);
       toast({
         title: "Erro",
-        description: "Erro ao processar arquivo. Verifique o formato.",
+        description: "Erro ao gravar a importação. Confira a lista do fabricante antes de repetir.",
         variant: "destructive"
       });
     }
     setImporting(false);
-    e.target.value = '';
   };
 
   useEffect(() => {
@@ -2308,6 +2329,16 @@ export default function Fabricantes() {
               setShowTemplateDialog(false);
               viewFabricanteDetails(selectedFabricante);
             }}
+          />
+        )}
+
+        {conferencia && (
+          <ConferenciaImportacaoDialog
+            fabricante={conferencia.fabricante}
+            plano={conferencia.plano}
+            salvando={importing}
+            onConfirmar={confirmarImportacao}
+            onCancelar={() => setConferencia(null)}
           />
         )}
 
