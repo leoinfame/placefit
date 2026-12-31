@@ -1,9 +1,10 @@
-// Item 008 (16/10/2026): importacao de tabela de fabricante DIRETO no catalogo padronizado.
+﻿// Item 008 (16/10/2026): importacao de tabela de fabricante DIRETO no catalogo padronizado.
 // Todo produto importado vira (ou reaproveita) um ProductTemplate e ganha um SupplierProduct do fabricante,
 // para aparecer automaticamente no Catalogo Geral, no Ver Catalogo da revenda, no Baixar Tabela,
 // em Meus Produtos e no orcamento. NAO grava mais na entidade antiga Product.
 import { base44 } from "@/api/base44Client";
 import { findReusableProductPhoto } from "@/utils/productImageReuse";
+import { criarReconhecedor } from "@/components/fabricantes/reconhecerProduto";
 
 export const CATEGORIAS_CATALOGO = ["Anilhas", "Halteres", "Dumbbells", "Tijolinhos", "Pisos", "Colchonetes", "Kettlebells", "Kits", "Barras", "Puxadores", "Suportes", "Acessórios", "Estruturas", "Outros"];
 
@@ -93,41 +94,112 @@ const proximoCodigo = (prefixo, codigosUsados) => {
   return cod;
 };
 
-/**
- * Importa itens de um fabricante para o catalogo.
- * - SKU do fabricante ja importado antes (cod_origem) => ATUALIZA o preco (nao duplica)
- * - Nome igual a um template existente => reaproveita o template e vincula o preco
- * - Senao => cria template novo com codigo no padrao PREFIXO-N### e vincula o preco
- * @returns {{criados:number, vinculados:number, atualizados:number, erros:string[], novosTemplates:Array}}
- */
-export async function importarItensNoCatalogo({ fabricante, itens, onProgress }) {
-  const fabNome = fabricante.nome_fantasia || fabricante.razao_social || "";
+const carregarCatalogo = async (fabricante) => {
   const [templates, spsFab] = await Promise.all([
     base44.entities.ProductTemplate.list("cod", 10000),
     base44.entities.SupplierProduct.filter({ fabricante_id: fabricante.id }, null, 10000),
   ]);
-  const codigosUsados = new Set(templates.map(t => t.cod));
-  const templatePorNome = new Map();
-  for (const t of templates) {
-    const k = normalizarNome(t.nome);
-    if (k && !templatePorNome.has(k)) templatePorNome.set(k, t);
-  }
   const spPorCodOrigem = new Map();
   const spPorProduto = new Map();
   for (const sp of spsFab) {
     if (sp.cod_origem) spPorCodOrigem.set(sp.cod_origem.trim().toUpperCase(), sp);
     spPorProduto.set(sp.product_id, sp);
   }
+  return { templates, spPorCodOrigem, spPorProduto };
+};
 
-  const res = { criados: 0, vinculados: 0, atualizados: 0, erros: [], novosTemplates: [] };
+const UNIDADES_QUE_MUDAM_O_PRECO = ["par", "kg", "kit", "m²"];
+const unidadeDiferente = (item, t) => {
+  if (!item.und || !t.und) return false;
+  const a = normalizarUnidade(item.und), b = normalizarUnidade(t.und);
+  return a !== b && (UNIDADES_QUE_MUDAM_O_PRECO.includes(a) || UNIDADES_QUE_MUDAM_O_PRECO.includes(b));
+};
+const TEM_PESO_NO_NOME = /\d\s*(kgs?|quilos?|libras?|lbs?)\b/i;
+
+/**
+ * Analisa a tabela SEM GRAVAR NADA. Cada linha volta com um tipo:
+ *  atualizar (SKU ja importado), igual (mesmo produto), duvida (a pessoa decide), novo, erro.
+ */
+export async function analisarItens({ fabricante, itens }) {
+  const { templates, spPorCodOrigem, spPorProduto } = await carregarCatalogo(fabricante);
+  const reconhecedor = criarReconhecedor(templates);
+  const inativoPorNome = new Map(templates.filter(t => t.ativo === false).map(t => [normalizarNome(t.nome), t]));
+
+  const procurar = (item) => {
+    // Tabela com o peso so na coluna: "Anilha Pintada" + 5 procura por "Anilha Pintada 5kg"
+    const pesoSoNaColuna = item.peso > 0 && !TEM_PESO_NO_NOME.test(item.nome);
+    if (pesoSoNaColuna) {
+      const comPeso = reconhecedor.buscar(`${item.nome} ${item.peso}kg`);
+      if (comPeso.tipo !== "novo") return comPeso;
+    }
+    const r = reconhecedor.buscar(item.nome);
+    if (r.tipo !== "igual") return r;
+    const t = r.template;
+    if (pesoSoNaColuna && t.peso_kg > 0 && Math.abs(t.peso_kg - item.peso) > 0.01) {
+      return { tipo: "duvida", motivo: "Mesmo nome, peso diferente", candidatos: [t] };
+    }
+    return r;
+  };
+
+  const plano = itens.map((item, i) => {
+    const base = { linha: i + 1, item, candidatos: [] };
+    if (!item.nome || !item.cod) return { ...base, tipo: "erro", motivo: `Linha ${i + 1}: nome e código são obrigatórios.` };
+    if (!(item.preco > 0)) return { ...base, tipo: "erro", motivo: `${item.cod}: sem preço válido.` };
+    if (spPorCodOrigem.has(item.cod.trim().toUpperCase())) return { ...base, tipo: "atualizar" };
+
+    const r = procurar(item);
+    if (r.tipo === "novo") {
+      const inativo = inativoPorNome.get(normalizarNome(item.nome));
+      if (inativo) return { ...base, tipo: "duvida", motivo: "Este produto existe, mas está desativado no catálogo", candidatos: [inativo] };
+      return { ...base, tipo: "novo", escolha: "novo" };
+    }
+    if (r.tipo === "duvida") return { ...base, tipo: "duvida", motivo: r.motivo, candidatos: r.candidatos };
+
+    const t = r.template;
+    if (unidadeDiferente(item, t)) return { ...base, tipo: "duvida", motivo: `Mesmo nome, unidade diferente (catálogo: ${t.und})`, candidatos: [t] };
+    const atual = spPorProduto.get(t.id);
+    if (atual?.cod_origem) return { ...base, tipo: "duvida", motivo: `Este fabricante já tem preço nesse produto com o código ${atual.cod_origem}; vincular troca o código e o preço`, candidatos: [t] };
+    return { ...base, tipo: "igual", candidatos: [t], escolha: t.id };
+  });
+
+  // Duas linhas da tabela no mesmo produto: a segunda apagaria o preco da primeira
+  const porDestino = new Map();
+  for (const p of plano) {
+    if (p.tipo !== "igual" && p.tipo !== "novo") continue;
+    const k = p.tipo === "igual" ? p.escolha : `novo:${normalizarNome(p.item.nome)}:${p.item.peso ?? ""}`;
+    porDestino.set(k, [...(porDestino.get(k) || []), p]);
+  }
+  for (const grupo of porDestino.values()) {
+    if (grupo.length < 2) continue;
+    for (const p of grupo) {
+      p.tipo = "duvida";
+      p.motivo = "Aparece mais de uma vez nesta tabela";
+      delete p.escolha;
+    }
+  }
+  return plano;
+}
+
+/**
+ * Grava o plano conferido na tela.
+ * decisoes: { [linha]: id do template | "novo" | "pular" }. Linha sem decisao NAO e gravada.
+ * @returns {{criados:number, vinculados:number, atualizados:number, pulados:number, erros:string[], novosTemplates:Array}}
+ */
+export async function importarItensNoCatalogo({ fabricante, plano, decisoes, onProgress }) {
+  const fabNome = fabricante.nome_fantasia || fabricante.razao_social || "";
+  const { templates, spPorCodOrigem, spPorProduto } = await carregarCatalogo(fabricante);
+  const codigosUsados = new Set(templates.map(t => t.cod));
+  const templatePorId = new Map(templates.map(t => [t.id, t]));
+  const usadosNestaTabela = new Set();
+
+  const res = { criados: 0, vinculados: 0, atualizados: 0, pulados: 0, erros: [], novosTemplates: [] };
   let i = 0;
-  for (const item of itens) {
+  for (const { linha, item, tipo, motivo } of plano) {
     i++;
-    onProgress?.(i, itens.length);
+    onProgress?.(i, plano.length);
     try {
-      if (!item.nome || !item.cod) { res.erros.push(`Linha ${i}: nome e código são obrigatórios.`); continue; }
-      if (!(item.preco > 0)) { res.erros.push(`${item.cod}: sem preço válido.`); continue; }
-      const chaveCod = item.cod.toUpperCase();
+      if (tipo === "erro") { res.erros.push(motivo); continue; }
+      const chaveCod = item.cod.trim().toUpperCase();
 
       // 1) Mesmo SKU do fabricante ja importado => atualiza preco
       const spExistente = spPorCodOrigem.get(chaveCod);
@@ -137,32 +209,32 @@ export async function importarItensNoCatalogo({ fabricante, itens, onProgress })
         continue;
       }
 
-      // 2) Template com o mesmo nome => vincula
-      let tmpl = templatePorNome.get(normalizarNome(item.nome));
+      const escolha = decisoes[linha];
+      if (!escolha || escolha === "pular") { res.pulados++; continue; }
+
+      let tmpl;
       let criouTemplate = false;
-      if (!tmpl) {
-        // 3) Cria template novo no padrao de codigos do catalogo
+      if (escolha === "novo") {
+        // 2) Cria template novo no padrao de codigos do catalogo
         const categoria = normalizarCategoria(item.categoria);
         const prefixo = PREFIXO_CATEGORIA[categoria] || "ACE";
         const cod = proximoCodigo(prefixo, codigosUsados);
-        const dados = {
-          nome: item.nome,
-          cod,
-          categoria,
-          und: normalizarUnidade(item.und),
-          ativo: true,
-        };
+        const dados = { nome: item.nome, cod, categoria, und: normalizarUnidade(item.und), ativo: true };
         if (item.peso != null) dados.peso_kg = item.peso;
         if (item.foto) dados.foto = item.foto;
         else Object.assign(dados, findReusableProductPhoto(dados, templates) || {});
         if (item.dimensoes) dados.descricao_padrao = `${item.nome} — ${item.dimensoes}`;
         tmpl = await base44.entities.ProductTemplate.create(dados);
         codigosUsados.add(cod);
-        templatePorNome.set(normalizarNome(item.nome), tmpl);
         templates.push(tmpl); // permite reaproveitar a foto entre variações importadas na mesma tabela
         criouTemplate = true;
         res.novosTemplates.push({ cod, nome: item.nome, cod_origem: item.cod });
+      } else {
+        tmpl = templatePorId.get(escolha);
+        if (!tmpl) { res.erros.push(`${item.cod}: o produto escolhido não existe mais no catálogo.`); continue; }
+        if (usadosNestaTabela.has(tmpl.id)) { res.erros.push(`${item.cod}: outra linha desta tabela já usou "${tmpl.nome}".`); continue; }
       }
+      usadosNestaTabela.add(tmpl.id);
 
       // Se o fabricante ja tem preco nesse template, atualiza em vez de duplicar
       const spMesmoProduto = spPorProduto.get(tmpl.id);
@@ -187,7 +259,7 @@ export async function importarItensNoCatalogo({ fabricante, itens, onProgress })
       if (criouTemplate) res.criados++; else res.vinculados++;
     } catch (e) {
       console.error("Erro ao importar item", item, e);
-      res.erros.push(`${item.cod || "linha " + i}: ${e?.message || "erro"}`);
+      res.erros.push(`${item.cod || "linha " + linha}: ${e?.message || "erro"}`);
     }
   }
   return res;
