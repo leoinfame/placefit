@@ -4,7 +4,7 @@ import { getProdutosData } from "@/functions/getProdutosData";
 import {
   Loader2, Package, Search, X, ChevronDown, ChevronRight,
   Trash2, Download, Tag, Weight, DollarSign, Pencil, Power, PowerOff,
-  RefreshCw, CheckSquare, Image as ImageIcon
+  RefreshCw, CheckSquare, Factory, Image as ImageIcon
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -17,6 +17,10 @@ import { useToast } from "@/components/ui/use-toast";
 import { expandTemplates } from "@/utils/expandTemplates";
 import ConfirmDialog from "@/components/ui/confirm-dialog";
 import GerarCardModal from "@/components/produtos/GerarCardModal";
+import { OpcoesFabricante, EscolherFabricanteDialog } from "@/components/produtos/OpcoesFabricante";
+import {
+  juntarPorProduto, planejarPublicacao, planejarOcultar, planejarMargem, planejarEscolha, fabricantesDe
+} from "@/components/produtos/fabricantePreco";
 
 const formatBRL = (v) => v != null && !isNaN(v) ? v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" }) : "—";
 
@@ -68,6 +72,7 @@ export default function MeusProdutos({ user }) {
   const [saving, setSaving] = useState(false);
   const [removeConfirm, setRemoveConfirm] = useState(null);
   const [cardGroup, setCardGroup] = useState(null); // grupo aberto no gerador de card
+  const [escolha, setEscolha] = useState(null); // { variation, sp } da troca de fabricante
   const { toast } = useToast();
 
   useEffect(() => { loadData(); }, []);
@@ -109,8 +114,9 @@ export default function MeusProdutos({ user }) {
         groupMap.get(key).variations.push({ sp, tmpl });
       }
 
-      // Sort variations by peso_kg
+      // Um item por produto (com os preços de todos os fabricantes dentro), em ordem de peso
       for (const g of groupMap.values()) {
+        g.variations = juntarPorProduto(g.variations);
         g.variations.sort((a, b) => (a.tmpl.peso_kg || 0) - (b.tmpl.peso_kg || 0));
       }
 
@@ -160,12 +166,22 @@ export default function MeusProdutos({ user }) {
     return g.variations[0]?.sp.margem || 0;
   };
 
+  // Fabricantes dos preços em uso
   const getGroupFabricante = (g) => {
-    return g.variations[0]?.sp.fabricante_nome || "—";
+    const nomes = [...new Set(g.variations.map(v => v.sp.fabricante_nome).filter(Boolean))];
+    return nomes.join(", ") || "—";
   };
 
+  const temOpcoes = (g) => g.variations.some(v => v.opcoes.length > 1);
+
+  const abrirOpcoes = (g) => setExpandedGroups(prev => new Set(prev).add(g.key));
+
+  const avisoSemEscolha = (n) => n > 0
+    ? ` ${n} ${n === 1 ? "item ficou" : "itens ficaram"} sem mudança: escolha antes o fabricante.`
+    : "";
+
   const getGroupStatus = (g) => {
-    const availableCount = g.variations.filter(v => v.sp.disponivel !== false).length;
+    const availableCount = g.variations.filter(v => v.emUso).length;
     if (availableCount === g.variations.length) return 'published';
     if (availableCount === 0) return 'hidden';
     return 'partial';
@@ -175,10 +191,10 @@ export default function MeusProdutos({ user }) {
   const filteredGroups = useMemo(() => {
     return groups.filter(g => {
       if (filterCategoria !== "all" && g.categoria !== filterCategoria) return false;
-      if (filterFabricante !== "all" && getGroupFabricante(g) !== filterFabricante) return false;
+      if (filterFabricante !== "all" && !fabricantesDe(g.variations).includes(filterFabricante)) return false;
       if (search) {
         const s = search.toLowerCase();
-        const fab = getGroupFabricante(g).toLowerCase();
+        const fab = fabricantesDe(g.variations).join(" ").toLowerCase();
         if (!g.baseName.toLowerCase().includes(s) && !g.categoria.toLowerCase().includes(s) && !fab.includes(s)) return false;
       }
       return true;
@@ -201,7 +217,7 @@ export default function MeusProdutos({ user }) {
   }, [groups]);
 
   const fabricantesDisponiveis = useMemo(() => {
-    const set = new Set(groups.map(g => getGroupFabricante(g)).filter(f => f && f !== "—"));
+    const set = new Set(groups.flatMap(g => fabricantesDe(g.variations)));
     return [...set].sort((a, b) => a.localeCompare(b));
   }, [groups]);
 
@@ -247,9 +263,13 @@ export default function MeusProdutos({ user }) {
     try {
       const g = groups.find(g => g.key === editModal.groupKey);
       if (!g) return;
-      const updates = g.variations.map(v => ({ id: v.sp.id, margem: editModal.margem }));
-      await base44.entities.SupplierProduct.bulkUpdate(updates);
-      toast({ title: "Margem atualizada!", description: `${g.baseName}: ${editModal.margem}% aplicada a ${updates.length} variações.` });
+      const { updates, semEscolha } = planejarMargem(g.variations, editModal.margem);
+      if (updates.length > 0) await base44.entities.SupplierProduct.bulkUpdate(updates);
+      toast({
+        title: updates.length > 0 ? "Margem atualizada!" : "Escolha o fabricante",
+        description: `${g.baseName}: ${editModal.margem}% aplicada a ${updates.length} ${updates.length === 1 ? "variação" : "variações"}.${avisoSemEscolha(semEscolha.length)}`
+      });
+      if (semEscolha.length > 0) abrirOpcoes(g);
       setEditModal(null);
       loadData();
     } catch (e) {
@@ -261,13 +281,37 @@ export default function MeusProdutos({ user }) {
   // Toggle publish for a group
   const handleTogglePublish = async (g, makeAvailable) => {
     try {
-      const updates = g.variations.map(v => ({ id: v.sp.id, disponivel: makeAvailable }));
-      await base44.entities.SupplierProduct.bulkUpdate(updates);
-      toast({ title: makeAvailable ? "Publicado" : "Ocultado", description: `${g.baseName} ${makeAvailable ? 'publicado' : 'ocultado'}.` });
+      const { updates, semEscolha } = makeAvailable
+        ? planejarPublicacao(g.variations)
+        : { updates: planejarOcultar(g.variations), semEscolha: [] };
+      if (updates.length > 0) await base44.entities.SupplierProduct.bulkUpdate(updates);
+      if (semEscolha.length > 0) {
+        abrirOpcoes(g);
+        toast({ title: "Escolha o fabricante", description: `${g.baseName}:${avisoSemEscolha(semEscolha.length)}` });
+        if (updates.length === 0) return;
+      } else {
+        toast({ title: makeAvailable ? "Publicado" : "Ocultado", description: `${g.baseName} ${makeAvailable ? 'publicado' : 'ocultado'}.` });
+      }
       loadData();
     } catch (e) {
       toast({ title: "Erro", description: "Erro ao atualizar.", variant: "destructive" });
     }
+  };
+
+  // Troca o fabricante em uso: liga um preço e guarda os outros do mesmo produto
+  const confirmarEscolha = async (margem) => {
+    if (!escolha) return;
+    const { variation, sp } = escolha;
+    setSaving(true);
+    try {
+      await base44.entities.SupplierProduct.bulkUpdate(planejarEscolha(variation, sp.id, margem));
+      toast({ title: "Fabricante em uso", description: `${variation.tmpl.nome}: ${sp.fabricante_nome || "preço escolhido"}.` });
+      setEscolha(null);
+    } catch (e) {
+      toast({ title: "Erro", description: "Não foi possível trocar o fabricante. Confira os preços e tente de novo.", variant: "destructive" });
+    }
+    setSaving(false);
+    loadData();
   };
 
   // Remove a group (all variations) — uses deleteMany to be resilient to already-deleted records
@@ -280,7 +324,7 @@ export default function MeusProdutos({ user }) {
     setRemoveConfirm(null);
     if (!g) return;
     try {
-      const spIds = g.variations.map(v => v.sp.id);
+      const spIds = g.variations.flatMap(v => v.opcoes.map(sp => sp.id));
       await base44.entities.SupplierProduct.deleteMany({ _id: { $in: spIds } });
       toast({ title: "Produto removido", description: `${g.baseName} removido da sua tabela.` });
       loadData();
@@ -297,30 +341,28 @@ export default function MeusProdutos({ user }) {
     setSaving(true);
     try {
       if (bulkModal.type === 'delete') {
-        const allSpIds = selectedGroups.flatMap(g => g.variations.map(v => v.sp.id));
+        const allSpIds = selectedGroups.flatMap(g => g.variations.flatMap(v => v.opcoes.map(sp => sp.id)));
         if (allSpIds.length > 0) {
           await base44.entities.SupplierProduct.deleteMany({ _id: { $in: allSpIds } });
         }
         toast({ title: `${selectedGroups.length} produto(s) removido(s)` });
       } else if (bulkModal.type === 'margin') {
-        const updates = [];
-        for (const g of selectedGroups) {
-          for (const v of g.variations) {
-            updates.push({ id: v.sp.id, margem: bulkModal.margem });
-          }
-        }
+        const { updates, semEscolha } = planejarMargem(selectedGroups.flatMap(g => g.variations), bulkModal.margem);
         if (updates.length > 0) await base44.entities.SupplierProduct.bulkUpdate(updates);
-        toast({ title: `Margem de ${selectedGroups.length} produto(s) atualizada` });
+        toast({ title: `Margem de ${updates.length} item(ns) atualizada`, description: avisoSemEscolha(semEscolha.length).trim() || undefined });
       } else if (bulkModal.type === 'enable' || bulkModal.type === 'disable') {
         const disp = bulkModal.type === 'enable';
-        const updates = [];
-        for (const g of selectedGroups) {
-          for (const v of g.variations) {
-            updates.push({ id: v.sp.id, disponivel: disp });
-          }
-        }
+        const variacoes = selectedGroups.flatMap(g => g.variations);
+        const { updates, semEscolha } = disp
+          ? planejarPublicacao(variacoes)
+          : { updates: planejarOcultar(variacoes), semEscolha: [] };
         if (updates.length > 0) await base44.entities.SupplierProduct.bulkUpdate(updates);
-        toast({ title: `${selectedGroups.length} produto(s) ${disp ? 'disponibilizado(s)' : 'indisponibilizado(s)'}` });
+        toast({
+          title: disp && semEscolha.length > 0
+            ? "Falta escolher o fabricante"
+            : `${selectedGroups.length} produto(s) ${disp ? 'disponibilizado(s)' : 'indisponibilizado(s)'}`,
+          description: avisoSemEscolha(semEscolha.length).trim() || undefined
+        });
       }
       setBulkModal(null);
       clearSelection();
@@ -588,6 +630,11 @@ export default function MeusProdutos({ user }) {
                               <span className="text-gray-500">Fabricante:</span>
                               <span className="text-gray-700 truncate ml-1">{getGroupFabricante(g)}</span>
                             </div>
+                            {temOpcoes(g) && (
+                              <Button size="sm" variant="outline" onClick={() => toggleExpand(g.key)} aria-expanded={isExpanded} className="h-7 w-full text-xs">
+                                <Factory className="w-3 h-3 mr-1" /> {isExpanded ? "Fechar fabricantes" : `Trocar fabricante (${fabricantesDe(g.variations).length})`}
+                              </Button>
+                            )}
                           </div>
                         </div>
 
@@ -647,6 +694,9 @@ export default function MeusProdutos({ user }) {
                           <div className="border-t bg-white p-3 space-y-1.5">
                             <p className="text-xs font-medium text-gray-500 mb-1">Variações:</p>
                             {g.variations.map(v => {
+                              if (v.opcoes.length > 1) {
+                                return <OpcoesFabricante key={v.tmpl.id} variation={v} onEscolher={(variation, sp) => setEscolha({ variation, sp })} />;
+                              }
                               const precoFinal = (v.sp.preco || 0) * (1 + (v.sp.margem || 0) / 100);
                               return (
                                 <div key={v.sp.id} className="flex items-center gap-2 bg-gray-50 rounded-lg border p-2 flex-wrap text-xs">
@@ -686,7 +736,7 @@ export default function MeusProdutos({ user }) {
             <div className="space-y-4 pt-2">
               <div className="bg-gray-50 rounded-lg p-3">
                 <p className="font-semibold text-sm">{editModal.baseName}</p>
-                <p className="text-xs text-gray-500">Margem atual aplicada a todas as variações</p>
+                <p className="text-xs text-gray-500">Vale para o preço em uso de cada variação</p>
               </div>
               <div>
                 <Label>Margem (%)</Label>
@@ -707,6 +757,17 @@ export default function MeusProdutos({ user }) {
             </div>
           </DialogContent>
         </Dialog>
+      )}
+
+      {escolha && (
+        <EscolherFabricanteDialog
+          key={escolha.sp.id}
+          variation={escolha.variation}
+          sp={escolha.sp}
+          saving={saving}
+          onConfirm={confirmarEscolha}
+          onClose={() => setEscolha(null)}
+        />
       )}
 
       {cardGroup && <GerarCardModal group={cardGroup} onClose={() => setCardGroup(null)} />}

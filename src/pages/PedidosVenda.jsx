@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import { semGuardados } from "@/components/produtos/fabricantePreco";
 import { base44 } from "@/api/base44Client";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -80,7 +81,8 @@ export default function PedidosVenda() {
 
       // Os SupplierProduct do revendedor apontam para ProductTemplate.
       // Juntamos aqui para exibir nome/cod/ncm reais no seletor e na NF-e.
-      const _sps = produtosData || [];
+      // Produto com vários fabricantes entra uma vez só, com o preço em uso.
+      const _sps = semGuardados(produtosData || []);
       const _tplIds = [...new Set(_sps.map(sp => sp.product_id).filter(Boolean))];
       const _tplMap = {};
       for (let _i = 0; _i < _tplIds.length; _i += 100) {

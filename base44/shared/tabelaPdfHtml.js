@@ -234,7 +234,7 @@ export function groupItensPdf(itens = []) {
 
 // Mesma regra de generatePreview (revenda): preço promocional, senão preço × (1 + margem).
 export function itensDaRevenda(productsData, supplierProductsData) {
-  const availableProducts = supplierProductsData.filter(sp => sp.preco > 0);
+  const availableProducts = supplierProductsData.filter(sp => sp.preco > 0 && sp.disponivel !== false);
   const preview = availableProducts.map(sp => {
     const product = productsData.find(p => p.id === sp.product_id);
     if (!product) return null;
